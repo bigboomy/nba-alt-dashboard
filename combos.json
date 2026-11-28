@@ -37,6 +37,82 @@
     }
    ],
    "price": 1.97,
+   "frozen": true,
+   "result": ""
+  },
+  "IND@CHI": {
+   "id": "2026-11-29|sgm|IND@CHI",
+   "date": "2026-11-29",
+   "kind": "sgm",
+   "game": "IND@CHI",
+   "legs": [
+    {
+     "p": "Buddy Hield",
+     "t": "CHI",
+     "s": "PTS",
+     "alt": 9.5,
+     "o": 1.2,
+     "game": "IND@CHI",
+     "tip": "12:00"
+    },
+    {
+     "p": "Kelly Oubre Jr.",
+     "t": "IND",
+     "s": "REB",
+     "alt": 2.5,
+     "o": 1.22,
+     "game": "IND@CHI",
+     "tip": "12:00"
+    },
+    {
+     "p": "Matas Buzelis",
+     "t": "CHI",
+     "s": "REB",
+     "alt": 3.5,
+     "o": 1.22,
+     "game": "IND@CHI",
+     "tip": "12:00"
+    }
+   ],
+   "price": 1.79,
+   "frozen": false,
+   "result": ""
+  },
+  "OKC@MIL": {
+   "id": "2026-11-29|sgm|OKC@MIL",
+   "date": "2026-11-29",
+   "kind": "sgm",
+   "game": "OKC@MIL",
+   "legs": [
+    {
+     "p": "Ryan Rollins",
+     "t": "MIL",
+     "s": "AST",
+     "alt": 3.5,
+     "o": 1.2,
+     "game": "OKC@MIL",
+     "tip": "12:00"
+    },
+    {
+     "p": "Jared McCain",
+     "t": "OKC",
+     "s": "REB",
+     "alt": 1.5,
+     "o": 1.22,
+     "game": "OKC@MIL",
+     "tip": "12:00"
+    },
+    {
+     "p": "Shai Gilgeous-Alexander",
+     "t": "OKC",
+     "s": "REB",
+     "alt": 2.5,
+     "o": 1.22,
+     "game": "OKC@MIL",
+     "tip": "12:00"
+    }
+   ],
+   "price": 1.79,
    "frozen": false,
    "result": ""
   }
