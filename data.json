@@ -231,12 +231,242 @@
         ]
       },
       "tip": "09:00"
+    },
+    {
+      "abs": {
+        "BKN": [],
+        "CHA": []
+      },
+      "b2b": [
+        "BKN"
+      ],
+      "box5": {},
+      "cov": {
+        "players": [
+          0,
+          0
+        ],
+        "skipped": [],
+        "stats": [
+          0,
+          0
+        ]
+      },
+      "ctx": "Out TOP3: Nolan Traore (BKN), Grayson Allen (CHA); Returning: none; Depleted: none; missed last game: none. Coverage: evaluated 0 of 0 players (0 of 0 player-stats); skipped: none",
+      "cx": {},
+      "engine": "nba-session v3.44-p4",
+      "id": "BKN@CHA",
+      "leans": [],
+      "mkt": null,
+      "mkt_o": null,
+      "mkt_u": null,
+      "mx": {
+        "exp_pace": 99.6,
+        "home_spread": null,
+        "lg": {
+          "3PM": 13.1,
+          "AST": 25.9,
+          "PTS": 111.0,
+          "REB": 43.1,
+          "pace": 101.8
+        },
+        "seed": {
+          "BKN": {
+            "conf": "E",
+            "rec": "4-14",
+            "seed": 14
+          },
+          "CHA": {
+            "conf": "E",
+            "rec": "4-13",
+            "seed": 13
+          }
+        },
+        "teams": {
+          "BKN": {
+            "allow100": {
+              "3PM": 13.8,
+              "AST": 26.8,
+              "PTS": 114.2,
+              "REB": 42.0
+            },
+            "allow_rk": {
+              "3PM": 4,
+              "AST": 5,
+              "PTS": 3,
+              "REB": 26
+            },
+            "out": [],
+            "pace": 101.8,
+            "rk": {
+              "ast": 24,
+              "blk": 20,
+              "dreb": 26,
+              "fg3_pct": 8,
+              "fg3a": 12,
+              "fg3m": 9,
+              "fg_pct": 23,
+              "ft_pct": 24,
+              "fta": 5,
+              "net": 27,
+              "opp_fg3_pct": 25,
+              "opp_fg_pct": 27,
+              "oppg": 26,
+              "oreb": 22,
+              "pace": 15,
+              "pf": 30,
+              "ppg": 23,
+              "reb": 29,
+              "stl": 12,
+              "tov": 29,
+              "ts_pct": 11
+            },
+            "v": {
+              "ast": 24.6,
+              "ats": "9-9-0",
+              "ats_away": "7-4-0",
+              "ats_home": "2-5-0",
+              "ats_l10": "4-6-0",
+              "away": "3-8",
+              "blk": 4.5,
+              "dreb": 29.6,
+              "fg3_pct": 36.1,
+              "fg3a": 39.3,
+              "fg3m": 14.2,
+              "fg_pct": 45.1,
+              "ft_pct": 75.9,
+              "fta": 27.2,
+              "gp": 18,
+              "home": "1-6",
+              "l10": "2-8",
+              "net": -9.0,
+              "opp_fg3_pct": 36.7,
+              "opp_fg_pct": 48.1,
+              "oppg": 119.2,
+              "oreb": 11.1,
+              "ou": "11-7-0",
+              "ou_l10": "7-3-0",
+              "pace": 101.8,
+              "pf": 25.4,
+              "ppg": 110.2,
+              "reb": 40.7,
+              "rec": "4-14",
+              "stl": 8.4,
+              "tov": 17.3,
+              "ts_pct": 57.7
+            }
+          },
+          "CHA": {
+            "allow100": {
+              "3PM": 14.1,
+              "AST": 26.1,
+              "PTS": 112.3,
+              "REB": 41.9
+            },
+            "allow_rk": {
+              "3PM": 2,
+              "AST": 14,
+              "PTS": 9,
+              "REB": 27
+            },
+            "out": [],
+            "pace": 99.6,
+            "rk": {
+              "ast": 30,
+              "blk": 20,
+              "dreb": 21,
+              "fg3_pct": 30,
+              "fg3a": 2,
+              "fg3m": 9,
+              "fg_pct": 30,
+              "ft_pct": 2,
+              "fta": 30,
+              "net": 28,
+              "opp_fg3_pct": 30,
+              "opp_fg_pct": 23,
+              "oppg": 9,
+              "oreb": 1,
+              "pace": 30,
+              "pf": 8,
+              "ppg": 30,
+              "reb": 3,
+              "stl": 27,
+              "tov": 30,
+              "ts_pct": 30
+            },
+            "v": {
+              "ast": 21.9,
+              "ats": "6-11-0",
+              "ats_away": "3-5-0",
+              "ats_home": "3-6-0",
+              "ats_l10": "3-7-0",
+              "away": "1-7",
+              "blk": 4.5,
+              "dreb": 31.2,
+              "fg3_pct": 31.8,
+              "fg3a": 44.7,
+              "fg3m": 14.2,
+              "fg_pct": 40.4,
+              "ft_pct": 82.2,
+              "fta": 19.1,
+              "gp": 17,
+              "home": "3-6",
+              "l10": "1-9",
+              "net": -9.8,
+              "opp_fg3_pct": 40.0,
+              "opp_fg_pct": 47.5,
+              "oppg": 110.6,
+              "oreb": 15.4,
+              "ou": "7-10-0",
+              "ou_l10": "6-4-0",
+              "pace": 98.4,
+              "pf": 20.8,
+              "ppg": 100.9,
+              "reb": 46.5,
+              "rec": "4-13",
+              "stl": 7.1,
+              "tov": 18.5,
+              "ts_pct": 52.5
+            }
+          }
+        },
+        "win": {
+          "away": 44.9,
+          "home": 55.1,
+          "src": "model"
+        }
+      },
+      "out": {
+        "BKN": [
+          "Moritz Wagner (Wagner (knee) won't play against the Hornets on Saturday, Erik Slater of ClutchPoints.com reports.)",
+          "Nolan Traore (Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.)"
+        ],
+        "CHA": [
+          "Dennis Schroder (Schroder (hamstring) is out for Wednesday's game the Bulls.)",
+          "Grayson Allen (Allen (concussion) has been upgraded to probable for Saturday's game against the Nets.)",
+          "Kon Knueppel (Knueppel (hamstring) was diagnosed with a left hamstring strain Sunday and will be re-evaluated in four weeks.)"
+        ]
+      },
+      "picks": [],
+      "proj": null,
+      "q": {
+        "BKN": [],
+        "CHA": [
+          "Michael Ajayi (Charlotte transferred Ajayi to the G League on Tuesday.)"
+        ]
+      },
+      "tip": "10:00"
     }
   ],
-  "generated": "2026-11-28T20:30:03Z",
+  "generated": "2026-11-28T21:30:03Z",
   "totals": [
     [
       "ORL@WAS",
+      null,
+      null
+    ],
+    [
+      "BKN@CHA",
       null,
       null
     ]
