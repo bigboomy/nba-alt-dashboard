@@ -1,7 +1,7 @@
 {
   "book": "Pointsbet AU, decimal odds",
   "date": "Sun 29 Nov 2026",
-  "engine": "nba-session v3.44-p4",
+  "engine": "nba-session v3.45-p4",
   "games": [
     {
       "abs": {
@@ -240,23 +240,765 @@
       "b2b": [
         "BKN"
       ],
-      "box5": {},
+      "box5": {
+        "Day'Ron Sharpe": {
+          "gp": 18,
+          "l5": {
+            "ast": 3.4,
+            "blk": 1.2,
+            "fg3": 0.2,
+            "fg3a": 0.6,
+            "fg_pct": 61.3,
+            "fga": 6.2,
+            "fgm": 3.8,
+            "fta": 1.6,
+            "ftm": 1.6,
+            "min": 25.0,
+            "pts": 9.4,
+            "reb": 7.8,
+            "stl": 1.4,
+            "to": 1.2
+          },
+          "n": 5,
+          "season": {
+            "ast": 4.0,
+            "blk": 1.2,
+            "fg3": 0.3,
+            "fg3a": 1.1,
+            "fg_pct": 54.5,
+            "fga": 6.2,
+            "fgm": 3.4,
+            "fta": 2.3,
+            "ftm": 1.7,
+            "min": 24.1,
+            "pts": 8.8,
+            "reb": 7.4,
+            "stl": 1.0,
+            "to": 1.7
+          },
+          "tg": 5
+        },
+        "Julius Randle": {
+          "gp": 18,
+          "l5": {
+            "ast": 4.4,
+            "blk": 0.0,
+            "fg3": 1.6,
+            "fg3a": 5.2,
+            "fg_pct": 53.8,
+            "fga": 16.0,
+            "fgm": 8.6,
+            "fta": 6.6,
+            "ftm": 5.6,
+            "min": 34.2,
+            "pts": 24.4,
+            "reb": 5.4,
+            "stl": 0.8,
+            "to": 3.2
+          },
+          "n": 5,
+          "season": {
+            "ast": 4.6,
+            "blk": 0.2,
+            "fg3": 1.6,
+            "fg3a": 4.7,
+            "fg_pct": 48.7,
+            "fga": 15.3,
+            "fgm": 7.4,
+            "fta": 6.8,
+            "ftm": 5.4,
+            "min": 33.3,
+            "pts": 21.9,
+            "reb": 6.0,
+            "stl": 0.9,
+            "to": 3.5
+          },
+          "tg": 5
+        },
+        "Moussa Diabate": {
+          "gp": 15,
+          "l5": {
+            "ast": 2.2,
+            "blk": 1.2,
+            "fg3": 0.0,
+            "fg3a": 0.0,
+            "fg_pct": 66.7,
+            "fga": 7.2,
+            "fgm": 4.8,
+            "fta": 3.4,
+            "ftm": 2.8,
+            "min": 33.4,
+            "pts": 12.4,
+            "reb": 13.4,
+            "stl": 0.8,
+            "to": 2.2
+          },
+          "n": 5,
+          "season": {
+            "ast": 2.1,
+            "blk": 1.0,
+            "fg3": 0.0,
+            "fg3a": 0.0,
+            "fg_pct": 63.2,
+            "fga": 6.3,
+            "fgm": 4.0,
+            "fta": 2.5,
+            "ftm": 1.9,
+            "min": 30.5,
+            "pts": 9.9,
+            "reb": 10.8,
+            "stl": 1.2,
+            "to": 2.1
+          },
+          "tg": 5
+        },
+        "Naz Reid": {
+          "gp": 17,
+          "l5": {
+            "ast": 3.0,
+            "blk": 0.8,
+            "fg3": 2.8,
+            "fg3a": 8.8,
+            "fg_pct": 33.7,
+            "fga": 19.6,
+            "fgm": 6.6,
+            "fta": 4.0,
+            "ftm": 2.8,
+            "min": 36.2,
+            "pts": 18.8,
+            "reb": 7.8,
+            "stl": 1.0,
+            "to": 1.8
+          },
+          "n": 5,
+          "season": {
+            "ast": 2.4,
+            "blk": 0.6,
+            "fg3": 2.5,
+            "fg3a": 7.2,
+            "fg_pct": 38.2,
+            "fga": 17.4,
+            "fgm": 6.6,
+            "fta": 2.9,
+            "ftm": 1.9,
+            "min": 31.8,
+            "pts": 17.7,
+            "reb": 8.3,
+            "stl": 0.9,
+            "to": 2.5
+          },
+          "tg": 5
+        },
+        "Sion James": {
+          "gp": 17,
+          "l5": {
+            "ast": 3.2,
+            "blk": 0.0,
+            "fg3": 0.8,
+            "fg3a": 3.6,
+            "fg_pct": 34.5,
+            "fga": 5.8,
+            "fgm": 2.0,
+            "fta": 0.6,
+            "ftm": 0.2,
+            "min": 30.2,
+            "pts": 5.0,
+            "reb": 4.8,
+            "stl": 0.8,
+            "to": 1.8
+          },
+          "n": 5,
+          "season": {
+            "ast": 3.0,
+            "blk": 0.0,
+            "fg3": 1.1,
+            "fg3a": 4.2,
+            "fg_pct": 33.3,
+            "fga": 6.2,
+            "fgm": 2.1,
+            "fta": 0.8,
+            "ftm": 0.5,
+            "min": 27.4,
+            "pts": 5.7,
+            "reb": 3.9,
+            "stl": 0.8,
+            "to": 1.4
+          },
+          "tg": 5
+        }
+      },
       "cov": {
         "players": [
-          0,
-          0
+          12,
+          13
         ],
-        "skipped": [],
+        "skipped": [
+          "Grayson Allen PTS (ruled OUT)",
+          "Grayson Allen REB (ruled OUT)",
+          "Mikel Brown Jr. AST (no rung priced 1.40+ at or below std)"
+        ],
         "stats": [
-          0,
-          0
+          33,
+          36
         ]
       },
-      "ctx": "Out TOP3: Nolan Traore (BKN), Grayson Allen (CHA); Returning: none; Depleted: none; missed last game: none. Coverage: evaluated 0 of 0 players (0 of 0 player-stats); skipped: none",
-      "cx": {},
-      "engine": "nba-session v3.44-p4",
+      "ctx": "Out TOP3: Nolan Traore (BKN), Grayson Allen (CHA); Returning: none; Depleted: none; missed last game: none. Coverage: evaluated 12 of 13 players (33 of 36 player-stats); skipped: Grayson Allen PTS (ruled OUT), Grayson Allen REB (ruled OUT), Mikel Brown Jr. AST (no rung priced 1.40+ at or below std)",
+      "cx": {
+        "Day'Ron Sharpe|AST|2.5|WIN": {
+          "best_book": "tabtouch",
+          "best_price": 1.36,
+          "mm_min": 24.21,
+          "mm_mu": 4.913,
+          "n_books": 8,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.8081,
+          "p_pin": "",
+          "p_wowy": 0.8081,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 4.913
+        },
+        "Julius Randle|AST|2.5|WIN": {
+          "best_book": "bet365",
+          "best_price": 1.22,
+          "mm_min": 32.67,
+          "mm_mu": 4.38,
+          "n_books": 7,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.7918,
+          "p_pin": 0.7547,
+          "p_wowy": 0.7918,
+          "pin_edge_pp": -7.9,
+          "pin_line": 4.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 4.38
+        },
+        "Moussa Diabate|AST|1.5|lean": {
+          "best_book": "ladbrokes",
+          "best_price": 1.57,
+          "mm_min": 31.91,
+          "mm_mu": 2.291,
+          "n_books": 11,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.6671,
+          "p_pin": "",
+          "p_wowy": 0.6671,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 2.291
+        },
+        "Moussa Diabate|REB|9.5|L5P": {
+          "best_book": "ladbrokes",
+          "best_price": 1.82,
+          "mm_min": 31.91,
+          "mm_mu": 11.358,
+          "n_books": 14,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.6856,
+          "p_pin": 0.5485,
+          "p_wowy": 0.6856,
+          "pin_edge_pp": -0.1,
+          "pin_line": 9.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 11.358
+        },
+        "Naz Reid|AST|1.5|WIN": {
+          "best_book": "tab",
+          "best_price": 1.35,
+          "mm_min": 34.53,
+          "mm_mu": 2.838,
+          "n_books": 11,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.7753,
+          "p_pin": 0.6924,
+          "p_wowy": 0.7753,
+          "pin_edge_pp": -7.7,
+          "pin_line": 2.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 2.838
+        },
+        "Naz Reid|REB|5.5|WIN": {
+          "best_book": "ladbrokes",
+          "best_price": 1.28,
+          "mm_min": 34.53,
+          "mm_mu": 7.728,
+          "n_books": 11,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.7806,
+          "p_pin": 0.7031,
+          "p_wowy": 0.7806,
+          "pin_edge_pp": -7.8,
+          "pin_line": 8.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 7.728
+        },
+        "Sion James|AST|1.5|WIN": {
+          "best_book": "betdeluxe",
+          "best_price": 1.28,
+          "mm_min": 29.23,
+          "mm_mu": 3.182,
+          "n_books": 11,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.779,
+          "p_pin": "",
+          "p_wowy": 0.779,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 3.182
+        }
+      },
+      "engine": "nba-session v3.45-p4",
       "id": "BKN@CHA",
-      "leans": [],
+      "leans": [
+        {
+          "alt": 1.5,
+          "e": 5.0,
+          "f": [
+            "LEAN",
+            "U0",
+            "MISS",
+            "[Std?]",
+            "[ROLE?]",
+            "OPP-B2B",
+            "OT-ADJ",
+            "MT+",
+            "C0.68",
+            "Z1.08",
+            "TMO",
+            "BK-ladbrokes",
+            "L5P-ALSO",
+            "PBX",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "90% (9/10)",
+          "l5": [
+            2,
+            3,
+            2,
+            2,
+            2
+          ],
+          "l5x": [
+            {
+              "d": "2026-11-25",
+              "out": [
+                "Dennis Schroder"
+              ]
+            },
+            {
+              "d": "2026-11-23",
+              "out": [
+                "Dennis Schroder"
+              ]
+            },
+            {
+              "d": "2026-11-20",
+              "out": [
+                "Dennis Schroder"
+              ]
+            },
+            {
+              "d": "2026-11-17",
+              "ot": 1,
+              "out": [
+                "Dennis Schroder"
+              ]
+            },
+            {
+              "d": "2026-11-15",
+              "out": [
+                "Dennis Schroder"
+              ]
+            }
+          ],
+          "o": 1.57,
+          "opp": "BKN 5th most AST allowed · pace -2.2",
+          "p": "Moussa Diabate",
+          "pmx": 0.6552,
+          "s": "AST",
+          "st": "4",
+          "std": 1.5,
+          "t": "CHA",
+          "tier": "B"
+        },
+        {
+          "alt": 9.5,
+          "e": 3.7,
+          "f": [
+            "LEAN",
+            "U0",
+            "L5P",
+            "L5LOW10",
+            "[Std?]",
+            "[ROLE?]",
+            "OPP-B2B",
+            "MU-5%",
+            "OT-ADJ",
+            "MT+",
+            "C0.87",
+            "Z0.51",
+            "TMO",
+            "PIN-0.1",
+            "BK-ladbrokes",
+            "PBX",
+            "TIER-C"
+          ],
+          "gs": 5,
+          "h": "70% (7/10)",
+          "l5": [
+            14,
+            10,
+            15,
+            16,
+            12
+          ],
+          "l5x": [
+            {
+              "d": "2026-11-25",
+              "out": [
+                "Ryan Kalkbrenner"
+              ]
+            },
+            null,
+            null,
+            {
+              "d": "2026-11-17",
+              "ot": 1
+            },
+            null
+          ],
+          "o": 1.82,
+          "opp": "BKN 5th fewest REB allowed · pace -2.2",
+          "p": "Moussa Diabate",
+          "pmx": 0.6541,
+          "s": "REB",
+          "st": "3",
+          "std": 9.5,
+          "t": "CHA",
+          "tier": "C"
+        },
+        {
+          "alt": 5.5,
+          "e": -5.4,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:REB|Pinnacle disagrees (5pp+)|+",
+            "[ROLE?]",
+            "OPP-B2B",
+            "MU-5%",
+            "OT-ADJ",
+            "RET-ADJ",
+            "MT+",
+            "C0.74",
+            "Z0.87",
+            "TMO",
+            "PIN-7.8",
+            "BK-ladbrokes",
+            "PBX",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "80% (8/10)",
+          "l5": [
+            8,
+            6,
+            10,
+            11,
+            4
+          ],
+          "l5x": [
+            {
+              "d": "2026-11-25",
+              "out": [
+                "Ryan Kalkbrenner"
+              ]
+            },
+            null,
+            null,
+            {
+              "d": "2026-11-17",
+              "ot": 1
+            },
+            null
+          ],
+          "o": 1.28,
+          "opp": "BKN 5th fewest REB allowed · pace -2.2",
+          "p": "Naz Reid",
+          "pmx": 0.7535,
+          "s": "REB",
+          "st": "4",
+          "std": 7.5,
+          "t": "CHA",
+          "tier": "A"
+        },
+        {
+          "alt": 2.5,
+          "e": -1.4,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:AST|regular starter (gs >= 4)|+",
+            "[Std?]",
+            "[ROLE?]",
+            "B2B",
+            "C0.49",
+            "Z0.77",
+            "TMO",
+            "BK-ladbrokes",
+            "PBX",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "70% (7/10)",
+          "l5": [
+            2,
+            5,
+            7,
+            2,
+            1
+          ],
+          "o": 1.32,
+          "opp": "CHA 14th most AST allowed · pace -2.2",
+          "p": "Day'Ron Sharpe",
+          "pmx": 0.7759,
+          "s": "AST",
+          "st": "3.5",
+          "std": 5.5,
+          "t": "BKN",
+          "tier": "A"
+        },
+        {
+          "alt": 2.5,
+          "e": -4.2,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:AST|regular starter (gs >= 4)|+",
+            "[Std?]",
+            "[ROLE?]",
+            "B2B",
+            "C0.57",
+            "Z1.07",
+            "TMO",
+            "PIN-7.9",
+            "BK-ladbrokes",
+            "PBX",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "90% (9/10)",
+          "l5": [
+            5,
+            3,
+            4,
+            6,
+            4
+          ],
+          "o": 1.2,
+          "opp": "CHA 14th most AST allowed · pace -2.2",
+          "p": "Julius Randle",
+          "pmx": 0.7796,
+          "s": "AST",
+          "st": "3.5",
+          "std": 4.5,
+          "t": "BKN",
+          "tier": "A"
+        },
+        {
+          "alt": 1.5,
+          "e": 0.0,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:AST|regular starter (gs >= 4)|+",
+            "[ROLE?]",
+            "OPP-B2B",
+            "OT-ADJ",
+            "RET-ADJ",
+            "MT+",
+            "C0.55",
+            "Z1.94",
+            "TMO",
+            "PIN-7.7",
+            "BK-ladbrokes",
+            "PBX",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "100% (10/10)",
+          "l5": [
+            2,
+            3,
+            3,
+            4,
+            3
+          ],
+          "l5x": [
+            {
+              "d": "2026-11-25",
+              "out": [
+                "Dennis Schroder"
+              ]
+            },
+            {
+              "d": "2026-11-23",
+              "out": [
+                "Dennis Schroder"
+              ]
+            },
+            {
+              "d": "2026-11-20",
+              "out": [
+                "Dennis Schroder"
+              ]
+            },
+            {
+              "d": "2026-11-17",
+              "ot": 1,
+              "out": [
+                "Dennis Schroder"
+              ]
+            },
+            {
+              "d": "2026-11-15",
+              "out": [
+                "Dennis Schroder"
+              ]
+            }
+          ],
+          "o": 1.3,
+          "opp": "BKN 5th most AST allowed · pace -2.2",
+          "p": "Naz Reid",
+          "pmx": 0.7622,
+          "s": "AST",
+          "st": "4",
+          "std": 2.5,
+          "t": "CHA",
+          "tier": "A"
+        },
+        {
+          "alt": 1.5,
+          "e": 0.5,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:AST|regular starter (gs >= 4)|+",
+            "[ROLE?]",
+            "OPP-B2B",
+            "OT-ADJ",
+            "RET-ADJ",
+            "C0.48",
+            "Z0.83",
+            "TMO",
+            "BK-sportsbet",
+            "PBX",
+            "TIER-A"
+          ],
+          "gs": 4,
+          "h": "80% (8/10)",
+          "l5": [
+            2,
+            4,
+            2,
+            4,
+            4
+          ],
+          "l5x": [
+            {
+              "d": "2026-11-25",
+              "out": [
+                "Dennis Schroder"
+              ]
+            },
+            {
+              "d": "2026-11-23",
+              "out": [
+                "Dennis Schroder"
+              ]
+            },
+            {
+              "d": "2026-11-20",
+              "out": [
+                "Dennis Schroder"
+              ]
+            },
+            {
+              "d": "2026-11-17",
+              "ot": 1,
+              "out": [
+                "Dennis Schroder"
+              ]
+            },
+            {
+              "d": "2026-11-15",
+              "out": [
+                "Dennis Schroder"
+              ]
+            }
+          ],
+          "o": 1.28,
+          "opp": "BKN 5th most AST allowed · pace -2.2",
+          "p": "Sion James",
+          "pmx": 0.767,
+          "s": "AST",
+          "st": "4",
+          "std": 2.5,
+          "t": "CHA",
+          "tier": "A"
+        }
+      ],
       "mkt": null,
       "mkt_o": null,
       "mkt_u": null,
@@ -458,7 +1200,7 @@
       "tip": "10:00"
     }
   ],
-  "generated": "2026-11-28T21:30:03Z",
+  "generated": "2026-11-28T22:00:03Z",
   "totals": [
     [
       "ORL@WAS",
