@@ -1,7 +1,46 @@
 {
  "note": "Best 3 combos: 0u, tracked only. Product-of-odds price. Frozen at first tip.",
  "date": "2026-11-29",
- "sgm": {},
+ "sgm": {
+  "BKN@CHA": {
+   "id": "2026-11-29|sgm|BKN@CHA",
+   "date": "2026-11-29",
+   "kind": "sgm",
+   "game": "BKN@CHA",
+   "legs": [
+    {
+     "p": "Julius Randle",
+     "t": "BKN",
+     "s": "AST",
+     "alt": 2.5,
+     "o": 1.2,
+     "game": "BKN@CHA",
+     "tip": "10:00"
+    },
+    {
+     "p": "Naz Reid",
+     "t": "CHA",
+     "s": "REB",
+     "alt": 5.5,
+     "o": 1.28,
+     "game": "BKN@CHA",
+     "tip": "10:00"
+    },
+    {
+     "p": "Sion James",
+     "t": "CHA",
+     "s": "AST",
+     "alt": 1.5,
+     "o": 1.28,
+     "game": "BKN@CHA",
+     "tip": "10:00"
+    }
+   ],
+   "price": 1.97,
+   "frozen": false,
+   "result": ""
+  }
+ },
  "xgame": null,
  "record": {
   "sgm": {
