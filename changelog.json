@@ -2,6 +2,14 @@
  "note": "Newest first. One entry per change to a skill or scheduled task. Written by whoever ships the change (Analyst for strategy, Architect for plumbing). Keep each field to one sentence.",
  "changes": [
     {
+      "date": "2026-11-29",
+      "version": "v3.45",
+      "component": "nba-pipeline",
+      "title": "Sportsbet fallback when Pointsbet is missing",
+      "change": "A game with no Pointsbet ladders in the feed is now anchored on Sportsbet (best held price across Pointsbet, Ladbrokes and Sportsbet as before), every lean there is flagged PBX, and the slate sends a Telegram alert naming those games.",
+      "why": "Pointsbet vanished from the HaterPicks feed on 29 Nov and the first two games produced zero leans; Mitch chose a Sportsbet fallback, with PBX so those leans can be judged apart from the Pointsbet record."
+    },
+    {
       "date": "2026-11-28",
       "version": "dashboard",
       "component": "dashboard",
