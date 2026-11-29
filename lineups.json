@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T20:30:03Z",
+ "generated": "2026-11-29T20:40:03Z",
  "date": "2026-11-29",
  "teams": {
   "CLE": {
@@ -47,7 +47,7 @@
    "at": "2026-11-29T19:35:03Z"
   },
   "LAL": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Austin Reaves",
     "Matisse Thybulle",
@@ -55,18 +55,18 @@
     "Jake LaRavia",
     "Walker Kessler"
    ],
-   "at": "2026-11-29T19:35:03Z"
+   "at": "2026-11-29T20:40:03Z"
   },
   "MEM": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Cedric Coward",
     "Jaylen Wells",
     "Ty Jerome",
     "Kris Murray",
-    "Isaiah Stewart"
+    "Lawson Lovering"
    ],
-   "at": "2026-11-29T19:35:03Z"
+   "at": "2026-11-29T20:40:03Z"
   },
   "PHX": {
    "confirmed": false,
@@ -92,6 +92,12 @@
   }
  },
  "items": {
+  "Austin Reaves|LAL": 1,
+  "Quentin Grimes|LAL": 0,
+  "Ziaire Williams|LAL": 0,
+  "Ty Jerome|MEM": 1,
+  "Cam Spencer|MEM": 0,
+  "Cedric Coward|MEM": 1,
   "Donovan Mitchell|CLE": 1,
   "Meleek Thomas|CLE": 0,
   "Giannis Antetokounmpo|MIA": 1,
