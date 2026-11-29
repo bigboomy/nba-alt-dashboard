@@ -37,7 +37,7 @@
     }
    ],
    "price": 1.96,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "BOS@SAS": {
@@ -115,6 +115,44 @@
    "price": 2.13,
    "frozen": false,
    "result": ""
+  },
+  "PHX@UTA": {
+   "id": "2026-11-30|sgm|PHX@UTA",
+   "date": "2026-11-30",
+   "kind": "sgm",
+   "game": "PHX@UTA",
+   "legs": [
+    {
+     "p": "Darryn Peterson",
+     "t": "UTA",
+     "s": "AST",
+     "alt": 2.5,
+     "o": 1.2,
+     "game": "PHX@UTA",
+     "tip": "09:00"
+    },
+    {
+     "p": "Jordan Goodwin",
+     "t": "PHX",
+     "s": "REB",
+     "alt": 2.5,
+     "o": 1.22,
+     "game": "PHX@UTA",
+     "tip": "09:00"
+    },
+    {
+     "p": "Jusuf Nurkic",
+     "t": "UTA",
+     "s": "REB",
+     "alt": 5.5,
+     "o": 1.22,
+     "game": "PHX@UTA",
+     "tip": "09:00"
+    }
+   ],
+   "price": 1.79,
+   "frozen": false,
+   "result": ""
   }
  },
  "xgame": {
@@ -152,7 +190,7 @@
    }
   ],
   "price": 1.83,
-  "frozen": false,
+  "frozen": true,
   "result": ""
  },
  "record": {
