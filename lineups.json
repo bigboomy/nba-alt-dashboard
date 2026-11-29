@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T20:45:03Z",
+ "generated": "2026-11-29T20:55:03Z",
  "date": "2026-11-29",
  "teams": {
   "CLE": {
@@ -25,7 +25,7 @@
    "at": "2026-11-29T20:10:03Z"
   },
   "BOS": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Hugo González",
     "Jayson Tatum",
@@ -33,7 +33,7 @@
     "Paul George",
     "Neemias Queta"
    ],
-   "at": "2026-11-29T19:35:03Z"
+   "at": "2026-11-29T20:55:03Z"
   },
   "SAS": {
    "confirmed": true,
@@ -92,6 +92,10 @@
   }
  },
  "items": {
+  "Derrick White|BOS": 1,
+  "Jayson Tatum|BOS": 1,
+  "Sam Hauser|BOS": 0,
+  "Paul George|BOS": 1,
   "De'Aaron Fox|SAS": 1,
   "Keldon Johnson|SAS": 0,
   "Julian Champagnie|SAS": 1,
