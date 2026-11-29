@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T20:40:03Z",
+ "generated": "2026-11-29T20:45:03Z",
  "date": "2026-11-29",
  "teams": {
   "CLE": {
@@ -36,7 +36,7 @@
    "at": "2026-11-29T19:35:03Z"
   },
   "SAS": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Stephon Castle",
     "Devin Vassell",
@@ -44,7 +44,7 @@
     "Julian Champagnie",
     "Victor Wembanyama"
    ],
-   "at": "2026-11-29T19:35:03Z"
+   "at": "2026-11-29T20:45:03Z"
   },
   "LAL": {
    "confirmed": true,
@@ -92,6 +92,11 @@
   }
  },
  "items": {
+  "De'Aaron Fox|SAS": 1,
+  "Keldon Johnson|SAS": 0,
+  "Julian Champagnie|SAS": 1,
+  "Stephon Castle|SAS": 1,
+  "Victor Wembanyama|SAS": 1,
   "Austin Reaves|LAL": 1,
   "Quentin Grimes|LAL": 0,
   "Ziaire Williams|LAL": 0,
