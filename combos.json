@@ -38,7 +38,13 @@
    ],
    "price": 1.97,
    "frozen": true,
-   "result": ""
+   "result": "L",
+   "settled_price": 1.97,
+   "legs_result": [
+    "W",
+    "L",
+    "W"
+   ]
   },
   "IND@CHI": {
    "id": "2026-11-29|sgm|IND@CHI",
@@ -75,8 +81,14 @@
     }
    ],
    "price": 1.79,
-   "frozen": false,
-   "result": ""
+   "frozen": true,
+   "result": "W",
+   "settled_price": 1.79,
+   "legs_result": [
+    "W",
+    "W",
+    "W"
+   ]
   },
   "OKC@MIL": {
    "id": "2026-11-29|sgm|OKC@MIL",
@@ -113,8 +125,14 @@
     }
    ],
    "price": 1.79,
-   "frozen": false,
-   "result": ""
+   "frozen": true,
+   "result": "L",
+   "settled_price": 1.79,
+   "legs_result": [
+    "W",
+    "W",
+    "L"
+   ]
   },
   "PHI@HOU": {
    "id": "2026-11-29|sgm|PHI@HOU",
@@ -151,8 +169,14 @@
     }
    ],
    "price": 1.85,
-   "frozen": false,
-   "result": ""
+   "frozen": true,
+   "result": "W",
+   "settled_price": 1.85,
+   "legs_result": [
+    "W",
+    "W",
+    "W"
+   ]
   }
  },
  "xgame": {
@@ -190,18 +214,245 @@
    }
   ],
   "price": 1.76,
-  "frozen": false,
-  "result": ""
+  "frozen": true,
+  "result": "W",
+  "settled_price": 1.76,
+  "legs_result": [
+   "W",
+   "W",
+   "W"
+  ]
  },
  "record": {
   "sgm": {
-   "w": 0,
-   "n": 0
+   "w": 2,
+   "n": 4
   },
   "xgame": {
-   "w": 0,
-   "n": 0
+   "w": 1,
+   "n": 1
   }
  },
- "recent": []
+ "recent": [
+  {
+   "id": "2026-11-29|xgame",
+   "date": "2026-11-29",
+   "kind": "xgame",
+   "game": "",
+   "legs": [
+    {
+     "p": "Buddy Hield",
+     "t": "CHI",
+     "s": "PTS",
+     "alt": 9.5,
+     "o": 1.2,
+     "game": "IND@CHI",
+     "tip": "12:00"
+    },
+    {
+     "p": "Ryan Rollins",
+     "t": "MIL",
+     "s": "AST",
+     "alt": 3.5,
+     "o": 1.2,
+     "game": "OKC@MIL",
+     "tip": "12:00"
+    },
+    {
+     "p": "Alperen Sengun",
+     "t": "HOU",
+     "s": "REB",
+     "alt": 6.5,
+     "o": 1.22,
+     "game": "PHI@HOU",
+     "tip": "12:30"
+    }
+   ],
+   "price": 1.76,
+   "frozen": true,
+   "result": "W",
+   "settled_price": 1.76,
+   "legs_result": [
+    "W",
+    "W",
+    "W"
+   ]
+  },
+  {
+   "id": "2026-11-29|sgm|PHI@HOU",
+   "date": "2026-11-29",
+   "kind": "sgm",
+   "game": "PHI@HOU",
+   "legs": [
+    {
+     "p": "Alperen Sengun",
+     "t": "HOU",
+     "s": "REB",
+     "alt": 6.5,
+     "o": 1.22,
+     "game": "PHI@HOU",
+     "tip": "12:30"
+    },
+    {
+     "p": "Amen Thompson",
+     "t": "HOU",
+     "s": "REB",
+     "alt": 4.5,
+     "o": 1.22,
+     "game": "PHI@HOU",
+     "tip": "12:30"
+    },
+    {
+     "p": "Fred VanVleet",
+     "t": "HOU",
+     "s": "REB",
+     "alt": 1.5,
+     "o": 1.24,
+     "game": "PHI@HOU",
+     "tip": "12:30"
+    }
+   ],
+   "price": 1.85,
+   "frozen": true,
+   "result": "W",
+   "settled_price": 1.85,
+   "legs_result": [
+    "W",
+    "W",
+    "W"
+   ]
+  },
+  {
+   "id": "2026-11-29|sgm|OKC@MIL",
+   "date": "2026-11-29",
+   "kind": "sgm",
+   "game": "OKC@MIL",
+   "legs": [
+    {
+     "p": "Ryan Rollins",
+     "t": "MIL",
+     "s": "AST",
+     "alt": 3.5,
+     "o": 1.2,
+     "game": "OKC@MIL",
+     "tip": "12:00"
+    },
+    {
+     "p": "Jared McCain",
+     "t": "OKC",
+     "s": "REB",
+     "alt": 1.5,
+     "o": 1.22,
+     "game": "OKC@MIL",
+     "tip": "12:00"
+    },
+    {
+     "p": "Shai Gilgeous-Alexander",
+     "t": "OKC",
+     "s": "REB",
+     "alt": 2.5,
+     "o": 1.22,
+     "game": "OKC@MIL",
+     "tip": "12:00"
+    }
+   ],
+   "price": 1.79,
+   "frozen": true,
+   "result": "L",
+   "settled_price": 1.79,
+   "legs_result": [
+    "W",
+    "W",
+    "L"
+   ]
+  },
+  {
+   "id": "2026-11-29|sgm|IND@CHI",
+   "date": "2026-11-29",
+   "kind": "sgm",
+   "game": "IND@CHI",
+   "legs": [
+    {
+     "p": "Buddy Hield",
+     "t": "CHI",
+     "s": "PTS",
+     "alt": 9.5,
+     "o": 1.2,
+     "game": "IND@CHI",
+     "tip": "12:00"
+    },
+    {
+     "p": "Kelly Oubre Jr.",
+     "t": "IND",
+     "s": "REB",
+     "alt": 2.5,
+     "o": 1.22,
+     "game": "IND@CHI",
+     "tip": "12:00"
+    },
+    {
+     "p": "Matas Buzelis",
+     "t": "CHI",
+     "s": "REB",
+     "alt": 3.5,
+     "o": 1.22,
+     "game": "IND@CHI",
+     "tip": "12:00"
+    }
+   ],
+   "price": 1.79,
+   "frozen": true,
+   "result": "W",
+   "settled_price": 1.79,
+   "legs_result": [
+    "W",
+    "W",
+    "W"
+   ]
+  },
+  {
+   "id": "2026-11-29|sgm|BKN@CHA",
+   "date": "2026-11-29",
+   "kind": "sgm",
+   "game": "BKN@CHA",
+   "legs": [
+    {
+     "p": "Julius Randle",
+     "t": "BKN",
+     "s": "AST",
+     "alt": 2.5,
+     "o": 1.2,
+     "game": "BKN@CHA",
+     "tip": "10:00"
+    },
+    {
+     "p": "Naz Reid",
+     "t": "CHA",
+     "s": "REB",
+     "alt": 5.5,
+     "o": 1.28,
+     "game": "BKN@CHA",
+     "tip": "10:00"
+    },
+    {
+     "p": "Sion James",
+     "t": "CHA",
+     "s": "AST",
+     "alt": 1.5,
+     "o": 1.28,
+     "game": "BKN@CHA",
+     "tip": "10:00"
+    }
+   ],
+   "price": 1.97,
+   "frozen": true,
+   "result": "L",
+   "settled_price": 1.97,
+   "legs_result": [
+    "W",
+    "L",
+    "W"
+   ]
+  }
+ ]
 }
