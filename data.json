@@ -4060,6 +4060,27 @@
           "wowy_keys": "",
           "wowy_mu": 11.403
         },
+        "Jusuf Nurkic|REB|6.5|LSR": {
+          "best_book": "tabtouch",
+          "best_price": 1.52,
+          "mm_min": 31.2,
+          "mm_mu": 13.079,
+          "n_books": 6,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.9425,
+          "p_pin": "",
+          "p_wowy": 0.8856,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 11.403
+        },
         "Jusuf Nurkic|REB|7.5|lean": {
           "best_book": "tabtouch",
           "best_price": 1.77,
@@ -4768,6 +4789,56 @@
           "std": 2.5,
           "t": "PHX",
           "tier": "A"
+        },
+        {
+          "alt": 6.5,
+          "e": 3.8,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-LEAN",
+            "[MIN?]",
+            "[ROLE?]",
+            "C0.57",
+            "Z1.14",
+            "TMO",
+            "BK-ladbrokes",
+            "PBX",
+            "TIER-B"
+          ],
+          "h": "80% (8/10 LS)",
+          "l5": [
+            6
+          ],
+          "l5x": [
+            {
+              "d": "2026-11-27",
+              "out": [
+                "Mo Bamba",
+                "Lauri Markkanen"
+              ]
+            }
+          ],
+          "o": 1.46,
+          "opp": "PHX 5th most REB allowed · pace +0.3",
+          "p": "Jusuf Nurkic",
+          "pmx": 0.8837,
+          "s": "REB",
+          "st": "3",
+          "std": 7.5,
+          "t": "UTA",
+          "tier": "B"
+        }
+      ],
+      "lsr": [
+        {
+          "n": 1,
+          "out": [
+            "Svi Mykhailiuk"
+          ],
+          "run": "20261129T210503Z_lsr_PHX-UTA",
+          "utc": "2026-11-29T21:05:03Z"
         }
       ],
       "mkt": null,
