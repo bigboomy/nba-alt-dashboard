@@ -1,20 +1,20 @@
 {
- "generated": "2026-11-29T19:35:03Z",
+ "generated": "2026-11-29T20:10:03Z",
  "date": "2026-11-29",
  "teams": {
   "CLE": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Donovan Mitchell",
-    "Sam Merrill",
+    "Jaylon Tyson",
     "James Harden",
     "Peyton Watson",
     "Jarrett Allen"
    ],
-   "at": "2026-11-29T19:00:03Z"
+   "at": "2026-11-29T20:10:03Z"
   },
   "MIA": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Klay Thompson",
     "Pelle Larsson",
@@ -22,7 +22,7 @@
     "Giannis Antetokounmpo",
     "Bam Adebayo"
    ],
-   "at": "2026-11-29T19:00:03Z"
+   "at": "2026-11-29T20:10:03Z"
   },
   "BOS": {
    "confirmed": false,
@@ -69,5 +69,10 @@
    "at": "2026-11-29T19:35:03Z"
   }
  },
- "items": {}
+ "items": {
+  "Donovan Mitchell|CLE": 1,
+  "Meleek Thomas|CLE": 0,
+  "Giannis Antetokounmpo|MIA": 1,
+  "Davion Mitchell|MIA": 1
+ }
 }
