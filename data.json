@@ -4624,9 +4624,1095 @@
         "OKC": []
       },
       "tip": "12:00"
+    },
+    {
+      "abs": {
+        "HOU": [],
+        "PHI": [
+          {
+            "min": 31.6,
+            "name": "LeBron James",
+            "roles": [
+              "AST1"
+            ]
+          },
+          {
+            "min": 31.6,
+            "name": "Joel Embiid",
+            "roles": [
+              "SC3",
+              "REB1"
+            ]
+          },
+          {
+            "min": 29.4,
+            "name": "Jaylen Brown",
+            "roles": [
+              "SC2"
+            ]
+          }
+        ]
+      },
+      "b2b": [
+        "PHI"
+      ],
+      "box5": {
+        "Alperen Sengun": {
+          "gp": 17,
+          "l5": {
+            "ast": 6.2,
+            "blk": 0.6,
+            "fg3": 1.4,
+            "fg3a": 2.2,
+            "fg_pct": 55.4,
+            "fga": 13.0,
+            "fgm": 7.2,
+            "fta": 6.6,
+            "ftm": 4.4,
+            "min": 28.6,
+            "pts": 20.2,
+            "reb": 8.8,
+            "stl": 0.4,
+            "to": 3.2
+          },
+          "n": 5,
+          "season": {
+            "ast": 7.2,
+            "blk": 0.9,
+            "fg3": 1.1,
+            "fg3a": 2.2,
+            "fg_pct": 54.9,
+            "fga": 14.9,
+            "fgm": 8.2,
+            "fta": 6.4,
+            "ftm": 4.5,
+            "min": 32.8,
+            "pts": 22.0,
+            "reb": 9.3,
+            "stl": 0.9,
+            "to": 2.8
+          },
+          "tg": 5
+        },
+        "Amen Thompson": {
+          "gp": 18,
+          "l5": {
+            "ast": 3.0,
+            "blk": 1.0,
+            "fg3": 0.2,
+            "fg3a": 0.8,
+            "fg_pct": 65.3,
+            "fga": 12.2,
+            "fgm": 8.0,
+            "fta": 5.2,
+            "ftm": 2.5,
+            "min": 30.2,
+            "pts": 18.8,
+            "reb": 7.2,
+            "stl": 0.5,
+            "to": 1.5
+          },
+          "n": 4,
+          "season": {
+            "ast": 3.3,
+            "blk": 0.8,
+            "fg3": 0.3,
+            "fg3a": 0.9,
+            "fg_pct": 56.3,
+            "fga": 11.4,
+            "fgm": 6.4,
+            "fta": 4.6,
+            "ftm": 3.2,
+            "min": 32.6,
+            "pts": 16.4,
+            "reb": 7.1,
+            "stl": 0.9,
+            "to": 1.7
+          },
+          "tg": 5
+        },
+        "Fred VanVleet": {
+          "gp": 16,
+          "l5": {
+            "ast": 6.2,
+            "blk": 0.6,
+            "fg3": 2.6,
+            "fg3a": 7.2,
+            "fg_pct": 41.9,
+            "fga": 12.4,
+            "fgm": 5.2,
+            "fta": 1.0,
+            "ftm": 0.4,
+            "min": 30.2,
+            "pts": 13.4,
+            "reb": 2.6,
+            "stl": 1.0,
+            "to": 1.2
+          },
+          "n": 5,
+          "season": {
+            "ast": 5.6,
+            "blk": 0.4,
+            "fg3": 2.8,
+            "fg3a": 7.3,
+            "fg_pct": 43.3,
+            "fga": 11.2,
+            "fgm": 4.9,
+            "fta": 1.7,
+            "ftm": 1.2,
+            "min": 30.4,
+            "pts": 13.8,
+            "reb": 2.8,
+            "stl": 1.1,
+            "to": 1.1
+          },
+          "tg": 5
+        },
+        "Kevin Durant": {
+          "gp": 19,
+          "l5": {
+            "ast": 3.2,
+            "blk": 0.4,
+            "fg3": 2.2,
+            "fg3a": 5.0,
+            "fg_pct": 54.9,
+            "fga": 14.2,
+            "fgm": 7.8,
+            "fta": 4.8,
+            "ftm": 4.4,
+            "min": 32.4,
+            "pts": 22.2,
+            "reb": 5.4,
+            "stl": 0.2,
+            "to": 1.8
+          },
+          "n": 5,
+          "season": {
+            "ast": 3.7,
+            "blk": 0.9,
+            "fg3": 1.6,
+            "fg3a": 4.1,
+            "fg_pct": 50.8,
+            "fga": 13.5,
+            "fgm": 6.8,
+            "fta": 7.1,
+            "ftm": 6.2,
+            "min": 33.5,
+            "pts": 21.5,
+            "reb": 5.6,
+            "stl": 0.5,
+            "to": 2.7
+          },
+          "tg": 5
+        },
+        "VJ Edgecombe": {
+          "gp": 19,
+          "l5": {
+            "ast": 6.2,
+            "blk": 0.4,
+            "fg3": 1.8,
+            "fg3a": 5.0,
+            "fg_pct": 49.1,
+            "fga": 11.4,
+            "fgm": 5.6,
+            "fta": 2.8,
+            "ftm": 2.8,
+            "min": 36.8,
+            "pts": 15.8,
+            "reb": 5.8,
+            "stl": 1.8,
+            "to": 2.0
+          },
+          "n": 5,
+          "season": {
+            "ast": 4.4,
+            "blk": 0.4,
+            "fg3": 1.6,
+            "fg3a": 4.7,
+            "fg_pct": 46.7,
+            "fga": 11.3,
+            "fgm": 5.3,
+            "fta": 1.8,
+            "ftm": 1.5,
+            "min": 34.3,
+            "pts": 13.6,
+            "reb": 6.3,
+            "stl": 1.7,
+            "to": 1.4
+          },
+          "tg": 5
+        }
+      },
+      "cov": {
+        "players": [
+          13,
+          13
+        ],
+        "skipped": [
+          "Jabari Smith Jr. PTS (no rung priced 1.40+ at or below std)"
+        ],
+        "stats": [
+          37,
+          38
+        ]
+      },
+      "ctx": "Out TOP3: Jaylen Brown (PHI), Joel Embiid (PHI); Returning: none; Depleted: PHI (5 rotation out); missed last game: none. Coverage: evaluated 13 of 13 players (37 of 38 player-stats); skipped: Jabari Smith Jr. PTS (no rung priced 1.40+ at or below std)",
+      "cx": {
+        "Alperen Sengun|REB|6.5|WIN": {
+          "best_book": "tabtouch",
+          "best_price": 1.27,
+          "mm_min": 29.64,
+          "mm_mu": 9.077,
+          "n_books": 7,
+          "opp_lift": 0.067,
+          "opp_out": "AST1:LeBron James;SC3/REB1:Joel Embiid;SC2:Jaylen Brown",
+          "p_mm": 0.785,
+          "p_pin": 0.761,
+          "p_wowy": 0.785,
+          "pin_edge_pp": -5.9,
+          "pin_line": 9.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 9.077
+        },
+        "Amen Thompson|PTS|14.5|L5P": {
+          "best_book": "playup",
+          "best_price": 1.68,
+          "mm_min": 31.04,
+          "mm_mu": 15.793,
+          "n_books": 13,
+          "opp_lift": 0.074,
+          "opp_out": "AST1:LeBron James;SC3/REB1:Joel Embiid;SC2:Jaylen Brown",
+          "p_mm": 0.5349,
+          "p_pin": 0.5776,
+          "p_wowy": 0.5349,
+          "pin_edge_pp": -3.2,
+          "pin_line": 15.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 15.793
+        },
+        "Amen Thompson|REB|4.5|WIN": {
+          "best_book": "ladbrokes",
+          "best_price": 1.22,
+          "mm_min": 31.04,
+          "mm_mu": 7.521,
+          "n_books": 8,
+          "opp_lift": 0.067,
+          "opp_out": "AST1:LeBron James;SC3/REB1:Joel Embiid;SC2:Jaylen Brown",
+          "p_mm": 0.8695,
+          "p_pin": 0.7794,
+          "p_wowy": 0.8695,
+          "pin_edge_pp": -4.0,
+          "pin_line": 7.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 7.521
+        },
+        "Fred VanVleet|PTS|12.5|lean": {
+          "best_book": "sportsbet",
+          "best_price": 1.89,
+          "mm_min": 30.36,
+          "mm_mu": 14.561,
+          "n_books": 6,
+          "opp_lift": 0.074,
+          "opp_out": "AST1:LeBron James;SC3/REB1:Joel Embiid;SC2:Jaylen Brown",
+          "p_mm": 0.6134,
+          "p_pin": 0.5416,
+          "p_wowy": 0.6134,
+          "pin_edge_pp": 1.2,
+          "pin_line": 13.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 14.561
+        },
+        "Fred VanVleet|REB|1.5|WIN": {
+          "best_book": "tab",
+          "best_price": 1.22,
+          "mm_min": 30.36,
+          "mm_mu": 2.359,
+          "n_books": 1,
+          "opp_lift": 0.067,
+          "opp_out": "AST1:LeBron James;SC3/REB1:Joel Embiid;SC2:Jaylen Brown",
+          "p_mm": 0.6658,
+          "p_pin": 0.7376,
+          "p_wowy": 0.6658,
+          "pin_edge_pp": -6.9,
+          "pin_line": 2.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 2.359
+        },
+        "Kevin Durant|PTS|15.5|HR80": {
+          "best_book": "ladbrokes",
+          "best_price": 1.28,
+          "mm_min": 32.76,
+          "mm_mu": 21.947,
+          "n_books": 4,
+          "opp_lift": 0.074,
+          "opp_out": "AST1:LeBron James;SC3/REB1:Joel Embiid;SC2:Jaylen Brown",
+          "p_mm": 0.8451,
+          "p_pin": 0.776,
+          "p_wowy": 0.8451,
+          "pin_edge_pp": -0.5,
+          "pin_line": 20.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 21.947
+        },
+        "Kevin Durant|PTS|19.5|lean": {
+          "best_book": "betdeluxe",
+          "best_price": 1.72,
+          "mm_min": 32.76,
+          "mm_mu": 21.947,
+          "n_books": 15,
+          "opp_lift": 0.074,
+          "opp_out": "AST1:LeBron James;SC3/REB1:Joel Embiid;SC2:Jaylen Brown",
+          "p_mm": 0.6256,
+          "p_pin": 0.5602,
+          "p_wowy": 0.6256,
+          "pin_edge_pp": -2.1,
+          "pin_line": 20.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 21.947
+        },
+        "VJ Edgecombe|AST|3.5|WIN": {
+          "best_book": "ladbrokes",
+          "best_price": 1.32,
+          "mm_min": 40.86,
+          "mm_mu": 7.028,
+          "n_books": 10,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.9101,
+          "p_pin": 0.7205,
+          "p_wowy": 0.9507,
+          "pin_edge_pp": -3.7,
+          "pin_line": 4.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.459,
+          "wowy_keys": "LeBron James;Joel Embiid;Jaylen Brown",
+          "wowy_mu": 7.994
+        },
+        "VJ Edgecombe|AST|4.5|lean": {
+          "best_book": "bet365",
+          "best_price": 1.86,
+          "mm_min": 40.86,
+          "mm_mu": 7.028,
+          "n_books": 8,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.8171,
+          "p_pin": 0.5786,
+          "p_wowy": 0.8894,
+          "pin_edge_pp": -0.3,
+          "pin_line": 4.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.459,
+          "wowy_keys": "LeBron James;Joel Embiid;Jaylen Brown",
+          "wowy_mu": 7.994
+        }
+      },
+      "engine": "nba-session v3.45-p4",
+      "id": "PHI@HOU",
+      "leans": [
+        {
+          "alt": 19.5,
+          "e": 6.4,
+          "f": [
+            "LEAN",
+            "U0",
+            "CUSH",
+            "OPP-B2B",
+            "C0.87",
+            "Z0.66",
+            "PIN-2.1",
+            "OPP-OUT:SC2/SC3/AST1/REB1",
+            "BK-sportsbet",
+            "PBX",
+            "TIER-C"
+          ],
+          "gs": 5,
+          "h": "90% (9/10)",
+          "l5": [
+            20,
+            32,
+            16,
+            21,
+            22
+          ],
+          "l5x": [
+            null,
+            null,
+            null,
+            null,
+            {
+              "d": "2026-11-16",
+              "out": [
+                "Amen Thompson"
+              ]
+            }
+          ],
+          "o": 1.72,
+          "opp": "PHI 13th fewest PTS allowed · pace -1.7",
+          "p": "Kevin Durant",
+          "pmx": 0.5961,
+          "s": "PTS",
+          "st": "3",
+          "std": 20.5,
+          "t": "HOU",
+          "tier": "C"
+        },
+        {
+          "alt": 4.5,
+          "e": 5.3,
+          "f": [
+            "LEAN",
+            "U0",
+            "CUSH",
+            "[Std?]",
+            "[ROLE?]",
+            "B2B",
+            "MU-4%",
+            "MT+",
+            "C0.82",
+            "Z0.63",
+            "TMO",
+            "PIN-0.3",
+            "BK-ladbrokes",
+            "L5P-ALSO",
+            "PBX",
+            "TIER-C"
+          ],
+          "gs": 5,
+          "h": "80% (8/10)",
+          "l5": [
+            7,
+            5,
+            7,
+            6,
+            6
+          ],
+          "l5x": [
+            null,
+            null,
+            null,
+            null,
+            {
+              "d": "2026-11-18",
+              "out": [
+                "Tyrese Maxey"
+              ]
+            }
+          ],
+          "o": 1.72,
+          "opp": "HOU 9th fewest AST allowed · pace -1.7",
+          "p": "VJ Edgecombe",
+          "pmx": 0.7986,
+          "s": "AST",
+          "st": "1.5",
+          "std": 4.5,
+          "t": "PHI",
+          "tier": "C"
+        },
+        {
+          "alt": 12.5,
+          "e": 5.2,
+          "f": [
+            "LEAN",
+            "U0",
+            "CUSH",
+            "CAP",
+            "OPP-B2B",
+            "C0.85",
+            "Z0.40",
+            "PIN+1.2",
+            "OPP-OUT:SC2/SC3/AST1/REB1",
+            "BK-sportsbet",
+            "PBX",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "70% (7/10)",
+          "l5": [
+            13,
+            6,
+            25,
+            15,
+            8
+          ],
+          "o": 1.89,
+          "opp": "PHI 13th fewest PTS allowed · pace -1.7",
+          "p": "Fred VanVleet",
+          "pmx": 0.5922,
+          "s": "PTS",
+          "st": "3",
+          "std": 12.5,
+          "t": "HOU",
+          "tier": "B"
+        },
+        {
+          "alt": 15.5,
+          "e": 5.1,
+          "f": [
+            "LEAN",
+            "U0",
+            "HR80",
+            "OPP-B2B",
+            "C0.69",
+            "Z1.61",
+            "PIN-0.5",
+            "OPP-OUT:SC2/SC3/AST1/REB1",
+            "BK-ladbrokes",
+            "PBX",
+            "TIER-C"
+          ],
+          "gs": 5,
+          "h": "100% (10/10)",
+          "l5": [
+            20,
+            32,
+            16,
+            21,
+            22
+          ],
+          "l5x": [
+            null,
+            null,
+            null,
+            null,
+            {
+              "d": "2026-11-16",
+              "out": [
+                "Amen Thompson"
+              ]
+            }
+          ],
+          "o": 1.28,
+          "opp": "PHI 13th fewest PTS allowed · pace -1.7",
+          "p": "Kevin Durant",
+          "pmx": 0.8072,
+          "s": "PTS",
+          "st": "5",
+          "std": 20.5,
+          "t": "HOU",
+          "tier": "C"
+        },
+        {
+          "alt": 14.5,
+          "e": -0.2,
+          "f": [
+            "LEAN",
+            "U0",
+            "L5P",
+            "L5LOW15",
+            "OPP-B2B",
+            "MT-",
+            "C0.87",
+            "Z0.40",
+            "PIN-3.2",
+            "OPP-OUT:SC2/SC3/AST1/REB1",
+            "BK-sportsbet",
+            "PBX",
+            "TIER-C"
+          ],
+          "gs": 4,
+          "h": "70% (7/10)",
+          "l5": [
+            18,
+            20,
+            22,
+            15,
+            null
+          ],
+          "l5x": [
+            null,
+            null,
+            null,
+            null,
+            {
+              "d": "2026-11-16",
+              "dnp": 1
+            }
+          ],
+          "o": 1.64,
+          "opp": "PHI 13th fewest PTS allowed · pace -1.7",
+          "p": "Amen Thompson",
+          "pmx": 0.5197,
+          "s": "PTS",
+          "st": "3",
+          "std": 15.5,
+          "t": "HOU",
+          "tier": "C"
+        },
+        {
+          "alt": 6.5,
+          "e": -2.4,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:REB-OPPOUT",
+            "WIN:REB|Pinnacle disagrees (5pp+)|+",
+            "[Std?]",
+            "OPP-B2B",
+            "MT-",
+            "C0.68",
+            "Z1.20",
+            "PIN-5.9",
+            "OPP-OUT:SC2/SC3/AST1/REB1",
+            "REB-OPP",
+            "BK-ladbrokes",
+            "PBX",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "90% (9/10)",
+          "l5": [
+            11,
+            8,
+            11,
+            7,
+            7
+          ],
+          "l5x": [
+            null,
+            null,
+            null,
+            null,
+            {
+              "d": "2026-11-16",
+              "out": [
+                "Amen Thompson"
+              ]
+            }
+          ],
+          "o": 1.22,
+          "opp": "PHI 4th most REB allowed · pace -1.7",
+          "p": "Alperen Sengun",
+          "pmx": 0.7563,
+          "s": "REB",
+          "st": "4",
+          "std": 9.5,
+          "t": "HOU",
+          "tier": "A"
+        },
+        {
+          "alt": 4.5,
+          "e": -1.0,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:REB-OPPOUT",
+            "[Std?]",
+            "OPP-B2B",
+            "MT-",
+            "C0.57",
+            "Z1.81",
+            "PIN-4.0",
+            "OPP-OUT:SC2/SC3/AST1/REB1",
+            "REB-OPP",
+            "BK-ladbrokes",
+            "PBX",
+            "TIER-A"
+          ],
+          "gs": 4,
+          "h": "90% (9/10)",
+          "l5": [
+            10,
+            4,
+            6,
+            9,
+            null
+          ],
+          "l5x": [
+            null,
+            null,
+            null,
+            null,
+            {
+              "d": "2026-11-16",
+              "dnp": 1
+            }
+          ],
+          "o": 1.22,
+          "opp": "PHI 4th most REB allowed · pace -1.7",
+          "p": "Amen Thompson",
+          "pmx": 0.8455,
+          "s": "REB",
+          "st": "5",
+          "std": 7.5,
+          "t": "HOU",
+          "tier": "A"
+        },
+        {
+          "alt": 3.5,
+          "e": 0.8,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:AST|regular starter (gs >= 4)|+",
+            "WIN:AST|minutes model >= 90%|+",
+            "[Std?]",
+            "[ROLE?]",
+            "B2B",
+            "MU-4%",
+            "MT+",
+            "C0.64",
+            "Z1.26",
+            "TMO",
+            "PIN-3.7",
+            "BK-ladbrokes",
+            "PBX",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "90% (9/10)",
+          "l5": [
+            7,
+            5,
+            7,
+            6,
+            6
+          ],
+          "l5x": [
+            null,
+            null,
+            null,
+            null,
+            {
+              "d": "2026-11-18",
+              "out": [
+                "Tyrese Maxey"
+              ]
+            }
+          ],
+          "o": 1.32,
+          "opp": "HOU 9th fewest AST allowed · pace -1.7",
+          "p": "VJ Edgecombe",
+          "pmx": 0.895,
+          "s": "AST",
+          "st": "2.5",
+          "std": 4.5,
+          "t": "PHI",
+          "tier": "A"
+        },
+        {
+          "alt": 1.5,
+          "e": -5.3,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:REB-OPPOUT",
+            "WIN:REB|Pinnacle disagrees (5pp+)|+",
+            "[Std?]",
+            "OPP-B2B",
+            "C0.63",
+            "Z0.83",
+            "PIN-6.9",
+            "OPP-OUT:SC2/SC3/AST1/REB1",
+            "REB-OPP",
+            "BK-ladbrokes",
+            "PBX",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "80% (8/10)",
+          "l5": [
+            3,
+            2,
+            1,
+            2,
+            5
+          ],
+          "l5x": [
+            null,
+            null,
+            null,
+            null,
+            {
+              "d": "2026-11-16",
+              "out": [
+                "Amen Thompson"
+              ]
+            }
+          ],
+          "o": 1.24,
+          "opp": "PHI 4th most REB allowed · pace -1.7",
+          "p": "Fred VanVleet",
+          "pmx": 0.6544,
+          "s": "REB",
+          "st": "4",
+          "std": 5.5,
+          "t": "HOU",
+          "tier": "A"
+        }
+      ],
+      "mkt": null,
+      "mkt_o": null,
+      "mkt_u": null,
+      "mx": {
+        "exp_pace": 100.1,
+        "home_spread": null,
+        "lg": {
+          "3PM": 13.1,
+          "AST": 25.9,
+          "PTS": 111.0,
+          "REB": 43.1,
+          "pace": 101.8
+        },
+        "seed": {
+          "HOU": {
+            "conf": "W",
+            "rec": "14-5",
+            "seed": 4
+          },
+          "PHI": {
+            "conf": "E",
+            "rec": "16-4",
+            "seed": 1
+          }
+        },
+        "teams": {
+          "HOU": {
+            "allow100": {
+              "3PM": 12.6,
+              "AST": 25.4,
+              "PTS": 110.2,
+              "REB": 40.9
+            },
+            "allow_rk": {
+              "3PM": 24,
+              "AST": 22,
+              "PTS": 20,
+              "REB": 30
+            },
+            "out": [],
+            "pace": 100.5,
+            "rk": {
+              "ast": 4,
+              "blk": 4,
+              "dreb": 15,
+              "fg3_pct": 3,
+              "fg3a": 26,
+              "fg3m": 19,
+              "fg_pct": 1,
+              "ft_pct": 14,
+              "fta": 9,
+              "net": 5,
+              "opp_fg3_pct": 1,
+              "opp_fg_pct": 14,
+              "oppg": 7,
+              "oreb": 2,
+              "pace": 27,
+              "pf": 5,
+              "ppg": 4,
+              "reb": 6,
+              "stl": 25,
+              "tov": 11,
+              "ts_pct": 3
+            },
+            "v": {
+              "ast": 28.3,
+              "ats": "12-7-0",
+              "ats_away": "5-4-0",
+              "ats_home": "7-3-0",
+              "ats_l10": "5-5-0",
+              "away": "5-4",
+              "blk": 5.6,
+              "dreb": 31.7,
+              "fg3_pct": 37.7,
+              "fg3a": 33.9,
+              "fg3m": 12.8,
+              "fg_pct": 48.7,
+              "ft_pct": 78.0,
+              "fta": 25.6,
+              "gp": 19,
+              "home": "9-1",
+              "l10": "7-3",
+              "net": 8.1,
+              "opp_fg3_pct": 32.1,
+              "opp_fg_pct": 46.1,
+              "oppg": 109.9,
+              "oreb": 13.9,
+              "ou": "11-8-0",
+              "ou_l10": "5-5-0",
+              "pace": 99.8,
+              "pf": 20.0,
+              "ppg": 118.0,
+              "reb": 45.6,
+              "rec": "14-5",
+              "stl": 7.2,
+              "tov": 14.5,
+              "ts_pct": 59.7
+            }
+          },
+          "PHI": {
+            "allow100": {
+              "3PM": 12.6,
+              "AST": 25.5,
+              "PTS": 110.6,
+              "REB": 44.2
+            },
+            "allow_rk": {
+              "3PM": 23,
+              "AST": 19,
+              "PTS": 18,
+              "REB": 4
+            },
+            "out": [
+              {
+                "min": 31.6,
+                "name": "LeBron James",
+                "roles": [
+                  "AST1"
+                ]
+              },
+              {
+                "min": 31.6,
+                "name": "Joel Embiid",
+                "roles": [
+                  "SC3",
+                  "REB1"
+                ]
+              },
+              {
+                "min": 29.4,
+                "name": "Jaylen Brown",
+                "roles": [
+                  "SC2"
+                ]
+              }
+            ],
+            "pace": 101.4,
+            "rk": {
+              "ast": 15,
+              "blk": 26,
+              "dreb": 10,
+              "fg3_pct": 14,
+              "fg3a": 25,
+              "fg3m": 23,
+              "fg_pct": 9,
+              "ft_pct": 5,
+              "fta": 7,
+              "net": 10,
+              "opp_fg3_pct": 9,
+              "opp_fg_pct": 14,
+              "oppg": 12,
+              "oreb": 30,
+              "pace": 21,
+              "pf": 6,
+              "ppg": 12,
+              "reb": 22,
+              "stl": 16,
+              "tov": 1,
+              "ts_pct": 9
+            },
+            "v": {
+              "ast": 26.9,
+              "ats": "11-9-0",
+              "ats_away": "6-3-0",
+              "ats_home": "5-6-0",
+              "ats_l10": "5-5-0",
+              "away": "8-1",
+              "blk": 4.3,
+              "dreb": 32.5,
+              "fg3_pct": 35.5,
+              "fg3a": 34.2,
+              "fg3m": 12.2,
+              "fg_pct": 46.8,
+              "ft_pct": 80.2,
+              "fta": 26.1,
+              "gp": 20,
+              "home": "8-3",
+              "l10": "8-2",
+              "net": 3.2,
+              "opp_fg3_pct": 33.9,
+              "opp_fg_pct": 46.1,
+              "oppg": 111.7,
+              "oreb": 9.8,
+              "ou": "10-10-0",
+              "ou_l10": "8-2-0",
+              "pace": 101.2,
+              "pf": 20.3,
+              "ppg": 114.8,
+              "reb": 42.3,
+              "rec": "16-4",
+              "stl": 8.0,
+              "tov": 12.2,
+              "ts_pct": 58.1
+            }
+          }
+        },
+        "win": {
+          "away": 33.9,
+          "home": 66.1,
+          "src": "model"
+        }
+      },
+      "out": {
+        "HOU": [
+          "Steven Adams (Adams (knee) has been ruled out for Saturday's game against the 76ers.)"
+        ],
+        "PHI": [
+          "Ariel Hukporti (Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.)",
+          "Dean Wade (Wade (hamstring) has been ruled out for Saturday's game against Houston.)",
+          "Dominick Barlow (Barlow is out for Saturday's game against the Rockets due to lower-back injury management.)",
+          "Jaylen Brown (Brown (hamstring) underwent an MRI that showed no signs of a new injury or re-aggravation, but he didn't travel with the team for the road trip, so he will miss the team's next two games, Kris Rhim of ESPN reports.)",
+          "Joel Embiid (Embiid (foot) chipped in 14 points (5-14 FG, 1-3 3Pt, 3-4 FT), 11 rebounds, three assists and three steals in 28 minutes during Friday's 111-87 victory over the Pacers.)",
+          "LeBron James (James (back injury management) won't be available for Saturday's game against the Rockets, according to Kris Rhim of ESPN.)"
+        ]
+      },
+      "picks": [],
+      "proj": null,
+      "q": {
+        "HOU": [],
+        "PHI": [
+          "Kentavious Caldwell-Pope (Caldwell-Pope (hand) is listed as questionable for Saturday's game against the Rockets.)"
+        ]
+      },
+      "tip": "12:30"
     }
   ],
-  "generated": "2026-11-28T23:30:03Z",
+  "generated": "2026-11-29T00:00:03Z",
   "totals": [
     [
       "ORL@WAS",
@@ -4645,6 +5731,11 @@
     ],
     [
       "OKC@MIL",
+      null,
+      null
+    ],
+    [
+      "PHI@HOU",
       null,
       null
     ]
