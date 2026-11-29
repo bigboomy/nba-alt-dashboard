@@ -75,7 +75,7 @@
     }
    ],
    "price": 1.73,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "LAL@MEM": {
@@ -113,7 +113,7 @@
     }
    ],
    "price": 2.13,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "PHX@UTA": {
@@ -151,6 +151,120 @@
     }
    ],
    "price": 1.79,
+   "frozen": false,
+   "result": ""
+  },
+  "ATL@NYK": {
+   "id": "2026-11-30|sgm|ATL@NYK",
+   "date": "2026-11-30",
+   "kind": "sgm",
+   "game": "ATL@NYK",
+   "legs": [
+    {
+     "p": "Jalen Johnson",
+     "t": "ATL",
+     "s": "REB",
+     "alt": 6.5,
+     "o": 1.2,
+     "game": "ATL@NYK",
+     "tip": "10:00"
+    },
+    {
+     "p": "Dyson Daniels",
+     "t": "ATL",
+     "s": "AST",
+     "alt": 3.5,
+     "o": 1.22,
+     "game": "ATL@NYK",
+     "tip": "10:00"
+    },
+    {
+     "p": "Jalen Brunson",
+     "t": "NYK",
+     "s": "AST",
+     "alt": 4.5,
+     "o": 1.22,
+     "game": "ATL@NYK",
+     "tip": "10:00"
+    }
+   ],
+   "price": 1.79,
+   "frozen": false,
+   "result": ""
+  },
+  "DEN@TOR": {
+   "id": "2026-11-30|sgm|DEN@TOR",
+   "date": "2026-11-30",
+   "kind": "sgm",
+   "game": "DEN@TOR",
+   "legs": [
+    {
+     "p": "Christian Braun",
+     "t": "DEN",
+     "s": "REB",
+     "alt": 2.5,
+     "o": 1.2,
+     "game": "DEN@TOR",
+     "tip": "10:00"
+    },
+    {
+     "p": "Jamal Murray",
+     "t": "DEN",
+     "s": "AST",
+     "alt": 3.5,
+     "o": 1.24,
+     "game": "DEN@TOR",
+     "tip": "10:00"
+    },
+    {
+     "p": "Scottie Barnes",
+     "t": "TOR",
+     "s": "AST",
+     "alt": 4.5,
+     "o": 1.32,
+     "game": "DEN@TOR",
+     "tip": "10:00"
+    }
+   ],
+   "price": 1.96,
+   "frozen": false,
+   "result": ""
+  },
+  "ORL@DET": {
+   "id": "2026-11-30|sgm|ORL@DET",
+   "date": "2026-11-30",
+   "kind": "sgm",
+   "game": "ORL@DET",
+   "legs": [
+    {
+     "p": "Kevin Huerter",
+     "t": "DET",
+     "s": "PTS",
+     "alt": 7.5,
+     "o": 1.2,
+     "game": "ORL@DET",
+     "tip": "10:00"
+    },
+    {
+     "p": "Wendell Carter Jr.",
+     "t": "ORL",
+     "s": "REB",
+     "alt": 5.5,
+     "o": 1.2,
+     "game": "ORL@DET",
+     "tip": "10:00"
+    },
+    {
+     "p": "Daniss Jenkins",
+     "t": "DET",
+     "s": "PTS",
+     "alt": 11.5,
+     "o": 1.22,
+     "game": "ORL@DET",
+     "tip": "10:00"
+    }
+   ],
+   "price": 1.76,
    "frozen": false,
    "result": ""
   }
