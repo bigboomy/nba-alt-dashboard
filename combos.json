@@ -115,9 +115,84 @@
    "price": 1.79,
    "frozen": false,
    "result": ""
+  },
+  "PHI@HOU": {
+   "id": "2026-11-29|sgm|PHI@HOU",
+   "date": "2026-11-29",
+   "kind": "sgm",
+   "game": "PHI@HOU",
+   "legs": [
+    {
+     "p": "Alperen Sengun",
+     "t": "HOU",
+     "s": "REB",
+     "alt": 6.5,
+     "o": 1.22,
+     "game": "PHI@HOU",
+     "tip": "12:30"
+    },
+    {
+     "p": "Amen Thompson",
+     "t": "HOU",
+     "s": "REB",
+     "alt": 4.5,
+     "o": 1.22,
+     "game": "PHI@HOU",
+     "tip": "12:30"
+    },
+    {
+     "p": "Fred VanVleet",
+     "t": "HOU",
+     "s": "REB",
+     "alt": 1.5,
+     "o": 1.24,
+     "game": "PHI@HOU",
+     "tip": "12:30"
+    }
+   ],
+   "price": 1.85,
+   "frozen": false,
+   "result": ""
   }
  },
- "xgame": null,
+ "xgame": {
+  "id": "2026-11-29|xgame",
+  "date": "2026-11-29",
+  "kind": "xgame",
+  "game": "",
+  "legs": [
+   {
+    "p": "Buddy Hield",
+    "t": "CHI",
+    "s": "PTS",
+    "alt": 9.5,
+    "o": 1.2,
+    "game": "IND@CHI",
+    "tip": "12:00"
+   },
+   {
+    "p": "Ryan Rollins",
+    "t": "MIL",
+    "s": "AST",
+    "alt": 3.5,
+    "o": 1.2,
+    "game": "OKC@MIL",
+    "tip": "12:00"
+   },
+   {
+    "p": "Alperen Sengun",
+    "t": "HOU",
+    "s": "REB",
+    "alt": 6.5,
+    "o": 1.22,
+    "game": "PHI@HOU",
+    "tip": "12:30"
+   }
+  ],
+  "price": 1.76,
+  "frozen": false,
+  "result": ""
+ },
  "record": {
   "sgm": {
    "w": 0,
