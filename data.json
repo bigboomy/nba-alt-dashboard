@@ -9894,6 +9894,27 @@
           "wowy_keys": "Damian Lillard",
           "wowy_mu": 26.772
         },
+        "Donovan Clingan|REB|8.5|LSR": {
+          "best_book": "ladbrokes",
+          "best_price": 1.22,
+          "mm_min": 33.56,
+          "mm_mu": 12.572,
+          "n_books": 4,
+          "opp_lift": 0.0,
+          "opp_out": "SC1:Zion Williamson",
+          "p_mm": 0.879,
+          "p_pin": 0.7898,
+          "p_wowy": 0.7339,
+          "pin_edge_pp": -3.0,
+          "pin_line": 11.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.03,
+          "wowy_keys": "Damian Lillard",
+          "wowy_mu": 10.634
+        },
         "Herbert Jones|AST|1.5|lean": {
           "best_book": "playup",
           "best_price": 1.57,
@@ -10570,6 +10591,60 @@
           "std": 8.5,
           "t": "POR",
           "tier": "A"
+        },
+        {
+          "alt": 8.5,
+          "e": -0.2,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-WIN",
+            "WIN:REB-OPPOUT",
+            "[ROLE?]",
+            "REB-ANC",
+            "RET-ADJ",
+            "C0.83",
+            "Z0.83",
+            "TMO",
+            "RET",
+            "PIN-3.0",
+            "OPP-OUT:SC1",
+            "BK-ladbrokes",
+            "PBX",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "90% (9/10)",
+          "l5": [
+            12,
+            8,
+            18,
+            13,
+            13
+          ],
+          "l5x": [
+            null,
+            null,
+            null,
+            null,
+            {
+              "d": "2026-11-19",
+              "out": [
+                "Deni Avdija",
+                "Robert Williams III"
+              ]
+            }
+          ],
+          "o": 1.22,
+          "opp": "NOP 15th most REB allowed · pace +2.2",
+          "p": "Donovan Clingan",
+          "pmx": 0.7851,
+          "s": "REB",
+          "st": "5",
+          "std": 11.5,
+          "t": "POR",
+          "tier": "A"
         }
       ],
       "lsr": [
@@ -10580,6 +10655,14 @@
           ],
           "run": "20261129T221503Z_lsr_NOP-POR",
           "utc": "2026-11-29T22:15:03Z"
+        },
+        {
+          "n": 1,
+          "out": [
+            "Zion Williamson"
+          ],
+          "run": "20261129T222003Z_lsr_NOP-POR",
+          "utc": "2026-11-29T22:20:03Z"
         }
       ],
       "mkt": null,
