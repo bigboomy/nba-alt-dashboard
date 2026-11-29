@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T22:35:03Z",
+ "generated": "2026-11-29T22:40:03Z",
  "date": "2026-11-29",
  "teams": {
   "CLE": {
@@ -91,7 +91,7 @@
    "at": "2026-11-29T21:40:03Z"
   },
   "ATL": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Nickeil Alexander-Walker",
     "Dyson Daniels",
@@ -99,21 +99,21 @@
     "Jalen Johnson",
     "Onyeka Okongwu"
    ],
-   "at": "2026-11-29T21:30:03Z"
+   "at": "2026-11-29T22:40:03Z"
   },
   "NYK": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Landry Shamet",
-    "Mikal Bridges",
     "Jalen Brunson",
     "OG Anunoby",
+    "Landry Shamet",
+    "Mikal Bridges",
     "Karl-Anthony Towns"
    ],
-   "at": "2026-11-29T21:30:03Z"
+   "at": "2026-11-29T22:40:03Z"
   },
   "DEN": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Christian Braun",
     "Cameron Johnson",
@@ -121,29 +121,29 @@
     "Aaron Gordon",
     "Nikola Jokić"
    ],
-   "at": "2026-11-29T21:30:03Z"
+   "at": "2026-11-29T22:40:03Z"
   },
   "TOR": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Ja'Kobe Walter",
-    "Allen Graves",
-    "Immanuel Quickley",
     "Scottie Barnes",
+    "Immanuel Quickley",
+    "Allen Graves",
     "Jakob Poeltl"
    ],
-   "at": "2026-11-29T21:30:03Z"
+   "at": "2026-11-29T22:40:03Z"
   },
   "NOP": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Herbert Jones",
     "Trey Murphy III",
     "Jeremiah Fears",
-    "Derik Queen",
+    "Saddiq Bey",
     "Yves Missi"
    ],
-   "at": "2026-11-29T22:10:03Z"
+   "at": "2026-11-29T22:40:03Z"
   },
   "POR": {
    "confirmed": true,
@@ -157,29 +157,36 @@
    "at": "2026-11-29T22:35:03Z"
   },
   "DET": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Kevin Huerter",
-    "Ausar Thompson",
-    "Daniss Jenkins",
     "Javonte Green",
+    "Daniss Jenkins",
+    "Ausar Thompson",
     "John Collins"
    ],
-   "at": "2026-11-29T21:30:03Z"
+   "at": "2026-11-29T22:40:03Z"
   },
   "ORL": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Anthony Black",
     "Desmond Bane",
-    "Jalen Suggs",
     "Franz Wagner",
-    "Wendell Carter Jr."
+    "Jalen Suggs",
+    "Wendell Carter Jr.",
+    "Goga Bitadze"
    ],
-   "at": "2026-11-29T21:30:03Z"
+   "at": "2026-11-29T22:40:03Z"
   }
  },
  "items": {
+  "Aaron Wiggins|ATL": 0,
+  "Onyeka Okongwu|ATL": 1,
+  "Jalen Johnson|ATL": 1,
+  "Dyson Daniels|ATL": 1,
+  "Karl-Anthony Towns|NYK": 1,
+  "Mikal Bridges|NYK": 1,
+  "Jalen Brunson|NYK": 1,
   "Derrick White|BOS": 1,
   "Jayson Tatum|BOS": 1,
   "Sam Hauser|BOS": 0,
@@ -189,6 +196,11 @@
   "Julian Champagnie|SAS": 1,
   "Stephon Castle|SAS": 1,
   "Victor Wembanyama|SAS": 1,
+  "Nikola Jokic|DEN": 1,
+  "Jamal Murray|DEN": 1,
+  "Christian Braun|DEN": 1,
+  "Immanuel Quickley|TOR": 1,
+  "Scottie Barnes|TOR": 1,
   "Austin Reaves|LAL": 1,
   "Quentin Grimes|LAL": 0,
   "Ziaire Williams|LAL": 0,
@@ -199,8 +211,22 @@
   "Meleek Thomas|CLE": 0,
   "Giannis Antetokounmpo|MIA": 1,
   "Davion Mitchell|MIA": 1,
+  "Herbert Jones|NOP": 1,
+  "Zion Williamson|NOP": 0,
+  "Saddiq Bey|NOP": 1,
   "Deni Avdija|POR": 1,
   "Sidy Cissoko|POR": 1,
+  "Javonte Green|DET": 1,
+  "John Collins|DET": 1,
+  "Kevin Huerter|DET": 1,
+  "Paul Reed|DET": 0,
+  "Ausar Thompson|DET": 1,
+  "Daniss Jenkins|DET": 1,
+  "Desmond Bane|ORL": 1,
+  "Wendell Carter Jr.|ORL": 1,
+  "Jalen Suggs|ORL": 1,
+  "Franz Wagner|ORL": 1,
+  "Anthony Black|ORL": 0,
   "Miles Bridges|PHX": 1,
   "Jordan Goodwin|PHX": 0,
   "Oso Ighodaro|PHX": 1,
