@@ -1,6 +1,22 @@
 {
  "note": "Newest first. One entry per change to a skill or scheduled task. Written by whoever ships the change (Analyst for strategy, Architect for plumbing). Keep each field to one sentence.",
  "changes": [
+    {
+      "date": "2026-12-01",
+      "version": "v3.46",
+      "component": "nba-pipeline",
+      "title": "Cushion-gate test abandoned, staking retired",
+      "change": "A would-be staked pick is now logged as a 0u lean flagged PICK0U (same rung and numbers); the review reports the v3.14 gate as abandoned at 36/50 and the model-totals tracker as retired.",
+      "why": "Mitch 1 Dec: v3.12+ staked picks went 36-30 (54.5% v 68.3% break-even, -13.07u), the engine's Brier loses to the price, and with no picks since 21 Nov the gate could never reach 50; leans and tiers are the product."
+    },
+    {
+      "date": "2026-12-01",
+      "version": "v3.46",
+      "component": "nba-pipeline",
+      "title": "PTS minutes-model block approved; RET1 starter window allowed",
+      "change": "The pending block on PTS overs where our minutes model sits 10pp+ above the price now applies (AVOID), and the sweep may start a 0u + window on RET1 starters (gs >= 4) through a new scan condition.",
+      "why": "Mitch 1 Dec: the minutes-model block's all-rungs interval is clear of zero (-2.6 [-4.8..-0.3]); RET1 starters scan positive (RET1 live 99-24) while v3.43 already blocks the bench half."
+    },
     {"date": "2026-12-01", "version": "dashboard", "component": "dashboard", "title": "Team logos and player headshots", "change": "Matchups show team logos (game cards, Games list, Tonight leans). Leans and player rows show a headshot, or initials when there is none. Images live in this repo under img/; scripts/fetch_images.py adds missing ones when a new slate lands (GitHub Action), from NBA's and ESPN's public image CDNs.", "why": "Mitch asked for logos instead of written matchups, and headshots stored as they come, pulling only new players each day."},
     {
       "date": "2026-11-29",
