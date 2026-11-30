@@ -151,7 +151,7 @@
     }
    ],
    "price": 1.79,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "ATL@NYK": {
@@ -189,7 +189,7 @@
     }
    ],
    "price": 1.79,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "DEN@TOR": {
@@ -227,7 +227,7 @@
     }
    ],
    "price": 1.96,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "ORL@DET": {
@@ -265,6 +265,44 @@
     }
    ],
    "price": 1.76,
+   "frozen": true,
+   "result": ""
+  },
+  "LAC@GSW": {
+   "id": "2026-11-30|sgm|LAC@GSW",
+   "date": "2026-11-30",
+   "kind": "sgm",
+   "game": "LAC@GSW",
+   "legs": [
+    {
+     "p": "Darius Garland",
+     "t": "LAC",
+     "s": "AST",
+     "alt": 4.5,
+     "o": 1.26,
+     "game": "LAC@GSW",
+     "tip": "12:30"
+    },
+    {
+     "p": "Brandin Podziemski",
+     "t": "GSW",
+     "s": "AST",
+     "alt": 2.5,
+     "o": 1.28,
+     "game": "LAC@GSW",
+     "tip": "12:30"
+    },
+    {
+     "p": "Draymond Green",
+     "t": "GSW",
+     "s": "AST",
+     "alt": 3.5,
+     "o": 1.28,
+     "game": "LAC@GSW",
+     "tip": "12:30"
+    }
+   ],
+   "price": 2.06,
    "frozen": false,
    "result": ""
   }
