@@ -115,6 +115,82 @@
    "price": 1.85,
    "frozen": false,
    "result": ""
+  },
+  "BOS@DAL": {
+   "id": "2026-12-01|sgm|BOS@DAL",
+   "date": "2026-12-01",
+   "kind": "sgm",
+   "game": "BOS@DAL",
+   "legs": [
+    {
+     "p": "Jayson Tatum",
+     "t": "BOS",
+     "s": "AST",
+     "alt": 4.5,
+     "o": 1.24,
+     "game": "BOS@DAL",
+     "tip": "12:00"
+    },
+    {
+     "p": "P.J. Washington",
+     "t": "DAL",
+     "s": "PTS",
+     "alt": 7.5,
+     "o": 1.24,
+     "game": "BOS@DAL",
+     "tip": "12:00"
+    },
+    {
+     "p": "Daniel Gafford",
+     "t": "DAL",
+     "s": "PTS",
+     "alt": 4.5,
+     "o": 1.25,
+     "game": "BOS@DAL",
+     "tip": "12:00"
+    }
+   ],
+   "price": 1.92,
+   "frozen": false,
+   "result": ""
+  },
+  "SAS@MIL": {
+   "id": "2026-12-01|sgm|SAS@MIL",
+   "date": "2026-12-01",
+   "kind": "sgm",
+   "game": "SAS@MIL",
+   "legs": [
+    {
+     "p": "Ryan Rollins",
+     "t": "MIL",
+     "s": "REB",
+     "alt": 2.5,
+     "o": 1.2,
+     "game": "SAS@MIL",
+     "tip": "12:00"
+    },
+    {
+     "p": "Devin Vassell",
+     "t": "SAS",
+     "s": "AST",
+     "alt": 1.5,
+     "o": 1.22,
+     "game": "SAS@MIL",
+     "tip": "12:00"
+    },
+    {
+     "p": "Jaime Jaquez Jr.",
+     "t": "MIL",
+     "s": "PTS",
+     "alt": 8.5,
+     "o": 1.22,
+     "game": "SAS@MIL",
+     "tip": "12:00"
+    }
+   ],
+   "price": 1.79,
+   "frozen": false,
+   "result": ""
   }
  },
  "xgame": {
@@ -133,6 +209,15 @@
     "tip": "11:00"
    },
    {
+    "p": "Ryan Rollins",
+    "t": "MIL",
+    "s": "REB",
+    "alt": 2.5,
+    "o": 1.2,
+    "game": "SAS@MIL",
+    "tip": "12:00"
+   },
+   {
     "p": "Bilal Coulibaly",
     "t": "WAS",
     "s": "REB",
@@ -140,18 +225,9 @@
     "o": 1.21,
     "game": "WAS@CHA",
     "tip": "11:00"
-   },
-   {
-    "p": "Day'Ron Sharpe",
-    "t": "BKN",
-    "s": "AST",
-    "alt": 2.5,
-    "o": 1.22,
-    "game": "OKC@BKN",
-    "tip": "11:30"
    }
   ],
-  "price": 1.77,
+  "price": 1.74,
   "frozen": false,
   "result": ""
  },
