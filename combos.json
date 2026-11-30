@@ -27,16 +27,16 @@
      "tip": "11:00"
     },
     {
-     "p": "Jamal Murray",
-     "t": "DEN",
-     "s": "PTS",
-     "alt": 17.5,
-     "o": 1.25,
+     "p": "Ausar Thompson",
+     "t": "DET",
+     "s": "REB",
+     "alt": 5.5,
+     "o": 1.24,
      "game": "DEN@DET",
      "tip": "11:00"
     }
    ],
-   "price": 1.83,
+   "price": 1.82,
    "frozen": false,
    "result": ""
   },
@@ -77,9 +77,84 @@
    "price": 2.01,
    "frozen": false,
    "result": ""
+  },
+  "OKC@BKN": {
+   "id": "2026-12-01|sgm|OKC@BKN",
+   "date": "2026-12-01",
+   "kind": "sgm",
+   "game": "OKC@BKN",
+   "legs": [
+    {
+     "p": "Day'Ron Sharpe",
+     "t": "BKN",
+     "s": "AST",
+     "alt": 2.5,
+     "o": 1.22,
+     "game": "OKC@BKN",
+     "tip": "11:30"
+    },
+    {
+     "p": "Isaiah Hartenstein",
+     "t": "OKC",
+     "s": "AST",
+     "alt": 2.5,
+     "o": 1.22,
+     "game": "OKC@BKN",
+     "tip": "11:30"
+    },
+    {
+     "p": "Alex Caruso",
+     "t": "OKC",
+     "s": "AST",
+     "alt": 1.5,
+     "o": 1.24,
+     "game": "OKC@BKN",
+     "tip": "11:30"
+    }
+   ],
+   "price": 1.85,
+   "frozen": false,
+   "result": ""
   }
  },
- "xgame": null,
+ "xgame": {
+  "id": "2026-12-01|xgame",
+  "date": "2026-12-01",
+  "kind": "xgame",
+  "game": "",
+  "legs": [
+   {
+    "p": "Christian Braun",
+    "t": "DEN",
+    "s": "PTS",
+    "alt": 7.5,
+    "o": 1.2,
+    "game": "DEN@DET",
+    "tip": "11:00"
+   },
+   {
+    "p": "Bilal Coulibaly",
+    "t": "WAS",
+    "s": "REB",
+    "alt": 1.5,
+    "o": 1.21,
+    "game": "WAS@CHA",
+    "tip": "11:00"
+   },
+   {
+    "p": "Day'Ron Sharpe",
+    "t": "BKN",
+    "s": "AST",
+    "alt": 2.5,
+    "o": 1.22,
+    "game": "OKC@BKN",
+    "tip": "11:30"
+   }
+  ],
+  "price": 1.77,
+  "frozen": false,
+  "result": ""
+ },
  "record": {
   "sgm": {
    "w": 3,
