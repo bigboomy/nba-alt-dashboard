@@ -305,6 +305,44 @@
    "price": 2.06,
    "frozen": false,
    "result": ""
+  },
+  "MIN@SAC": {
+   "id": "2026-11-30|sgm|MIN@SAC",
+   "date": "2026-11-30",
+   "kind": "sgm",
+   "game": "MIN@SAC",
+   "legs": [
+    {
+     "p": "Domantas Sabonis",
+     "t": "SAC",
+     "s": "PTS",
+     "alt": 9.5,
+     "o": 1.2,
+     "game": "MIN@SAC",
+     "tip": "13:00"
+    },
+    {
+     "p": "Trey Lyles",
+     "t": "MIN",
+     "s": "REB",
+     "alt": 2.5,
+     "o": 1.2,
+     "game": "MIN@SAC",
+     "tip": "13:00"
+    },
+    {
+     "p": "Jaden McDaniels",
+     "t": "MIN",
+     "s": "PTS",
+     "alt": 14.5,
+     "o": 1.24,
+     "game": "MIN@SAC",
+     "tip": "13:00"
+    }
+   ],
+   "price": 1.79,
+   "frozen": false,
+   "result": ""
   }
  },
  "xgame": {
