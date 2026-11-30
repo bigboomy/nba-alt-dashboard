@@ -1,6 +1,7 @@
 {
  "note": "Newest first. One entry per change to a skill or scheduled task. Written by whoever ships the change (Analyst for strategy, Architect for plumbing). Keep each field to one sentence.",
  "changes": [
+    {"date": "2026-12-01", "version": "dashboard", "component": "dashboard", "title": "Team logos and player headshots", "change": "Matchups show team logos (game cards, Games list, Tonight leans). Leans and player rows show a headshot, or initials when there is none. Images live in this repo under img/; scripts/fetch_images.py adds missing ones when a new slate lands (GitHub Action), from NBA's and ESPN's public image CDNs.", "why": "Mitch asked for logos instead of written matchups, and headshots stored as they come, pulling only new players each day."},
     {
       "date": "2026-11-29",
       "version": "v3.45",
