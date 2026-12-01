@@ -113,8 +113,8 @@ def main() -> int:
         idx = json.loads(ip.read_text(encoding="utf-8"))
     except Exception:
         idx = {}
-    have: dict = idx.get("players") or {}
-    miss: dict = idx.get("miss") or {}
+    have: dict = dict(idx.get("players") or {})   # copies: idx must stay as read so the change check works
+    miss: dict = dict(idx.get("miss") or {})
     today = date.today()
     cutoff = (today - timedelta(days=RETRY_DAYS)).isoformat()
 
