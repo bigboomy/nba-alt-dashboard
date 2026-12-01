@@ -577,7 +577,7 @@ h1,h2,h3,h4,.stat b{font-family:var(--disp);letter-spacing:-.01em}
 .bgrp{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-bottom:10px}
 .bgrp:last-of-type{margin-bottom:16px}
 .bgh{display:flex;align-items:center;gap:11px;padding:9px 14px;border-bottom:1px solid var(--line)}
-.bgh b{flex:1;min-width:0;font:600 15px var(--body)}.bgh b small{font-weight:400;color:var(--muted);font-size:14px}.bgh>span{font-size:13px;color:var(--muted)}
+.bgh b{flex:1;min-width:0;display:flex;align-items:center;white-space:nowrap;font:600 15px var(--body)}.bgh b small{margin-left:4px}.bgh b small{font-weight:400;color:var(--muted);font-size:14px}.bgh>span{font-size:13px;color:var(--muted)}
 .lck[aria-pressed="mixed"]{border:0;background:var(--accent)}
 .lck[aria-pressed="mixed"]::after{content:'';position:absolute;left:6px;right:6px;top:11px;height:2.4px;border-radius:2px;background:#fff}
 .blegs{overflow:hidden}
@@ -2875,7 +2875,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     GL.sort(function(a,b){return gTip(a).m-gTip(b).m});
     h+=GL.map(function(gid){var L=GO[gid],on=L.filter(function(l){return l.on}).length,st=on===L.length?'true':on?'mixed':'false',tp=gTip(gid).t;
       return '<section class="bgrp" aria-label="'+esc(gid)+'"><div class="bgh"><button type="button" class="lck" data-gck="'+esc(gid)+'" aria-pressed="'+st+'" aria-label="Include every '+esc(gid)+' leg in the multi"></button>'+
-        '<b>'+esc(String(gid).replace('@',' @ '))+(tp?'<small> \u00b7 '+esc(tp)+'</small>':'')+'</b><span>'+on+' of '+L.length+' ticked</span></div>'+
+        '<b>'+mupHtml(gid,'mM')+(tp?'<small> \u00b7 '+esc(tp)+'</small>':'')+'</b><span>'+on+' of '+L.length+' ticked</span></div>'+
         '<div class="blegs">'+L.map(function(l){var v=legLive(l),b=v.b,hh=legH(l,b),x=v.g?resFor(b):null;
       var rs=x&&(x.result==='W'||x.result==='L')?'<span class="lres '+x.result+'">'+(x.result==='W'?'\u2713':'\u2717')+(x.actual?' '+esc(x.actual):'')+'</span>':x?'<span class="lres">'+esc(cap1(String(x.result).toLowerCase()))+'</span>':'';
       return '<div class="leg'+(l.on?'':' off')+'" data-id="'+esc(l.id)+'"><div class="legx"><button type="button" data-del tabindex="-1">Remove</button></div>'+
