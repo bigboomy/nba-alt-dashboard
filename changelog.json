@@ -1,6 +1,7 @@
 {
  "note": "Newest first. One entry per change to a skill or scheduled task. Written by whoever ships the change (Analyst for strategy, Architect for plumbing). Keep each field to one sentence.",
  "changes": [
+    {"date": "2026-12-01", "version": "dashboard", "component": "dashboard", "title": "iOS restyle and top 4 leans per game", "change": "Apple system font and iOS colours (light and true-black dark); segmented controls for tiers and Leans/Matchup; tinted buttons; translucent tab bar; filter sheet with grouped rows, ticks and a real switch. Tiles show the model's hit chance as an Activity-style ring instead of the score badge. Each game card shows its 4 leans most likely to hit, the rest behind 'N more leans'. Also fixes the desktop theme button label clash from the logos change.", "why": "Mitch asked for iOS / Watch styling and leans limited to the top 4 per game; mocked, then 'Build it'."},
     {
       "date": "2026-12-01",
       "version": "v3.46",
