@@ -9482,6 +9482,27 @@
           "wowy_keys": "Trey Murphy III",
           "wowy_mu": 7.161
         },
+        "Domantas Sabonis|REB|11.5|LSR": {
+          "best_book": "pointsbet",
+          "best_price": 1.56,
+          "mm_min": 36.9,
+          "mm_mu": 15.359,
+          "n_books": 13,
+          "opp_lift": 0.0,
+          "opp_out": "SC2:Trey Murphy III",
+          "p_mm": 0.7541,
+          "p_pin": 0.6142,
+          "p_wowy": 0.6263,
+          "pin_edge_pp": -2.7,
+          "pin_line": 12.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.025,
+          "wowy_keys": "Zach LaVine",
+          "wowy_mu": 13.49
+        },
         "Domantas Sabonis|REB|9.5|WIN": {
           "best_book": "pointsbet",
           "best_price": 1.22,
@@ -10321,6 +10342,67 @@
           "std": 3.5,
           "t": "NOP",
           "tier": "C"
+        },
+        {
+          "alt": 11.5,
+          "e": 3.5,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-LEAN",
+            "[ROLE?]",
+            "B2B",
+            "OPP-B2B",
+            "REB-ANC",
+            "MT+",
+            "C0.89",
+            "Z0.30",
+            "TMO",
+            "PIN-2.7",
+            "OPP-OUT:SC2",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "80% (8/10)",
+          "l5": [
+            19,
+            10,
+            12,
+            17,
+            16
+          ],
+          "l5x": [
+            null,
+            null,
+            null,
+            null,
+            {
+              "d": "2026-11-20",
+              "out": [
+                "Precious Achiuwa"
+              ]
+            }
+          ],
+          "o": 1.56,
+          "opp": "NOP 13th most REB allowed · pace +2.4",
+          "p": "Domantas Sabonis",
+          "pmx": 0.7294,
+          "s": "REB",
+          "st": "3.5",
+          "std": 12.5,
+          "t": "SAC",
+          "tier": "B"
+        }
+      ],
+      "lsr": [
+        {
+          "n": 1,
+          "out": [
+            "Bennedict Mathurin (back)"
+          ],
+          "run": "20261201T021003Z_lsr_NOP-SAC",
+          "utc": "2026-12-01T02:10:03Z"
         }
       ],
       "mkt": 231.5,
