@@ -1514,6 +1514,27 @@
           "wowy_keys": "",
           "wowy_mu": 15.592
         },
+        "Kelly Oubre Jr.|REB|2.5|LSR": {
+          "best_book": "tabtouch",
+          "best_price": 1.35,
+          "mm_min": 26.68,
+          "mm_mu": 3.054,
+          "n_books": 6,
+          "opp_lift": 0.0,
+          "opp_out": "SC2/AST1:James Harden",
+          "p_mm": 0.5888,
+          "p_pin": "",
+          "p_wowy": 0.5888,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 3.054
+        },
         "Meleek Thomas|PTS|7.5|lean": {
           "best_book": "betr",
           "best_price": 1.45,
@@ -1994,6 +2015,43 @@
           "std": 20.5,
           "t": "IND",
           "tier": "C"
+        },
+        {
+          "alt": 2.5,
+          "e": 1.2,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-WIN",
+            "WIN:REB-OPPOUT",
+            "RET-ADJ",
+            "C0.81",
+            "Z0.66",
+            "RET",
+            "OPP-OUT:SC2/AST1",
+            "RET1:Smith",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "80% (8/10)",
+          "l5": [
+            4,
+            3,
+            4,
+            5,
+            6
+          ],
+          "o": 1.33,
+          "opp": "CLE 13th fewest REB allowed · pace +1.5",
+          "p": "Kelly Oubre Jr.",
+          "pmx": 0.5555,
+          "s": "REB",
+          "st": "4",
+          "std": 3.5,
+          "t": "IND",
+          "tier": "A"
         }
       ],
       "lsr": [
@@ -2004,6 +2062,14 @@
           ],
           "run": "20261201T231503Z_lsr_IND-CLE",
           "utc": "2026-12-01T23:15:03Z"
+        },
+        {
+          "n": 1,
+          "out": [
+            "James Harden"
+          ],
+          "run": "20261201T232503Z_lsr_IND-CLE",
+          "utc": "2026-12-01T23:25:03Z"
         }
       ],
       "mkt": 235.5,
