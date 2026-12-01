@@ -77,9 +77,84 @@
    "price": 1.79,
    "frozen": false,
    "result": ""
+  },
+  "ATL@MIA": {
+   "id": "2026-12-02|sgm|ATL@MIA",
+   "date": "2026-12-02",
+   "kind": "sgm",
+   "game": "ATL@MIA",
+   "legs": [
+    {
+     "p": "Nickeil Alexander-Walker",
+     "t": "ATL",
+     "s": "REB",
+     "alt": 1.5,
+     "o": 1.2,
+     "game": "ATL@MIA",
+     "tip": "11:30"
+    },
+    {
+     "p": "Pelle Larsson",
+     "t": "MIA",
+     "s": "AST",
+     "alt": 1.5,
+     "o": 1.2,
+     "game": "ATL@MIA",
+     "tip": "11:30"
+    },
+    {
+     "p": "Dyson Daniels",
+     "t": "ATL",
+     "s": "REB",
+     "alt": 5.5,
+     "o": 1.25,
+     "game": "ATL@MIA",
+     "tip": "11:30"
+    }
+   ],
+   "price": 1.8,
+   "frozen": false,
+   "result": ""
   }
  },
- "xgame": null,
+ "xgame": {
+  "id": "2026-12-02|xgame",
+  "date": "2026-12-02",
+  "kind": "xgame",
+  "game": "",
+  "legs": [
+   {
+    "p": "James Harden",
+    "t": "CLE",
+    "s": "AST",
+    "alt": 4.5,
+    "o": 1.2,
+    "game": "IND@CLE",
+    "tip": "11:00"
+   },
+   {
+    "p": "LeBron James",
+    "t": "PHI",
+    "s": "AST",
+    "alt": 4.5,
+    "o": 1.2,
+    "game": "MEM@PHI",
+    "tip": "11:00"
+   },
+   {
+    "p": "Nickeil Alexander-Walker",
+    "t": "ATL",
+    "s": "REB",
+    "alt": 1.5,
+    "o": 1.2,
+    "game": "ATL@MIA",
+    "tip": "11:30"
+   }
+  ],
+  "price": 1.73,
+  "frozen": false,
+  "result": ""
+ },
  "record": {
   "sgm": {
    "w": 4,
