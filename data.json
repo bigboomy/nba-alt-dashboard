@@ -2141,9 +2141,949 @@
         ]
       },
       "tip": "11:00"
+    },
+    {
+      "abs": {
+        "ATL": [],
+        "MIA": []
+      },
+      "b2b": [],
+      "box5": {
+        "Davion Mitchell": {
+          "gp": 19,
+          "l5": {
+            "ast": 7.4,
+            "blk": 0.2,
+            "fg3": 2.4,
+            "fg3a": 4.2,
+            "fg_pct": 56.6,
+            "fga": 10.6,
+            "fgm": 6.0,
+            "fta": 3.6,
+            "ftm": 2.4,
+            "min": 36.6,
+            "pts": 16.8,
+            "reb": 2.4,
+            "stl": 0.8,
+            "to": 3.8
+          },
+          "n": 5,
+          "season": {
+            "ast": 8.7,
+            "blk": 0.5,
+            "fg3": 2.3,
+            "fg3a": 5.3,
+            "fg_pct": 51.3,
+            "fga": 11.9,
+            "fgm": 6.1,
+            "fta": 3.1,
+            "ftm": 2.2,
+            "min": 35.8,
+            "pts": 16.7,
+            "reb": 2.4,
+            "stl": 1.3,
+            "to": 2.7
+          },
+          "tg": 5
+        },
+        "Dyson Daniels": {
+          "gp": 19,
+          "l5": {
+            "ast": 6.6,
+            "blk": 0.6,
+            "fg3": 1.2,
+            "fg3a": 2.8,
+            "fg_pct": 47.6,
+            "fga": 8.4,
+            "fgm": 4.0,
+            "fta": 1.2,
+            "ftm": 0.4,
+            "min": 35.4,
+            "pts": 9.6,
+            "reb": 9.4,
+            "stl": 3.4,
+            "to": 1.6
+          },
+          "n": 5,
+          "season": {
+            "ast": 5.8,
+            "blk": 0.4,
+            "fg3": 0.4,
+            "fg3a": 1.6,
+            "fg_pct": 48.2,
+            "fga": 8.6,
+            "fgm": 4.2,
+            "fta": 1.5,
+            "ftm": 0.8,
+            "min": 31.8,
+            "pts": 9.5,
+            "reb": 7.9,
+            "stl": 3.0,
+            "to": 1.4
+          },
+          "tg": 5
+        },
+        "Nickeil Alexander-Walker": {
+          "gp": 19,
+          "l5": {
+            "ast": 3.2,
+            "blk": 0.0,
+            "fg3": 3.2,
+            "fg3a": 8.8,
+            "fg_pct": 40.2,
+            "fga": 17.4,
+            "fgm": 7.0,
+            "fta": 3.2,
+            "ftm": 3.2,
+            "min": 30.2,
+            "pts": 20.4,
+            "reb": 3.2,
+            "stl": 0.6,
+            "to": 1.4
+          },
+          "n": 5,
+          "season": {
+            "ast": 2.8,
+            "blk": 0.3,
+            "fg3": 3.5,
+            "fg3a": 9.9,
+            "fg_pct": 40.9,
+            "fga": 17.1,
+            "fgm": 7.0,
+            "fta": 4.1,
+            "ftm": 3.6,
+            "min": 31.4,
+            "pts": 21.1,
+            "reb": 3.5,
+            "stl": 1.3,
+            "to": 1.9
+          },
+          "tg": 5
+        },
+        "Onyeka Okongwu": {
+          "gp": 19,
+          "l5": {
+            "ast": 2.4,
+            "blk": 0.6,
+            "fg3": 2.0,
+            "fg3a": 6.8,
+            "fg_pct": 42.9,
+            "fga": 11.2,
+            "fgm": 4.8,
+            "fta": 2.2,
+            "ftm": 1.4,
+            "min": 31.8,
+            "pts": 13.0,
+            "reb": 8.4,
+            "stl": 0.4,
+            "to": 2.2
+          },
+          "n": 5,
+          "season": {
+            "ast": 2.5,
+            "blk": 0.8,
+            "fg3": 1.7,
+            "fg3a": 5.5,
+            "fg_pct": 47.8,
+            "fga": 10.9,
+            "fgm": 5.2,
+            "fta": 2.4,
+            "ftm": 1.6,
+            "min": 30.8,
+            "pts": 13.8,
+            "reb": 8.2,
+            "stl": 0.9,
+            "to": 1.4
+          },
+          "tg": 5
+        },
+        "Pelle Larsson": {
+          "gp": 16,
+          "l5": {
+            "ast": 3.2,
+            "blk": 0.2,
+            "fg3": 1.6,
+            "fg3a": 4.2,
+            "fg_pct": 53.7,
+            "fga": 8.2,
+            "fgm": 4.4,
+            "fta": 1.2,
+            "ftm": 0.8,
+            "min": 26.6,
+            "pts": 11.2,
+            "reb": 2.8,
+            "stl": 1.0,
+            "to": 2.0
+          },
+          "n": 5,
+          "season": {
+            "ast": 3.4,
+            "blk": 0.1,
+            "fg3": 1.4,
+            "fg3a": 3.3,
+            "fg_pct": 49.2,
+            "fga": 7.4,
+            "fgm": 3.6,
+            "fta": 3.0,
+            "ftm": 2.6,
+            "min": 28.6,
+            "pts": 11.3,
+            "reb": 3.2,
+            "stl": 1.2,
+            "to": 1.9
+          },
+          "tg": 5
+        }
+      },
+      "cov": {
+        "players": [
+          14,
+          14
+        ],
+        "skipped": [],
+        "stats": [
+          40,
+          40
+        ]
+      },
+      "ctx": "Out TOP3: CJ McCollum (ATL); Returning: none; Depleted: none; missed last game: none. Coverage: evaluated 14 of 14 players (40 of 40 player-stats); skipped: none",
+      "cx": {
+        "Davion Mitchell|AST|6.5|WIN": {
+          "best_book": "bet365",
+          "best_price": 1.35,
+          "mm_min": 36.56,
+          "mm_mu": 9.381,
+          "n_books": 7,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.7847,
+          "p_pin": 0.6682,
+          "p_wowy": 0.7847,
+          "pin_edge_pp": -8.4,
+          "pin_line": 8.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 9.381
+        },
+        "Davion Mitchell|AST|8.5|lean": {
+          "best_book": "pointsbet",
+          "best_price": 2.15,
+          "mm_min": 36.56,
+          "mm_mu": 9.381,
+          "n_books": 7,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.5684,
+          "p_pin": 0.4452,
+          "p_wowy": 0.5684,
+          "pin_edge_pp": -2.0,
+          "pin_line": 8.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 9.381
+        },
+        "Davion Mitchell|PTS|11.5|lean": {
+          "best_book": "tabtouch",
+          "best_price": 1.52,
+          "mm_min": 36.56,
+          "mm_mu": 17.246,
+          "n_books": 7,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.8721,
+          "p_pin": 0.6264,
+          "p_wowy": 0.8721,
+          "pin_edge_pp": -4.0,
+          "pin_line": 13.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 17.246
+        },
+        "Dyson Daniels|REB|5.5|HR80": {
+          "best_book": "ladbrokes",
+          "best_price": 1.25,
+          "mm_min": 34.58,
+          "mm_mu": 9.331,
+          "n_books": 9,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.8943,
+          "p_pin": "",
+          "p_wowy": 0.8943,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 9.331
+        },
+        "Nickeil Alexander-Walker|PTS|17.5|lean": {
+          "best_book": "betright",
+          "best_price": 1.42,
+          "mm_min": 30.89,
+          "mm_mu": 20.26,
+          "n_books": 3,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.6489,
+          "p_pin": "",
+          "p_wowy": 0.6489,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 20.26
+        },
+        "Nickeil Alexander-Walker|REB|1.5|HR80": {
+          "best_book": "ladbrokes",
+          "best_price": 1.2,
+          "mm_min": 30.89,
+          "mm_mu": 3.41,
+          "n_books": 3,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.8543,
+          "p_pin": "",
+          "p_wowy": 0.8543,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 3.41
+        },
+        "Onyeka Okongwu|AST|1.5|WIN": {
+          "best_book": "tab",
+          "best_price": 1.35,
+          "mm_min": 31.87,
+          "mm_mu": 2.309,
+          "n_books": 9,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.5905,
+          "p_pin": "",
+          "p_wowy": 0.5905,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 2.309
+        },
+        "Pelle Larsson|AST|1.5|WIN": {
+          "best_book": "tab",
+          "best_price": 1.22,
+          "mm_min": 27.03,
+          "mm_mu": 2.961,
+          "n_books": 11,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.7933,
+          "p_pin": "",
+          "p_wowy": 0.7933,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 2.961
+        }
+      },
+      "engine": "nba-session v3.47-p4",
+      "id": "ATL@MIA",
+      "leans": [
+        {
+          "alt": 8.5,
+          "e": 6.9,
+          "f": [
+            "LEAN",
+            "U0",
+            "CUSH",
+            "CAP",
+            "[Std?]",
+            "MU+3%",
+            "C0.91",
+            "Z0.26",
+            "PIN-2.0",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "80% (8/10)",
+          "l5": [
+            9,
+            9,
+            10,
+            3,
+            6
+          ],
+          "l5x": [
+            null,
+            null,
+            null,
+            {
+              "d": "2026-11-22",
+              "out": [
+                "Giannis Antetokounmpo"
+              ]
+            },
+            null
+          ],
+          "o": 2.15,
+          "opp": "ATL 13th fewest AST allowed · pace +4.0",
+          "p": "Davion Mitchell",
+          "pmx": 0.5449,
+          "s": "AST",
+          "st": "2",
+          "std": 8.5,
+          "t": "MIA",
+          "tier": "B"
+        },
+        {
+          "alt": 11.5,
+          "e": 5.3,
+          "f": [
+            "LEAN",
+            "U0",
+            "THIN",
+            "C0.67",
+            "Z1.61",
+            "PIN-4.0",
+            "WIN:PTS|minutes model 10pp+ over price|-",
+            "AVOID",
+            "L5P-ALSO",
+            "TIER-C"
+          ],
+          "gs": 5,
+          "h": "100% (10/10)",
+          "l5": [
+            14,
+            12,
+            20,
+            14,
+            24
+          ],
+          "l5x": [
+            null,
+            null,
+            null,
+            {
+              "d": "2026-11-22",
+              "out": [
+                "Giannis Antetokounmpo"
+              ]
+            },
+            null
+          ],
+          "o": 1.5,
+          "opp": "ATL 6th fewest PTS allowed · pace +4.0",
+          "p": "Davion Mitchell",
+          "pmx": 0.834,
+          "s": "PTS",
+          "st": "4",
+          "std": 13.5,
+          "t": "MIA",
+          "tier": "C"
+        },
+        {
+          "alt": 17.5,
+          "e": 4.9,
+          "f": [
+            "LEAN",
+            "U0",
+            "CUSH",
+            "[ROLE?]",
+            "MU+5%",
+            "OT-ADJ",
+            "MT-",
+            "C0.84",
+            "Z0.85",
+            "TMO",
+            "BK-ladbrokes",
+            "TIER-C"
+          ],
+          "gs": 5,
+          "h": "90% (9/10)",
+          "l5": [
+            19,
+            20,
+            27,
+            17,
+            19
+          ],
+          "l5x": [
+            {
+              "d": "2026-11-29",
+              "out": [
+                "CJ McCollum"
+              ]
+            },
+            {
+              "d": "2026-11-27",
+              "out": [
+                "CJ McCollum"
+              ]
+            },
+            {
+              "d": "2026-11-22",
+              "out": [
+                "CJ McCollum"
+              ]
+            },
+            {
+              "d": "2026-11-20",
+              "out": [
+                "CJ McCollum"
+              ]
+            },
+            {
+              "d": "2026-11-18",
+              "out": [
+                "CJ McCollum"
+              ]
+            }
+          ],
+          "o": 1.42,
+          "opp": "MIA 10th most PTS allowed · pace +4.0",
+          "p": "Nickeil Alexander-Walker",
+          "pmx": 0.6145,
+          "s": "PTS",
+          "st": "4",
+          "std": 20.5,
+          "t": "ATL",
+          "tier": "C"
+        },
+        {
+          "alt": 5.5,
+          "e": 5.0,
+          "f": [
+            "LEAN",
+            "U0",
+            "HR80",
+            "[ROLE?]",
+            "REB-ANC",
+            "OT-ADJ",
+            "MT+",
+            "C0.61",
+            "Z1.59",
+            "TMO",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "100% (10/10)",
+          "l5": [
+            9,
+            6,
+            14,
+            8,
+            10
+          ],
+          "o": 1.25,
+          "opp": "MIA 10th fewest REB allowed · pace +4.0",
+          "p": "Dyson Daniels",
+          "pmx": 0.8663,
+          "s": "REB",
+          "st": "5",
+          "std": 7.5,
+          "t": "ATL",
+          "tier": "A"
+        },
+        {
+          "alt": 1.5,
+          "e": 4.2,
+          "f": [
+            "LEAN",
+            "U0",
+            "HR80",
+            "[Std?]",
+            "[ROLE?]",
+            "REB-ANC",
+            "OT-ADJ",
+            "MT-",
+            "C0.43",
+            "Z1.60",
+            "TMO",
+            "RET2:Flemings",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "100% (10/10)",
+          "l5": [
+            2,
+            4,
+            2,
+            4,
+            4
+          ],
+          "o": 1.2,
+          "opp": "MIA 10th fewest REB allowed · pace +4.0",
+          "p": "Nickeil Alexander-Walker",
+          "pmx": 0.8395,
+          "s": "REB",
+          "st": "5",
+          "std": 2.5,
+          "t": "ATL",
+          "tier": "A"
+        },
+        {
+          "alt": 6.5,
+          "e": -5.1,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:AST|regular starter (gs >= 4)|+",
+            "[Std?]",
+            "MU+3%",
+            "C0.69",
+            "Z0.84",
+            "PIN-8.4",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "80% (8/10)",
+          "l5": [
+            9,
+            9,
+            10,
+            3,
+            6
+          ],
+          "l5x": [
+            null,
+            null,
+            null,
+            {
+              "d": "2026-11-22",
+              "out": [
+                "Giannis Antetokounmpo"
+              ]
+            },
+            null
+          ],
+          "o": 1.33,
+          "opp": "ATL 13th fewest AST allowed · pace +4.0",
+          "p": "Davion Mitchell",
+          "pmx": 0.7552,
+          "s": "AST",
+          "st": "4",
+          "std": 8.5,
+          "t": "MIA",
+          "tier": "A"
+        },
+        {
+          "alt": 1.5,
+          "e": -3.8,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:AST|regular starter (gs >= 4)|+",
+            "[ROLE?]",
+            "MU+8%",
+            "OT-ADJ",
+            "C0.65",
+            "Z0.45",
+            "TMO",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "60% (6/10)",
+          "l5": [
+            5,
+            2,
+            2,
+            1,
+            2
+          ],
+          "o": 1.33,
+          "opp": "MIA 5th most AST allowed · pace +4.0",
+          "p": "Onyeka Okongwu",
+          "pmx": 0.5795,
+          "s": "AST",
+          "st": "4",
+          "std": 2.5,
+          "t": "ATL",
+          "tier": "A"
+        },
+        {
+          "alt": 1.5,
+          "e": 1.7,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:AST|regular starter (gs >= 4)|+",
+            "[Std?]",
+            "MU+3%",
+            "OT-ADJ",
+            "C0.49",
+            "Z1.22",
+            "BK-sportsbet",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "90% (9/10)",
+          "l5": [
+            5,
+            3,
+            1,
+            5,
+            2
+          ],
+          "l5x": [
+            null,
+            null,
+            null,
+            {
+              "d": "2026-11-22",
+              "out": [
+                "Giannis Antetokounmpo"
+              ]
+            },
+            null
+          ],
+          "o": 1.2,
+          "opp": "ATL 13th fewest AST allowed · pace +4.0",
+          "p": "Pelle Larsson",
+          "pmx": 0.7584,
+          "s": "AST",
+          "st": "5",
+          "std": 2.5,
+          "t": "MIA",
+          "tier": "A"
+        }
+      ],
+      "mkt": 236.5,
+      "mkt_o": 1.9,
+      "mkt_u": 1.9,
+      "mx": {
+        "exp_pace": 105.5,
+        "home_spread": -2.5,
+        "lg": {
+          "3PM": 13.2,
+          "AST": 26.0,
+          "PTS": 111.1,
+          "REB": 43.1,
+          "pace": 101.5
+        },
+        "seed": {
+          "ATL": {
+            "conf": "E",
+            "rec": "13-6",
+            "seed": 2
+          },
+          "MIA": {
+            "conf": "E",
+            "rec": "12-7",
+            "seed": 4
+          }
+        },
+        "teams": {
+          "ATL": {
+            "allow100": {
+              "3PM": 12.3,
+              "AST": 25.8,
+              "PTS": 108.8,
+              "REB": 43.4
+            },
+            "allow_rk": {
+              "3PM": 29,
+              "AST": 18,
+              "PTS": 25,
+              "REB": 10
+            },
+            "out": [],
+            "pace": 103.7,
+            "rk": {
+              "ast": 1,
+              "blk": 29,
+              "dreb": 15,
+              "fg3_pct": 21,
+              "fg3a": 4,
+              "fg3m": 5,
+              "fg_pct": 25,
+              "ft_pct": 19,
+              "fta": 28,
+              "net": 10,
+              "opp_fg3_pct": 3,
+              "opp_fg_pct": 21,
+              "oppg": 15,
+              "oreb": 2,
+              "pace": 2,
+              "pf": 9,
+              "ppg": 8,
+              "reb": 5,
+              "stl": 1,
+              "tov": 15,
+              "ts_pct": 28
+            },
+            "v": {
+              "ast": 30.1,
+              "ats": "9-10-0",
+              "ats_away": "6-5-0",
+              "ats_home": "3-5-0",
+              "ats_l10": "5-5-0",
+              "away": "8-3",
+              "blk": 3.8,
+              "dreb": 31.7,
+              "fg3_pct": 34.3,
+              "fg3a": 43.3,
+              "fg3m": 14.8,
+              "fg_pct": 44.8,
+              "ft_pct": 77.3,
+              "fta": 20.6,
+              "gp": 19,
+              "home": "5-3",
+              "l10": "8-2",
+              "net": 4.1,
+              "opp_fg3_pct": 32.9,
+              "opp_fg_pct": 46.8,
+              "oppg": 111.8,
+              "oreb": 14.1,
+              "ou": "9-10-0",
+              "ou_l10": "5-5-0",
+              "pace": 104.8,
+              "pf": 20.9,
+              "ppg": 115.9,
+              "reb": 45.8,
+              "rec": "13-6",
+              "stl": 10.4,
+              "tov": 15.1,
+              "ts_pct": 55.7
+            }
+          },
+          "MIA": {
+            "allow100": {
+              "3PM": 13.7,
+              "AST": 26.9,
+              "PTS": 112.5,
+              "REB": 42.6
+            },
+            "allow_rk": {
+              "3PM": 6,
+              "AST": 5,
+              "PTS": 10,
+              "REB": 21
+            },
+            "out": [],
+            "pace": 103.4,
+            "rk": {
+              "ast": 2,
+              "blk": 8,
+              "dreb": 14,
+              "fg3_pct": 19,
+              "fg3a": 9,
+              "fg3m": 14,
+              "fg_pct": 6,
+              "ft_pct": 25,
+              "fta": 2,
+              "net": 14,
+              "opp_fg3_pct": 28,
+              "opp_fg_pct": 25,
+              "oppg": 25,
+              "oreb": 25,
+              "pace": 4,
+              "pf": 14,
+              "ppg": 1,
+              "reb": 20,
+              "stl": 14,
+              "tov": 12,
+              "ts_pct": 4
+            },
+            "v": {
+              "ast": 29.0,
+              "ats": "8-11-0",
+              "ats_away": "3-7-0",
+              "ats_home": "5-4-0",
+              "ats_l10": "6-4-0",
+              "away": "6-4",
+              "blk": 5.4,
+              "dreb": 31.8,
+              "fg3_pct": 34.8,
+              "fg3a": 39.8,
+              "fg3m": 13.8,
+              "fg_pct": 47.5,
+              "ft_pct": 75.1,
+              "fta": 28.7,
+              "gp": 19,
+              "home": "6-3",
+              "l10": "9-1",
+              "net": 1.1,
+              "opp_fg3_pct": 37.8,
+              "opp_fg_pct": 47.7,
+              "oppg": 118.2,
+              "oreb": 10.7,
+              "ou": "10-9-0",
+              "ou_l10": "6-4-0",
+              "pace": 104.3,
+              "pf": 21.2,
+              "ppg": 119.3,
+              "reb": 42.5,
+              "rec": "12-7",
+              "stl": 8.0,
+              "tov": 14.4,
+              "ts_pct": 59.1
+            }
+          }
+        },
+        "win": {
+          "away": 42.1,
+          "home": 57.9,
+          "src": "market"
+        }
+      },
+      "out": {
+        "ATL": [
+          "Asa Newell (Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he will be re-evaluated in approximately four months, Brad Rowland of the Locked On Podcast Network reports.)",
+          "CJ McCollum (McCollum (calf) will miss at least four weeks, per Brad Rowland of the Locked On Podcast Network.)",
+          "Henri Veesaar (Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.)",
+          "Jock Landale (Landale (toe) is out for Tuesday's game against Miami.)",
+          "Mouhamed Gueye (Gueye (foot) is ready to begin on-court activities and will be re-evaluated in four weeks, Brad Rowland of the Locked On Podcast Network reports.)"
+        ],
+        "MIA": []
+      },
+      "picks": [],
+      "proj": null,
+      "q": {
+        "ATL": [
+          "Nickeil Alexander-Walker (Alexander-Walker is questionable for Tuesday's game against Miami due to an illness.)"
+        ],
+        "MIA": []
+      },
+      "tip": "11:30"
     }
   ],
-  "generated": "2026-12-01T22:30:03Z",
+  "generated": "2026-12-01T23:05:03Z",
   "totals": [
     [
       "IND@CLE",
@@ -2154,6 +3094,11 @@
       "MEM@PHI",
       null,
       225.5
+    ],
+    [
+      "ATL@MIA",
+      null,
+      236.5
     ]
   ],
   "tz": "Melbourne time (AEDT)"
