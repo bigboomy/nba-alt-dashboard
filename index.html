@@ -2695,11 +2695,11 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
      earliest tip first; choosing one goes to Tonight, opens that game's card and its leans (and the Started fold if it
      has tipped), and leaves a Back to games link above it. Display only. */
   function tipMin(g){var m=/^(\d{1,2}):(\d{2})/.exec(g.tip||'');return m?(+m[1])*60+(+m[2]):1e9}
-  function outNames(g){var m=/Out TOP3:\s*([^;]+)/.exec(g.ctx||'');if(!m||/^none/i.test(m[1].trim()))return '';
+  function gmOuts(g){var m=/Out TOP3:\s*([^;]+)/.exec(g.ctx||'');if(!m||/^none/i.test(m[1].trim()))return '';
     return m[1].split(/,\s*(?![^()]*\))/).map(function(x){var n=x.replace(/\s*\([^)]*\)\s*$/,'').trim().split(/\s+/);
       while(n.length>1&&/^(Jr\.?|Sr\.?|II|III|IV)$/i.test(n[n.length-1]))n.pop();return n[n.length-1]||''}).filter(Boolean).join(', ')+' out'}
   function openGames(){var sh=$('sheet');if(!sh)return;var L=G.slice().sort(function(a,b){return tipMin(a)-tipMin(b)||(a.id<b.id?-1:1)}),prev='';
-    var rows=L.map(function(g){var t=g.tip===prev?'':g.tip;prev=g.tip;var nl=g.leans.filter(function(b){return b.f.indexOf('OUTLIFT')<0}).length,np=g.picks.length,o=outNames(g),st=hasTipped(g);
+    var rows=L.map(function(g){var t=g.tip===prev?'':g.tip;prev=g.tip;var nl=g.leans.filter(function(b){return b.f.indexOf('OUTLIFT')<0}).length,np=g.picks.length,o=gmOuts(g),st=hasTipped(g);
       return '<button type="button" class="gmr" data-gg="'+esc(g.id)+'" aria-label="'+esc(g.id)+', tip '+esc(g.tip)+(st?', started':'')+', '+(np?np+' picks, ':'')+nl+' leans">'+
         '<span class="gmt" aria-hidden="true">'+esc(t)+'</span><span class="gmm"><b>'+mupHtml(g.id,'mM')+'</b>'+(o?'<small>'+esc(o)+'</small>':'')+'</span>'+
         '<span class="gmc">'+(st?'<span class="gms">Started</span>':'')+(np?np+' pick'+(np===1?'':'s')+' \u00b7 ':'')+nl+' lean'+(nl===1?'':'s')+'</span></button>'}).join('');
