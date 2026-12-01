@@ -574,7 +574,13 @@ h1,h2,h3,h4,.stat b{font-family:var(--disp);letter-spacing:-.01em}
 .step{display:flex;align-items:center;background:var(--chip);border-radius:9px;overflow:hidden}
 .step button{width:40px;height:34px;border:0;background:none;color:var(--accent);font:500 20px/1 var(--body);cursor:pointer}
 .step b{min-width:54px;text-align:center;font:600 15px/34px var(--body);border-left:1px solid var(--line);border-right:1px solid var(--line);font-variant-numeric:tabular-nums}
-.blegs{background:var(--card);border-radius:12px;overflow:hidden;margin-bottom:16px}
+.bgrp{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-bottom:10px}
+.bgrp:last-of-type{margin-bottom:16px}
+.bgh{display:flex;align-items:center;gap:11px;padding:9px 14px;border-bottom:1px solid var(--line)}
+.bgh b{flex:1;min-width:0;font:600 15px var(--body)}.bgh b small{font-weight:400;color:var(--muted);font-size:14px}.bgh>span{font-size:13px;color:var(--muted)}
+.lck[aria-pressed="mixed"]{border:0;background:var(--accent)}
+.lck[aria-pressed="mixed"]::after{content:'';position:absolute;left:6px;right:6px;top:11px;height:2.4px;border-radius:2px;background:#fff}
+.blegs{overflow:hidden}
 .leg{position:relative;overflow:hidden;background:var(--card);transition:height .25s ease,opacity .25s ease}
 .leg+.leg .legc::before{content:'';position:absolute;top:0;right:0;left:92px;border-top:1px solid var(--line)}
 .legx{position:absolute;top:0;right:0;bottom:0;width:88px;display:flex;background:var(--bad);opacity:0}.leg:has(.legc.lsw) .legx,.leg:has(.legc[style*="translate"]) .legx{opacity:1}
@@ -2862,13 +2868,21 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
         (c.n>1?'<p class="mnote">Chance multiplies each leg\u2019s model chance, so it treats the legs as independent.</p>':''):'')+
       (dupG.length?'<p class="mwarn">'+dupG.map(function(k){return c.gs[k]+' legs from '+esc(k)}).join(', ')+'. Same-game legs move together, so a bookie\u2019s same-game multi usually pays less than this.</p>':'')+
       '<div class="stake"><span>Stake</span><div class="step"><button type="button" data-st="-1" aria-label="Lower stake">\u2212</button><b>$'+s.stake+'</b><button type="button" data-st="1" aria-label="Raise stake">+</button></div><span class="ret">Returns <b>'+(c.n?'$'+(s.stake*c.o).toFixed(2):'\u2013')+'</b></span></div></section>';
-    h+='<div class="blegs">'+s.legs.map(function(l){var v=legLive(l),b=v.b,hh=legH(l,b),x=v.g?resFor(b):null;
+    /* Mitch 2 Dec: grouped by game in tip order, one bordered card per game, the game named once with a tick that
+       selects or clears every leg in it (mixed when only some are ticked). */
+    var GO={},GL=[];s.legs.forEach(function(l){if(!GO[l.g]){GO[l.g]=[];GL.push(l.g)}GO[l.g].push(l)});
+    function gTip(id){var g=(G||[]).filter(function(x){return x.id===id})[0];return g?{m:tipMin(g),t:g.tip||''}:{m:1e9,t:''}}
+    GL.sort(function(a,b){return gTip(a).m-gTip(b).m});
+    h+=GL.map(function(gid){var L=GO[gid],on=L.filter(function(l){return l.on}).length,st=on===L.length?'true':on?'mixed':'false',tp=gTip(gid).t;
+      return '<section class="bgrp" aria-label="'+esc(gid)+'"><div class="bgh"><button type="button" class="lck" data-gck="'+esc(gid)+'" aria-pressed="'+st+'" aria-label="Include every '+esc(gid)+' leg in the multi"></button>'+
+        '<b>'+esc(String(gid).replace('@',' @ '))+(tp?'<small> \u00b7 '+esc(tp)+'</small>':'')+'</b><span>'+on+' of '+L.length+' ticked</span></div>'+
+        '<div class="blegs">'+L.map(function(l){var v=legLive(l),b=v.b,hh=legH(l,b),x=v.g?resFor(b):null;
       var rs=x&&(x.result==='W'||x.result==='L')?'<span class="lres '+x.result+'">'+(x.result==='W'?'\u2713':'\u2717')+(x.actual?' '+esc(x.actual):'')+'</span>':x?'<span class="lres">'+esc(cap1(String(x.result).toLowerCase()))+'</span>':'';
       return '<div class="leg'+(l.on?'':' off')+'" data-id="'+esc(l.id)+'"><div class="legx"><button type="button" data-del tabindex="-1">Remove</button></div>'+
         '<div class="legc"><button type="button" class="lck" data-ck aria-pressed="'+!!l.on+'" aria-label="Include '+esc(l.p)+' in the multi"></button>'+hsHtml(l.p)+
-        '<div class="lm"><b>'+esc(l.p)+'</b><span>'+esc(legDesc(b)+' \u00b7 '+String(l.g).replace('@',' @ '))+'</span></div>'+rs+
+        '<div class="lm"><b>'+esc(l.p)+'</b><span>'+esc(legDesc(b))+'</span></div>'+rs+
         '<div class="lp"><b>$'+b.o.toFixed(2)+'</b><small>'+(hh===null?'':Math.round(hh*100)+'% model')+'</small></div>'+
-        '<button type="button" class="legrm" data-del aria-label="Remove '+esc(l.p)+'">\u00d7</button></div></div>'}).join('')+'</div>';
+        '<button type="button" class="legrm" data-del aria-label="Remove '+esc(l.p)+'">\u00d7</button></div></div>'}).join('')+'</div></section>'}).join('');
     h+='<div class="bbtn"><button type="button" data-copy>Copy slip</button><button type="button" class="r" data-clr>Clear all</button></div><p class="bhint">Swipe a leg left to remove it.</p>';
     el.innerHTML=h;
     Array.prototype.forEach.call(el.querySelectorAll('[data-st]'),function(b){b.onclick=function(){var d=+b.getAttribute('data-st'),v=s.stake;
@@ -2878,6 +2892,8 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
         var r2=null;Array.prototype.forEach.call($('paneBets').querySelectorAll('.leg'),function(z){if(z.getAttribute('data-id')===id)r2=z});if(r2)r2.querySelector('[data-ck]').focus()};
       Array.prototype.forEach.call(row.querySelectorAll('[data-del]'),function(b){b.onclick=function(){legRemove(row,id)}});
       legSwipe(row,c0,id)});
+    Array.prototype.forEach.call(el.querySelectorAll('[data-gck]'),function(b){b.onclick=function(){var gid=b.getAttribute('data-gck'),L=s.legs.filter(function(l){return l.g===gid}),all=L.every(function(l){return l.on});
+      L.forEach(function(l){l.on=!all});slipSave();renderBets();var nb=null;Array.prototype.forEach.call($('paneBets').querySelectorAll('[data-gck]'),function(z){if(z.getAttribute('data-gck')===gid)nb=z});if(nb)nb.focus()}});
     el.querySelector('[data-copy]').onclick=copySlip;
     el.querySelector('[data-clr]').onclick=clearAsk}
   function legRemove(row,id){var s=slipGet(),i=-1;s.legs.forEach(function(l,j){if(l.id===id)i=j});if(i<0)return;var rm=s.legs.splice(i,1)[0];slipSave();
