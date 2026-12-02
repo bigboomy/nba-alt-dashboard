@@ -163,7 +163,13 @@ function betSave(x) {
   const clean = [], tips = [];
   for (const l of legs) {
     const id = String(l.id || '');
-    const tip = id ? tipOf(id) : null;
+    let tip = id ? tipOf(id) : null;
+    // 3 Dec (Mitch): today's leans only reach the leans tab at the resolve run, after the games. Accept a well-formed
+    // id (date|AWY@HOM|player|STAT|alt, the shape nba_leans_io.py writes) with the tip the dashboard sends.
+    if (tip === null && /^\d{4}-\d{2}-\d{2}\|[A-Z]{2,4}@[A-Z]{2,4}\|[^|]+\|[A-Z0-9+]+\|\d+(\.\d+)?$/.test(id)) {
+      const t = new Date(String(l.tip || ''));
+      tip = isNaN(t) ? '' : t.toISOString();
+    }
     if (tip === null) return out({ ok: false, error: (l.p || 'A leg') + ' is not in the Sheet yet. Try again in a minute.' });
     if (tip) tips.push(tip);
     clean.push({ id: id, b: String(l.b || ''), g: String(l.g || ''), p: String(l.p || ''), s: String(l.s || ''), alt: Number(l.alt), o: Number(l.o) || null, k: String(l.k || ''), pk: !!l.pk, tip: tip });
