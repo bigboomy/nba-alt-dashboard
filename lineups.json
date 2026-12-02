@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T23:35:02Z",
+ "generated": "2026-12-02T23:40:02Z",
  "date": "2026-12-02",
  "teams": {
   "DEN": {
@@ -25,18 +25,18 @@
    "at": "2026-12-02T23:35:02Z"
   },
   "DET": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Isaiah Joe",
-    "Duncan Robinson",
-    "Daniss Jenkins",
     "Ausar Thompson",
+    "Daniss Jenkins",
+    "Duncan Robinson",
     "John Collins"
    ],
-   "at": "2026-12-02T22:30:02Z"
+   "at": "2026-12-02T23:40:02Z"
   },
   "MEM": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Cedric Coward",
     "Jaylen Wells",
@@ -44,7 +44,7 @@
     "Kris Murray",
     "Zach Edey"
    ],
-   "at": "2026-12-02T22:30:02Z"
+   "at": "2026-12-02T23:40:02Z"
   },
   "BOS": {
    "confirmed": false,
@@ -205,6 +205,13 @@
   "Jamal Murray|DEN": 1,
   "Christian Braun|DEN": 1,
   "Tyrese Maxey|PHI": 1,
-  "VJ Edgecombe|PHI": 1
+  "VJ Edgecombe|PHI": 1,
+  "Ausar Thompson|DET": 1,
+  "Ty Jerome|MEM": 1,
+  "Cam Spencer|MEM": 0,
+  "Zach Edey|MEM": 1,
+  "Taylor Hendricks|MEM": 0,
+  "Cedric Coward|MEM": 1,
+  "Jaylen Wells|MEM": 1
  }
 }
