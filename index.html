@@ -609,6 +609,35 @@ h1,h2,h3,h4,.stat b{font-family:var(--disp);letter-spacing:-.01em}
 .bbtn button{flex:1;height:46px;border-radius:12px;border:0;background:color-mix(in srgb,var(--accent) 13%,transparent);color:var(--accent);font:600 16px var(--body);cursor:pointer}
 .bbtn button.r{background:color-mix(in srgb,var(--bad) 12%,transparent);color:var(--bad)}
 .bhint{font-size:12px;color:var(--muted);text-align:center;margin:0 0 20px}
+.lockbar{display:none!important}
+.c3 .addb+u,.blr .c3 .addb+u{left:auto;right:6px}
+.svbtn{display:block;width:100%;height:46px;margin-top:14px;border:0;border-radius:12px;background:var(--accent);color:#fff;font:600 16px var(--body);cursor:pointer}.svbtn:disabled{opacity:.4;cursor:default}
+.bsh{margin:18px 0 8px;font:600 15px var(--body)}.bshs{margin:-4px 0 10px;font-size:13px;color:var(--muted)}
+.pbet{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin-bottom:10px}
+.pbh{display:flex;align-items:baseline;justify-content:space-between;gap:10px}.pbh b{font:600 15px var(--body);min-width:0}
+.pst{flex:none;font:600 12px/1 var(--body);padding:4px 8px;border-radius:999px;background:var(--chip);color:var(--muted)}
+.s-won .pst{background:color-mix(in srgb,var(--good) 16%,transparent);color:var(--good)}.s-lost .pst{background:color-mix(in srgb,var(--bad) 14%,transparent);color:var(--bad)}
+.pbl{list-style:none;margin:8px 0 0;padding:0}.pbl li{display:flex;align-items:baseline;gap:8px;padding:4px 0;font-size:14px}
+.pbl .pln{flex:1;min-width:0}.pbl .pln small{color:var(--muted)}.plg{flex:none;font-size:12px;color:var(--muted);white-space:nowrap}
+.lr{flex:none;width:16px;text-align:center;font-style:normal;font-weight:700;color:var(--muted)}.lr.W{color:var(--good)}.lr.L{color:var(--bad)}
+.pbm{margin:8px 0 0;padding-top:8px;border-top:1px solid var(--line);font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}.pbm b{color:var(--text)}.pbm .pos{color:var(--good);font-weight:600}.pbm .neg{color:var(--bad);font-weight:600}
+.pba{display:flex;gap:8px;margin-top:10px}.pba button{flex:1;height:38px;border:0;border-radius:10px;background:color-mix(in srgb,var(--accent) 13%,transparent);color:var(--accent);font:600 14px var(--body);cursor:pointer}.pba button.r{background:color-mix(in srgb,var(--bad) 12%,transparent);color:var(--bad)}
+.pfold{margin:6px 0 16px;background:var(--card);border-radius:12px;padding:0 14px}.pfold>summary{padding:12px 0;cursor:pointer;font-size:14px;color:var(--muted)}.pfold>summary b{color:var(--text)}.pfold[open]{padding-bottom:4px}
+.pfold .pbet{border-color:var(--line)}
+.bpin{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px;margin:4px 0 24px;font-size:13px;color:var(--muted)}
+.bpin input{font:inherit;font-size:16px;width:7em;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--text)}
+.lnk{border:0;background:none;padding:0;color:var(--accent);font:inherit;cursor:pointer;text-decoration:underline;text-underline-offset:2px}
+.svb{padding:4px 0 8px}.svl{margin:12px 0 4px;font-size:14px;color:var(--muted);line-height:1.4}.svl b{color:var(--text)}
+.svf{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.svf>span:first-child{font-size:16px}.svf small{display:block;font-size:12px;color:var(--muted);margin-top:2px}
+.svi{display:flex;align-items:center;gap:4px;flex:none}.svi i{font-style:normal;color:var(--muted)}
+.svi input{width:6.5em;font:600 17px var(--body);text-align:right;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--text);font-variant-numeric:tabular-nums}
+.svret{margin:12px 0 0;font-size:14px;color:var(--muted);min-height:1.2em}.svret b{color:var(--text)}
+.svmsg{margin:6px 0 0;font-size:14px;color:var(--bad);min-height:1.2em}
+.svgo{display:block;width:100%;height:48px;margin-top:8px;border:0;border-radius:12px;background:var(--accent);color:#fff;font:600 17px var(--body);cursor:pointer}.svgo:disabled{opacity:.5}
+.svnote{margin:10px 0 0;font-size:13px;color:var(--muted);text-align:center;line-height:1.45}
+.shsp{min-width:56px}
+.ascash{display:flex;align-items:center;gap:6px;padding:10px 14px}.ascash input{flex:1;font:600 17px var(--body);padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--text)}
 .bemp{background:var(--card);border-radius:14px;padding:28px 20px;text-align:center}
 .bemp b{display:block;font:600 17px var(--body);margin-bottom:6px}.bemp p{margin:0 0 16px;color:var(--muted);line-height:1.45}
 .bemp .addb{position:relative;display:inline-block;left:0;top:0;vertical-align:middle;margin:0 3px;pointer-events:none}
@@ -701,6 +730,7 @@ h1,h2,h3,h4,.stat b{font-family:var(--disp);letter-spacing:-.01em}
 
   <section class="pane" data-pane="record" id="paneRecord" aria-label="Record">
     <h2 class="sec">Record</h2>
+  <section class="tcard" id="myLedger" aria-label="Your betting" hidden></section>
   <div id="moreRec">
   <section class="tcard" id="tierCard" aria-label="Tiers on test"></section>
   <div id="tierDet">
@@ -1536,7 +1566,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     var av=b.f.indexOf('AVOID')>=0;
     var cls='c3'+((r===null||r<GHOST)&&!cl?' gh':'')+(av?' av':'')+(cl==='TOOK'?' took':cl==='PASS'?' pass':'')+(b.lean?'':' pk')+(kl?' killed':'')+(sx?' scr':'')+(x?' r'+x.result:'')+(!kl&&inSlip(bid(g,b))?' inb':'');
     var rl=x?(x.result==='W'||x.result==='L'?(x.result==='W'?'\u2713':'\u2717')+(x.actual?' '+x.actual:''):({PUSH:'Push',VOID:'Void'}[x.result]||x.result)+(x.actual?' '+x.actual:'')):'';
-    var inner=(kl?'':addBtn(g,b))+(cl?'<u>'+(cl==='TOOK'?'Taken':'Passed')+'</u>':'')+
+    var inner=(kl?'':addBtn(g,b))+(cl?'<u>'+(cl==='TOOK'?'boomy\u2019s bet':'Passed')+'</u>':'')+
       '<small class="tg">'+(b.lean?(av&&k==='LEAN'?'':esc(k==='LEAN'?'Lean':k)):'<span class="pkt">PICK</span>')+(av?'<span class="avt">Avoid</span>':'')+(kl?' \u00B7 killed':'')+(sx?' \u00B7 scratched':'')+(rl?'<span class="rs">'+esc(rl)+'</span>':'')+'</small>'+
       '<b>'+esc(b.alt)+'</b><i>$'+b.o.toFixed(2)+'</i>'+(r!==null?ringSvg(r):'');
     return {cls:cls,sty:' style="--rc:'+bd.c+'"',inner:inner,
@@ -2651,8 +2681,8 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   function callId(g,p){return p.lean?lidFor(g,p):pidFor(g,p)}
   function callOf(g,p){var id=CHOICE_URL?callId(g,p):null;return id?(CHOICES[id]||''):''}
   function callCls(c){return c==='TOOK'?' ctook':c==='PASS'?' cpass':''}
-  function callPill(c){return c==='TOOK'?'<span class="cl took">Taken</span>':c==='PASS'?'<span class="cl pass">Passed</span>':''}
-  function callAria(c){return c==='TOOK'?', you took it':c==='PASS'?', you passed':''}
+  function callPill(c){return c==='TOOK'?'<span class="cl took">boomy\u2019s bet</span>':c==='PASS'?'<span class="cl pass">Passed</span>':''}
+  function callAria(c){return c==='TOOK'?', boomy\u2019s bet':c==='PASS'?', you passed':''}
   var CTT=null;
   function ctoast(t,undo){var e=$('ctoast');if(!e)return;e.textContent=t;
     if(undo){var u=document.createElement('button');u.type='button';u.className='cun';u.textContent='Undo';u.onclick=function(){e.hidden=true;clearTimeout(CTT);undo()};e.appendChild(u)}
@@ -2672,10 +2702,10 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   function loadChoices(){
     if(!CHOICE_URL)return;
     fetch(CHOICE_URL+'?v='+Date.now()).then(function(r){return r.json()}).then(function(j){
-      CHOICES={};(j.choices||[]).forEach(function(c){if(c.choice)CHOICES[c.pick_id]=c.choice});CHOICES_OK=true;
+      CHOICES={};(j.choices||[]).forEach(function(c){if(c.choice)CHOICES[c.pick_id]=c.choice});CHOICES_OK=true;PUB=Array.isArray(j.bets)?j.bets:[];if(curTab()==='bets')renderBets();
       if(D)games();renderRecord();
     }).catch(function(){});
-    if(PIN)post({op:'check',pin:PIN}).then(function(j){UNLOCKED=!!j.ok;if(!j.ok){PIN=null;try{localStorage.removeItem('nba_pin')}catch(e){}}lockUI();if(D)games()}).catch(function(){lockUI()});
+    if(PIN&&!UNLOCKED)post({op:'check',pin:PIN}).then(function(j){UNLOCKED=!!j.ok;if(!j.ok){PIN=null;try{localStorage.removeItem('nba_pin')}catch(e){}}lockUI();if(D)games();if(UNLOCKED)loadMine();if(curTab()==='bets')renderBets()}).catch(function(){lockUI()});
     else lockUI();
   }
   function lockUI(){
@@ -2697,7 +2727,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     CHOICES[pid]=next;games();
     post({op:'set',pin:PIN,pick_id:pid,choice:next}).then(function(j){
       if(!j.ok){CHOICES[pid]=prev;games();alertMsg(j.error||'Not saved')}
-      else{renderRecord();ctoast(next==='TOOK'?'Marked taken':next==='PASS'?'Marked passed':'Call cleared',function(){
+      else{renderRecord();ctoast(next==='TOOK'?'Marked as boomy\u2019s bet':next==='PASS'?'Marked passed':'Call cleared',function(){
         var cur=CHOICES[pid]||'';CHOICES[pid]=prev;games();
         post({op:'set',pin:PIN,pick_id:pid,choice:prev}).then(function(k){if(!k.ok){CHOICES[pid]=cur;games();ctoast(k.error||'Undo not saved')}else renderRecord()})
           .catch(function(){CHOICES[pid]=cur;games();ctoast('Could not reach the Sheet. Undo not saved.')})})}
@@ -2891,17 +2921,176 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     btoast('<span class="tk" aria-hidden="true"></span><span><b>'+esc(b.p)+'</b> added<small>My bets \u00b7 '+c.all+' leg'+(c.all===1?'':'s')+(c.n>1?' \u00b7 $'+c.o.toFixed(2):'')+'</small></span>','View',function(){setTab('bets',true)})}
   document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.addb[data-add]');if(!a)return;e.preventDefault();e.stopPropagation();slipToggle(a.getAttribute('data-add'))},true);
   document.addEventListener('keydown',function(e){var a=e.target.closest&&e.target.closest('.addb[data-add]');if(!a||(e.key!=='Enter'&&e.key!==' '))return;e.preventDefault();e.stopPropagation();slipToggle(a.getAttribute('data-add'))},true);
+  /* Saved bets (Mitch 2 Dec, "yes" to the plan with his answers): Save bet turns the ticked multi into a placed bet.
+     boomy (this phone has his PIN) saves to the Sheet's bets tab through the choices web app; the PIN is asked on the
+     Save step the first time and remembered. Anyone else saves on their own phone only. boomy's saved legs are marked
+     Taken, so every tile on them reads "boomy's bet" for everyone, and friends get a read-only "boomy's bets" list in
+     My bets with Copy to my slip, plus a collapsed Last 7 days. Friends see only the legs: odds, stake, bookie and
+     dollars come back only with the PIN. Bets settle from the legs' own results in the Sheet; before the first tip a
+     bet can be edited or deleted, after it only marked cashed out or void. Display and record only: nothing here
+     changes a pick, lean, tier or stake rule. */
+  var MB_KEY='nba_mybets',MINE=null,PUB=[],SCRIPT_OLD=false,BOOKS=['Pointsbet','TAB','Sportsbet','Other'],PINOPEN=false,PASTOPEN=false,SVME=false,LRIX=null,LRSRC=null;
+  function isBoomy(){return !!(UNLOCKED&&PIN)}
+  function fm(v){v=Math.round((+v||0)*100)/100;return v%1?v.toFixed(2):String(v)}
+  function locGet(){var a=[];try{a=JSON.parse(localStorage.getItem(MB_KEY)||'[]')}catch(e){}if(!Array.isArray(a))a=[];
+    var lo=addDays(melNow().iso,-60);return a.filter(function(b){return b&&Array.isArray(b.legs)&&String(b.slate)>=lo})}
+  function locSave(a){try{localStorage.setItem(MB_KEY,JSON.stringify(a))}catch(e){}}
+  function legResOf(l,slate){var A=ROWS,B=(typeof LALL!=='undefined'&&LALL)||null;
+    if(!LRIX||!LRSRC||LRSRC[0]!==A||LRSRC[1]!==B){LRIX={};(A||[]).concat(B||[]).forEach(function(r){if(r.id)LRIX[r.id]=r});LRSRC=[A,B]}
+    var r=l.id?LRIX[l.id]:null;
+    if(!r){var k=rkey(l.p,l.s,l.alt);(A||[]).concat(B||[]).forEach(function(x){if(!r&&x.date===slate&&x.game===l.g&&rkey(x.player,x.stat,x.alt)===k)r=x})}
+    return r&&r.result?r:null}
+  function betState(bt){var rs=bt.legs.map(function(l){return legResOf(l,bt.slate)}),n=bt.legs.length,w=0,lo=0,done=0;
+    rs.forEach(function(r){if(!r)return;done++;if(r.result==='W')w++;else if(r.result==='L')lo++});
+    var st=bt.status==='VOID'?'void':bt.status==='CASH'?'cash':lo?'lost':done===n?(w?'won':'void'):'open';
+    var eff=+bt.odds||0;if(st==='won')bt.legs.forEach(function(l,i){var r=rs[i];if(r&&r.result!=='W'&&l.o>1)eff/=l.o});eff=Math.max(1,eff);
+    var stk=+bt.stake||0,ret=st==='won'?stk*eff:st==='lost'?0:st==='void'?stk:st==='cash'?(+bt.cash||0):null;
+    return {rs:rs,st:st,done:done,n:n,ret:ret,pl:ret===null?null:ret-stk}}
+  function betTipped(bt){if(bt.first_tip_utc)return Date.now()>=Date.parse(bt.first_tip_utc);var iso=melNow().iso;
+    if(bt.slate<iso)return true;if(bt.slate>iso)return false;
+    return bt.legs.some(function(l){var g=(G||[]).filter(function(x){return x.id===l.g})[0];return g?hasTipped(g):false})}
+  function byPlaced(a,b){return a.placed_at<b.placed_at?-1:a.placed_at>b.placed_at?1:0}
+  function betCard(bt,mode,dated){var S=betState(bt),tip=betTipped(bt),money=mode!=='pub';
+    var lab={open:tip?'In play':'Not started',won:'Won',lost:'Lost',void:'Void',cash:'Cashed out'}[S.st];
+    var head=(dated?esc(fdate(bt.slate))+' \u00b7 ':'')+(S.n>1?S.n+'-leg multi':'Single')+(money?' \u00b7 $'+(+bt.odds).toFixed(2)+' \u00b7 '+esc(bt.book||''):'');
+    var legs=bt.legs.map(function(l,i){var r=S.rs[i],ic=r?(r.result==='W'?'<i class="lr W" aria-label="won">\u2713</i>':r.result==='L'?'<i class="lr L" aria-label="lost">\u2717</i>':'<i class="lr V" aria-label="void">\u2013</i>'):'<i class="lr" aria-label="pending">\u2022</i>';
+      return '<li>'+ic+'<span class="pln"><b>'+esc(l.p)+'</b> '+esc(legDesc(l))+(r&&r.actual?' <small>('+esc(r.actual)+')</small>':'')+'</span><small class="plg">'+esc(String(l.g||'').replace('@',' @ '))+'</small></li>'}).join('');
+    var ml='';if(money)ml=S.st==='open'?'$'+fm(bt.stake)+' to win <b>$'+fm(bt.stake*bt.odds)+'</b>':
+      '$'+fm(bt.stake)+' returned <b>$'+fm(S.ret)+'</b> <span class="'+(S.pl>=0?'pos':'neg')+'">'+(S.pl>=0?'+':'\u2212')+'$'+fm(Math.abs(S.pl))+'</span>';
+    var acts='',id=esc(bt.bet_id);
+    if(mode==='pub'){if(bt.slate===slateIso()&&S.st==='open'&&!tip)acts='<button type="button" data-bcopy="'+id+'">Copy to my slip</button>'}
+    else if(!tip)acts='<button type="button" data-bedit="'+id+'" data-bm="'+mode+'">Edit</button><button type="button" class="r" data-bdel="'+id+'" data-bm="'+mode+'">Delete</button>';
+    else if(S.st==='open'||bt.status)acts='<button type="button" data-bset="'+id+'" data-bm="'+mode+'">'+(bt.status?'Change result':'Cashed out or void?')+'</button>';
+    return '<article class="pbet s-'+S.st+'"><div class="pbh"><b>'+head+'</b><span class="pst">'+lab+(S.st==='open'&&S.done?' \u00b7 '+S.done+' of '+S.n:'')+'</span></div><ul class="pbl">'+legs+'</ul>'+
+      (ml?'<p class="pbm">'+ml+'</p>':'')+(acts?'<div class="pba">'+acts+'</div>':'')+'</article>'}
+  function placedHtml(){var iso=slateIso()||'',boomy=isBoomy(),h='';
+    if(!boomy){var pt=PUB.filter(function(b){return b.slate===iso}).sort(byPlaced);
+      if(pt.length)h+='<h3 class="bsh">boomy\u2019s bets tonight</h3><p class="bshs">The legs boomy took. Copy one into your slip to build your own.</p>'+pt.map(function(b){return betCard(b,'pub')}).join('')}
+    var mine=boomy?(MINE||[]):locGet(),tn=mine.filter(function(b){return b.slate===iso}).sort(byPlaced);
+    if(boomy&&SCRIPT_OLD)h+='<p class="mwarn">Saving bets needs the updated Sheet script. Paste tools/choices_apps_script.gs into the Sheet\u2019s Apps Script and deploy a new version.</p>';
+    else if(boomy&&MINE===null)h+='<p class="load">Loading your bets\u2026</p>';
+    if(tn.length)h+='<h3 class="bsh">'+(boomy?'boomy\u2019s bets tonight':'Your bets tonight')+'</h3>'+tn.map(function(b){return betCard(b,boomy?'mine':'loc')}).join('');
+    return h}
+  function pastHtml(){var iso=slateIso()||melNow().iso,lo=addDays(iso,-7),boomy=isBoomy(),G2=[];
+    function past(b){return b.slate<iso&&b.slate>=lo}
+    function desc(a,b){return a.slate<b.slate?1:a.slate>b.slate?-1:byPlaced(b,a)}
+    if(boomy)G2.push(['boomy\u2019s bets',(MINE||[]).filter(past).sort(desc),'mine']);
+    else{G2.push(['boomy\u2019s bets',PUB.filter(past).sort(desc),'pub']);G2.push(['Your bets',locGet().filter(past).sort(desc),'loc'])}
+    G2=G2.filter(function(g){return g[1].length});if(!G2.length)return '';
+    var n=0,w=0,l=0;G2.forEach(function(g){g[1].forEach(function(b){n++;var st=betState(b).st;if(st==='won')w++;else if(st==='lost')l++})});
+    return '<details class="pfold" id="pastFold"'+(PASTOPEN?' open':'')+'><summary><span><b>Last 7 days</b> \u00b7 '+n+' bet'+(n===1?'':'s')+(w+l?' \u00b7 '+w+' won, '+l+' lost':'')+'</span></summary>'+
+      G2.map(function(g){return (G2.length>1?'<h3 class="bsh">'+g[0]+'</h3>':'')+g[1].map(function(b){return betCard(b,g[2],true)}).join('')}).join('')+'</details>'}
+  function pinHtml(){if(isBoomy())return '<p class="bpin">Saving as boomy \u00b7 <button type="button" class="lnk" data-pinout>Forget PIN on this phone</button></p>';
+    if(!PINOPEN)return '<p class="bpin"><button type="button" class="lnk" data-pinin>boomy? Enter your PIN</button></p>';
+    return '<div class="bpin"><input id="bpinIn" type="password" inputmode="numeric" autocomplete="off" placeholder="PIN" aria-label="PIN"><button type="button" class="cbtn main" data-pingo>Unlock</button><span id="bpinMsg" role="status"></span></div>'}
+  function pinTry(v,ok,bad){post({op:'check',pin:v}).then(function(j){if(j.ok){PIN=v;UNLOCKED=true;try{localStorage.setItem('nba_pin',v)}catch(e){}MINE=null;loadMine();if(D)games();ok()}else bad(j.error||'Wrong PIN')})
+    .catch(function(){bad('Could not reach the Sheet')})}
+  function pinForget(){UNLOCKED=false;PIN=null;MINE=null;try{localStorage.removeItem('nba_pin')}catch(e){}if(D)games();renderBets();renderLedger()}
+  function loadMine(){if(!isBoomy())return;post({op:'bets_mine',pin:PIN}).then(function(j){
+      if(j.ok){MINE=j.bets||[];SCRIPT_OLD=false}else if(/bad pick/.test(j.error||'')){MINE=[];SCRIPT_OLD=true}else if(/PIN/.test(j.error||'')){pinForget();return}else MINE=MINE||[];
+      if(curTab()==='bets')renderBets();renderLedger()}).catch(function(){})}
+  function mbFind(id,mode){var a=mode==='mine'?(MINE||[]):mode==='pub'?PUB:locGet();return a.filter(function(b){return b.bet_id===id})[0]||null}
+  function mbErr(t){btoast('<span>'+esc(t)+'</span>')}
+  function slipDrop(ids){var s=slipGet(),gone=s.legs.filter(function(l){return ids.indexOf(l.id)>=0});s.legs=s.legs.filter(function(l){return ids.indexOf(l.id)<0});slipSave();
+    gone.forEach(function(l){slipDom(l.id,false)});betsBadge()}
+  function slipPush(x){var s=slipGet(),b=x.b,id=bid(x.g,b);if(inSlip(id))return false;
+    s.legs.push({id:id,g:x.g.id,p:b.p,s:b.s,alt:b.alt,o:b.o,h:hitP(b),k:kindOf(b.f),pk:!b.lean,on:true});slipSave();slipDom(id,true);return true}
+  function copyBet(bt){var n=0,miss=0;bt.legs.forEach(function(l){var x=findBid(l.b);if(!x||hasTipped(x.g)){miss++;return}if(slipPush(x))n++});renderBets();
+    btoast(n?'<span class="tk" aria-hidden="true"></span><span>'+n+' leg'+(n===1?'':'s')+' copied to your slip'+(miss?'<small>'+miss+' already started, left out</small>':'')+'</span>':'<span>Nothing copied<small>'+(miss?'Those games have started':'Already in your slip')+'</small></span>')}
+  function openSave(edit,mode){var sh=$('sheet');if(!sh)return;var s=slipGet(),boomy=isBoomy();
+    var on=edit?edit.legs:s.legs.filter(function(l){return l.on});if(!on.length)return;
+    var ours=1;on.forEach(function(l){var x=edit?null:findBid(l.id);ours*=(x?x.b.o:+l.o)||1});
+    var bk='Pointsbet';try{bk=localStorage.getItem('nba_book')||bk}catch(e){}
+    var st=edit?edit.stake:s.stake,od=edit?edit.odds:ours;if(edit)bk=edit.book;if(BOOKS.indexOf(bk)<0)bk='Pointsbet';
+    var asMe=boomy||(edit&&mode==='mine');
+    function render(){var me=!asMe&&!edit&&SVME;
+      sh.innerHTML='<div class="shgrab" aria-hidden="true"></div><div class="shh ios3"><button type="button" class="shclr" id="shX">Cancel</button><h2 id="shT">'+(edit?'Edit bet':'Save bet')+'</h2><span class="shsp"></span></div>'+
+        '<div class="svb"><p class="svl"><b>'+(on.length>1?on.length+'-leg multi':'Single')+'</b> '+on.map(function(l){return esc(l.p)}).join(', ')+'</p>'+
+        '<label class="svf"><span>Stake</span><span class="svi"><i>$</i><input id="svStake" type="number" inputmode="decimal" min="0" step="any" value="'+fm(st)+'"></span></label>'+
+        '<label class="svf"><span>Odds you got<small>Our price $'+ours.toFixed(2)+'. Change it to the bookie\u2019s if it differs.</small></span><span class="svi"><i>$</i><input id="svOdds" type="number" inputmode="decimal" min="1.01" step="0.01" value="'+(+od).toFixed(2)+'"></span></label>'+
+        '<div class="shg" role="group" aria-label="Bookie"><h3>Bookie</h3><div class="opts sg">'+BOOKS.map(function(b){return '<button type="button" class="opt" data-bk="'+b+'" aria-pressed="'+(b===bk)+'"><span>'+b+'</span></button>'}).join('')+'</div></div>'+
+        '<p class="svret" id="svRet"></p>'+
+        (me?'<label class="svf"><span>Your PIN<small>Asked once. This phone remembers it.</small></span><span class="svi"><input id="svPin" type="password" inputmode="numeric" autocomplete="off" aria-label="PIN"></span></label>':'')+
+        '<p class="svmsg" id="svMsg" role="status"></p>'+
+        '<button type="button" class="svgo" id="svGo">'+(edit?'Save changes':asMe?'Save as boomy\u2019s bet':me?'Check PIN and save':'Save on this phone')+'</button>'+
+        (asMe&&!edit?'<p class="svnote">Friends will see these legs as boomy\u2019s bet. They won\u2019t see your stake, odds or bookie.</p>':'')+
+        (!asMe&&!edit?'<p class="svnote">'+(me?'Saves to the Sheet as boomy\u2019s bet. <button type="button" class="lnk" id="svMe">Not boomy? Save on this phone</button>':'Saved on this phone only. <button type="button" class="lnk" id="svMe">I\u2019m boomy: save to the Sheet</button>')+'</p>':'')+'</div>';
+      function ret(){var a=parseFloat($('svStake').value),o=parseFloat($('svOdds').value);$('svRet').innerHTML=a>0&&o>1?'Returns <b>$'+fm(a*o)+'</b> if it wins':''}
+      $('svStake').oninput=ret;$('svOdds').oninput=ret;ret();
+      Array.prototype.forEach.call(sh.querySelectorAll('[data-bk]'),function(b){b.onclick=function(){bk=b.getAttribute('data-bk');st=$('svStake').value;od=$('svOdds').value;render();var nb=sh.querySelector('[data-bk="'+bk+'"]');if(nb)nb.focus()}});
+      $('shX').onclick=closeSheet;var sm=$('svMe');if(sm)sm.onclick=function(){SVME=!SVME;st=$('svStake').value;od=$('svOdds').value;render();var pi=$('svPin');(pi||$('svGo')).focus()};
+      $('svGo').onclick=function(){go(me)}}
+    function msg(t){var m=$('svMsg');if(m)m.textContent=t}
+    function go(me){var a=parseFloat($('svStake').value),o=parseFloat($('svOdds').value);
+      if(!(a>0))return msg('Enter a stake above $0.');if(!(o>1))return msg('Enter the odds you got, above $1.00.');
+      try{localStorage.setItem('nba_book',bk)}catch(e){}
+      var gb=$('svGo');gb.disabled=true;var done=function(){gb.disabled=false};
+      if(edit){if(mode==='mine')post({op:'bet_edit',pin:PIN,bet_id:edit.bet_id,odds:o,stake:a,book:bk}).then(function(j){done();if(!j.ok)return msg(j.error||'Not saved');
+          MINE=(MINE||[]).map(function(b){return b.bet_id===edit.bet_id?j.bet:b});closeSheet();renderBets();renderLedger();btoast('<span class="tk" aria-hidden="true"></span><span>Bet updated</span>')}).catch(function(){done();msg('Could not reach the Sheet. Not saved.')});
+        else{locSave(locGet().map(function(b){if(b.bet_id===edit.bet_id){b.odds=o;b.stake=a;b.book=bk}return b}));closeSheet();renderBets();renderLedger();btoast('<span class="tk" aria-hidden="true"></span><span>Bet updated</span>')}
+        return}
+      s.stake=Math.round(a*100)/100;slipSave();
+      var legs=on.map(function(l){var x=findBid(l.id),sid=x?callId(x.g,x.b):null;return {id:sid||'',b:l.id,g:l.g,p:l.p,s:l.s,alt:l.alt,o:x?x.b.o:l.o,k:l.k,pk:!!l.pk}});
+      var ids=on.map(function(l){return l.id});
+      function toSheet(){var miss=legs.filter(function(l){return !l.id})[0];if(miss){done();return msg(miss.p+' isn\u2019t in the Sheet yet. Try again in a minute.')}
+        post({op:'bet_save',pin:PIN,bet:{slate:slateIso(),legs:legs,odds:o,stake:a,book:bk}}).then(function(j){done();
+          if(!j.ok)return msg(/bad pick/.test(j.error||'')?'The Sheet script needs updating before bets can be saved.':(j.error||'Not saved'));
+          MINE=(MINE||[]).concat([j.bet]);SVME=false;closeSheet();slipDrop(ids);loadChoices();renderBets();renderLedger();
+          btoast('<span class="tk" aria-hidden="true"></span><span>Saved as boomy\u2019s bet<small>'+legs.length+' leg'+(legs.length===1?'':'s')+' \u00b7 $'+fm(a)+' at $'+o.toFixed(2)+'</small></span>')})
+          .catch(function(){done();msg('Could not reach the Sheet. Not saved.')})}
+      if(asMe)return toSheet();
+      if(me){var v=($('svPin').value||'').trim();if(!v){done();return msg('Enter your PIN.')}msg('Checking\u2026');return pinTry(v,toSheet,function(e){done();msg(e)})}
+      var bt={bet_id:'L'+Date.now().toString(36),slate:slateIso(),placed_at:new Date().toISOString(),legs:legs,odds:o,stake:a,book:bk,status:'',cash:null};
+      locSave(locGet().concat([bt]));done();closeSheet();slipDrop(ids);renderBets();renderLedger();
+      btoast('<span class="tk" aria-hidden="true"></span><span>Bet saved on this phone<small>'+legs.length+' leg'+(legs.length===1?'':'s')+' \u00b7 $'+fm(a)+' at $'+o.toFixed(2)+'</small></span>')}
+    render();$('shbg').hidden=false;sh.hidden=false;sh.scrollTop=0;document.body.style.overflow='hidden';var f=$('svStake');if(f)f.focus()}
+  function askSheet(html,bind){var a=$('asht'),bg=$('asbg');if(!a||!bg)return;var ret=document.activeElement;a.setAttribute('aria-label','My bets');
+    a.innerHTML=html;function close(){a.hidden=true;bg.hidden=true;if(ret&&ret.focus&&document.body.contains(ret))ret.focus()}
+    bind(a,close);bg.onclick=close;bg.hidden=false;a.hidden=false;var f=a.querySelector('input,button');if(f)f.focus()}
+  function delAsk(bt,mode){askSheet('<div class="g"><p>Delete this bet?'+(mode==='mine'?' Friends stop seeing it straight away.':'')+'</p><button type="button" class="r" data-ok>Delete bet</button></div><div class="g"><button type="button" class="c" data-no>Cancel</button></div>',
+    function(a,close){a.querySelector('[data-no]').onclick=close;a.querySelector('[data-ok]').onclick=function(){close();
+      if(mode==='mine')post({op:'bet_del',pin:PIN,bet_id:bt.bet_id}).then(function(j){if(!j.ok)return mbErr(j.error||'Not deleted');MINE=(MINE||[]).filter(function(b){return b.bet_id!==bt.bet_id});loadChoices();renderBets();renderLedger();btoast('<span>Bet deleted</span>')}).catch(function(){mbErr('Could not reach the Sheet. Not deleted.')});
+      else{locSave(locGet().filter(function(b){return b.bet_id!==bt.bet_id}));renderBets();renderLedger();btoast('<span>Bet deleted</span>')}}})}
+  function setAsk(bt,mode){askSheet('<div class="g"><p>How did this bet finish?</p><div class="ascash"><span>$</span><input id="asCash" type="number" inputmode="decimal" min="0" step="any" placeholder="Cash-out amount" aria-label="Cash-out amount"'+(bt.status==='CASH'?' value="'+fm(bt.cash)+'"':'')+'></div>'+
+      '<button type="button" data-st="CASH">Cashed out</button><button type="button" data-st="VOID">Void, stake back</button>'+(bt.status?'<button type="button" data-st="">Clear: settle from the results</button>':'')+'</div><div class="g"><button type="button" class="c" data-no>Cancel</button></div>',
+    function(a,close){a.querySelector('[data-no]').onclick=close;Array.prototype.forEach.call(a.querySelectorAll('[data-st]'),function(b){b.onclick=function(){var st=b.getAttribute('data-st'),c=parseFloat($('asCash').value);
+      if(st==='CASH'&&!(c>=0)){$('asCash').focus();return}close();var cash=st==='CASH'?c:null;
+      if(mode==='mine')post({op:'bet_settle',pin:PIN,bet_id:bt.bet_id,status:st,cash:cash}).then(function(j){if(!j.ok)return mbErr(j.error||'Not saved');MINE=(MINE||[]).map(function(x){return x.bet_id===bt.bet_id?j.bet:x});renderBets();renderLedger()}).catch(function(){mbErr('Could not reach the Sheet. Not saved.')});
+      else{locSave(locGet().map(function(x){if(x.bet_id===bt.bet_id){x.status=st;x.cash=cash}return x}));renderBets();renderLedger()}}})})}
+  function betBind(el){
+    Array.prototype.forEach.call(el.querySelectorAll('[data-bcopy]'),function(b){b.onclick=function(){var bt=mbFind(b.getAttribute('data-bcopy'),'pub');if(bt)copyBet(bt)}});
+    Array.prototype.forEach.call(el.querySelectorAll('[data-bdel]'),function(b){b.onclick=function(){var m=b.getAttribute('data-bm'),bt=mbFind(b.getAttribute('data-bdel'),m);if(bt)delAsk(bt,m)}});
+    Array.prototype.forEach.call(el.querySelectorAll('[data-bedit]'),function(b){b.onclick=function(){var m=b.getAttribute('data-bm'),bt=mbFind(b.getAttribute('data-bedit'),m);if(bt){SHRET=b;openSave(bt,m)}}});
+    Array.prototype.forEach.call(el.querySelectorAll('[data-bset]'),function(b){b.onclick=function(){var m=b.getAttribute('data-bm'),bt=mbFind(b.getAttribute('data-bset'),m);if(bt)setAsk(bt,m)}});
+    var pf=$('pastFold');if(pf)pf.addEventListener('toggle',function(){PASTOPEN=this.open});
+    var pi=el.querySelector('[data-pinin]');if(pi)pi.onclick=function(){PINOPEN=true;renderBets();var x=$('bpinIn');if(x)x.focus()};
+    var po=el.querySelector('[data-pinout]');if(po)po.onclick=pinForget;
+    var pg=el.querySelector('[data-pingo]');if(pg){var gofn=function(){var v=($('bpinIn').value||'').trim();if(!v)return;$('bpinMsg').textContent='Checking\u2026';
+        pinTry(v,function(){PINOPEN=false;renderBets();btoast('<span class="tk" aria-hidden="true"></span><span>Signed in as boomy on this phone</span>')},function(e){var m=$('bpinMsg');if(m)m.textContent=e})};
+      pg.onclick=gofn;$('bpinIn').onkeydown=function(e){if(e.key==='Enter')gofn()}}}
+  function renderLedger(){var box=$('myLedger');if(!box)return;var boomy=isBoomy(),src=boomy?(MINE||[]):locGet();
+    var set=src.map(function(b){return {b:b,s:betState(b)}}).filter(function(x){return x.s.st!=='open'});
+    if(!set.length){box.innerHTML='';box.hidden=true;return}
+    function sum(a){var o={n:a.length,w:0,l:0,stk:0,ret:0};a.forEach(function(x){o.stk+=+x.b.stake||0;o.ret+=x.s.ret||0;if(x.s.st==='won')o.w++;else if(x.s.st==='lost')o.l++});o.pl=o.ret-o.stk;o.roi=o.stk?100*o.pl/o.stk:0;return o}
+    function row(lab,o){return '<tr><td>'+lab+'</td><td>'+o.n+'</td><td>'+o.w+'-'+o.l+'</td><td>$'+fm(o.stk)+'</td><td class="'+(o.pl>=0?'pos':'neg')+'">'+(o.pl>=0?'+':'\u2212')+'$'+fm(Math.abs(o.pl))+'</td><td class="'+(o.pl>=0?'pos':'neg')+'">'+(o.roi>=0?'+':'')+o.roi.toFixed(1)+'%</td></tr>'}
+    function mon(iso){var d=new Date(iso+'T12:00:00Z').getUTCDay();return addDays(iso,-((d+6)%7))}
+    var W={},WK=[];set.forEach(function(x){var k=mon(x.b.slate);if(!W[k]){W[k]=[];WK.push(k)}W[k].push(x)});WK.sort().reverse();
+    box.hidden=false;
+    box.innerHTML='<h3 class="rgh">'+(boomy?'boomy\u2019s betting':'Your betting')+'</h3><p class="cap tcap">'+(boomy?'Saved bets from the Sheet, at the odds you got.':'Bets saved on this phone, at the odds you entered.')+' Settled bets only.</p>'+
+      '<div class="ts"><table style="min-width:0"><thead><tr><th></th><th>Bets</th><th>W-L</th><th>Staked</th><th>Profit</th><th>ROI</th></tr></thead><tbody>'+
+      row('All',sum(set))+WK.map(function(k){return row('Week of '+esc(fdate(k)),sum(W[k]))}).join('')+'</tbody></table></div>'}
   function renderBets(){var el=$('paneBets');if(!el)return;var s=slipGet(),c=slipCalc(),dt=D&&D.date?esc(String(D.date).replace(/\s+\d{4}$/,'')):'';
-    var h='<h2 class="sec">My bets</h2><p class="bsub">'+(dt?dt+' \u00b7 ':'')+'saved on this phone \u00b7 clears with the next slate</p>';
-    if(!s.legs.length){el.innerHTML=h+'<div class="bemp"><b>No legs yet</b><p>Tap <span class="addb" aria-hidden="true"></span> on any lean to add it here. New legs go straight into the multi.</p><button type="button" data-bgo>Go to Tonight</button></div>';
-      el.querySelector('[data-bgo]').onclick=function(){setTab('tonight',true)};return}
+    var h='<h2 class="sec">My bets</h2><p class="bsub">'+(dt?dt+' \u00b7 ':'')+'the multi builder clears with the next slate</p>'+placedHtml();
+    if(!s.legs.length){el.innerHTML=h+'<div class="bemp"><b>No legs yet</b><p>Tap <span class="addb" aria-hidden="true"></span> on any lean to add it here. New legs go straight into the multi, then Save bet keeps it.</p><button type="button" data-bgo>Go to Tonight</button></div>'+pastHtml()+pinHtml();
+      el.querySelector('[data-bgo]').onclick=function(){setTab('tonight',true)};betBind(el);return}
     var big=c.n>1?'<b>$'+c.o.toFixed(2)+'</b><span>'+c.n+'-leg multi</span>':c.n===1?'<b>$'+c.o.toFixed(2)+'</b><span>single</span>':'<b>\u2013</b><span>tick a leg to price it</span>';
     var dupG=Object.keys(c.gs).filter(function(k){return c.gs[k]>1});
     h+='<section class="multi" aria-label="Multi"><div class="mk">Multi \u00b7 '+c.n+' of '+c.all+' leg'+(c.all===1?'':'s')+' ticked</div><div class="mbig">'+big+'</div>'+
       (c.n?'<div class="mst"><div class="mstat"><small>Model chance all hit</small><b>'+(c.h===null?'\u2013':Math.round(c.h*100)+'%')+'</b></div><div class="mstat"><small>Fair price</small><b>'+(c.h?'$'+(1/c.h).toFixed(2):'\u2013')+'</b></div></div>'+
         (c.n>1?'<p class="mnote">Chance multiplies each leg\u2019s model chance, so it treats the legs as independent.</p>':''):'')+
       (dupG.length?'<p class="mwarn">'+dupG.map(function(k){return c.gs[k]+' legs from '+esc(k)}).join(', ')+'. Same-game legs move together, so a bookie\u2019s same-game multi usually pays less than this.</p>':'')+
-      '<div class="stake"><span>Stake</span><div class="step"><button type="button" data-st="-1" aria-label="Lower stake">\u2212</button><b>$'+s.stake+'</b><button type="button" data-st="1" aria-label="Raise stake">+</button></div><span class="ret">Returns <b>'+(c.n?'$'+(s.stake*c.o).toFixed(2):'\u2013')+'</b></span></div></section>';
+      '<div class="stake"><span>Stake</span><div class="step"><button type="button" data-st="-1" aria-label="Lower stake">\u2212</button><b>$'+s.stake+'</b><button type="button" data-st="1" aria-label="Raise stake">+</button></div><span class="ret">Returns <b>'+(c.n?'$'+(s.stake*c.o).toFixed(2):'\u2013')+'</b></span></div>'+
+      '<button type="button" class="svbtn" data-save'+(c.n?'':' disabled')+'>Save bet</button></section>';
     /* Mitch 2 Dec: grouped by game in tip order, one bordered card per game, the game named once with a tick that
        selects or clears every leg in it (mixed when only some are ticked). */
     var GO={},GL=[];s.legs.forEach(function(l){if(!GO[l.g]){GO[l.g]=[];GL.push(l.g)}GO[l.g].push(l)});
@@ -2917,7 +3106,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
         '<div class="lm"><b>'+esc(l.p)+'</b><span>'+esc(legDesc(b))+'</span></div>'+rs+
         '<div class="lp"><b>$'+b.o.toFixed(2)+'</b><small>'+(hh===null?'':Math.round(hh*100)+'% model')+'</small></div>'+
         '<button type="button" class="legrm" data-del aria-label="Remove '+esc(l.p)+'">\u00d7</button></div></div>'}).join('')+'</div></section>'}).join('');
-    h+='<div class="bbtn"><button type="button" data-copy>Copy slip</button><button type="button" class="r" data-clr>Clear all</button></div><p class="bhint">Swipe a leg left to remove it.</p>';
+    h+='<div class="bbtn"><button type="button" data-copy>Copy slip</button><button type="button" class="r" data-clr>Clear all</button></div><p class="bhint">Swipe a leg left to remove it.</p>'+pastHtml()+pinHtml();
     el.innerHTML=h;
     Array.prototype.forEach.call(el.querySelectorAll('[data-st]'),function(b){b.onclick=function(){var d=+b.getAttribute('data-st'),v=s.stake;
       v=d>0?(v<10?v+1:v<50?v+5:v+10):(v>50?v-10:v>10?v-5:Math.max(1,v-1));s.stake=v;slipSave();renderBets();var nb=$('paneBets').querySelector('[data-st="'+d+'"]');if(nb)nb.focus()}});
@@ -2929,7 +3118,8 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     Array.prototype.forEach.call(el.querySelectorAll('[data-gck]'),function(b){b.onclick=function(){var gid=b.getAttribute('data-gck'),L=s.legs.filter(function(l){return l.g===gid}),all=L.every(function(l){return l.on});
       L.forEach(function(l){l.on=!all});slipSave();renderBets();var nb=null;Array.prototype.forEach.call($('paneBets').querySelectorAll('[data-gck]'),function(z){if(z.getAttribute('data-gck')===gid)nb=z});if(nb)nb.focus()}});
     el.querySelector('[data-copy]').onclick=copySlip;
-    el.querySelector('[data-clr]').onclick=clearAsk}
+    el.querySelector('[data-clr]').onclick=clearAsk;
+    var sv=el.querySelector('[data-save]');if(sv)sv.onclick=function(){SHRET=sv;SVME=false;openSave()};betBind(el)}
   function legRemove(row,id){var s=slipGet(),i=-1;s.legs.forEach(function(l,j){if(l.id===id)i=j});if(i<0)return;var rm=s.legs.splice(i,1)[0];slipSave();
     row.style.height=row.offsetHeight+'px';row.offsetHeight;row.style.height='0px';row.style.opacity='0';
     setTimeout(function(){slipDom(id,false)},230);
@@ -2993,7 +3183,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     if(TABS.indexOf(t)<0)t='tonight';var w=document.querySelector('.wrap');if(!w)return;var ch=w.getAttribute('data-tab')!==t;
     w.setAttribute('data-tab',t);
     Array.prototype.forEach.call(document.querySelectorAll('#tbar [data-tab]'),function(b){if(b.getAttribute('data-tab')===t)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});
-    if(t==='bets')renderBets();else if(t==='hot')renderHot();
+    if(t==='bets')renderBets();else if(t==='hot')renderHot();else if(t==='record')renderLedger();
     if(user){uiSave();if(ch)window.scrollTo(0,0)}fabSync()}
   /* The status banner: a warning, or a night with nothing on Tonight, stays on Tonight; the routine line sits in Results. */
   function placeStatus(){var st=$('stale'),b=$('best');if(!st)return;var warn=!/\binfo\b/.test(st.className),
