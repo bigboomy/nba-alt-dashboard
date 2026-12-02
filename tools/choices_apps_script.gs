@@ -48,13 +48,20 @@ function btab() {
   return s;
 }
 
+// Sheets can auto-convert text that looks like a date. Read such cells back as the text we wrote.
+function cellText(h, x) {
+  if (x == null) return '';
+  if (x instanceof Date) return h === 'slate' ? Utilities.formatDate(x, 'Australia/Melbourne', 'yyyy-MM-dd') : x.toISOString();
+  return String(x);
+}
+
 function betRows() {
   const s = btab(), v = s.getDataRange().getValues();
   const rows = [];
   for (let i = 1; i < v.length; i++) {
     if (!v[i][0]) continue;
     const o = { row: i + 1 };
-    BHEAD.forEach((h, j) => { o[h] = String(v[i][j] == null ? '' : v[i][j]); });
+    BHEAD.forEach((h, j) => { o[h] = cellText(h, v[i][j]); });
     try { o.legs = JSON.parse(o.legs || '[]'); } catch (x) { o.legs = []; }
     o.odds = Number(o.odds) || 0; o.stake = Number(o.stake) || 0; o.cash = o.cash === '' ? null : Number(o.cash);
     o.set_took = o.set_took ? o.set_took.split(' ') : [];
@@ -66,8 +73,10 @@ function betRows() {
 function writeBet(b) {
   const vals = BHEAD.map(h => h === 'legs' ? JSON.stringify(b.legs) : h === 'set_took' ? (b.set_took || []).join(' ') :
     h === 'cash' ? (b.cash == null ? '' : String(b.cash)) : String(b[h] == null ? '' : b[h]));
-  const s = btab();
-  if (b.row) s.getRange(b.row, 1, 1, BHEAD.length).setValues([vals]); else s.appendRow(vals);
+  const s = btab(), row = b.row || s.getLastRow() + 1;
+  const r = s.getRange(row, 1, 1, BHEAD.length);
+  r.setNumberFormat('@');   // plain text, so slate and times are never turned into Dates
+  r.setValues([vals]);
 }
 
 function pubBet(b) {

@@ -2733,7 +2733,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   function loadChoices(){
     if(!CHOICE_URL)return;
     fetch(CHOICE_URL+'?v='+Date.now()).then(function(r){return r.json()}).then(function(j){
-      CHOICES={};(j.choices||[]).forEach(function(c){if(c.choice)CHOICES[c.pick_id]=c.choice});CHOICES_OK=true;PUB=Array.isArray(j.bets)?j.bets:[];if(curTab()==='bets')renderBets();
+      CHOICES={};(j.choices||[]).forEach(function(c){if(c.choice)CHOICES[c.pick_id]=c.choice});CHOICES_OK=true;PUB=Array.isArray(j.bets)?j.bets.map(fixBet):[];if(curTab()==='bets')renderBets();
       if(D)games();renderRecord();
     }).catch(function(){});
     if(PIN&&!UNLOCKED)post({op:'check',pin:PIN}).then(function(j){UNLOCKED=!!j.ok;if(!j.ok){PIN=null;try{localStorage.removeItem('nba_pin')}catch(e){}}lockUI();if(D)games();if(UNLOCKED)loadMine();if(curTab()==='bets')renderBets()}).catch(function(){lockUI()});
@@ -3017,8 +3017,16 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   function pinTry(v,ok,bad){post({op:'check',pin:v}).then(function(j){if(j.ok){PIN=v;UNLOCKED=true;try{localStorage.setItem('nba_pin',v)}catch(e){}MINE=null;loadMine();if(D)games();ok()}else bad(j.error||'Wrong PIN')})
     .catch(function(){bad('Could not reach the Sheet')})}
   function pinForget(){UNLOCKED=false;PIN=null;MINE=null;try{localStorage.removeItem('nba_pin')}catch(e){}if(D)games();renderBets();renderLedger()}
+  /* Sheets can turn the slate text into a Date; bring every bet back to yyyy-mm-dd (Melbourne) and ISO times */
+  var MONS={Jan:1,Feb:2,Mar:3,Apr:4,May:5,Jun:6,Jul:7,Aug:8,Sep:9,Oct:10,Nov:11,Dec:12};
+  function fixSlate(v){v=String(v==null?'':v).trim();if(/^\d{4}-\d{2}-\d{2}$/.test(v))return v;
+    var m=v.match(/^[A-Z][a-z]{2} ([A-Z][a-z]{2}) (\d{1,2}) (\d{4})/);if(m&&MONS[m[1]])return m[3]+'-'+('0'+MONS[m[1]]).slice(-2)+'-'+('0'+m[2]).slice(-2);
+    var d=new Date(v.replace(/\s*\(.*\)$/,''));if(isNaN(d))return v;
+    try{return new Intl.DateTimeFormat('en-CA',{timeZone:'Australia/Melbourne',year:'numeric',month:'2-digit',day:'2-digit'}).format(d)}catch(e){return v}}
+  function fixTime(v){v=String(v==null?'':v).trim();if(!v||/^\d{4}-\d{2}-\d{2}T/.test(v))return v;var d=new Date(v.replace(/\s*\(.*\)$/,''));return isNaN(d)?v:d.toISOString()}
+  function fixBet(b){if(!b||typeof b!=='object')return b;b.slate=fixSlate(b.slate);['placed_at','first_tip_utc','updated_at'].forEach(function(k){if(k in b)b[k]=fixTime(b[k])});return b}
   function loadMine(){if(!isBoomy())return;post({op:'bets_mine',pin:PIN}).then(function(j){
-      if(j.ok){MINE=j.bets||[];SCRIPT_OLD=false}else if(/bad pick/.test(j.error||'')){MINE=[];SCRIPT_OLD=true}else if(/PIN/.test(j.error||'')){pinForget();return}else MINE=MINE||[];
+      if(j.ok){MINE=(j.bets||[]).map(fixBet);SCRIPT_OLD=false}else if(/bad pick/.test(j.error||'')){MINE=[];SCRIPT_OLD=true}else if(/PIN/.test(j.error||'')){pinForget();return}else MINE=MINE||[];
       if(curTab()==='bets')renderBets();renderLedger()}).catch(function(){})}
   function mbFind(id,mode){var a=mode==='mine'?(MINE||[]):mode==='pub'?PUB:locGet();return a.filter(function(b){return b.bet_id===id})[0]||null}
   function mbErr(t){btoast('<span>'+esc(t)+'</span>')}
@@ -3057,7 +3065,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
       try{localStorage.setItem('nba_book',bk)}catch(e){}
       var gb=$('svGo');gb.disabled=true;var done=function(){gb.disabled=false};
       if(edit){if(mode==='mine')post({op:'bet_edit',pin:PIN,bet_id:edit.bet_id,odds:o,stake:a,book:bk}).then(function(j){done();if(!j.ok)return msg(j.error||'Not saved');
-          MINE=(MINE||[]).map(function(b){return b.bet_id===edit.bet_id?j.bet:b});closeSheet();renderBets();renderLedger();btoast('<span class="tk" aria-hidden="true"></span><span>Bet updated</span>')}).catch(function(){done();msg('Could not reach the Sheet. Not saved.')});
+          MINE=(MINE||[]).map(function(b){return b.bet_id===edit.bet_id?fixBet(j.bet):b});closeSheet();renderBets();renderLedger();btoast('<span class="tk" aria-hidden="true"></span><span>Bet updated</span>')}).catch(function(){done();msg('Could not reach the Sheet. Not saved.')});
         else{locSave(locGet().map(function(b){if(b.bet_id===edit.bet_id){b.odds=o;b.stake=a;b.book=bk}return b}));closeSheet();renderBets();renderLedger();btoast('<span class="tk" aria-hidden="true"></span><span>Bet updated</span>')}
         return}
       s.stake=Math.round(a*100)/100;slipSave();
@@ -3066,7 +3074,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
       function toSheet(){var miss=legs.filter(function(l){return !l.id})[0];if(miss){done();return msg(miss.p+' isn\u2019t in the Sheet yet. Try again in a minute.')}
         post({op:'bet_save',pin:PIN,bet:{slate:slateIso(),legs:legs,odds:o,stake:a,book:bk}}).then(function(j){done();
           if(!j.ok)return msg(/bad pick/.test(j.error||'')?'The Sheet script needs updating before bets can be saved.':(j.error||'Not saved'));
-          MINE=(MINE||[]).concat([j.bet]);SVME=false;closeSheet();slipDrop(ids);loadChoices();renderBets();renderLedger();
+          MINE=(MINE||[]).concat([fixBet(j.bet)]);SVME=false;closeSheet();slipDrop(ids);loadChoices();renderBets();renderLedger();
           btoast('<span class="tk" aria-hidden="true"></span><span>Saved as boomy\u2019s bet<small>'+legs.length+' leg'+(legs.length===1?'':'s')+' \u00b7 $'+fm(a)+' at $'+o.toFixed(2)+'</small></span>')})
           .catch(function(){done();msg('Could not reach the Sheet. Not saved.')})}
       if(asMe)return toSheet();
@@ -3086,7 +3094,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
       '<button type="button" data-st="CASH">Cashed out</button><button type="button" data-st="VOID">Void, stake back</button>'+(bt.status?'<button type="button" data-st="">Clear: settle from the results</button>':'')+'</div><div class="g"><button type="button" class="c" data-no>Cancel</button></div>',
     function(a,close){a.querySelector('[data-no]').onclick=close;Array.prototype.forEach.call(a.querySelectorAll('[data-st]'),function(b){b.onclick=function(){var st=b.getAttribute('data-st'),c=parseFloat($('asCash').value);
       if(st==='CASH'&&!(c>=0)){$('asCash').focus();return}close();var cash=st==='CASH'?c:null;
-      if(mode==='mine')post({op:'bet_settle',pin:PIN,bet_id:bt.bet_id,status:st,cash:cash}).then(function(j){if(!j.ok)return mbErr(j.error||'Not saved');MINE=(MINE||[]).map(function(x){return x.bet_id===bt.bet_id?j.bet:x});renderBets();renderLedger()}).catch(function(){mbErr('Could not reach the Sheet. Not saved.')});
+      if(mode==='mine')post({op:'bet_settle',pin:PIN,bet_id:bt.bet_id,status:st,cash:cash}).then(function(j){if(!j.ok)return mbErr(j.error||'Not saved');MINE=(MINE||[]).map(function(x){return x.bet_id===bt.bet_id?fixBet(j.bet):x});renderBets();renderLedger()}).catch(function(){mbErr('Could not reach the Sheet. Not saved.')});
       else{locSave(locGet().map(function(x){if(x.bet_id===bt.bet_id){x.status=st;x.cash=cash}return x}));renderBets();renderLedger()}}})})}
   function betBind(el){
     Array.prototype.forEach.call(el.querySelectorAll('[data-bcopy]'),function(b){b.onclick=function(){var bt=mbFind(b.getAttribute('data-bcopy'),'pub');if(bt)copyBet(bt)}});
