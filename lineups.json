@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T02:30:03Z",
+ "generated": "2026-12-02T02:45:03Z",
  "date": "2026-12-01",
  "teams": {
   "CLE": {
@@ -135,7 +135,7 @@
    "at": "2026-12-02T00:35:03Z"
   },
   "GSW": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Brandin Podziemski",
     "Yaxel Lendeborg",
@@ -143,10 +143,10 @@
     "Draymond Green",
     "Charles Bassey"
    ],
-   "at": "2026-12-02T01:30:03Z"
+   "at": "2026-12-02T02:45:03Z"
   },
   "UTA": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Darryn Peterson",
     "Josh Green",
@@ -154,7 +154,7 @@
     "Ace Bailey",
     "Jusuf Nurkić"
    ],
-   "at": "2026-12-02T01:30:03Z"
+   "at": "2026-12-02T02:45:03Z"
   },
   "MIN": {
    "confirmed": false,
@@ -220,6 +220,15 @@
   "Jakob Poeltl|TOR": 1,
   "Immanuel Quickley|TOR": 1,
   "Scottie Barnes|TOR": 1,
-  "Ja'Kobe Walter|TOR": 1
+  "Ja'Kobe Walter|TOR": 1,
+  "De'Anthony Melton|GSW": 1,
+  "Brandin Podziemski|GSW": 1,
+  "Yaxel Lendeborg|GSW": 1,
+  "Draymond Green|GSW": 1,
+  "Jusuf Nurkic|UTA": 1,
+  "Jaxson Hayes|UTA": 0,
+  "Keyonte George|UTA": 1,
+  "Darryn Peterson|UTA": 1,
+  "Brice Sensabaugh|UTA": 0
  }
 }
