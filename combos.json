@@ -227,7 +227,7 @@
     }
    ],
    "price": 1.85,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "UTA@GSW": {
@@ -265,6 +265,44 @@
     }
    ],
    "price": 1.9,
+   "frozen": false,
+   "result": ""
+  },
+  "MIN@POR": {
+   "id": "2026-12-02|sgm|MIN@POR",
+   "date": "2026-12-02",
+   "kind": "sgm",
+   "game": "MIN@POR",
+   "legs": [
+    {
+     "p": "Jaden McDaniels",
+     "t": "MIN",
+     "s": "REB",
+     "alt": 3.5,
+     "o": 1.2,
+     "game": "MIN@POR",
+     "tip": "15:00"
+    },
+    {
+     "p": "Ja Morant",
+     "t": "POR",
+     "s": "REB",
+     "alt": 1.5,
+     "o": 1.22,
+     "game": "MIN@POR",
+     "tip": "15:00"
+    },
+    {
+     "p": "Trey Lyles",
+     "t": "MIN",
+     "s": "REB",
+     "alt": 2.5,
+     "o": 1.22,
+     "game": "MIN@POR",
+     "tip": "15:00"
+    }
+   ],
+   "price": 1.79,
    "frozen": false,
    "result": ""
   }
