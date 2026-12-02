@@ -80,7 +80,8 @@ function writeBet(b) {
 }
 
 function pubBet(b) {
-  return { bet_id: b.bet_id, slate: b.slate, placed_at: b.placed_at, first_tip_utc: b.first_tip_utc,
+  // friends see odds and bookie, never the stake or cash-out amount
+  return { bet_id: b.bet_id, slate: b.slate, placed_at: b.placed_at, first_tip_utc: b.first_tip_utc, odds: b.odds, book: b.book,
     status: b.status === 'VOID' || b.status === 'CASH' ? b.status : '',
     legs: b.legs.map(l => ({ id: l.id, b: l.b, g: l.g, p: l.p, s: l.s, alt: l.alt, k: l.k, pk: !!l.pk })) };
 }
