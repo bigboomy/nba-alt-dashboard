@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T00:40:03Z",
+ "generated": "2026-12-02T01:10:03Z",
  "date": "2026-12-01",
  "teams": {
   "CLE": {
@@ -91,7 +91,7 @@
    "at": "2026-12-02T00:40:03Z"
   },
   "HOU": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Amen Thompson",
     "Kevin Durant",
@@ -99,18 +99,18 @@
     "Jabari Smith Jr.",
     "Alperen Sengun"
    ],
-   "at": "2026-12-02T00:00:03Z"
+   "at": "2026-12-02T01:10:03Z"
   },
   "TOR": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Ja'Kobe Walter",
-    "Allen Graves",
-    "Immanuel Quickley",
     "Scottie Barnes",
+    "Immanuel Quickley",
+    "Allen Graves",
     "Jakob Poeltl"
    ],
-   "at": "2026-12-02T00:00:03Z"
+   "at": "2026-12-02T01:10:03Z"
   },
   "LAC": {
    "confirmed": false,
@@ -164,6 +164,15 @@
   "Mikal Bridges|NYK": 1,
   "Landry Shamet|NYK": 1,
   "Jalen Brunson|NYK": 1,
-  "OG Anunoby|NYK": 1
+  "OG Anunoby|NYK": 1,
+  "Kevin Durant|HOU": 1,
+  "Tari Eason|HOU": 0,
+  "Amen Thompson|HOU": 1,
+  "Reed Sheppard|HOU": 0,
+  "Alperen Sengun|HOU": 1,
+  "Jakob Poeltl|TOR": 1,
+  "Immanuel Quickley|TOR": 1,
+  "Scottie Barnes|TOR": 1,
+  "Ja'Kobe Walter|TOR": 1
  }
 }
