@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T00:35:03Z",
+ "generated": "2026-12-02T00:40:03Z",
  "date": "2026-12-01",
  "teams": {
   "CLE": {
@@ -69,18 +69,18 @@
    "at": "2026-12-02T00:10:03Z"
   },
   "CHI": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Buddy Hield",
-    "Isaac Okoro",
-    "Josh Giddey",
     "Matas Buzelis",
+    "Josh Giddey",
+    "Isaac Okoro",
     "Jalen Smith"
    ],
-   "at": "2026-12-01T23:30:03Z"
+   "at": "2026-12-02T00:40:03Z"
   },
   "NYK": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Landry Shamet",
     "Mikal Bridges",
@@ -88,7 +88,7 @@
     "OG Anunoby",
     "Karl-Anthony Towns"
    ],
-   "at": "2026-12-01T23:30:03Z"
+   "at": "2026-12-02T00:40:03Z"
   },
   "HOU": {
    "confirmed": false,
@@ -156,6 +156,14 @@
   "LeBron James|PHI": 1,
   "Anfernee Simons|PHI": 0,
   "Tyrese Maxey|PHI": 1,
-  "VJ Edgecombe|PHI": 1
+  "VJ Edgecombe|PHI": 1,
+  "Jalen Smith|CHI": 1,
+  "Isaac Okoro|CHI": 1,
+  "Matas Buzelis|CHI": 1,
+  "Karl-Anthony Towns|NYK": 1,
+  "Mikal Bridges|NYK": 1,
+  "Landry Shamet|NYK": 1,
+  "Jalen Brunson|NYK": 1,
+  "OG Anunoby|NYK": 1
  }
 }
