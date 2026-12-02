@@ -5,6 +5,14 @@
       "date": "2026-12-03",
       "version": "dashboard",
       "component": "dashboard",
+      "title": "Game tiles: leans button and Leans / Matchup toggle",
+      "change": "Each analysed game tile on the Games tab has a leans button (e.g. '8 leans'). Tapping the game opens its sheet on Matchup; tapping the leans button opens it on Leans (that game's leans with + to add to My bets). A Leans / Matchup toggle sits at the top of the sheet in both cases.",
+      "why": "Mitch, 3 Dec: the lean count was only a statement; he wanted a button that opens the game on its leans, with the usual toggle between leans and matchup. Mocked first, approved."
+    },
+    {
+      "date": "2026-12-03",
+      "version": "dashboard",
+      "component": "dashboard",
       "title": "Games and Leans tabs; Save bet works before tip",
       "change": "The bottom bar is now Games, Leans, Hot, My bets, Record. Games holds today's game tiles (logos, tip, win %, pick status; tap for matchup stats). Leans is the old Tonight tab: tonight's leans, still to come and matchups ahead. The first visit each Melbourne day opens on Games; after that the last tab sticks. Save bet no longer fails with 'isn't in the Sheet yet': the dashboard builds the lean id (date|game|player|stat|alt, the same shape nba_leans_io writes) and sends the tip with it; the Sheet script accepts that id when the leans tab has no row yet (needs the script redeploy).",
       "why": "Mitch, 3 Dec: 'Ty Jerome isn't in the Sheet yet' on Save bet; today's leans only reach the leans tab at the resolve run. And: make Tonight = Leans (current leans and upcoming) and make Games show the games display."
