@@ -665,6 +665,36 @@ h1,h2,h3,h4,.stat b{font-family:var(--disp);letter-spacing:-.01em}
 .btoast[hidden],.asht[hidden],.asbg[hidden],.tbb[hidden]{display:none}
 .hkl{padding:0 14px 6px}.hkl .none{margin:4px 0 10px;color:var(--muted);font-size:.875rem}
 
+
+/* Record charts: last 7 game nights */
+.rxc{background:var(--card);border-radius:14px;padding:14px 14px 10px;margin:0 0 14px}
+.rxc h3{margin:0;font-size:1rem}.rxc .rxs{margin:2px 0 8px;font-size:.8125rem;color:var(--muted)}
+.rxk{display:flex;gap:8px;margin:8px 0 6px}.rxk>div{flex:1;min-width:0;background:var(--bg);border-radius:10px;padding:8px 10px}
+.rxk small{display:block;font-size:.75rem;color:var(--muted)}.rxk b{font-size:1.0625rem;font-variant-numeric:tabular-nums}
+.rxk .pos{color:var(--good)}.rxk .neg{color:var(--bad)}
+.rxch{width:100%;height:auto;display:block;overflow:visible}
+.rxch .gl{stroke:var(--line);stroke-width:1}.rxch .ax{fill:var(--muted);font-size:10px}.rxch .dl{fill:var(--text);font-weight:600}
+.rxch .bg{fill:var(--good);opacity:.85}.rxch .bb{fill:var(--bad);opacity:.8}.rxch .nd{stroke:var(--text);stroke-width:2.2;stroke-linecap:round}
+.rxch .bv{fill:var(--card);font-size:10.5px;font-weight:700}
+.rxch .tl{fill:var(--text);font-size:13px;font-weight:600}.rxch .lg{stroke:var(--good);stroke-width:3;opacity:.45}.rxch .lb{stroke:var(--bad);stroke-width:3;opacity:.45}
+.rxch .dg{fill:var(--good)}.rxch .db{fill:var(--bad)}.rxch .d3{fill:var(--card);stroke:var(--text);stroke-width:1.8}.rxch .fw{opacity:.35}
+.rxkey{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:.75rem;color:var(--muted);margin:6px 0 2px}.rxkey i{display:inline-block;vertical-align:-1px;margin-right:4px}
+.rxkey .k1{width:10px;height:10px;border-radius:50%;background:var(--good)}.rxkey .k2{width:9px;height:9px;border-radius:50%;border:1.8px solid var(--text)}
+.rxkey .k3{width:2.5px;height:12px;background:var(--text)}.rxkey .k4{width:10px;height:10px;border-radius:2px;background:var(--good)}
+.rxkey .k5{width:10px;height:10px;border-radius:2px;background:color-mix(in srgb,var(--good) 30%,var(--card))}.rxkey .k6{width:10px;height:10px;border-radius:2px;background:color-mix(in srgb,var(--bad) 28%,var(--card))}
+.rxkey .k7{width:10px;height:10px;border-radius:2px;background:var(--bad)}.rxkey .k8{width:10px;height:10px;border-radius:2px;background:var(--chip)}
+.rxg{display:grid;gap:3px;align-items:center;margin:6px 0 4px;font-variant-numeric:tabular-nums}
+.rxg>span{height:30px;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:600;white-space:nowrap}
+.rxg .h{height:auto;font-size:10px;font-weight:600;color:var(--muted);flex-direction:column;line-height:1.15}
+.rxg .h small{font-weight:400;font-size:9.5px}
+.rxg .nm{justify-content:flex-start;font-size:11px;color:var(--text);overflow:hidden;text-overflow:ellipsis}
+.rxg .sm{font-size:9.5px}.rxg .ce{color:var(--muted);font-weight:400}.rxg .fwr{opacity:.45}
+.rxg .cf{background:var(--chip);color:var(--muted)}
+.rxg .g2{background:var(--good);color:var(--card)}.rxg .g1{background:color-mix(in srgb,var(--good) 30%,var(--card));color:var(--text)}
+.rxg .r1{background:color-mix(in srgb,var(--bad) 28%,var(--card));color:var(--text)}.rxg .r2{background:var(--bad);color:var(--card)}
+.rxg .tt{box-shadow:inset 0 0 0 1.5px var(--text)}
+.rxc .tseg{margin:6px 0 8px}.rxc .tseg .tab{min-height:36px}
+@media (min-width:900px){#recCharts:not([hidden]){display:grid;grid-template-columns:1fr 1fr;grid-template-areas:'bars dots' 'grid grid';gap:14px;align-items:start;margin-bottom:14px}#recCharts .rxc{margin:0}#recCharts .rxc:nth-child(1){grid-area:bars}#recCharts .rxc:nth-child(2){grid-area:grid}#recCharts .rxc:nth-child(3){grid-area:dots}}
 </style>
 <script>
 /* Light/dark toggle (Mitch 21 Nov: "I want the dashboard to be light for me"). Saved per device in localStorage;
@@ -730,6 +760,7 @@ h1,h2,h3,h4,.stat b{font-family:var(--disp);letter-spacing:-.01em}
 
   <section class="pane" data-pane="record" id="paneRecord" aria-label="Record">
     <h2 class="sec">Record</h2>
+  <div id="recCharts" aria-label="Last 7 game nights" hidden></div>
   <section class="tcard" id="myLedger" aria-label="Your betting" hidden></section>
   <div id="moreRec">
   <section class="tcard" id="tierCard" aria-label="Tiers on test"></section>
@@ -2625,7 +2656,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
         return {kind:kindOf(String(o.flags||'').split(/\s+/)),tier:(String(o.flags||'').match(/(^|\s)TIER-([ABC])(\s|$)/)||[])[2]||'',id:String(o.lean_id||'').trim(),date:String(o.date).trim(),game:String(o.game||'').trim(),player:String(o.player||''),stat:String(o.stat||'').trim().toUpperCase(),alt:numOrNull(o.alt),actual:String(o.actual||'').trim(),odds:numOrNull(o.odds),result:String(o.result||'').trim().toUpperCase(),team:String(o.team||'').trim(),hr:/(^|\s)HR80(\s|$)/.test(String(o.flags||'')),hr85:/(^|\s)HR85(\s|$)/.test(String(o.flags||'')),pin:/(^|\s)PIN(\s|$)/.test(String(o.flags||'')),mm:/(^|\s)MM90(\s|$)/.test(String(o.flags||'')),mma:/(^|\s)MM90-ALSO(\s|$)/.test(String(o.flags||'')),l5:/(^|\s)L5P(\s|$)/.test(String(o.flags||'')),fo:/(^|\s)FO(\s|$)/.test(String(o.flags||'')),wt:/(^|\s)WIN(\s|$)/.test(String(o.flags||'')),wid:(String(o.flags||'').match(/(^|\s)WIN:(\S+)/)||[])[2]||'',ol:/(^|\s)OUTLIFT(\s|$)/.test(String(o.flags||'')),ls:/(^|\s)LSR(\s|$)/.test(String(o.flags||'')),av:/(^|\s)AVOID(\s|$)/.test(String(o.flags||'')),lk:(String(o.flags||'').match(/(^|\s)LSR-([A-Z0-9]+)/)||[])[2]||''}}).filter(function(r){return r.odds!==null&&r.odds>1});
       LALL=LEANS.slice();
       HRS=LEANS.filter(function(r){return r.hr});HR85S=LEANS.filter(function(r){return r.hr85});PINS=LEANS.filter(function(r){return r.pin});MMS=LEANS.filter(function(r){return r.mm&&!r.ls});MMA=LEANS.filter(function(r){return r.mma&&!r.mm&&!r.ls});OLS=LEANS.filter(function(r){return r.ol});LSS=LEANS.filter(function(r){return r.ls});L5S=LEANS.filter(function(r){return r.l5&&!r.ls});FOS=LEANS.filter(function(r){return r.fo&&!r.l5&&!r.mm&&!r.hr&&!r.ls});WTS=LEANS.filter(function(r){return r.wt&&!r.fo&&!r.l5&&!r.mm&&!r.hr&&!r.ls});LEANS=LEANS.filter(function(r){return !r.hr&&!r.hr85&&!r.pin&&!r.mm&&!r.l5&&!r.fo&&!r.wt&&!r.ol&&!r.ls});renderHr();renderPin();renderMm();renderL5();renderFo();renderWt();renderOl();renderLs();
-      LEANFAIL=false;renderLeans();renderBoard();if(D){games();runStatus()}if(AUT)renderAut();
+      LEANFAIL=false;renderLeans();renderBoard();renderCharts();if(D){games();runStatus()}if(AUT)renderAut();
     }).catch(function(){LEANFAIL=true;renderLeans();renderHr();renderPin();renderMm();renderL5();renderFo();renderWt();renderOl();renderLs()});
   }
   /* ---------- web-push alerts (sender: tools/nba_push.py in the slate task) ---------- */
@@ -3068,6 +3099,84 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     var pg=el.querySelector('[data-pingo]');if(pg){var gofn=function(){var v=($('bpinIn').value||'').trim();if(!v)return;$('bpinMsg').textContent='Checking\u2026';
         pinTry(v,function(){PINOPEN=false;renderBets();btoast('<span class="tk" aria-hidden="true"></span><span>Signed in as boomy on this phone</span>')},function(e){var m=$('bpinMsg');if(m)m.textContent=e})};
       pg.onclick=gofn;$('bpinIn').onkeydown=function(e){if(e.key==='Enter')gofn()}}}
+
+  /* ---------- Record charts: last 7 game nights (display only) ---------- */
+  var RCG='type';try{RCG=localStorage.getItem('nba_rcg')||'type'}catch(e){}
+  var WDN=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+  function rxAgg(rs){var n=rs.length,w=0,nd=0,u=0;rs.forEach(function(r){var W=r.result==='W';if(W)w++;nd+=100/r.odds;u+=W?r.odds-1:-1});return {n:n,w:w,hit:n?100*w/n:0,need:n?nd/n:0,u:u}}
+  function rxWd(d){return WDN[new Date(d+'T12:00:00').getDay()]}
+  function rxPct(v){return Math.round(v)+'%'}
+  function rxU(v){return (v>=0?'+':'\u2212')+Math.abs(v).toFixed(1)+'u'}
+  function rxStat(s){return {PTS:'Points',REB:'Rebounds',AST:'Assists',TPM:'Threes','3PM':'Threes',FG3M:'Threes',BLK:'Blocks',STL:'Steals'}[s]||s}
+  function rxBars(DAYS,st){
+    var W=340,H=190,PL=30,PB=44,PT=14,N=DAYS.length,cw=(W-PL-6)/N;
+    function y(v){return PT+(H-PT-PB)*(1-(Math.max(40,Math.min(100,v))-40)/60)}
+    var o=['<svg viewBox="0 0 '+W+' '+H+'" class="rxch" role="img" aria-label="Lean hit rate each game night against what the prices needed">'];
+    [40,60,80,100].forEach(function(g){o.push('<line x1="'+PL+'" x2="'+(W-4)+'" y1="'+y(g).toFixed(1)+'" y2="'+y(g).toFixed(1)+'" class="gl"/><text x="'+(PL-5)+'" y="'+(y(g)+4).toFixed(1)+'" class="ax" text-anchor="end">'+g+'%</text>')});
+    DAYS.forEach(function(d,i){var a=rxAgg(st.filter(function(r){return r.date===d})),x=PL+i*cw+cw*.18,bw=cw*.64,cx=(x+bw/2).toFixed(1);
+      if(a.n){var good=a.hit>=a.need,top=y(a.hit);
+        o.push('<rect x="'+x.toFixed(1)+'" y="'+top.toFixed(1)+'" width="'+bw.toFixed(1)+'" height="'+Math.max(0,y(40)-top).toFixed(1)+'" rx="4" class="'+(good?'bg':'bb')+'"><title>'+fdate(d)+': '+a.w+' of '+a.n+' ('+rxPct(a.hit)+'), prices needed '+rxPct(a.need)+'</title></rect>');
+        o.push('<line x1="'+(x-3).toFixed(1)+'" x2="'+(x+bw+3).toFixed(1)+'" y1="'+y(a.need).toFixed(1)+'" y2="'+y(a.need).toFixed(1)+'" class="nd"/>');
+        if(a.hit>=47)o.push('<text x="'+cx+'" y="'+(y(40)-7).toFixed(1)+'" class="bv" text-anchor="middle">'+rxPct(a.hit)+'</text>');
+        else o.push('<text x="'+cx+'" y="'+(y(40)-7).toFixed(1)+'" class="ax" text-anchor="middle">'+rxPct(a.hit)+'</text>')}
+      o.push('<text x="'+cx+'" y="'+(H-PB+16)+'" class="ax dl" text-anchor="middle">'+rxWd(d)+'</text><text x="'+cx+'" y="'+(H-PB+30)+'" class="ax" text-anchor="middle">'+(a.n?a.w+'/'+a.n:'none')+'</text>')});
+    o.push('</svg>');return o.join('')}
+  function rxCls(m,n,few,big){if(n<3||few)return 'cf';return m>=big?'g2':m>=0?'g1':m>-big?'r1':'r2'}
+  function rxGrid(DAYS,st){
+    var by={};st.forEach(function(r){(by[r.kind]=by[r.kind]||[]).push(r)});
+    var rows=Object.keys(by).map(function(k){var a=rxAgg(by[k]);return {k:k,a:a,rs:by[k]}}).filter(function(t){return t.a.n>=3});
+    rows.sort(function(p,q){var fp=p.a.n<8,fq=q.a.n<8;if(fp!==fq)return fp?1:-1;if(fp)return q.a.n-p.a.n;return (q.a.hit-q.a.need)-(p.a.hit-p.a.need)});
+    if(!rows.length)return '';
+    var o=['<div class="rxg" role="table" aria-label="Lean types by game night" style="grid-template-columns:52px repeat('+DAYS.length+',minmax(0,1fr)) 34px"><span class="h" role="columnheader"></span>'];
+    DAYS.forEach(function(d){o.push('<span class="h" role="columnheader">'+rxWd(d)+'<small>'+(+d.slice(8,10))+'</small></span>')});
+    o.push('<span class="h" role="columnheader">7d</span>');
+    rows.forEach(function(t){var few=t.a.n<8,nm=kindName(t.k);
+      o.push('<span class="nm'+(few?' fwr':'')+'" role="rowheader" title="'+esc(nm)+'">'+esc(nm)+'</span>');
+      DAYS.forEach(function(d){var a=rxAgg(t.rs.filter(function(r){return r.date===d}));
+        if(!a.n){o.push('<span class="ce'+(few?' fwr':'')+'" role="cell" aria-label="'+esc(nm)+' '+fdate(d)+': none">\u2013</span>');return}
+        var tx=a.w+'/'+a.n;o.push('<span class="'+rxCls(a.hit-a.need,a.n,false,10)+(tx.length>=5?' sm':'')+(few?' fwr':'')+'" role="cell" title="'+esc(nm)+' '+fdate(d)+': '+a.w+' of '+a.n+', needed '+rxPct(a.need)+'">'+tx+'</span>')});
+      var m=Math.round(t.a.hit-t.a.need);
+      o.push('<span class="tt '+rxCls(m,t.a.n,few,5)+(few?' fwr':'')+'" role="cell" title="'+esc(nm)+' 7 nights: '+t.a.w+' of '+t.a.n+' ('+rxPct(t.a.hit)+'), needed '+rxPct(t.a.need)+'">'+(m>0?'+':m<0?'\u2212':'')+Math.abs(m)+'</span>')});
+    o.push('</div>');return o.join('')}
+  function rxDots(st,s3){
+    var key=RCG==='price'?function(r){return pxBand(r.odds)}:RCG==='stat'?function(r){return r.stat}:function(r){return r.kind};
+    var lab=RCG==='price'?function(k){return bandMeta(k)[1]}:RCG==='stat'?rxStat:kindName;
+    var by={},b3={};st.forEach(function(r){(by[key(r)]=by[key(r)]||[]).push(r)});s3.forEach(function(r){(b3[key(r)]=b3[key(r)]||[]).push(r)});
+    var rows=Object.keys(by).map(function(k){return {k:k,a:rxAgg(by[k]),b:rxAgg(b3[k]||[])}}).filter(function(t){return t.a.n>=3});
+    if(RCG==='price'){var O={S:0,M:1,L:2};rows.sort(function(p,q){return O[p.k]-O[q.k]})}
+    else if(RCG==='stat'){var SO={PTS:0,REB:1,AST:2};rows.sort(function(p,q){return ((p.k in SO)?SO[p.k]:9)-((q.k in SO)?SO[q.k]:9)||q.a.n-p.a.n})}
+    else rows.sort(function(p,q){var fp=p.a.n<8,fq=q.a.n<8;if(fp!==fq)return fp?1:-1;if(fp)return q.a.n-p.a.n;return (q.a.hit-q.a.need)-(p.a.hit-p.a.need)});
+    var RH=40,W=340,L=74,H=26+RH*rows.length;
+    function x(v){return L+(W-L-10)*(Math.max(30,Math.min(100,v))-30)/70}
+    var o=['<svg viewBox="0 0 '+W+' '+H+'" class="rxch" role="img" aria-label="Hit rate over 7 and 3 game nights against what the prices need">'];
+    [40,60,80,100].forEach(function(g){o.push('<line x1="'+x(g).toFixed(1)+'" x2="'+x(g).toFixed(1)+'" y1="18" y2="'+(H-4)+'" class="gl"/><text x="'+x(g).toFixed(1)+'" y="11" class="ax" text-anchor="middle">'+g+'%</text>')});
+    rows.forEach(function(t,i){var a=t.a,b=t.b,cy=26+RH*i+RH/2-4,few=a.n<8,fw=few?' fw':'',nx=x(a.need),hx=x(a.hit),good=a.hit>=a.need;
+      o.push('<g><title>'+esc(lab(t.k))+': 7 nights '+a.w+' of '+a.n+' ('+rxPct(a.hit)+')'+(b.n?', 3 nights '+b.w+' of '+b.n+' ('+rxPct(b.hit)+')':', no leans in 3 nights')+', prices need '+rxPct(a.need)+'</title>');
+      o.push('<text x="2" y="'+(cy+4).toFixed(1)+'" class="tl'+fw+'">'+esc(lab(t.k))+'</text><text x="2" y="'+(cy+17).toFixed(1)+'" class="ax">'+a.w+'/'+a.n+(few?' \u00b7 too few':'')+'</text>');
+      o.push('<line x1="'+Math.min(nx,hx).toFixed(1)+'" x2="'+Math.max(nx,hx).toFixed(1)+'" y1="'+cy.toFixed(1)+'" y2="'+cy.toFixed(1)+'" class="'+(good?'lg':'lb')+fw+'"/>');
+      o.push('<line x1="'+nx.toFixed(1)+'" x2="'+nx.toFixed(1)+'" y1="'+(cy-8).toFixed(1)+'" y2="'+(cy+8).toFixed(1)+'" class="nd"/>');
+      if(b.n)o.push('<circle cx="'+x(b.hit).toFixed(1)+'" cy="'+cy.toFixed(1)+'" r="5" class="d3'+fw+'"/>');
+      o.push('<circle cx="'+hx.toFixed(1)+'" cy="'+cy.toFixed(1)+'" r="6" class="'+(good?'dg':'db')+fw+'"/></g>')});
+    o.push('</svg>');return o.join('')}
+  function renderCharts(){var box=$('recCharts');if(!box)return;
+    if(!LALL){box.hidden=true;return}
+    var st=LALL.filter(function(r){return (r.result==='W'||r.result==='L')&&!r.av&&r.odds>1});
+    var seen={};st.forEach(function(r){seen[r.date]=1});var DAYS=Object.keys(seen).sort().slice(-7);
+    if(!DAYS.length){box.hidden=true;return}
+    var D3=DAYS.slice(-3),s7=st.filter(function(r){return r.date>=DAYS[0]}),s3=st.filter(function(r){return r.date>=D3[0]}),a7=rxAgg(s7),a3=rxAgg(s3);
+    var segs=[['type','Type'],['price','Price'],['stat','Stat']];
+    box.innerHTML=
+      '<section class="rxc"><h3>Last '+DAYS.length+' game nights</h3><p class="rxs">Every lean, each night ('+fdate(DAYS[0])+' to '+fdate(DAYS[DAYS.length-1])+')</p>'+
+      '<div class="rxk"><div><small>'+DAYS.length+' nights</small><b>'+rxPct(a7.hit)+'</b> <small>needs '+rxPct(a7.need)+'</small></div><div><small>'+D3.length+' nights</small><b>'+rxPct(a3.hit)+'</b> <small>needs '+rxPct(a3.need)+'</small></div><div><small>Units, '+DAYS.length+' nights</small><b class="'+(a7.u>=0?'pos':'neg')+'">'+rxU(a7.u)+'</b> <small>1u each</small></div></div>'+
+      rxBars(DAYS,st)+'<div class="rxkey"><span><i class="k4"></i>hit % that night</span><span><i class="k3"></i>what the prices needed</span></div></section>'+
+      '<section class="rxc"><h3>Lean types by night</h3><p class="rxs">Wins out of settled leans. Colour shows over or under what the prices needed.</p>'+rxGrid(DAYS,s7)+
+      '<div class="rxkey"><span><i class="k4"></i>10+ pts over</span><span><i class="k5"></i>over</span><span><i class="k6"></i>under</span><span><i class="k7"></i>10+ under</span><span><i class="k8"></i>under 3 leans</span></div>'+
+      '<p class="rxs" style="margin-top:4px">7d = points above or below what its prices needed over the week. Faded rows have under 8 settled.</p></section>'+
+      '<section class="rxc"><h3>Hit % against needs</h3><p class="rxs">'+DAYS.length+' nights filled, last '+D3.length+' hollow</p>'+
+      '<div class="tseg" role="group" aria-label="Group by">'+segs.map(function(g){return '<button type="button" class="tab" data-rcg="'+g[0]+'" aria-pressed="'+(RCG===g[0])+'">'+g[1]+'</button>'}).join('')+'</div>'+
+      rxDots(s7,s3)+'<div class="rxkey"><span><i class="k1"></i>'+DAYS.length+' nights</span><span><i class="k2"></i>'+D3.length+' nights</span><span><i class="k3"></i>needs</span><span>faded: under 8 settled</span></div></section>';
+    box.hidden=false;
+    Array.prototype.forEach.call(box.querySelectorAll('[data-rcg]'),function(b){b.onclick=function(){RCG=b.getAttribute('data-rcg');try{localStorage.setItem('nba_rcg',RCG)}catch(e){}renderCharts();var nb=box.querySelector('[data-rcg="'+RCG+'"]');if(nb)nb.focus({preventScroll:true})}})}
   function renderLedger(){var box=$('myLedger');if(!box)return;var boomy=isBoomy(),src=boomy?(MINE||[]):locGet();
     var set=src.map(function(b){return {b:b,s:betState(b)}}).filter(function(x){return x.s.st!=='open'});
     if(!set.length){box.innerHTML='';box.hidden=true;return}
@@ -3183,7 +3292,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     if(TABS.indexOf(t)<0)t='tonight';var w=document.querySelector('.wrap');if(!w)return;var ch=w.getAttribute('data-tab')!==t;
     w.setAttribute('data-tab',t);
     Array.prototype.forEach.call(document.querySelectorAll('#tbar [data-tab]'),function(b){if(b.getAttribute('data-tab')===t)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});
-    if(t==='bets')renderBets();else if(t==='hot')renderHot();else if(t==='record')renderLedger();
+    if(t==='bets')renderBets();else if(t==='hot')renderHot();else if(t==='record'){renderLedger();renderCharts()}
     if(user){uiSave();if(ch)window.scrollTo(0,0)}fabSync()}
   /* The status banner: a warning, or a night with nothing on Tonight, stays on Tonight; the routine line sits in Results. */
   function placeStatus(){var st=$('stale'),b=$('best');if(!st)return;var warn=!/\binfo\b/.test(st.className),
