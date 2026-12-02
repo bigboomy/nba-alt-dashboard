@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T01:30:03Z",
+ "generated": "2026-12-02T01:40:03Z",
  "date": "2026-12-01",
  "teams": {
   "CLE": {
@@ -113,7 +113,7 @@
    "at": "2026-12-02T01:10:03Z"
   },
   "LAC": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Brandon Ingram",
     "Derrick Jones Jr.",
@@ -121,7 +121,7 @@
     "Rui Hachimura",
     "Brook Lopez"
    ],
-   "at": "2026-12-02T00:35:03Z"
+   "at": "2026-12-02T01:40:03Z"
   },
   "PHX": {
    "confirmed": true,
@@ -168,6 +168,9 @@
   "Meleek Thomas|CLE": 0,
   "Kelly Oubre Jr.|IND": 0,
   "Andrew Nembhard|IND": 1,
+  "Kris Dunn|LAC": 0,
+  "Brook Lopez|LAC": 1,
+  "Darius Garland|LAC": 1,
   "Devin Booker|PHX": 1,
   "Miles Bridges|PHX": 1,
   "Jordan Goodwin|PHX": 0,
