@@ -113,7 +113,7 @@
     }
    ],
    "price": 1.8,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "NYK@CHI": {
@@ -189,6 +189,44 @@
     }
    ],
    "price": 1.82,
+   "frozen": false,
+   "result": ""
+  },
+  "LAC@PHX": {
+   "id": "2026-12-02|sgm|LAC@PHX",
+   "date": "2026-12-02",
+   "kind": "sgm",
+   "game": "LAC@PHX",
+   "legs": [
+    {
+     "p": "Darius Garland",
+     "t": "LAC",
+     "s": "AST",
+     "alt": 4.5,
+     "o": 1.22,
+     "game": "LAC@PHX",
+     "tip": "13:00"
+    },
+    {
+     "p": "Jalen Green",
+     "t": "PHX",
+     "s": "AST",
+     "alt": 1.5,
+     "o": 1.22,
+     "game": "LAC@PHX",
+     "tip": "13:00"
+    },
+    {
+     "p": "Devin Booker",
+     "t": "PHX",
+     "s": "AST",
+     "alt": 3.5,
+     "o": 1.24,
+     "game": "LAC@PHX",
+     "tip": "13:00"
+    }
+   ],
+   "price": 1.85,
    "frozen": false,
    "result": ""
   }
