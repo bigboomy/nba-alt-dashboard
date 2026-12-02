@@ -39,9 +39,84 @@
    "price": 1.98,
    "frozen": false,
    "result": ""
+  },
+  "CHA@BOS": {
+   "id": "2026-12-03|sgm|CHA@BOS",
+   "date": "2026-12-03",
+   "kind": "sgm",
+   "game": "CHA@BOS",
+   "legs": [
+    {
+     "p": "Neemias Queta",
+     "t": "BOS",
+     "s": "REB",
+     "alt": 4.5,
+     "o": 1.24,
+     "game": "CHA@BOS",
+     "tip": "11:30"
+    },
+    {
+     "p": "Grayson Allen",
+     "t": "CHA",
+     "s": "REB",
+     "alt": 1.5,
+     "o": 1.25,
+     "game": "CHA@BOS",
+     "tip": "11:30"
+    },
+    {
+     "p": "Moussa Diabate",
+     "t": "CHA",
+     "s": "REB",
+     "alt": 6.5,
+     "o": 1.26,
+     "game": "CHA@BOS",
+     "tip": "11:30"
+    }
+   ],
+   "price": 1.95,
+   "frozen": false,
+   "result": ""
   }
  },
- "xgame": null,
+ "xgame": {
+  "id": "2026-12-03|xgame",
+  "date": "2026-12-03",
+  "kind": "xgame",
+  "game": "",
+  "legs": [
+   {
+    "p": "Ausar Thompson",
+    "t": "DET",
+    "s": "REB",
+    "alt": 5.5,
+    "o": 1.21,
+    "game": "MEM@DET",
+    "tip": "11:00"
+   },
+   {
+    "p": "Neemias Queta",
+    "t": "BOS",
+    "s": "REB",
+    "alt": 4.5,
+    "o": 1.24,
+    "game": "CHA@BOS",
+    "tip": "11:30"
+   },
+   {
+    "p": "Tyrese Maxey",
+    "t": "PHI",
+    "s": "AST",
+    "alt": 4.5,
+    "o": 1.25,
+    "game": "DEN@PHI",
+    "tip": "11:00"
+   }
+  ],
+  "price": 1.88,
+  "frozen": false,
+  "result": ""
+ },
  "record": {
   "sgm": {
    "w": 8,
