@@ -38,7 +38,13 @@
    ],
    "price": 1.83,
    "frozen": true,
-   "result": ""
+   "result": "L",
+   "settled_price": 1.52,
+   "legs_result": [
+    "VOID",
+    "L",
+    "W"
+   ]
   },
   "MEM@PHI": {
    "id": "2026-12-02|sgm|MEM@PHI",
@@ -76,7 +82,13 @@
    ],
    "price": 1.79,
    "frozen": true,
-   "result": ""
+   "result": "W",
+   "settled_price": 1.79,
+   "legs_result": [
+    "W",
+    "W",
+    "W"
+   ]
   },
   "ATL@MIA": {
    "id": "2026-12-02|sgm|ATL@MIA",
@@ -114,7 +126,13 @@
    ],
    "price": 1.8,
    "frozen": true,
-   "result": ""
+   "result": "W",
+   "settled_price": 1.8,
+   "legs_result": [
+    "W",
+    "W",
+    "W"
+   ]
   },
   "NYK@CHI": {
    "id": "2026-12-02|sgm|NYK@CHI",
@@ -152,7 +170,13 @@
    ],
    "price": 1.89,
    "frozen": true,
-   "result": ""
+   "result": "L",
+   "settled_price": 1.89,
+   "legs_result": [
+    "W",
+    "L",
+    "W"
+   ]
   },
   "TOR@HOU": {
    "id": "2026-12-02|sgm|TOR@HOU",
@@ -190,7 +214,13 @@
    ],
    "price": 1.82,
    "frozen": true,
-   "result": ""
+   "result": "L",
+   "settled_price": 1.82,
+   "legs_result": [
+    "L",
+    "W",
+    "L"
+   ]
   },
   "LAC@PHX": {
    "id": "2026-12-02|sgm|LAC@PHX",
@@ -228,7 +258,13 @@
    ],
    "price": 1.85,
    "frozen": true,
-   "result": ""
+   "result": "W",
+   "settled_price": 1.85,
+   "legs_result": [
+    "W",
+    "W",
+    "W"
+   ]
   },
   "UTA@GSW": {
    "id": "2026-12-02|sgm|UTA@GSW",
@@ -265,8 +301,14 @@
     }
    ],
    "price": 1.9,
-   "frozen": false,
-   "result": ""
+   "frozen": true,
+   "result": "W",
+   "settled_price": 1.9,
+   "legs_result": [
+    "W",
+    "W",
+    "W"
+   ]
   },
   "MIN@POR": {
    "id": "2026-12-02|sgm|MIN@POR",
@@ -303,7 +345,7 @@
     }
    ],
    "price": 1.79,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   }
  },
@@ -343,19 +385,377 @@
   ],
   "price": 1.73,
   "frozen": true,
-  "result": ""
+  "result": "W",
+  "settled_price": 1.44,
+  "legs_result": [
+   "VOID",
+   "W",
+   "W"
+  ]
  },
  "record": {
   "sgm": {
-   "w": 4,
-   "n": 19
+   "w": 8,
+   "n": 26
   },
   "xgame": {
-   "w": 2,
-   "n": 3
+   "w": 3,
+   "n": 4
   }
  },
  "recent": [
+  {
+   "id": "2026-12-02|xgame",
+   "date": "2026-12-02",
+   "kind": "xgame",
+   "game": "",
+   "legs": [
+    {
+     "p": "James Harden",
+     "t": "CLE",
+     "s": "AST",
+     "alt": 4.5,
+     "o": 1.2,
+     "game": "IND@CLE",
+     "tip": "11:00"
+    },
+    {
+     "p": "LeBron James",
+     "t": "PHI",
+     "s": "AST",
+     "alt": 4.5,
+     "o": 1.2,
+     "game": "MEM@PHI",
+     "tip": "11:00"
+    },
+    {
+     "p": "Nickeil Alexander-Walker",
+     "t": "ATL",
+     "s": "REB",
+     "alt": 1.5,
+     "o": 1.2,
+     "game": "ATL@MIA",
+     "tip": "11:30"
+    }
+   ],
+   "price": 1.73,
+   "frozen": true,
+   "result": "W",
+   "settled_price": 1.44,
+   "legs_result": [
+    "VOID",
+    "W",
+    "W"
+   ]
+  },
+  {
+   "id": "2026-12-02|sgm|UTA@GSW",
+   "date": "2026-12-02",
+   "kind": "sgm",
+   "game": "UTA@GSW",
+   "legs": [
+    {
+     "p": "De'Anthony Melton",
+     "t": "GSW",
+     "s": "AST",
+     "alt": 2.5,
+     "o": 1.2,
+     "game": "UTA@GSW",
+     "tip": "14:00"
+    },
+    {
+     "p": "Darryn Peterson",
+     "t": "UTA",
+     "s": "REB",
+     "alt": 2.5,
+     "o": 1.22,
+     "game": "UTA@GSW",
+     "tip": "14:00"
+    },
+    {
+     "p": "Jusuf Nurkic",
+     "t": "UTA",
+     "s": "REB",
+     "alt": 6.5,
+     "o": 1.3,
+     "game": "UTA@GSW",
+     "tip": "14:00"
+    }
+   ],
+   "price": 1.9,
+   "frozen": true,
+   "result": "W",
+   "settled_price": 1.9,
+   "legs_result": [
+    "W",
+    "W",
+    "W"
+   ]
+  },
+  {
+   "id": "2026-12-02|sgm|TOR@HOU",
+   "date": "2026-12-02",
+   "kind": "sgm",
+   "game": "TOR@HOU",
+   "legs": [
+    {
+     "p": "Amen Thompson",
+     "t": "HOU",
+     "s": "AST",
+     "alt": 2.5,
+     "o": 1.22,
+     "game": "TOR@HOU",
+     "tip": "12:30"
+    },
+    {
+     "p": "Immanuel Quickley",
+     "t": "TOR",
+     "s": "AST",
+     "alt": 4.5,
+     "o": 1.22,
+     "game": "TOR@HOU",
+     "tip": "12:30"
+    },
+    {
+     "p": "Reed Sheppard",
+     "t": "HOU",
+     "s": "AST",
+     "alt": 1.5,
+     "o": 1.22,
+     "game": "TOR@HOU",
+     "tip": "12:30"
+    }
+   ],
+   "price": 1.82,
+   "frozen": true,
+   "result": "L",
+   "settled_price": 1.82,
+   "legs_result": [
+    "L",
+    "W",
+    "L"
+   ]
+  },
+  {
+   "id": "2026-12-02|sgm|NYK@CHI",
+   "date": "2026-12-02",
+   "kind": "sgm",
+   "game": "NYK@CHI",
+   "legs": [
+    {
+     "p": "Karl-Anthony Towns",
+     "t": "NYK",
+     "s": "AST",
+     "alt": 2.5,
+     "o": 1.22,
+     "game": "NYK@CHI",
+     "tip": "12:00"
+    },
+    {
+     "p": "OG Anunoby",
+     "t": "NYK",
+     "s": "REB",
+     "alt": 3.5,
+     "o": 1.22,
+     "game": "NYK@CHI",
+     "tip": "12:00"
+    },
+    {
+     "p": "Mikal Bridges",
+     "t": "NYK",
+     "s": "AST",
+     "alt": 1.5,
+     "o": 1.27,
+     "game": "NYK@CHI",
+     "tip": "12:00"
+    }
+   ],
+   "price": 1.89,
+   "frozen": true,
+   "result": "L",
+   "settled_price": 1.89,
+   "legs_result": [
+    "W",
+    "L",
+    "W"
+   ]
+  },
+  {
+   "id": "2026-12-02|sgm|MEM@PHI",
+   "date": "2026-12-02",
+   "kind": "sgm",
+   "game": "MEM@PHI",
+   "legs": [
+    {
+     "p": "LeBron James",
+     "t": "PHI",
+     "s": "AST",
+     "alt": 4.5,
+     "o": 1.2,
+     "game": "MEM@PHI",
+     "tip": "11:00"
+    },
+    {
+     "p": "Ty Jerome",
+     "t": "MEM",
+     "s": "REB",
+     "alt": 1.5,
+     "o": 1.22,
+     "game": "MEM@PHI",
+     "tip": "11:00"
+    },
+    {
+     "p": "VJ Edgecombe",
+     "t": "PHI",
+     "s": "AST",
+     "alt": 2.5,
+     "o": 1.22,
+     "game": "MEM@PHI",
+     "tip": "11:00"
+    }
+   ],
+   "price": 1.79,
+   "frozen": true,
+   "result": "W",
+   "settled_price": 1.79,
+   "legs_result": [
+    "W",
+    "W",
+    "W"
+   ]
+  },
+  {
+   "id": "2026-12-02|sgm|LAC@PHX",
+   "date": "2026-12-02",
+   "kind": "sgm",
+   "game": "LAC@PHX",
+   "legs": [
+    {
+     "p": "Darius Garland",
+     "t": "LAC",
+     "s": "AST",
+     "alt": 4.5,
+     "o": 1.22,
+     "game": "LAC@PHX",
+     "tip": "13:00"
+    },
+    {
+     "p": "Jalen Green",
+     "t": "PHX",
+     "s": "AST",
+     "alt": 1.5,
+     "o": 1.22,
+     "game": "LAC@PHX",
+     "tip": "13:00"
+    },
+    {
+     "p": "Devin Booker",
+     "t": "PHX",
+     "s": "AST",
+     "alt": 3.5,
+     "o": 1.24,
+     "game": "LAC@PHX",
+     "tip": "13:00"
+    }
+   ],
+   "price": 1.85,
+   "frozen": true,
+   "result": "W",
+   "settled_price": 1.85,
+   "legs_result": [
+    "W",
+    "W",
+    "W"
+   ]
+  },
+  {
+   "id": "2026-12-02|sgm|IND@CLE",
+   "date": "2026-12-02",
+   "kind": "sgm",
+   "game": "IND@CLE",
+   "legs": [
+    {
+     "p": "James Harden",
+     "t": "CLE",
+     "s": "AST",
+     "alt": 4.5,
+     "o": 1.2,
+     "game": "IND@CLE",
+     "tip": "11:00"
+    },
+    {
+     "p": "Donovan Mitchell",
+     "t": "CLE",
+     "s": "AST",
+     "alt": 3.5,
+     "o": 1.21,
+     "game": "IND@CLE",
+     "tip": "11:00"
+    },
+    {
+     "p": "Andrew Nembhard",
+     "t": "IND",
+     "s": "AST",
+     "alt": 4.5,
+     "o": 1.26,
+     "game": "IND@CLE",
+     "tip": "11:00"
+    }
+   ],
+   "price": 1.83,
+   "frozen": true,
+   "result": "L",
+   "settled_price": 1.52,
+   "legs_result": [
+    "VOID",
+    "L",
+    "W"
+   ]
+  },
+  {
+   "id": "2026-12-02|sgm|ATL@MIA",
+   "date": "2026-12-02",
+   "kind": "sgm",
+   "game": "ATL@MIA",
+   "legs": [
+    {
+     "p": "Nickeil Alexander-Walker",
+     "t": "ATL",
+     "s": "REB",
+     "alt": 1.5,
+     "o": 1.2,
+     "game": "ATL@MIA",
+     "tip": "11:30"
+    },
+    {
+     "p": "Pelle Larsson",
+     "t": "MIA",
+     "s": "AST",
+     "alt": 1.5,
+     "o": 1.2,
+     "game": "ATL@MIA",
+     "tip": "11:30"
+    },
+    {
+     "p": "Dyson Daniels",
+     "t": "ATL",
+     "s": "REB",
+     "alt": 5.5,
+     "o": 1.25,
+     "game": "ATL@MIA",
+     "tip": "11:30"
+    }
+   ],
+   "price": 1.8,
+   "frozen": true,
+   "result": "W",
+   "settled_price": 1.8,
+   "legs_result": [
+    "W",
+    "W",
+    "W"
+   ]
+  },
   {
    "id": "2026-12-01|xgame",
    "date": "2026-12-01",
@@ -882,358 +1282,6 @@
     "L",
     "L",
     "W"
-   ]
-  },
-  {
-   "id": "2026-11-30|sgm|LAL@MEM",
-   "date": "2026-11-30",
-   "kind": "sgm",
-   "game": "LAL@MEM",
-   "legs": [
-    {
-     "p": "Ty Jerome",
-     "t": "MEM",
-     "s": "AST",
-     "alt": 3.5,
-     "o": 1.25,
-     "game": "LAL@MEM",
-     "tip": "08:00"
-    },
-    {
-     "p": "Cam Spencer",
-     "t": "MEM",
-     "s": "AST",
-     "alt": 3.5,
-     "o": 1.28,
-     "game": "LAL@MEM",
-     "tip": "08:00"
-    },
-    {
-     "p": "Austin Reaves",
-     "t": "LAL",
-     "s": "REB",
-     "alt": 2.5,
-     "o": 1.33,
-     "game": "LAL@MEM",
-     "tip": "08:00"
-    }
-   ],
-   "price": 2.13,
-   "frozen": true,
-   "result": "W",
-   "settled_price": 2.13,
-   "legs_result": [
-    "W",
-    "W",
-    "W"
-   ]
-  },
-  {
-   "id": "2026-11-30|sgm|LAC@GSW",
-   "date": "2026-11-30",
-   "kind": "sgm",
-   "game": "LAC@GSW",
-   "legs": [
-    {
-     "p": "Darius Garland",
-     "t": "LAC",
-     "s": "AST",
-     "alt": 4.5,
-     "o": 1.26,
-     "game": "LAC@GSW",
-     "tip": "12:30"
-    },
-    {
-     "p": "Brandin Podziemski",
-     "t": "GSW",
-     "s": "AST",
-     "alt": 2.5,
-     "o": 1.28,
-     "game": "LAC@GSW",
-     "tip": "12:30"
-    },
-    {
-     "p": "Draymond Green",
-     "t": "GSW",
-     "s": "AST",
-     "alt": 3.5,
-     "o": 1.28,
-     "game": "LAC@GSW",
-     "tip": "12:30"
-    }
-   ],
-   "price": 2.06,
-   "frozen": true,
-   "result": "L",
-   "settled_price": 2.06,
-   "legs_result": [
-    "W",
-    "L",
-    "L"
-   ]
-  },
-  {
-   "id": "2026-11-30|sgm|DEN@TOR",
-   "date": "2026-11-30",
-   "kind": "sgm",
-   "game": "DEN@TOR",
-   "legs": [
-    {
-     "p": "Christian Braun",
-     "t": "DEN",
-     "s": "REB",
-     "alt": 2.5,
-     "o": 1.2,
-     "game": "DEN@TOR",
-     "tip": "10:00"
-    },
-    {
-     "p": "Jamal Murray",
-     "t": "DEN",
-     "s": "AST",
-     "alt": 3.5,
-     "o": 1.24,
-     "game": "DEN@TOR",
-     "tip": "10:00"
-    },
-    {
-     "p": "Scottie Barnes",
-     "t": "TOR",
-     "s": "AST",
-     "alt": 4.5,
-     "o": 1.32,
-     "game": "DEN@TOR",
-     "tip": "10:00"
-    }
-   ],
-   "price": 1.96,
-   "frozen": true,
-   "result": "L",
-   "settled_price": 1.96,
-   "legs_result": [
-    "W",
-    "W",
-    "L"
-   ]
-  },
-  {
-   "id": "2026-11-30|sgm|BOS@SAS",
-   "date": "2026-11-30",
-   "kind": "sgm",
-   "game": "BOS@SAS",
-   "legs": [
-    {
-     "p": "De'Aaron Fox",
-     "t": "SAS",
-     "s": "PTS",
-     "alt": 7.5,
-     "o": 1.2,
-     "game": "BOS@SAS",
-     "tip": "08:00"
-    },
-    {
-     "p": "Derrick White",
-     "t": "BOS",
-     "s": "PTS",
-     "alt": 7.5,
-     "o": 1.2,
-     "game": "BOS@SAS",
-     "tip": "08:00"
-    },
-    {
-     "p": "Julian Champagnie",
-     "t": "SAS",
-     "s": "REB",
-     "alt": 2.5,
-     "o": 1.2,
-     "game": "BOS@SAS",
-     "tip": "08:00"
-    }
-   ],
-   "price": 1.73,
-   "frozen": true,
-   "result": "L",
-   "settled_price": 1.73,
-   "legs_result": [
-    "L",
-    "W",
-    "W"
-   ]
-  },
-  {
-   "id": "2026-11-30|sgm|ATL@NYK",
-   "date": "2026-11-30",
-   "kind": "sgm",
-   "game": "ATL@NYK",
-   "legs": [
-    {
-     "p": "Jalen Johnson",
-     "t": "ATL",
-     "s": "REB",
-     "alt": 6.5,
-     "o": 1.2,
-     "game": "ATL@NYK",
-     "tip": "10:00"
-    },
-    {
-     "p": "Dyson Daniels",
-     "t": "ATL",
-     "s": "AST",
-     "alt": 3.5,
-     "o": 1.22,
-     "game": "ATL@NYK",
-     "tip": "10:00"
-    },
-    {
-     "p": "Jalen Brunson",
-     "t": "NYK",
-     "s": "AST",
-     "alt": 4.5,
-     "o": 1.22,
-     "game": "ATL@NYK",
-     "tip": "10:00"
-    }
-   ],
-   "price": 1.79,
-   "frozen": true,
-   "result": "L",
-   "settled_price": 1.79,
-   "legs_result": [
-    "W",
-    "W",
-    "L"
-   ]
-  },
-  {
-   "id": "2026-11-29|xgame",
-   "date": "2026-11-29",
-   "kind": "xgame",
-   "game": "",
-   "legs": [
-    {
-     "p": "Buddy Hield",
-     "t": "CHI",
-     "s": "PTS",
-     "alt": 9.5,
-     "o": 1.2,
-     "game": "IND@CHI",
-     "tip": "12:00"
-    },
-    {
-     "p": "Ryan Rollins",
-     "t": "MIL",
-     "s": "AST",
-     "alt": 3.5,
-     "o": 1.2,
-     "game": "OKC@MIL",
-     "tip": "12:00"
-    },
-    {
-     "p": "Alperen Sengun",
-     "t": "HOU",
-     "s": "REB",
-     "alt": 6.5,
-     "o": 1.22,
-     "game": "PHI@HOU",
-     "tip": "12:30"
-    }
-   ],
-   "price": 1.76,
-   "frozen": true,
-   "result": "W",
-   "settled_price": 1.76,
-   "legs_result": [
-    "W",
-    "W",
-    "W"
-   ]
-  },
-  {
-   "id": "2026-11-29|sgm|PHI@HOU",
-   "date": "2026-11-29",
-   "kind": "sgm",
-   "game": "PHI@HOU",
-   "legs": [
-    {
-     "p": "Alperen Sengun",
-     "t": "HOU",
-     "s": "REB",
-     "alt": 6.5,
-     "o": 1.22,
-     "game": "PHI@HOU",
-     "tip": "12:30"
-    },
-    {
-     "p": "Amen Thompson",
-     "t": "HOU",
-     "s": "REB",
-     "alt": 4.5,
-     "o": 1.22,
-     "game": "PHI@HOU",
-     "tip": "12:30"
-    },
-    {
-     "p": "Fred VanVleet",
-     "t": "HOU",
-     "s": "REB",
-     "alt": 1.5,
-     "o": 1.24,
-     "game": "PHI@HOU",
-     "tip": "12:30"
-    }
-   ],
-   "price": 1.85,
-   "frozen": true,
-   "result": "W",
-   "settled_price": 1.85,
-   "legs_result": [
-    "W",
-    "W",
-    "W"
-   ]
-  },
-  {
-   "id": "2026-11-29|sgm|OKC@MIL",
-   "date": "2026-11-29",
-   "kind": "sgm",
-   "game": "OKC@MIL",
-   "legs": [
-    {
-     "p": "Ryan Rollins",
-     "t": "MIL",
-     "s": "AST",
-     "alt": 3.5,
-     "o": 1.2,
-     "game": "OKC@MIL",
-     "tip": "12:00"
-    },
-    {
-     "p": "Jared McCain",
-     "t": "OKC",
-     "s": "REB",
-     "alt": 1.5,
-     "o": 1.22,
-     "game": "OKC@MIL",
-     "tip": "12:00"
-    },
-    {
-     "p": "Shai Gilgeous-Alexander",
-     "t": "OKC",
-     "s": "REB",
-     "alt": 2.5,
-     "o": 1.22,
-     "game": "OKC@MIL",
-     "tip": "12:00"
-    }
-   ],
-   "price": 1.79,
-   "frozen": true,
-   "result": "L",
-   "settled_price": 1.79,
-   "legs_result": [
-    "W",
-    "W",
-    "L"
    ]
   }
  ]
