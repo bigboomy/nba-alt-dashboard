@@ -37,7 +37,7 @@
     }
    ],
    "price": 1.83,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "MEM@PHI": {
@@ -75,7 +75,7 @@
     }
    ],
    "price": 1.79,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "ATL@MIA": {
@@ -153,6 +153,44 @@
    "price": 1.89,
    "frozen": false,
    "result": ""
+  },
+  "TOR@HOU": {
+   "id": "2026-12-02|sgm|TOR@HOU",
+   "date": "2026-12-02",
+   "kind": "sgm",
+   "game": "TOR@HOU",
+   "legs": [
+    {
+     "p": "Amen Thompson",
+     "t": "HOU",
+     "s": "AST",
+     "alt": 2.5,
+     "o": 1.22,
+     "game": "TOR@HOU",
+     "tip": "12:30"
+    },
+    {
+     "p": "Immanuel Quickley",
+     "t": "TOR",
+     "s": "AST",
+     "alt": 4.5,
+     "o": 1.22,
+     "game": "TOR@HOU",
+     "tip": "12:30"
+    },
+    {
+     "p": "Reed Sheppard",
+     "t": "HOU",
+     "s": "AST",
+     "alt": 1.5,
+     "o": 1.22,
+     "game": "TOR@HOU",
+     "tip": "12:30"
+    }
+   ],
+   "price": 1.82,
+   "frozen": false,
+   "result": ""
   }
  },
  "xgame": {
@@ -190,7 +228,7 @@
    }
   ],
   "price": 1.73,
-  "frozen": false,
+  "frozen": true,
   "result": ""
  },
  "record": {
