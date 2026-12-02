@@ -155,10 +155,11 @@ function doPost(e) {
 function betSave(x) {
   const legs = Array.isArray(x.legs) ? x.legs : [];
   if (!legs.length || legs.length > 20) return out({ ok: false, error: 'A bet needs 1 to 20 legs' });
-  const odds = Number(x.odds), stake = Number(x.stake), book = String(x.book || '');
+  // One-tap save (Mitch 2 Dec): the dashboard sends its own combined price; stake and bookie are optional (flat 1u, no bookie).
+  const odds = Number(x.odds), stake = x.stake == null || x.stake === '' ? 1 : Number(x.stake), book = String(x.book || '');
   if (!(odds > 1 && odds < 10000)) return out({ ok: false, error: 'Odds must be above 1.00' });
   if (!(stake > 0 && stake < 100000)) return out({ ok: false, error: 'Stake must be above $0' });
-  if (BOOKS.indexOf(book) < 0) return out({ ok: false, error: 'Pick a bookie' });
+  if (book && BOOKS.indexOf(book) < 0) return out({ ok: false, error: 'Unknown bookie' });
   const clean = [], tips = [];
   for (const l of legs) {
     const id = String(l.id || '');
