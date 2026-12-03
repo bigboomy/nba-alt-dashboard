@@ -113,7 +113,7 @@
     }
    ],
    "price": 1.97,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "IND@ATL": {
@@ -151,7 +151,7 @@
     }
    ],
    "price": 1.87,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "LAL@NOP": {
@@ -189,7 +189,7 @@
     }
    ],
    "price": 1.76,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "NYK@MIL": {
@@ -227,7 +227,7 @@
     }
    ],
    "price": 1.91,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "TOR@SAS": {
@@ -265,7 +265,7 @@
     }
    ],
    "price": 1.94,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "SAC@PHX": {
@@ -303,6 +303,44 @@
     }
    ],
    "price": 1.74,
+   "frozen": true,
+   "result": ""
+  },
+  "MIN@LAC": {
+   "id": "2026-12-03|sgm|MIN@LAC",
+   "date": "2026-12-03",
+   "kind": "sgm",
+   "game": "MIN@LAC",
+   "legs": [
+    {
+     "p": "Darius Garland",
+     "t": "LAC",
+     "s": "AST",
+     "alt": 4.5,
+     "o": 1.25,
+     "game": "MIN@LAC",
+     "tip": "14:30"
+    },
+    {
+     "p": "Max Strus",
+     "t": "LAC",
+     "s": "PTS",
+     "alt": 6.5,
+     "o": 1.25,
+     "game": "MIN@LAC",
+     "tip": "14:30"
+    },
+    {
+     "p": "Brook Lopez",
+     "t": "LAC",
+     "s": "REB",
+     "alt": 3.5,
+     "o": 1.31,
+     "game": "MIN@LAC",
+     "tip": "14:30"
+    }
+   ],
+   "price": 2.05,
    "frozen": false,
    "result": ""
   }
