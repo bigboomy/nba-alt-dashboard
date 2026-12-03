@@ -37,7 +37,7 @@
     }
    ],
    "price": 1.98,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "CHA@BOS": {
@@ -75,7 +75,7 @@
     }
    ],
    "price": 1.95,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "BKN@OKC": {
@@ -217,16 +217,16 @@
      "tip": "12:00"
     },
     {
-     "p": "Mikal Bridges",
-     "t": "NYK",
-     "s": "AST",
-     "alt": 1.5,
-     "o": 1.27,
+     "p": "Tyler Herro",
+     "t": "MIL",
+     "s": "PTS",
+     "alt": 15.5,
+     "o": 1.26,
      "game": "NYK@MIL",
      "tip": "12:00"
     }
    ],
-   "price": 1.92,
+   "price": 1.91,
    "frozen": false,
    "result": ""
   },
@@ -267,6 +267,44 @@
    "price": 1.94,
    "frozen": false,
    "result": ""
+  },
+  "SAC@PHX": {
+   "id": "2026-12-03|sgm|SAC@PHX",
+   "date": "2026-12-03",
+   "kind": "sgm",
+   "game": "SAC@PHX",
+   "legs": [
+    {
+     "p": "De'Andre Hunter",
+     "t": "SAC",
+     "s": "REB",
+     "alt": 2.5,
+     "o": 1.2,
+     "game": "SAC@PHX",
+     "tip": "13:00"
+    },
+    {
+     "p": "Domantas Sabonis",
+     "t": "SAC",
+     "s": "REB",
+     "alt": 8.5,
+     "o": 1.2,
+     "game": "SAC@PHX",
+     "tip": "13:00"
+    },
+    {
+     "p": "Jalen Green",
+     "t": "PHX",
+     "s": "AST",
+     "alt": 1.5,
+     "o": 1.21,
+     "game": "SAC@PHX",
+     "tip": "13:00"
+    }
+   ],
+   "price": 1.74,
+   "frozen": false,
+   "result": ""
   }
  },
  "xgame": {
@@ -304,7 +342,7 @@
    }
   ],
   "price": 1.74,
-  "frozen": false,
+  "frozen": true,
   "result": ""
  },
  "record": {
