@@ -11046,9 +11046,924 @@
         ]
       },
       "tip": "12:00"
+    },
+    {
+      "abs": {
+        "PHX": [],
+        "SAC": []
+      },
+      "b2b": [
+        "PHX"
+      ],
+      "box5": {
+        "De'Andre Hunter": {
+          "gp": 18,
+          "l5": {
+            "ast": 3.4,
+            "blk": 0.2,
+            "fg3": 1.2,
+            "fg3a": 4.2,
+            "fg_pct": 35.7,
+            "fga": 11.2,
+            "fgm": 4.0,
+            "fta": 4.4,
+            "ftm": 3.0,
+            "min": 36.8,
+            "pts": 12.2,
+            "reb": 4.8,
+            "stl": 1.0,
+            "to": 1.8
+          },
+          "n": 5,
+          "season": {
+            "ast": 2.1,
+            "blk": 0.2,
+            "fg3": 1.9,
+            "fg3a": 5.2,
+            "fg_pct": 43.3,
+            "fga": 11.2,
+            "fgm": 4.8,
+            "fta": 3.5,
+            "ftm": 2.6,
+            "min": 34.1,
+            "pts": 14.2,
+            "reb": 4.5,
+            "stl": 0.6,
+            "to": 1.4
+          },
+          "tg": 5
+        },
+        "Domantas Sabonis": {
+          "gp": 19,
+          "l5": {
+            "ast": 4.6,
+            "blk": 0.2,
+            "fg3": 0.2,
+            "fg3a": 0.4,
+            "fg_pct": 57.4,
+            "fga": 9.4,
+            "fgm": 5.4,
+            "fta": 6.2,
+            "ftm": 5.4,
+            "min": 29.2,
+            "pts": 16.4,
+            "reb": 13.0,
+            "stl": 0.4,
+            "to": 3.2
+          },
+          "n": 5,
+          "season": {
+            "ast": 5.2,
+            "blk": 0.1,
+            "fg3": 0.3,
+            "fg3a": 0.7,
+            "fg_pct": 61.6,
+            "fga": 9.1,
+            "fgm": 5.6,
+            "fta": 4.2,
+            "ftm": 3.3,
+            "min": 32.4,
+            "pts": 14.7,
+            "reb": 13.3,
+            "stl": 0.6,
+            "to": 2.9
+          },
+          "tg": 5
+        },
+        "Jalen Green": {
+          "gp": 20,
+          "l5": {
+            "ast": 2.4,
+            "blk": 0.4,
+            "fg3": 1.2,
+            "fg3a": 4.4,
+            "fg_pct": 41.8,
+            "fga": 13.4,
+            "fgm": 5.6,
+            "fta": 3.8,
+            "ftm": 2.4,
+            "min": 29.0,
+            "pts": 14.8,
+            "reb": 3.4,
+            "stl": 1.0,
+            "to": 2.0
+          },
+          "n": 5,
+          "season": {
+            "ast": 3.0,
+            "blk": 0.4,
+            "fg3": 1.2,
+            "fg3a": 4.0,
+            "fg_pct": 41.8,
+            "fga": 11.6,
+            "fgm": 4.8,
+            "fta": 3.1,
+            "ftm": 2.1,
+            "min": 27.4,
+            "pts": 13.1,
+            "reb": 3.6,
+            "stl": 0.9,
+            "to": 2.2
+          },
+          "tg": 5
+        },
+        "Miles Bridges": {
+          "gp": 20,
+          "l5": {
+            "ast": 2.8,
+            "blk": 0.2,
+            "fg3": 1.4,
+            "fg3a": 4.6,
+            "fg_pct": 46.2,
+            "fga": 10.4,
+            "fgm": 4.8,
+            "fta": 1.8,
+            "ftm": 1.2,
+            "min": 30.6,
+            "pts": 12.2,
+            "reb": 7.4,
+            "stl": 0.8,
+            "to": 2.0
+          },
+          "n": 5,
+          "season": {
+            "ast": 3.1,
+            "blk": 0.6,
+            "fg3": 1.6,
+            "fg3a": 5.2,
+            "fg_pct": 47.4,
+            "fga": 11.5,
+            "fgm": 5.5,
+            "fta": 2.0,
+            "ftm": 1.6,
+            "min": 29.4,
+            "pts": 14.2,
+            "reb": 7.2,
+            "stl": 0.9,
+            "to": 0.9
+          },
+          "tg": 5
+        },
+        "Oso Ighodaro": {
+          "gp": 18,
+          "l5": {
+            "ast": 3.2,
+            "blk": 0.8,
+            "fg3": 0.0,
+            "fg3a": 0.0,
+            "fg_pct": 68.0,
+            "fga": 5.0,
+            "fgm": 3.4,
+            "fta": 2.8,
+            "ftm": 1.4,
+            "min": 27.2,
+            "pts": 8.2,
+            "reb": 4.8,
+            "stl": 1.0,
+            "to": 1.2
+          },
+          "n": 5,
+          "season": {
+            "ast": 3.3,
+            "blk": 0.7,
+            "fg3": 0.0,
+            "fg3a": 0.0,
+            "fg_pct": 61.2,
+            "fga": 4.4,
+            "fgm": 2.7,
+            "fta": 2.5,
+            "ftm": 1.1,
+            "min": 24.1,
+            "pts": 6.5,
+            "reb": 5.2,
+            "stl": 0.6,
+            "to": 1.4
+          },
+          "tg": 5
+        }
+      },
+      "cov": {
+        "players": [
+          12,
+          13
+        ],
+        "skipped": [
+          "Maxime Raynaud PTS (0 current-season games)",
+          "Maxime Raynaud REB (0 current-season games)"
+        ],
+        "stats": [
+          33,
+          35
+        ]
+      },
+      "ctx": "Out TOP3: Zach LaVine (SAC); Returning: none; Depleted: none; missed last game: none. Coverage: evaluated 12 of 13 players (33 of 35 player-stats); skipped: Maxime Raynaud PTS (0 current-season games), Maxime Raynaud REB (0 current-season games)",
+      "cx": {
+        "De'Andre Hunter|AST|1.5|lean": {
+          "best_book": "pointsbet",
+          "best_price": 1.59,
+          "mm_min": 35.32,
+          "mm_mu": 2.754,
+          "n_books": 1,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.7009,
+          "p_pin": "",
+          "p_wowy": 0.7009,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 2.754
+        },
+        "De'Andre Hunter|REB|2.5|WIN": {
+          "best_book": "ladbrokes",
+          "best_price": 1.2,
+          "mm_min": 35.32,
+          "mm_mu": 4.318,
+          "n_books": 6,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.7678,
+          "p_pin": 0.7762,
+          "p_wowy": 0.7678,
+          "pin_edge_pp": -5.7,
+          "pin_line": 4.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 4.318
+        },
+        "Domantas Sabonis|REB|8.5|WIN": {
+          "best_book": "ladbrokes",
+          "best_price": 1.2,
+          "mm_min": 28.33,
+          "mm_mu": 11.842,
+          "n_books": 4,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.7696,
+          "p_pin": 0.7651,
+          "p_wowy": 0.7696,
+          "pin_edge_pp": -6.8,
+          "pin_line": 11.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 11.842
+        },
+        "Jalen Green|AST|1.5|WIN": {
+          "best_book": "tab",
+          "best_price": 1.25,
+          "mm_min": 25.84,
+          "mm_mu": 2.584,
+          "n_books": 11,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.6448,
+          "p_pin": "",
+          "p_wowy": 0.6448,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 2.584
+        },
+        "Jalen Green|PTS|11.5|lean": {
+          "best_book": "pointsbet",
+          "best_price": 1.42,
+          "mm_min": 25.84,
+          "mm_mu": 14.021,
+          "n_books": 8,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.6831,
+          "p_pin": 0.7028,
+          "p_wowy": 0.6831,
+          "pin_edge_pp": -0.1,
+          "pin_line": 14.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 14.021
+        },
+        "Miles Bridges|AST|1.5|WIN": {
+          "best_book": "ladbrokes",
+          "best_price": 1.22,
+          "mm_min": 27.36,
+          "mm_mu": 3.025,
+          "n_books": 11,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.7718,
+          "p_pin": "",
+          "p_wowy": 0.7718,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 3.025
+        },
+        "Miles Bridges|REB|5.5|lean": {
+          "best_book": "pointsbet",
+          "best_price": 1.56,
+          "mm_min": 27.36,
+          "mm_mu": 6.703,
+          "n_books": 11,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.645,
+          "p_pin": 0.6213,
+          "p_wowy": 0.645,
+          "pin_edge_pp": -2.0,
+          "pin_line": 6.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 6.703
+        },
+        "Oso Ighodaro|AST|1.5|WIN": {
+          "best_book": "tabtouch",
+          "best_price": 1.32,
+          "mm_min": 24.81,
+          "mm_mu": 3.273,
+          "n_books": 11,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.8023,
+          "p_pin": "",
+          "p_wowy": 0.8023,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 3.273
+        }
+      },
+      "engine": "nba-session v3.48-p4",
+      "id": "SAC@PHX",
+      "leans": [
+        {
+          "alt": 5.5,
+          "e": 4.0,
+          "f": [
+            "LEAN",
+            "U0",
+            "B2B",
+            "REB-ANC",
+            "OT-ADJ",
+            "MT+",
+            "C0.80",
+            "Z0.68",
+            "PIN-2.0",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "80% (8/10)",
+          "l5": [
+            6,
+            7,
+            5,
+            8,
+            11
+          ],
+          "l5x": [
+            null,
+            null,
+            null,
+            null,
+            {
+              "d": "2026-11-23",
+              "ot": 1
+            }
+          ],
+          "o": 1.56,
+          "opp": "SAC 13th most REB allowed · pace -0.1",
+          "p": "Miles Bridges",
+          "pmx": 0.6237,
+          "s": "REB",
+          "st": "3.5",
+          "std": 6.5,
+          "t": "PHX",
+          "tier": "B"
+        },
+        {
+          "alt": 1.5,
+          "e": 3.8,
+          "f": [
+            "LEAN",
+            "U0",
+            "[Std?]",
+            "[ROLE?]",
+            "OPP-B2B",
+            "DOG7",
+            "C0.53",
+            "Z0.65",
+            "TMO",
+            "BK-sportsbet",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "80% (8/10)",
+          "l5": [
+            3,
+            1,
+            3,
+            8,
+            2
+          ],
+          "o": 1.6,
+          "opp": "PHX 15th fewest AST allowed · pace -0.1",
+          "p": "De'Andre Hunter",
+          "pmx": 0.6871,
+          "s": "AST",
+          "st": "4",
+          "std": 1.5,
+          "t": "SAC",
+          "tier": "B"
+        },
+        {
+          "alt": 11.5,
+          "e": 3.1,
+          "f": [
+            "LEAN",
+            "U0",
+            "B2B",
+            "MU+3%",
+            "OT-ADJ",
+            "MT+",
+            "C0.80",
+            "Z0.61",
+            "PIN-0.1",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "80% (8/10)",
+          "l5": [
+            13,
+            15,
+            5,
+            16,
+            25
+          ],
+          "l5x": [
+            null,
+            null,
+            null,
+            null,
+            {
+              "d": "2026-11-23",
+              "ot": 1
+            }
+          ],
+          "o": 1.42,
+          "opp": "SAC 1st most PTS allowed · pace -0.1",
+          "p": "Jalen Green",
+          "pmx": 0.6337,
+          "s": "PTS",
+          "st": "3.5",
+          "std": 14.5,
+          "t": "PHX",
+          "tier": "B"
+        },
+        {
+          "alt": 8.5,
+          "e": -5.9,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:REB|underdog by 7+|+",
+            "WIN:REB|Pinnacle disagrees (5pp+)|+",
+            "[ROLE?]",
+            "OPP-B2B",
+            "DOG7",
+            "C0.69",
+            "Z0.76",
+            "TMO",
+            "PIN-6.8",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "80% (8/10)",
+          "l5": [
+            7,
+            19,
+            10,
+            12,
+            17
+          ],
+          "o": 1.2,
+          "opp": "PHX 5th most REB allowed · pace -0.1",
+          "p": "Domantas Sabonis",
+          "pmx": 0.7373,
+          "s": "REB",
+          "st": "4",
+          "std": 11.5,
+          "t": "SAC",
+          "tier": "A"
+        },
+        {
+          "alt": 2.5,
+          "e": -5.1,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:REB|underdog by 7+|+",
+            "WIN:REB|Pinnacle disagrees (5pp+)|+",
+            "[Std?]",
+            "[ROLE?]",
+            "OPP-B2B",
+            "DOG7",
+            "C0.56",
+            "Z0.83",
+            "TMO",
+            "PIN-5.7",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "80% (8/10)",
+          "l5": [
+            1,
+            3,
+            7,
+            7,
+            6
+          ],
+          "o": 1.2,
+          "opp": "PHX 5th most REB allowed · pace -0.1",
+          "p": "De'Andre Hunter",
+          "pmx": 0.7491,
+          "s": "REB",
+          "st": "4",
+          "std": 3.5,
+          "t": "SAC",
+          "tier": "A"
+        },
+        {
+          "alt": 1.5,
+          "e": 0.6,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:AST|regular starter (gs >= 4)|+",
+            "B2B",
+            "OT-ADJ",
+            "C0.43",
+            "Z0.86",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "80% (8/10)",
+          "l5": [
+            1,
+            5,
+            7,
+            2,
+            1
+          ],
+          "l5x": [
+            null,
+            null,
+            null,
+            null,
+            {
+              "d": "2026-11-23",
+              "ot": 1
+            }
+          ],
+          "o": 1.29,
+          "opp": "SAC 12th most AST allowed · pace -0.1",
+          "p": "Oso Ighodaro",
+          "pmx": 0.7762,
+          "s": "AST",
+          "st": "3.5",
+          "std": 2.5,
+          "t": "PHX",
+          "tier": "A"
+        },
+        {
+          "alt": 1.5,
+          "e": -0.5,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:AST|regular starter (gs >= 4)|+",
+            "[Std?]",
+            "B2B",
+            "OT-ADJ",
+            "MT+",
+            "C0.48",
+            "Z0.99",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "80% (8/10)",
+          "l5": [
+            4,
+            1,
+            0,
+            4,
+            5
+          ],
+          "l5x": [
+            null,
+            null,
+            null,
+            null,
+            {
+              "d": "2026-11-23",
+              "ot": 1
+            }
+          ],
+          "o": 1.22,
+          "opp": "SAC 12th most AST allowed · pace -0.1",
+          "p": "Miles Bridges",
+          "pmx": 0.759,
+          "s": "AST",
+          "st": "4.5",
+          "std": 2.5,
+          "t": "PHX",
+          "tier": "A"
+        },
+        {
+          "alt": 1.5,
+          "e": -5.7,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:AST|regular starter (gs >= 4)|+",
+            "[Std?]",
+            "B2B",
+            "OT-ADJ",
+            "MT+",
+            "C0.56",
+            "Z0.46",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "60% (6/10)",
+          "l5": [
+            5,
+            2,
+            0,
+            5,
+            0
+          ],
+          "l5x": [
+            null,
+            null,
+            null,
+            null,
+            {
+              "d": "2026-11-23",
+              "ot": 1
+            }
+          ],
+          "o": 1.21,
+          "opp": "SAC 12th most AST allowed · pace -0.1",
+          "p": "Jalen Green",
+          "pmx": 0.6262,
+          "s": "AST",
+          "st": "3.5",
+          "std": 2.5,
+          "t": "PHX",
+          "tier": "A"
+        }
+      ],
+      "mkt": 221.5,
+      "mkt_o": 1.9,
+      "mkt_u": 1.9,
+      "mx": {
+        "exp_pace": 101.4,
+        "home_spread": -9.5,
+        "lg": {
+          "3PM": 13.1,
+          "AST": 26.0,
+          "PTS": 111.0,
+          "REB": 43.0,
+          "pace": 101.5
+        },
+        "seed": {
+          "PHX": {
+            "conf": "W",
+            "rec": "9-11",
+            "seed": 11
+          },
+          "SAC": {
+            "conf": "W",
+            "rec": "2-18",
+            "seed": 15
+          }
+        },
+        "teams": {
+          "PHX": {
+            "allow100": {
+              "3PM": 13.4,
+              "AST": 26.1,
+              "PTS": 112.0,
+              "REB": 44.1
+            },
+            "allow_rk": {
+              "3PM": 13,
+              "AST": 16,
+              "PTS": 12,
+              "REB": 5
+            },
+            "out": [],
+            "pace": 101.2,
+            "rk": {
+              "ast": 15,
+              "blk": 28,
+              "dreb": 27,
+              "fg3_pct": 12,
+              "fg3a": 19,
+              "fg3m": 19,
+              "fg_pct": 8,
+              "ft_pct": 24,
+              "fta": 23,
+              "net": 19,
+              "opp_fg3_pct": 27,
+              "opp_fg_pct": 20,
+              "oppg": 18,
+              "oreb": 20,
+              "pace": 22,
+              "pf": 13,
+              "ppg": 16,
+              "reb": 27,
+              "stl": 18,
+              "tov": 8,
+              "ts_pct": 15
+            },
+            "v": {
+              "ast": 26.7,
+              "ats": "7-13-0",
+              "ats_away": "4-5-0",
+              "ats_home": "3-8-0",
+              "ats_l10": "4-6-0",
+              "away": "4-5",
+              "blk": 3.9,
+              "dreb": 29.6,
+              "fg3_pct": 35.7,
+              "fg3a": 36.6,
+              "fg3m": 13.1,
+              "fg_pct": 46.9,
+              "ft_pct": 74.9,
+              "fta": 21.8,
+              "gp": 20,
+              "home": "5-6",
+              "l10": "5-5",
+              "net": -2.1,
+              "opp_fg3_pct": 37.2,
+              "opp_fg_pct": 46.7,
+              "oppg": 114.2,
+              "oreb": 11.4,
+              "ou": "9-11-0",
+              "ou_l10": "3-7-0",
+              "pace": 101.0,
+              "pf": 21.1,
+              "ppg": 112.2,
+              "reb": 41.0,
+              "rec": "9-11",
+              "stl": 7.7,
+              "tov": 14.2,
+              "ts_pct": 57.3
+            }
+          },
+          "SAC": {
+            "allow100": {
+              "3PM": 13.4,
+              "AST": 26.4,
+              "PTS": 114.8,
+              "REB": 43.2
+            },
+            "allow_rk": {
+              "3PM": 11,
+              "AST": 12,
+              "PTS": 1,
+              "REB": 13
+            },
+            "out": [],
+            "pace": 101.7,
+            "rk": {
+              "ast": 24,
+              "blk": 30,
+              "dreb": 25,
+              "fg3_pct": 27,
+              "fg3a": 22,
+              "fg3m": 23,
+              "fg_pct": 24,
+              "ft_pct": 20,
+              "fta": 22,
+              "net": 30,
+              "opp_fg3_pct": 20,
+              "opp_fg_pct": 30,
+              "oppg": 27,
+              "oreb": 23,
+              "pace": 11,
+              "pf": 24,
+              "ppg": 29,
+              "reb": 26,
+              "stl": 21,
+              "tov": 27,
+              "ts_pct": 29
+            },
+            "v": {
+              "ast": 24.8,
+              "ats": "6-14-0",
+              "ats_away": "2-5-0",
+              "ats_home": "4-9-0",
+              "ats_l10": "2-8-0",
+              "away": "1-6",
+              "blk": 3.4,
+              "dreb": 30.1,
+              "fg3_pct": 33.5,
+              "fg3a": 35.2,
+              "fg3m": 11.8,
+              "fg_pct": 45.0,
+              "ft_pct": 76.7,
+              "fta": 21.9,
+              "gp": 20,
+              "home": "1-12",
+              "l10": "1-9",
+              "net": -12.9,
+              "opp_fg3_pct": 36.1,
+              "opp_fg_pct": 48.7,
+              "oppg": 119.3,
+              "oreb": 11.1,
+              "ou": "10-10-0",
+              "ou_l10": "4-6-0",
+              "pace": 101.8,
+              "pf": 22.4,
+              "ppg": 106.5,
+              "reb": 41.2,
+              "rec": "2-18",
+              "stl": 7.5,
+              "tov": 16.9,
+              "ts_pct": 55.3
+            }
+          }
+        },
+        "win": {
+          "away": 22.4,
+          "home": 77.6,
+          "src": "market"
+        }
+      },
+      "out": {
+        "PHX": [
+          "Mark Williams (Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.)"
+        ],
+        "SAC": [
+          "Ben Simmons (Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.)",
+          "Zach LaVine (LaVine (knee) remains sidelined for at least two more weeks after an MRI revealed patellofemoral pain, James Ham of ESPN 1320 Sacramento reports.)"
+        ]
+      },
+      "picks": [],
+      "proj": null,
+      "q": {
+        "PHX": [
+          "Jalen Green (Green (illness) is listed as questionable for Wednesday's game against Sacramento.)"
+        ],
+        "SAC": []
+      },
+      "tip": "13:00"
     }
   ],
-  "generated": "2026-12-02T23:30:02Z",
+  "generated": "2026-12-03T00:30:02Z",
   "totals": [
     [
       "DEN@PHI",
@@ -11094,6 +12009,11 @@
       "TOR@SAS",
       null,
       213.5
+    ],
+    [
+      "SAC@PHX",
+      null,
+      221.5
     ]
   ],
   "tz": "Melbourne time (AEDT)"
