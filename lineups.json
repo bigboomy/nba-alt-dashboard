@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T00:30:02Z",
+ "generated": "2026-12-03T00:35:02Z",
  "date": "2026-12-02",
  "teams": {
   "DEN": {
@@ -69,29 +69,29 @@
    "at": "2026-12-03T00:05:02Z"
   },
   "BKN": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Michael Porter Jr.",
     "Danny Wolf",
+    "Michael Porter Jr.",
     "Mikel Brown Jr.",
     "Julius Randle",
     "Day'Ron Sharpe"
    ],
-   "at": "2026-12-02T23:30:02Z"
+   "at": "2026-12-03T00:35:02Z"
   },
   "OKC": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Bennett Stirtz",
     "Ajay Mitchell",
     "Shai Gilgeous-Alexander",
-    "Micah Peavy",
+    "Kenrich Williams",
     "Isaiah Hartenstein"
    ],
-   "at": "2026-12-02T23:30:02Z"
+   "at": "2026-12-03T00:35:02Z"
   },
   "ATL": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Nickeil Alexander-Walker",
     "Dyson Daniels",
@@ -99,18 +99,18 @@
     "Jalen Johnson",
     "Onyeka Okongwu"
    ],
-   "at": "2026-12-02T23:30:02Z"
+   "at": "2026-12-03T00:35:02Z"
   },
   "IND": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Kelly Oubre Jr.",
-    "Aaron Nesmith",
     "Andrew Nembhard",
+    "Aaron Nesmith",
+    "Braden Smith",
     "Pascal Siakam",
     "Ivica Zubac"
    ],
-   "at": "2026-12-02T23:30:02Z"
+   "at": "2026-12-03T00:35:02Z"
   },
   "LAL": {
    "confirmed": false,
@@ -203,13 +203,13 @@
   "PHX": {
    "confirmed": false,
    "starters": [
-    "Jalen Green",
+    "Jordan Goodwin",
     "Dillon Brooks",
     "Devin Booker",
     "Miles Bridges",
     "Oso Ighodaro"
    ],
-   "at": "2026-12-03T00:30:02Z"
+   "at": "2026-12-03T00:35:02Z"
   },
   "SAC": {
    "confirmed": false,
@@ -224,6 +224,12 @@
   }
  },
  "items": {
+  "Julius Randle|BKN": 1,
+  "Day'Ron Sharpe|BKN": 1,
+  "Mikel Brown Jr.|BKN": 1,
+  "Kenrich Williams|OKC": 1,
+  "Isaiah Hartenstein|OKC": 1,
+  "Shai Gilgeous-Alexander|OKC": 1,
   "Neemias Queta|BOS": 1,
   "Grayson Allen|CHA": 1,
   "Naz Reid|CHA": 1,
@@ -233,6 +239,11 @@
   "Christian Braun|DEN": 1,
   "Tyrese Maxey|PHI": 1,
   "VJ Edgecombe|PHI": 1,
+  "Nickeil Alexander-Walker|ATL": 1,
+  "Onyeka Okongwu|ATL": 1,
+  "Dyson Daniels|ATL": 1,
+  "Kelly Oubre Jr.|IND": 0,
+  "Ivica Zubac|IND": 1,
   "Ausar Thompson|DET": 1,
   "Ty Jerome|MEM": 1,
   "Cam Spencer|MEM": 0,
