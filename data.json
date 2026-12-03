@@ -1092,14 +1092,1292 @@
         "WAS": []
       },
       "tip": "11:30"
+    },
+    {
+      "abs": {
+        "CHI": [],
+        "CLE": []
+      },
+      "b2b": [],
+      "box5": {
+        "Buddy Hield": {
+          "gp": 18,
+          "l5": {
+            "ast": 3.6,
+            "blk": 0.2,
+            "fg3": 4.2,
+            "fg3a": 8.8,
+            "fg_pct": 51.7,
+            "fga": 12.0,
+            "fgm": 6.2,
+            "fta": 0.2,
+            "ftm": 0.2,
+            "min": 28.6,
+            "pts": 16.8,
+            "reb": 4.6,
+            "stl": 1.0,
+            "to": 1.2
+          },
+          "n": 5,
+          "season": {
+            "ast": 2.2,
+            "blk": 0.2,
+            "fg3": 2.4,
+            "fg3a": 5.6,
+            "fg_pct": 49.7,
+            "fga": 7.9,
+            "fgm": 3.9,
+            "fta": 0.2,
+            "ftm": 0.2,
+            "min": 19.6,
+            "pts": 10.5,
+            "reb": 2.9,
+            "stl": 0.7,
+            "to": 1.2
+          },
+          "tg": 5
+        },
+        "Isaac Okoro": {
+          "gp": 20,
+          "l5": {
+            "ast": 1.6,
+            "blk": 0.8,
+            "fg3": 1.2,
+            "fg3a": 4.0,
+            "fg_pct": 40.6,
+            "fga": 6.4,
+            "fgm": 2.6,
+            "fta": 2.2,
+            "ftm": 1.4,
+            "min": 30.2,
+            "pts": 7.8,
+            "reb": 3.0,
+            "stl": 0.6,
+            "to": 1.0
+          },
+          "n": 5,
+          "season": {
+            "ast": 1.8,
+            "blk": 0.4,
+            "fg3": 0.9,
+            "fg3a": 3.2,
+            "fg_pct": 40.7,
+            "fga": 5.7,
+            "fgm": 2.3,
+            "fta": 2.5,
+            "ftm": 1.9,
+            "min": 25.0,
+            "pts": 7.5,
+            "reb": 2.8,
+            "stl": 0.7,
+            "to": 0.8
+          },
+          "tg": 5
+        },
+        "James Harden": {
+          "gp": 19,
+          "l5": {
+            "ast": 6.2,
+            "blk": 0.2,
+            "fg3": 3.2,
+            "fg3a": 8.2,
+            "fg_pct": 44.6,
+            "fga": 18.5,
+            "fgm": 8.2,
+            "fta": 10.8,
+            "ftm": 10.2,
+            "min": 36.8,
+            "pts": 30.0,
+            "reb": 4.2,
+            "stl": 0.2,
+            "to": 3.8
+          },
+          "n": 4,
+          "season": {
+            "ast": 6.3,
+            "blk": 0.5,
+            "fg3": 2.7,
+            "fg3a": 7.2,
+            "fg_pct": 40.3,
+            "fga": 13.3,
+            "fgm": 5.4,
+            "fta": 6.3,
+            "ftm": 5.6,
+            "min": 33.8,
+            "pts": 19.1,
+            "reb": 4.6,
+            "stl": 0.8,
+            "to": 3.0
+          },
+          "tg": 5
+        },
+        "Josh Giddey": {
+          "gp": 19,
+          "l5": {
+            "ast": 13.0,
+            "blk": 0.8,
+            "fg3": 0.5,
+            "fg3a": 3.8,
+            "fg_pct": 39.6,
+            "fga": 12.0,
+            "fgm": 4.8,
+            "fta": 2.0,
+            "ftm": 1.2,
+            "min": 32.0,
+            "pts": 11.2,
+            "reb": 7.8,
+            "stl": 0.5,
+            "to": 2.8
+          },
+          "n": 4,
+          "season": {
+            "ast": 9.4,
+            "blk": 0.6,
+            "fg3": 1.0,
+            "fg3a": 3.7,
+            "fg_pct": 41.3,
+            "fga": 9.7,
+            "fgm": 4.0,
+            "fta": 1.9,
+            "ftm": 1.2,
+            "min": 28.7,
+            "pts": 10.2,
+            "reb": 6.3,
+            "stl": 0.4,
+            "to": 3.2
+          },
+          "tg": 5
+        },
+        "Matas Buzelis": {
+          "gp": 20,
+          "l5": {
+            "ast": 1.2,
+            "blk": 0.8,
+            "fg3": 2.6,
+            "fg3a": 7.0,
+            "fg_pct": 49.3,
+            "fga": 15.0,
+            "fgm": 7.4,
+            "fta": 4.8,
+            "ftm": 4.2,
+            "min": 33.2,
+            "pts": 21.6,
+            "reb": 5.6,
+            "stl": 0.2,
+            "to": 0.6
+          },
+          "n": 5,
+          "season": {
+            "ast": 1.8,
+            "blk": 0.8,
+            "fg3": 2.1,
+            "fg3a": 5.8,
+            "fg_pct": 47.0,
+            "fga": 11.5,
+            "fgm": 5.4,
+            "fta": 4.0,
+            "ftm": 3.5,
+            "min": 28.7,
+            "pts": 16.4,
+            "reb": 5.0,
+            "stl": 0.5,
+            "to": 2.1
+          },
+          "tg": 5
+        },
+        "Meleek Thomas": {
+          "gp": 18,
+          "l5": {
+            "ast": 2.6,
+            "blk": 0.0,
+            "fg3": 1.8,
+            "fg3a": 4.2,
+            "fg_pct": 50.0,
+            "fga": 8.8,
+            "fgm": 4.4,
+            "fta": 0.4,
+            "ftm": 0.2,
+            "min": 21.4,
+            "pts": 10.8,
+            "reb": 2.0,
+            "stl": 1.6,
+            "to": 1.2
+          },
+          "n": 5,
+          "season": {
+            "ast": 1.9,
+            "blk": 0.2,
+            "fg3": 2.4,
+            "fg3a": 5.4,
+            "fg_pct": 48.1,
+            "fga": 10.3,
+            "fgm": 4.9,
+            "fta": 0.6,
+            "ftm": 0.4,
+            "min": 23.2,
+            "pts": 12.7,
+            "reb": 2.6,
+            "stl": 1.3,
+            "to": 1.2
+          },
+          "tg": 5
+        },
+        "Sam Merrill": {
+          "gp": 15,
+          "l5": {
+            "ast": 1.6,
+            "blk": 0.4,
+            "fg3": 2.4,
+            "fg3a": 5.8,
+            "fg_pct": 42.9,
+            "fga": 7.0,
+            "fgm": 3.0,
+            "fta": 0.8,
+            "ftm": 0.8,
+            "min": 24.6,
+            "pts": 9.2,
+            "reb": 2.2,
+            "stl": 0.4,
+            "to": 0.4
+          },
+          "n": 5,
+          "season": {
+            "ast": 1.9,
+            "blk": 0.2,
+            "fg3": 1.8,
+            "fg3a": 5.1,
+            "fg_pct": 39.8,
+            "fga": 6.5,
+            "fgm": 2.6,
+            "fta": 1.3,
+            "ftm": 1.1,
+            "min": 23.6,
+            "pts": 8.1,
+            "reb": 2.9,
+            "stl": 0.9,
+            "to": 0.3
+          },
+          "tg": 5
+        },
+        "Tre Jones": {
+          "gp": 20,
+          "l5": {
+            "ast": 7.2,
+            "blk": 0.2,
+            "fg3": 0.2,
+            "fg3a": 1.8,
+            "fg_pct": 42.6,
+            "fga": 9.4,
+            "fgm": 4.0,
+            "fta": 6.4,
+            "ftm": 5.8,
+            "min": 23.0,
+            "pts": 14.0,
+            "reb": 3.0,
+            "stl": 0.8,
+            "to": 1.4
+          },
+          "n": 5,
+          "season": {
+            "ast": 4.5,
+            "blk": 0.2,
+            "fg3": 0.3,
+            "fg3a": 1.4,
+            "fg_pct": 48.2,
+            "fga": 8.4,
+            "fgm": 4.0,
+            "fta": 3.9,
+            "ftm": 3.3,
+            "min": 20.2,
+            "pts": 11.7,
+            "reb": 2.3,
+            "stl": 1.0,
+            "to": 1.3
+          },
+          "tg": 5
+        }
+      },
+      "cov": {
+        "players": [
+          14,
+          15
+        ],
+        "skipped": [
+          "Buddy Hield AST (no rung priced 1.40+ at or below std)",
+          "Isaac Okoro REB (no rung priced 1.40+ at or below std)",
+          "Jaylon Tyson AST (no rung priced 1.40+ at or below std)",
+          "Nic Claxton REB (no rung priced 1.40+ at or below std)"
+        ],
+        "stats": [
+          31,
+          35
+        ]
+      },
+      "ctx": "Out TOP3: Evan Mobley (CLE), Norman Powell (CHI), Caleb Wilson (CHI); Returning: none; Depleted: none; missed last game: James Harden. Coverage: evaluated 14 of 15 players (31 of 35 player-stats); skipped: Buddy Hield AST (no rung priced 1.40+ at or below std), Isaac Okoro REB (no rung priced 1.40+ at or below std), Jaylon Tyson AST (no rung priced 1.40+ at or below std), Nic Claxton REB (no rung priced 1.40+ at or below std)",
+      "cx": {
+        "Buddy Hield|AST|1.5|WIN": {
+          "best_book": "tab",
+          "best_price": 1.36,
+          "mm_min": 26.42,
+          "mm_mu": 2.631,
+          "n_books": 12,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.6798,
+          "p_pin": "",
+          "p_wowy": 0.6798,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 2.631
+        },
+        "Isaac Okoro|PTS|8.5|lean": {
+          "best_book": "pointsbet",
+          "best_price": 1.67,
+          "mm_min": 29.69,
+          "mm_mu": 9.306,
+          "n_books": 3,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.5298,
+          "p_pin": 0.5466,
+          "p_wowy": 0.5298,
+          "pin_edge_pp": -5.2,
+          "pin_line": 9.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 9.306
+        },
+        "James Harden|PTS|15.5|WIN": {
+          "best_book": "tabtouch",
+          "best_price": 1.32,
+          "mm_min": 35.72,
+          "mm_mu": 19.942,
+          "n_books": 5,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.6744,
+          "p_pin": 0.7621,
+          "p_wowy": 0.6744,
+          "pin_edge_pp": -0.1,
+          "pin_line": 20.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 19.942
+        },
+        "Josh Giddey|AST|7.5|WIN": {
+          "best_book": "betdeluxe",
+          "best_price": 1.3,
+          "mm_min": 29.07,
+          "mm_mu": 9.662,
+          "n_books": 12,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.7304,
+          "p_pin": 0.7354,
+          "p_wowy": 0.7304,
+          "pin_edge_pp": -3.4,
+          "pin_line": 9.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 9.662
+        },
+        "Matas Buzelis|REB|4.5|L5P": {
+          "best_book": "ladbrokes",
+          "best_price": 1.53,
+          "mm_min": 31.68,
+          "mm_mu": 5.334,
+          "n_books": 8,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.616,
+          "p_pin": 0.6097,
+          "p_wowy": 0.616,
+          "pin_edge_pp": -4.4,
+          "pin_line": 5.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 5.334
+        },
+        "Meleek Thomas|PTS|5.5|PIN": {
+          "best_book": "pointsbet",
+          "best_price": 1.24,
+          "mm_min": 22.16,
+          "mm_mu": 11.319,
+          "n_books": 5,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.9063,
+          "p_pin": 0.8764,
+          "p_wowy": 0.9063,
+          "pin_edge_pp": 7.0,
+          "pin_line": 10.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 11.319
+        },
+        "Meleek Thomas|PTS|7.5|lean": {
+          "best_book": "pointsbet",
+          "best_price": 1.42,
+          "mm_min": 22.16,
+          "mm_mu": 11.319,
+          "n_books": 7,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.7798,
+          "p_pin": 0.7447,
+          "p_wowy": 0.7798,
+          "pin_edge_pp": 4.0,
+          "pin_line": 10.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 11.319
+        },
+        "Sam Merrill|PTS|4.5|PIN": {
+          "best_book": "pointsbet",
+          "best_price": 1.22,
+          "mm_min": 24.0,
+          "mm_mu": 7.756,
+          "n_books": 11,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.7731,
+          "p_pin": 0.8692,
+          "p_wowy": 0.7731,
+          "pin_edge_pp": 5.0,
+          "pin_line": 9.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 7.756
+        },
+        "Tre Jones|AST|5.5|lean": {
+          "best_book": "betr",
+          "best_price": 2.15,
+          "mm_min": 22.28,
+          "mm_mu": 6.476,
+          "n_books": 14,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.6178,
+          "p_pin": 0.4809,
+          "p_wowy": 0.6178,
+          "pin_edge_pp": 0.5,
+          "pin_line": 5.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 6.476
+        }
+      },
+      "engine": "nba-session v3.48-p4",
+      "id": "CLE@CHI",
+      "leans": [
+        {
+          "alt": 7.5,
+          "e": 7.9,
+          "f": [
+            "LEAN",
+            "U0",
+            "QUIET",
+            "MISS",
+            "[ROLE?]",
+            "MU+5%",
+            "MT-",
+            "C0.63",
+            "Z1.10",
+            "TMO",
+            "PIN+4.0",
+            "RET1:Harden",
+            "AVOID",
+            "TIER-C"
+          ],
+          "gs": 0,
+          "h": "90% (9/10)",
+          "l5": [
+            11,
+            18,
+            8,
+            13,
+            4
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-01",
+              "out": [
+                "James Harden"
+              ]
+            },
+            null,
+            null,
+            null,
+            null
+          ],
+          "o": 1.42,
+          "opp": "CHI 5th most PTS allowed · pace +3.3",
+          "p": "Meleek Thomas",
+          "pmx": 0.7244,
+          "s": "PTS",
+          "st": "4",
+          "std": 9.5,
+          "t": "CLE",
+          "tier": "C"
+        },
+        {
+          "alt": 5.5,
+          "e": 5.9,
+          "f": [
+            "LEAN",
+            "U0",
+            "QUIET",
+            "CUSH",
+            "CAP",
+            "[Std?]",
+            "[ROLE?]",
+            "MU+7%",
+            "OT-ADJ",
+            "RET-ADJ",
+            "C0.88",
+            "Z0.36",
+            "TMO",
+            "PIN+0.5",
+            "WIN:AST|bench player (gs <= 1)|-",
+            "AVOID",
+            "BK-ladbrokes",
+            "TIER-C"
+          ],
+          "gs": 1,
+          "h": "70% (7/10)",
+          "l5": [
+            7,
+            8,
+            8,
+            9,
+            4
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-01",
+              "out": [
+                "Norman Powell"
+              ]
+            },
+            {
+              "d": "2026-11-28",
+              "out": [
+                "Josh Giddey",
+                "Norman Powell"
+              ]
+            },
+            {
+              "d": "2026-11-25",
+              "out": [
+                "Norman Powell"
+              ]
+            },
+            {
+              "d": "2026-11-23",
+              "out": [
+                "Norman Powell"
+              ]
+            },
+            {
+              "d": "2026-11-22",
+              "ot": 1,
+              "out": [
+                "Norman Powell"
+              ]
+            }
+          ],
+          "o": 2.1,
+          "opp": "CLE 4th most AST allowed · pace +3.3",
+          "p": "Tre Jones",
+          "pmx": 0.5712,
+          "s": "AST",
+          "st": "2",
+          "std": 5.5,
+          "t": "CHI",
+          "tier": "C"
+        },
+        {
+          "alt": 8.5,
+          "e": 4.9,
+          "f": [
+            "LEAN",
+            "U0",
+            "QUIET",
+            "[ROLE?]",
+            "MU+5%",
+            "OT-ADJ",
+            "RET-ADJ",
+            "C0.90",
+            "Z0.25",
+            "TMO",
+            "PIN-5.2",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "80% (8/10)",
+          "l5": [
+            2,
+            4,
+            10,
+            12,
+            11
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-01",
+              "out": [
+                "Norman Powell",
+                "Caleb Wilson"
+              ]
+            },
+            {
+              "d": "2026-11-28",
+              "out": [
+                "Norman Powell",
+                "Caleb Wilson"
+              ]
+            },
+            {
+              "d": "2026-11-25",
+              "out": [
+                "Norman Powell",
+                "Caleb Wilson"
+              ]
+            },
+            {
+              "d": "2026-11-23",
+              "out": [
+                "Norman Powell",
+                "Caleb Wilson"
+              ]
+            },
+            {
+              "d": "2026-11-22",
+              "ot": 1,
+              "out": [
+                "Norman Powell",
+                "Caleb Wilson"
+              ]
+            }
+          ],
+          "o": 1.67,
+          "opp": "CLE 6th most PTS allowed · pace +3.3",
+          "p": "Isaac Okoro",
+          "pmx": 0.5101,
+          "s": "PTS",
+          "st": "3",
+          "std": 9.5,
+          "t": "CHI",
+          "tier": "B"
+        },
+        {
+          "alt": 5.5,
+          "e": 7.6,
+          "f": [
+            "LEAN",
+            "U0",
+            "PIN",
+            "BK-pointsbet",
+            "QUIET",
+            "[ROLE?]",
+            "MU+5%",
+            "MT-",
+            "C0.46",
+            "Z1.60",
+            "TMO",
+            "PIN+7.0",
+            "RET1:Harden",
+            "AVOID",
+            "MM90-ALSO",
+            "PMM0.91",
+            "TIER-C"
+          ],
+          "gs": 0,
+          "h": "90% (9/10)",
+          "l5": [
+            11,
+            18,
+            8,
+            13,
+            4
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-01",
+              "out": [
+                "James Harden"
+              ]
+            },
+            null,
+            null,
+            null,
+            null
+          ],
+          "o": 1.24,
+          "opp": "CHI 5th most PTS allowed · pace +3.3",
+          "p": "Meleek Thomas",
+          "pmx": 0.8573,
+          "s": "PTS",
+          "st": "5",
+          "std": 9.5,
+          "t": "CLE",
+          "tier": "C"
+        },
+        {
+          "alt": 4.5,
+          "e": 3.2,
+          "f": [
+            "LEAN",
+            "U0",
+            "PIN",
+            "BK-pointsbet",
+            "QUIET",
+            "[ROLE?]",
+            "MU+5%",
+            "MT+",
+            "C0.60",
+            "Z0.67",
+            "TMO",
+            "PIN+5.0",
+            "TIER-B"
+          ],
+          "gs": 3,
+          "h": "80% (8/10)",
+          "l5": [
+            20,
+            3,
+            5,
+            12,
+            6
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-01",
+              "out": [
+                "James Harden"
+              ]
+            },
+            null,
+            null,
+            null,
+            null
+          ],
+          "o": 1.22,
+          "opp": "CHI 5th most PTS allowed · pace +3.3",
+          "p": "Sam Merrill",
+          "pmx": 0.7308,
+          "s": "PTS",
+          "st": "5",
+          "std": 8.5,
+          "t": "CLE",
+          "tier": "B"
+        },
+        {
+          "alt": 4.5,
+          "e": -2.1,
+          "f": [
+            "LEAN",
+            "U0",
+            "L5P",
+            "L5LOW5",
+            "QUIET",
+            "[ROLE?]",
+            "OT-ADJ",
+            "RET-ADJ",
+            "MT+",
+            "C0.88",
+            "Z0.49",
+            "TMO",
+            "PIN-4.4",
+            "RET2:Smith",
+            "BK-ladbrokes",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "70% (7/10)",
+          "l5": [
+            5,
+            7,
+            5,
+            6,
+            5
+          ],
+          "l5x": [
+            null,
+            {
+              "d": "2026-11-28",
+              "out": [
+                "Josh Giddey"
+              ]
+            },
+            {
+              "d": "2026-11-25",
+              "out": [
+                "Jalen Smith"
+              ]
+            },
+            null,
+            {
+              "d": "2026-11-22",
+              "ot": 1
+            }
+          ],
+          "o": 1.53,
+          "opp": "CLE 12th fewest REB allowed · pace +3.3",
+          "p": "Matas Buzelis",
+          "pmx": 0.5911,
+          "s": "REB",
+          "st": "3",
+          "std": 5.5,
+          "t": "CHI",
+          "tier": "B"
+        },
+        {
+          "alt": 15.5,
+          "e": -4.9,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:ALL|flag RET1, starter (gs >= 4)|+",
+            "QUIET",
+            "[OUT]",
+            "[ROLE?]",
+            "MU+5%",
+            "DNP-LAST",
+            "MT+",
+            "C0.82",
+            "Z0.36",
+            "TMO",
+            "PIN-0.1",
+            "RET1:Minix",
+            "TIER-A"
+          ],
+          "gs": 4,
+          "h": "56% (5/9)",
+          "l5": [
+            null,
+            20,
+            28,
+            21,
+            51
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-01",
+              "dnp": 1
+            },
+            {
+              "d": "2026-11-29",
+              "out": [
+                "Evan Mobley"
+              ]
+            },
+            {
+              "d": "2026-11-25",
+              "out": [
+                "Evan Mobley"
+              ]
+            },
+            {
+              "d": "2026-11-23",
+              "out": [
+                "Evan Mobley"
+              ]
+            },
+            {
+              "d": "2026-11-20",
+              "out": [
+                "Evan Mobley"
+              ]
+            }
+          ],
+          "o": 1.31,
+          "opp": "CHI 5th most PTS allowed · pace +3.3",
+          "p": "James Harden",
+          "pmx": 0.6466,
+          "s": "PTS",
+          "st": "4",
+          "std": 19.5,
+          "t": "CLE",
+          "tier": "A"
+        },
+        {
+          "alt": 7.5,
+          "e": -5.0,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:AST|regular starter (gs >= 4)|+",
+            "QUIET",
+            "[OUT]",
+            "[ROLE?]",
+            "MU+7%",
+            "OT-ADJ",
+            "RET-ADJ",
+            "C0.82",
+            "Z0.66",
+            "TMO",
+            "PIN-3.4",
+            "BK-sportsbet",
+            "TIER-A"
+          ],
+          "gs": 4,
+          "h": "67% (6/9)",
+          "l5": [
+            12,
+            null,
+            7,
+            11,
+            22
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-01",
+              "out": [
+                "Norman Powell"
+              ]
+            },
+            {
+              "d": "2026-11-28",
+              "dnp": 1
+            },
+            {
+              "d": "2026-11-25",
+              "out": [
+                "Norman Powell"
+              ]
+            },
+            {
+              "d": "2026-11-23",
+              "out": [
+                "Norman Powell"
+              ]
+            },
+            {
+              "d": "2026-11-22",
+              "ot": 1,
+              "out": [
+                "Norman Powell"
+              ]
+            }
+          ],
+          "o": 1.3,
+          "opp": "CLE 4th most AST allowed · pace +3.3",
+          "p": "Josh Giddey",
+          "pmx": 0.6944,
+          "s": "AST",
+          "st": "4",
+          "std": 9.5,
+          "t": "CHI",
+          "tier": "A"
+        },
+        {
+          "alt": 1.5,
+          "e": -1.9,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:AST|regular starter (gs >= 4)|+",
+            "QUIET",
+            "[Std?]",
+            "[ROLE?]",
+            "MU+7%",
+            "OT-ADJ",
+            "RET-ADJ",
+            "MT+",
+            "C0.62",
+            "Z0.44",
+            "TMO",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "70% (7/10)",
+          "l5": [
+            0,
+            8,
+            4,
+            0,
+            6
+          ],
+          "l5x": [
+            null,
+            {
+              "d": "2026-11-28",
+              "out": [
+                "Josh Giddey"
+              ]
+            },
+            null,
+            null,
+            {
+              "d": "2026-11-22",
+              "ot": 1
+            }
+          ],
+          "o": 1.29,
+          "opp": "CLE 4th most AST allowed · pace +3.3",
+          "p": "Buddy Hield",
+          "pmx": 0.6516,
+          "s": "AST",
+          "st": "4",
+          "std": 1.5,
+          "t": "CHI",
+          "tier": "A"
+        }
+      ],
+      "mkt": 235.5,
+      "mkt_o": 1.9,
+      "mkt_u": 1.9,
+      "mx": {
+        "exp_pace": 104.7,
+        "home_spread": 4.5,
+        "lg": {
+          "3PM": 13.1,
+          "AST": 26.0,
+          "PTS": 111.0,
+          "REB": 43.1,
+          "pace": 101.5
+        },
+        "seed": {
+          "CHI": {
+            "conf": "E",
+            "rec": "8-12",
+            "seed": 9
+          },
+          "CLE": {
+            "conf": "E",
+            "rec": "9-12",
+            "seed": 8
+          }
+        },
+        "teams": {
+          "CHI": {
+            "allow100": {
+              "3PM": 12.5,
+              "AST": 26.4,
+              "PTS": 113.4,
+              "REB": 43.2
+            },
+            "allow_rk": {
+              "3PM": 23,
+              "AST": 10,
+              "PTS": 5,
+              "REB": 13
+            },
+            "out": [],
+            "pace": 104.0,
+            "rk": {
+              "ast": 4,
+              "blk": 6,
+              "dreb": 21,
+              "fg3_pct": 23,
+              "fg3a": 7,
+              "fg3m": 11,
+              "fg_pct": 16,
+              "ft_pct": 14,
+              "fta": 8,
+              "net": 22,
+              "opp_fg3_pct": 18,
+              "opp_fg_pct": 27,
+              "oppg": 30,
+              "oreb": 15,
+              "pace": 1,
+              "pf": 21,
+              "ppg": 6,
+              "reb": 18,
+              "stl": 17,
+              "tov": 21,
+              "ts_pct": 13
+            },
+            "v": {
+              "ast": 28.6,
+              "ats": "13-7-0",
+              "ats_away": "5-5-0",
+              "ats_home": "8-2-0",
+              "ats_l10": "8-2-0",
+              "away": "4-6",
+              "blk": 5.5,
+              "dreb": 30.9,
+              "fg3_pct": 34.2,
+              "fg3a": 41.5,
+              "fg3m": 14.2,
+              "fg_pct": 45.7,
+              "ft_pct": 78.3,
+              "fta": 25.3,
+              "gp": 20,
+              "home": "4-6",
+              "l10": "7-3",
+              "net": -5.2,
+              "opp_fg3_pct": 36.0,
+              "opp_fg_pct": 47.9,
+              "oppg": 121.5,
+              "oreb": 11.9,
+              "ou": "8-12-0",
+              "ou_l10": "3-7-0",
+              "pace": 105.3,
+              "pf": 22.2,
+              "ppg": 116.3,
+              "reb": 42.8,
+              "rec": "8-12",
+              "stl": 7.8,
+              "tov": 16.0,
+              "ts_pct": 57.5
+            }
+          },
+          "CLE": {
+            "allow100": {
+              "3PM": 13.6,
+              "AST": 27.0,
+              "PTS": 113.2,
+              "REB": 42.8
+            },
+            "allow_rk": {
+              "3PM": 5,
+              "AST": 4,
+              "PTS": 6,
+              "REB": 19
+            },
+            "out": [],
+            "pace": 102.2,
+            "rk": {
+              "ast": 14,
+              "blk": 13,
+              "dreb": 7,
+              "fg3_pct": 11,
+              "fg3a": 9,
+              "fg3m": 6,
+              "fg_pct": 6,
+              "ft_pct": 19,
+              "fta": 14,
+              "net": 16,
+              "opp_fg3_pct": 21,
+              "opp_fg_pct": 19,
+              "oppg": 25,
+              "oreb": 22,
+              "pace": 7,
+              "pf": 18,
+              "ppg": 5,
+              "reb": 13,
+              "stl": 20,
+              "tov": 7,
+              "ts_pct": 5
+            },
+            "v": {
+              "ast": 26.6,
+              "ats": "7-14-0",
+              "ats_away": "2-7-0",
+              "ats_home": "5-7-0",
+              "ats_l10": "4-6-0",
+              "away": "2-7",
+              "blk": 5.1,
+              "dreb": 33.2,
+              "fg3_pct": 36.2,
+              "fg3a": 40.0,
+              "fg3m": 14.5,
+              "fg_pct": 47.1,
+              "ft_pct": 76.8,
+              "fta": 24.2,
+              "gp": 21,
+              "home": "7-5",
+              "l10": "4-6",
+              "net": -0.7,
+              "opp_fg3_pct": 36.2,
+              "opp_fg_pct": 46.6,
+              "oppg": 117.7,
+              "oreb": 11.2,
+              "ou": "12-9-0",
+              "ou_l10": "7-3-0",
+              "pace": 102.5,
+              "pf": 21.8,
+              "ppg": 117.0,
+              "reb": 44.4,
+              "rec": "9-12",
+              "stl": 7.6,
+              "tov": 14.1,
+              "ts_pct": 58.7
+            }
+          }
+        },
+        "win": {
+          "away": 64.1,
+          "home": 35.9,
+          "src": "market"
+        }
+      },
+      "out": {
+        "CHI": [
+          "Caleb Wilson (Wilson (hand) is expected to miss four to six weeks, Shams Charania of ESPN reports.)",
+          "Norman Powell (Powell (hamstring) has been ruled out for Thursday's game against the Cavaliers.)"
+        ],
+        "CLE": [
+          "Evan Mobley (Mobley (toe) has been cleared for full basketball activities and is expected to progress toward a return to play over the next 1-2 weeks.)",
+          "Nae'Qwan Tomlin (Tomlin was recently re-evaluated, with imaging revealing no significant improvement in the back injury.)",
+          "Norchad Omier (Omier has agreed to a two-way contract with the Timberwolves, Michael Scotto of HoopsHype.com reports.)"
+        ]
+      },
+      "picks": [],
+      "proj": null,
+      "q": {
+        "CHI": [],
+        "CLE": [
+          "James Harden (Harden (illness) is questionable for Thursday's game against Chicago.)"
+        ]
+      },
+      "tip": "12:00"
     }
   ],
-  "generated": "2026-12-03T23:00:02Z",
+  "generated": "2026-12-03T23:35:02Z",
   "totals": [
     [
       "WAS@MIA",
       null,
       231.5
+    ],
+    [
+      "CLE@CHI",
+      null,
+      235.5
     ]
   ],
   "tz": "Melbourne time (AEDT)"
