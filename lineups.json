@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T23:40:02Z",
+ "generated": "2026-12-03T00:05:02Z",
  "date": "2026-12-02",
  "teams": {
   "DEN": {
@@ -47,26 +47,26 @@
    "at": "2026-12-02T23:40:02Z"
   },
   "BOS": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Hugo González",
-    "Jayson Tatum",
-    "Derrick White",
+    "Jordan Walsh",
     "Paul George",
+    "Derrick White",
+    "Jayson Tatum",
     "Neemias Queta"
    ],
-   "at": "2026-12-02T23:05:02Z"
+   "at": "2026-12-03T00:05:02Z"
   },
   "CHA": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Grayson Allen",
     "Brandon Miller",
+    "Grayson Allen",
     "Coby White",
     "Naz Reid",
     "Moussa Diabaté"
    ],
-   "at": "2026-12-02T23:05:02Z"
+   "at": "2026-12-03T00:05:02Z"
   },
   "BKN": {
    "confirmed": false,
@@ -152,9 +152,9 @@
     "Mikal Bridges",
     "Jalen Brunson",
     "OG Anunoby",
-    "Karl-Anthony Towns"
+    "James Wiseman"
    ],
-   "at": "2026-12-02T23:30:02Z"
+   "at": "2026-12-03T00:05:02Z"
   },
   "DAL": {
    "confirmed": false,
@@ -195,13 +195,18 @@
     "Ja'Kobe Walter",
     "Allen Graves",
     "Jamal Shead",
-    "Scottie Barnes",
+    "Jamison Battle",
     "Jakob Poeltl"
    ],
-   "at": "2026-12-02T23:30:02Z"
+   "at": "2026-12-03T00:05:02Z"
   }
  },
  "items": {
+  "Neemias Queta|BOS": 1,
+  "Grayson Allen|CHA": 1,
+  "Naz Reid|CHA": 1,
+  "Moussa Diabate|CHA": 1,
+  "Brandon Miller|CHA": 1,
   "Jamal Murray|DEN": 1,
   "Christian Braun|DEN": 1,
   "Tyrese Maxey|PHI": 1,
