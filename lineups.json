@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T02:10:02Z",
+ "generated": "2026-12-03T02:15:02Z",
  "date": "2026-12-02",
  "teams": {
   "DEN": {
@@ -223,7 +223,7 @@
    "at": "2026-12-03T01:45:02Z"
   },
   "LAC": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Max Strus",
     "Kobe Sanders",
@@ -231,7 +231,7 @@
     "Derrick Jones Jr.",
     "Brook Lopez"
    ],
-   "at": "2026-12-03T02:10:02Z"
+   "at": "2026-12-03T02:15:02Z"
   },
   "MIN": {
    "confirmed": false,
@@ -281,6 +281,10 @@
   "Taylor Hendricks|MEM": 0,
   "Cedric Coward|MEM": 1,
   "Jaylen Wells|MEM": 1,
+  "Brook Lopez|LAC": 1,
+  "Derrick Jones Jr.|LAC": 1,
+  "Max Strus|LAC": 1,
+  "Darius Garland|LAC": 1,
   "Jaime Jaquez Jr.|MIL": 1,
   "Ryan Rollins|MIL": 1,
   "Karl-Anthony Towns|NYK": 0,
