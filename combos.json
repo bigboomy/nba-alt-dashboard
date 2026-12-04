@@ -1,138 +1,44 @@
 {
  "note": "Best 3 combos: 0u, tracked only. Product-of-odds price. Frozen at first tip.",
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "sgm": {
-  "WAS@MIA": {
-   "id": "2026-12-04|sgm|WAS@MIA",
-   "date": "2026-12-04",
+  "PHI@ATL": {
+   "id": "2026-12-05|sgm|PHI@ATL",
+   "date": "2026-12-05",
    "kind": "sgm",
-   "game": "WAS@MIA",
+   "game": "PHI@ATL",
    "legs": [
     {
-     "p": "Davion Mitchell",
-     "t": "MIA",
+     "p": "VJ Edgecombe",
+     "t": "PHI",
      "s": "PTS",
-     "alt": 9.5,
-     "o": 1.24,
-     "game": "WAS@MIA",
-     "tip": "11:30"
-    },
-    {
-     "p": "Andrew Wiggins",
-     "t": "MIA",
-     "s": "REB",
-     "alt": 1.5,
-     "o": 1.25,
-     "game": "WAS@MIA",
-     "tip": "11:30"
-    },
-    {
-     "p": "AJ Dybantsa",
-     "t": "WAS",
-     "s": "REB",
-     "alt": 4.5,
-     "o": 1.26,
-     "game": "WAS@MIA",
-     "tip": "11:30"
-    }
-   ],
-   "price": 1.95,
-   "frozen": true,
-   "result": "L",
-   "settled_price": 1.95,
-   "legs_result": [
-    "W",
-    "L",
-    "W"
-   ]
-  },
-  "CLE@CHI": {
-   "id": "2026-12-04|sgm|CLE@CHI",
-   "date": "2026-12-04",
-   "kind": "sgm",
-   "game": "CLE@CHI",
-   "legs": [
-    {
-     "p": "Buddy Hield",
-     "t": "CHI",
-     "s": "AST",
-     "alt": 1.5,
-     "o": 1.29,
-     "game": "CLE@CHI",
-     "tip": "12:00"
-    },
-    {
-     "p": "Josh Giddey",
-     "t": "CHI",
-     "s": "AST",
-     "alt": 7.5,
-     "o": 1.3,
-     "game": "CLE@CHI",
-     "tip": "12:00"
-    },
-    {
-     "p": "James Harden",
-     "t": "CLE",
-     "s": "PTS",
-     "alt": 15.5,
-     "o": 1.31,
-     "game": "CLE@CHI",
-     "tip": "12:00"
-    }
-   ],
-   "price": 2.2,
-   "frozen": true,
-   "result": "L",
-   "settled_price": 2.2,
-   "legs_result": [
-    "L",
-    "L",
-    "W"
-   ]
-  },
-  "UTA@POR": {
-   "id": "2026-12-04|sgm|UTA@POR",
-   "date": "2026-12-04",
-   "kind": "sgm",
-   "game": "UTA@POR",
-   "legs": [
-    {
-     "p": "Keyonte George",
-     "t": "UTA",
-     "s": "PTS",
-     "alt": 14.5,
+     "alt": 8.5,
      "o": 1.2,
-     "game": "UTA@POR",
-     "tip": "14:00"
+     "game": "PHI@ATL",
+     "tip": "11:00"
     },
     {
-     "p": "Brice Sensabaugh",
-     "t": "UTA",
-     "s": "REB",
-     "alt": 2.5,
-     "o": 1.22,
-     "game": "UTA@POR",
-     "tip": "14:00"
-    },
-    {
-     "p": "Jusuf Nurkic",
-     "t": "UTA",
+     "p": "Dyson Daniels",
+     "t": "ATL",
      "s": "REB",
      "alt": 5.5,
-     "o": 1.22,
-     "game": "UTA@POR",
-     "tip": "14:00"
+     "o": 1.21,
+     "game": "PHI@ATL",
+     "tip": "11:00"
+    },
+    {
+     "p": "Aaron Wiggins",
+     "t": "ATL",
+     "s": "PTS",
+     "alt": 6.5,
+     "o": 1.25,
+     "game": "PHI@ATL",
+     "tip": "11:00"
     }
    ],
-   "price": 1.79,
-   "frozen": true,
-   "result": "L",
-   "settled_price": 1.79,
-   "legs_result": [
-    "W",
-    "L",
-    "L"
-   ]
+   "price": 1.81,
+   "frozen": false,
+   "result": ""
   }
  },
  "xgame": null,
