@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-03T23:35:02Z",
+ "generated": "2026-12-04T00:10:02Z",
  "date": "2026-12-03",
  "teams": {
   "MIA": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Klay Thompson",
     "Pelle Larsson",
@@ -11,18 +11,18 @@
     "Giannis Antetokounmpo",
     "Bam Adebayo"
    ],
-   "at": "2026-12-03T23:00:02Z"
+   "at": "2026-12-04T00:10:02Z"
   },
   "WAS": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Kyshawn George",
     "AJ Dybantsa",
+    "Kyshawn George",
     "Trae Young",
     "Anthony Davis",
     "Alex Sarr"
    ],
-   "at": "2026-12-03T23:00:02Z"
+   "at": "2026-12-04T00:10:02Z"
   },
   "CHI": {
    "confirmed": false,
@@ -47,5 +47,11 @@
    "at": "2026-12-03T23:35:02Z"
   }
  },
- "items": {}
+ "items": {
+  "Andrew Wiggins|MIA": 0,
+  "Davion Mitchell|MIA": 1,
+  "Bilal Coulibaly|WAS": 0,
+  "AJ Dybantsa|WAS": 1,
+  "Anthony Davis|WAS": 1
+ }
 }
