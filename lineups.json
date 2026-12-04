@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T00:30:02Z",
+ "generated": "2026-12-04T00:40:02Z",
  "date": "2026-12-03",
  "teams": {
   "MIA": {
@@ -25,15 +25,15 @@
    "at": "2026-12-04T00:10:02Z"
   },
   "CHI": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Buddy Hield",
-    "Isaac Okoro",
-    "Josh Giddey",
     "Matas Buzelis",
+    "Josh Giddey",
+    "Isaac Okoro",
     "Jalen Smith"
    ],
-   "at": "2026-12-03T23:35:02Z"
+   "at": "2026-12-04T00:40:02Z"
   },
   "CLE": {
    "confirmed": true,
@@ -48,6 +48,11 @@
   }
  },
  "items": {
+  "Buddy Hield|CHI": 1,
+  "Tre Jones|CHI": 0,
+  "Isaac Okoro|CHI": 1,
+  "Matas Buzelis|CHI": 1,
+  "Josh Giddey|CHI": 1,
   "James Harden|CLE": 1,
   "Sam Merrill|CLE": 0,
   "Meleek Thomas|CLE": 0,
