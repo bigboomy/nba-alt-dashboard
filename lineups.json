@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T01:30:02Z",
+ "generated": "2026-12-04T02:45:02Z",
  "date": "2026-12-03",
  "teams": {
   "MIA": {
@@ -47,18 +47,18 @@
    "at": "2026-12-04T00:30:02Z"
   },
   "POR": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Sidy Cissoko",
+    "Deni Avdija",
     "Toumani Camara",
     "Ja Morant",
-    "Deni Avdija",
+    "Sidy Cissoko",
     "Donovan Clingan"
    ],
-   "at": "2026-12-04T01:30:02Z"
+   "at": "2026-12-04T02:45:02Z"
   },
   "UTA": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Darryn Peterson",
     "Brice Sensabaugh",
@@ -66,7 +66,7 @@
     "Ace Bailey",
     "Jusuf Nurkić"
    ],
-   "at": "2026-12-04T01:30:02Z"
+   "at": "2026-12-04T02:45:02Z"
   }
  },
  "items": {
@@ -78,6 +78,15 @@
   "James Harden|CLE": 1,
   "Sam Merrill|CLE": 0,
   "Meleek Thomas|CLE": 0,
+  "Jrue Holiday|POR": 0,
+  "Deni Avdija|POR": 1,
+  "Sidy Cissoko|POR": 1,
+  "Donovan Clingan|POR": 1,
+  "Jusuf Nurkic|UTA": 1,
+  "Jaxson Hayes|UTA": 0,
+  "Keyonte George|UTA": 1,
+  "Ace Bailey|UTA": 1,
+  "Brice Sensabaugh|UTA": 1,
   "Andrew Wiggins|MIA": 0,
   "Davion Mitchell|MIA": 1,
   "Bilal Coulibaly|WAS": 0,
