@@ -37,7 +37,7 @@
     }
    ],
    "price": 1.95,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "CLE@CHI": {
@@ -75,6 +75,44 @@
     }
    ],
    "price": 2.2,
+   "frozen": true,
+   "result": ""
+  },
+  "UTA@POR": {
+   "id": "2026-12-04|sgm|UTA@POR",
+   "date": "2026-12-04",
+   "kind": "sgm",
+   "game": "UTA@POR",
+   "legs": [
+    {
+     "p": "Keyonte George",
+     "t": "UTA",
+     "s": "PTS",
+     "alt": 14.5,
+     "o": 1.2,
+     "game": "UTA@POR",
+     "tip": "14:00"
+    },
+    {
+     "p": "Brice Sensabaugh",
+     "t": "UTA",
+     "s": "REB",
+     "alt": 2.5,
+     "o": 1.22,
+     "game": "UTA@POR",
+     "tip": "14:00"
+    },
+    {
+     "p": "Jusuf Nurkic",
+     "t": "UTA",
+     "s": "REB",
+     "alt": 5.5,
+     "o": 1.22,
+     "game": "UTA@POR",
+     "tip": "14:00"
+    }
+   ],
+   "price": 1.79,
    "frozen": false,
    "result": ""
   }
