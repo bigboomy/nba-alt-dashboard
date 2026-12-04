@@ -1,96 +1,29 @@
 {
- "generated": "2026-12-04T02:45:02Z",
- "date": "2026-12-03",
+ "generated": "2026-12-04T22:30:02Z",
+ "date": "2026-12-04",
  "teams": {
-  "MIA": {
-   "confirmed": true,
+  "ATL": {
+   "confirmed": false,
    "starters": [
-    "Klay Thompson",
-    "Pelle Larsson",
-    "Davion Mitchell",
-    "Giannis Antetokounmpo",
-    "Bam Adebayo"
+    "Nickeil Alexander-Walker",
+    "Dyson Daniels",
+    "Kingston Flemings",
+    "Jalen Johnson",
+    "Onyeka Okongwu"
    ],
-   "at": "2026-12-04T00:10:02Z"
+   "at": "2026-12-04T22:30:02Z"
   },
-  "WAS": {
-   "confirmed": true,
+  "PHI": {
+   "confirmed": false,
    "starters": [
-    "AJ Dybantsa",
-    "Kyshawn George",
-    "Trae Young",
-    "Anthony Davis",
-    "Alex Sarr"
+    "VJ Edgecombe",
+    "Kentavious Caldwell-Pope",
+    "Tyrese Maxey",
+    "LeBron James",
+    "Joel Embiid"
    ],
-   "at": "2026-12-04T00:10:02Z"
-  },
-  "CHI": {
-   "confirmed": true,
-   "starters": [
-    "Buddy Hield",
-    "Matas Buzelis",
-    "Josh Giddey",
-    "Isaac Okoro",
-    "Jalen Smith"
-   ],
-   "at": "2026-12-04T00:40:02Z"
-  },
-  "CLE": {
-   "confirmed": true,
-   "starters": [
-    "Donovan Mitchell",
-    "Jaylon Tyson",
-    "James Harden",
-    "Peyton Watson",
-    "Jarrett Allen"
-   ],
-   "at": "2026-12-04T00:30:02Z"
-  },
-  "POR": {
-   "confirmed": true,
-   "starters": [
-    "Deni Avdija",
-    "Toumani Camara",
-    "Ja Morant",
-    "Sidy Cissoko",
-    "Donovan Clingan"
-   ],
-   "at": "2026-12-04T02:45:02Z"
-  },
-  "UTA": {
-   "confirmed": true,
-   "starters": [
-    "Darryn Peterson",
-    "Brice Sensabaugh",
-    "Keyonte George",
-    "Ace Bailey",
-    "Jusuf Nurkić"
-   ],
-   "at": "2026-12-04T02:45:02Z"
+   "at": "2026-12-04T22:30:02Z"
   }
  },
- "items": {
-  "Buddy Hield|CHI": 1,
-  "Tre Jones|CHI": 0,
-  "Isaac Okoro|CHI": 1,
-  "Matas Buzelis|CHI": 1,
-  "Josh Giddey|CHI": 1,
-  "James Harden|CLE": 1,
-  "Sam Merrill|CLE": 0,
-  "Meleek Thomas|CLE": 0,
-  "Jrue Holiday|POR": 0,
-  "Deni Avdija|POR": 1,
-  "Sidy Cissoko|POR": 1,
-  "Donovan Clingan|POR": 1,
-  "Jusuf Nurkic|UTA": 1,
-  "Jaxson Hayes|UTA": 0,
-  "Keyonte George|UTA": 1,
-  "Ace Bailey|UTA": 1,
-  "Brice Sensabaugh|UTA": 1,
-  "Andrew Wiggins|MIA": 0,
-  "Davion Mitchell|MIA": 1,
-  "Bilal Coulibaly|WAS": 0,
-  "AJ Dybantsa|WAS": 1,
-  "Anthony Davis|WAS": 1
- }
+ "items": {}
 }
