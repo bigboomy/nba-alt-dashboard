@@ -634,6 +634,7 @@ h1,h2,h3,h4,.stat b{font-family:var(--disp);letter-spacing:-.01em}
 .pba{display:flex;gap:8px;margin-top:10px}.pba button{flex:1;height:38px;border:0;border-radius:10px;background:color-mix(in srgb,var(--accent) 13%,transparent);color:var(--accent);font:600 14px var(--body);cursor:pointer}.pba button.r{background:color-mix(in srgb,var(--bad) 12%,transparent);color:var(--bad)}
 .pfold{margin:6px 0 16px;background:var(--card);border-radius:12px;padding:0 14px}.pfold>summary{padding:12px 0;cursor:pointer;font-size:14px;color:var(--muted)}.pfold>summary b{color:var(--text)}.pfold[open]{padding-bottom:4px}
 .pfold .pbet{border-color:var(--line)}
+.acard{margin:8px 0 24px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:var(--card);font-size:.875rem;line-height:1.45}.acard h3{margin:0 0 6px;font-size:.9375rem}.acard p{margin:0 0 8px}.acard p:last-child{margin-bottom:0}.acard .cap{color:var(--muted);font-size:.8125rem}.abtn{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}.abtn .cbtn{min-height:44px;padding:0 16px;font-size:.875rem;font-weight:600}
 .bpin{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px;margin:4px 0 24px;font-size:13px;color:var(--muted)}
 .bpin input{font:inherit;font-size:16px;width:7em;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--text)}
 .lnk{border:0;background:none;padding:0;color:var(--accent);font:inherit;cursor:pointer;text-decoration:underline;text-underline-offset:2px}
@@ -772,6 +773,7 @@ h1,h2,h3,h4,.stat b{font-family:var(--disp);letter-spacing:-.01em}
   <section class="pane" data-pane="hot" id="paneHot" aria-label="Hot"></section>
 
   <section class="pane" data-pane="bets" id="paneBets" aria-label="My bets"></section>
+  <section class="pane" data-pane="bets" id="paneAlerts" aria-label="Phone alerts"><div class="acard"><h3>Phone alerts</h3><div id="alertBody" role="status"></div></div></section>
 
   <section class="pane" data-pane="record" id="paneRecord" aria-label="Record">
     <h2 class="sec">Record</h2>
@@ -2718,35 +2720,51 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
       LEANFAIL=false;renderLeans();renderBoard();renderCharts();if(D){games();runStatus()}if(AUT)renderAut();
     }).catch(function(){LEANFAIL=true;renderLeans();renderHr();renderPin();renderMm();renderL5();renderFo();renderWt();renderOl();renderLs()});
   }
-  /* ---------- web-push alerts (sender: tools/nba_push.py in the slate task) ---------- */
-  var VAPID_PUB='BAz_aD_630fWpE5YorIANph4tGZ4JUfxDRHYaX_2ljyWtFdlPUW7nxMeR_QDMbV1rJvCuM1BQQamnBDwg8gq444';
+  /* ---------- phone alerts (web push). Mitch 5 Dec: revived. The phone saves its subscription to the Sheet's
+     private push tab (op push_sub, PIN); the P4 slate job reads that tab and sends one alert per run with picks,
+     badge = picks on today's dashboard. Sender: tools/nba_push.py. Key pair: scripts/New-NbaPushKeys.ps1 on the P4. ---------- */
+  var VAPID_PUB='';
+  var PUSH_EP_KEY='nba_push_ep';
   function b64u(s){s=s.replace(/-/g,'+').replace(/_/g,'/');while(s.length%4)s+='=';var r=atob(s),a=new Uint8Array(r.length);for(var i=0;i<r.length;i++)a[i]=r.charCodeAt(i);return a}
   function standalone(){return (window.matchMedia&&matchMedia('(display-mode: standalone)').matches)||navigator.standalone===true}
-  function alertUI(){
+  function devName(){var u=navigator.userAgent;return /iPhone/.test(u)?'iPhone':/iPad/.test(u)?'iPad':/Android/.test(u)?'Android':'Computer'}
+  function sameKey(sub){try{var k=sub.options&&sub.options.applicationServerKey;if(!k)return true;var a=new Uint8Array(k),b=b64u(VAPID_PUB);if(a.length!==b.length)return false;for(var i=0;i<a.length;i++)if(a[i]!==b[i])return false;return true}catch(e){return true}}
+  function epSaved(){try{return localStorage.getItem(PUSH_EP_KEY)||''}catch(e){return ''}}
+  function epSet(v){try{if(v)localStorage.setItem(PUSH_EP_KEY,v);else localStorage.removeItem(PUSH_EP_KEY)}catch(e){}}
+  function alertUI(msg){
     var box=$('alertBody');if(!box) return;
+    var note=msg?'<p class="cap">'+esc(msg)+'</p>':'';
+    var ios=/iPhone|iPad|iPod/.test(navigator.userAgent);
+    if(!VAPID_PUB){box.innerHTML='<p>Alerts for new picks, with a count on the app icon. Being set up.</p>';return}
     var ok='serviceWorker' in navigator&&'PushManager' in window&&'Notification' in window;
-    if(!ok){
-      var ios=/iPhone|iPad|iPod/.test(navigator.userAgent);
-      box.innerHTML='<p>'+(ios&&!standalone()?'Alerts work only from the home-screen app. In Safari tap Share → <b>Add to Home Screen</b> (if the icon already exists, delete it and add it again so it picks up the new app settings), then open the dashboard from that icon.':'This browser can\'t receive web-push alerts. On iPhone you need iOS 16.4 or later and the home-screen app.')+'</p>';return;
-    }
-    navigator.serviceWorker.register('sw.js').then(function(reg){return navigator.serviceWorker.ready}).then(function(reg){
+    if(!ok){box.innerHTML='<p>'+(ios&&!standalone()?'Get an alert and an icon count when a slate run makes picks. Alerts only work from the home-screen app: in Safari tap Share, then <b>Add to Home Screen</b>, and open the dashboard from that icon.':'This browser can\u2019t get alerts. On iPhone you need iOS 16.4 or later and the home-screen app.')+'</p>';return}
+    if(Notification.permission==='denied'){box.innerHTML='<p>Alerts are blocked for this app. Turn them on in iPhone Settings \u2192 Notifications \u2192 piggy bank, then reopen the app.</p>';return}
+    navigator.serviceWorker.register('sw.js').then(function(){return navigator.serviceWorker.ready}).then(function(reg){
       return reg.pushManager.getSubscription().then(function(sub){
-        if(sub&&Notification.permission==='granted'){
-          box.innerHTML='<p><b>Alerts are on for this phone.</b> The slate sends one alert per run that makes picks, and the icon badge shows today\'s pick count.</p>'+
-            '<p><button class="cbtn" id="sample" type="button">Show a sample</button></p>'+
-            '<p class="cap">Send the device code to the Architect once; it goes into the slate task, not the public site.</p>';
-          $('sample').onclick=function(){reg.showNotification('NBA picks: 2 new',{body:'BOS@ORL 07:40 · Tatum PTS O24.5 @1.83',tag:'nba-sample',icon:'icon-192.png'});if(navigator.setAppBadge)navigator.setAppBadge(2)};
-        } else if(Notification.permission==='denied'){
-          box.innerHTML='<p>Notifications are blocked for this app. Turn them on in iPhone Settings → Notifications → piggy bank, then reopen.</p>';
-        } else {
-          box.innerHTML='<p>Get an alert and an icon badge when a slate run makes picks.</p><p><button class="cbtn main" id="enableAlerts" type="button">Enable alerts</button></p>';
-          $('enableAlerts').onclick=function(){
-            Notification.requestPermission().then(function(p){
-              if(p!=='granted'){alertUI();return}
-              return reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:b64u(VAPID_PUB)}).then(function(){alertUI()});
-            }).catch(function(e){box.insertAdjacentHTML('beforeend','<p class="cap">Could not enable: '+esc(e&&e.message||e)+'</p>')});
-          };
+        var on=sub&&Notification.permission==='granted'&&sameKey(sub)&&epSaved()===sub.endpoint;
+        if(on){
+          box.innerHTML='<p><b>Alerts are on for this '+esc(devName())+'.</b> One alert per slate run that makes picks, and the app icon shows today\u2019s pick count until you open the app.</p>'+
+            '<div class="abtn"><button class="cbtn" id="pushSample" type="button">Show a sample</button>'+(isBoomy()?'<button class="cbtn" id="pushOff" type="button">Turn off</button>':'')+'</div>'+note;
+          $('pushSample').onclick=function(){reg.showNotification('NBA picks: 2 new',{body:'BOS@ORL 07:40 \u00b7 Tatum PTS O24.5 @1.83',tag:'nba-sample',icon:'icon-192.png'});if(navigator.setAppBadge)navigator.setAppBadge(2).catch(function(){})};
+          var off=$('pushOff');if(off)off.onclick=function(){off.disabled=true;off.textContent='Turning off\u2026';
+            post({op:'push_off',pin:PIN,endpoint:sub.endpoint}).then(function(j){if(!j.ok)throw new Error(j.error||'Not saved');return sub.unsubscribe()})
+              .then(function(){epSet('');alertUI('Alerts are off for this phone.')}).catch(function(e){alertUI('Could not turn off: '+(e&&e.message||e))})};
+          return;
         }
+        if(!isBoomy()){box.innerHTML='<p>Get an alert and an icon count when a slate run makes picks. Alerts are for boomy\u2019s phone for now: enter your PIN above, then turn them on here.</p>'+note;return}
+        if(!standalone()&&ios){box.innerHTML='<p>Open the dashboard from its home-screen icon to turn on alerts.</p>';return}
+        box.innerHTML='<p>Get an alert and an icon count when a slate run makes picks.</p><div class="abtn"><button class="cbtn main" id="pushOn" type="button">Turn on alerts</button></div>'+note;
+        var btn=$('pushOn');
+        btn.onclick=function(){btn.disabled=true;btn.textContent='Turning on\u2026';
+          Notification.requestPermission().then(function(p){
+            if(p!=='granted')return alertUI(p==='denied'?'':'Alerts need your OK on the iPhone prompt.');
+            var old=sub&&!sameKey(sub)?sub.unsubscribe():Promise.resolve();
+            return old.then(function(){return reg.pushManager.getSubscription()}).then(function(cur){
+              return cur||reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:b64u(VAPID_PUB)})})
+            .then(function(ns){return post({op:'push_sub',pin:PIN,device:devName(),sub:ns.toJSON()}).then(function(j){
+              if(!j.ok)throw new Error(/bad pick/.test(j.error||'')?'the Sheet script needs its latest update':(j.error||'Not saved'));epSet(ns.endpoint);alertUI()})});
+          }).catch(function(e){alertUI('Could not turn on: '+(e&&e.message||e))});
+        };
       });
     }).catch(function(e){box.innerHTML='<p class="cap">Alerts unavailable: '+esc(e&&e.message||e)+'</p>'});
   }
@@ -2804,7 +2822,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
       CHOICES={};(j.choices||[]).forEach(function(c){if(c.choice)CHOICES[c.pick_id]=c.choice});CHOICES_OK=true;PUB=Array.isArray(j.bets)?j.bets.map(fixBet):[];if(curTab()==='bets')renderBets();
       if(D)games();renderRecord();
     }).catch(function(){});
-    if(PIN&&!UNLOCKED)post({op:'check',pin:PIN}).then(function(j){UNLOCKED=!!j.ok;if(!j.ok){PIN=null;try{localStorage.removeItem('nba_pin')}catch(e){}}lockUI();if(D)games();if(UNLOCKED)loadMine();if(curTab()==='bets')renderBets()}).catch(function(){lockUI()});
+    if(PIN&&!UNLOCKED)post({op:'check',pin:PIN}).then(function(j){UNLOCKED=!!j.ok;alertUI();if(!j.ok){PIN=null;try{localStorage.removeItem('nba_pin')}catch(e){}}lockUI();if(D)games();if(UNLOCKED)loadMine();if(curTab()==='bets')renderBets()}).catch(function(){lockUI()});
     else lockUI();
   }
   function lockUI(){
@@ -3131,9 +3149,9 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   function pinHtml(){if(isBoomy())return '<p class="bpin">Saving as boomy \u00b7 <button type="button" class="lnk" data-pinout>Forget PIN on this phone</button></p>';
     if(!PINOPEN)return '<p class="bpin"><button type="button" class="lnk" data-pinin>boomy? Enter your PIN</button></p>';
     return '<div class="bpin"><input id="bpinIn" type="password" inputmode="numeric" autocomplete="off" placeholder="PIN" aria-label="PIN"><button type="button" class="cbtn main" data-pingo>Unlock</button><span id="bpinMsg" role="status"></span></div>'}
-  function pinTry(v,ok,bad){post({op:'check',pin:v}).then(function(j){if(j.ok){PIN=v;UNLOCKED=true;try{localStorage.setItem('nba_pin',v)}catch(e){}MINE=null;loadMine();if(D)games();ok()}else bad(j.error||'Wrong PIN')})
+  function pinTry(v,ok,bad){post({op:'check',pin:v}).then(function(j){if(j.ok){PIN=v;UNLOCKED=true;try{localStorage.setItem('nba_pin',v)}catch(e){}MINE=null;loadMine();if(D)games();alertUI();ok()}else bad(j.error||'Wrong PIN')})
     .catch(function(){bad('Could not reach the Sheet')})}
-  function pinForget(){UNLOCKED=false;PIN=null;MINE=null;try{localStorage.removeItem('nba_pin')}catch(e){}if(D)games();renderBets();renderLedger()}
+  function pinForget(){UNLOCKED=false;PIN=null;MINE=null;try{localStorage.removeItem('nba_pin')}catch(e){}if(D)games();renderBets();renderLedger();alertUI()}
   /* Sheets can turn the slate text into a Date; bring every bet back to yyyy-mm-dd (Melbourne) and ISO times */
   var MONS={Jan:1,Feb:2,Mar:3,Apr:4,May:5,Jun:6,Jul:7,Aug:8,Sep:9,Oct:10,Nov:11,Dec:12};
   function fixSlate(v){v=String(v==null?'':v).trim();if(/^\d{4}-\d{2}-\d{2}$/.test(v))return v;

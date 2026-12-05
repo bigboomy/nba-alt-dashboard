@@ -12,7 +12,9 @@
  * Rules: a PASS can only be set or changed before tip (no hindsight passes). TOOK can be set any time.
  * A bet can be deleted or edited only before its first leg tips; after that it can only be marked void or cashed out.
  * A deleted bet keeps its row (status DEL); nothing is ever removed from the tab.
- * Writes only the `choices` and `bets` tabs (created on first use). Never touches cohort / leans / stats / totals.
+ * Writes only the `choices`, `bets` and `push` tabs (created on first use). Never touches cohort / leans / stats / totals.
+ * Phone alerts (Mitch 5 Dec): op push_sub saves this phone's web-push subscription to the private `push` tab (PIN
+ * only, never in the public feed). The P4 slate job reads that tab and sends the alert; a dead device is marked GONE.
  */
 const PIN = 'CHANGE_ME';   // fallback only: prefer the Script property `PIN`
 const SHEET_ID = '1OfVQgtxsqubqwPgXdnjxndwm4TnAPfOnpPwvPbKmBJA';
@@ -20,6 +22,9 @@ const HEAD = ['pick_id', 'choice', 'set_at', 'tip_utc'];
 const BHEAD = ['bet_id', 'slate', 'placed_at', 'legs', 'odds', 'stake', 'book', 'status', 'cash', 'first_tip_utc', 'set_took', 'updated_at'];
 const BOOKS = ['Pointsbet', 'TAB', 'Sportsbet', 'Other'];
 const PUB_DAYS = 8;   // public feed: tonight plus the last 7 days
+const PHEAD = ['endpoint', 'sub', 'device', 'added_at', 'status', 'updated_at'];
+const PUSH_HOSTS = /^https:\/\/([a-z0-9-]+\.)*(push\.apple\.com|fcm\.googleapis\.com|push\.services\.mozilla\.com|notify\.windows\.com)\//;
+const PUSH_MAX = 20;
 
 function out(o) { return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON); }
 function thePin() { const p = PropertiesService.getScriptProperties().getProperty('PIN'); return String(p || PIN).trim(); }
@@ -46,6 +51,39 @@ function btab() {
     s.setFrozenRows(1);
   }
   return s;
+}
+
+function ptab() {
+  const ss = SpreadsheetApp.openById(SHEET_ID);
+  let s = ss.getSheetByName('push');
+  if (!s) {
+    s = ss.insertSheet('push');
+    s.getRange(1, 1, 1, PHEAD.length).setValues([PHEAD]);
+    s.getRange('A:F').setNumberFormat('@');
+    s.setFrozenRows(1);
+  }
+  return s;
+}
+
+// One row per phone, keyed by its push endpoint. Turning alerts off keeps the row (status OFF).
+function pushSave(b, on) {
+  const sub = b.sub || {}, ep = String(sub.endpoint || b.endpoint || '');
+  if (!PUSH_HOSTS.test(ep) || ep.length > 1000) return out({ ok: false, error: 'Not a push address this app knows' });
+  if (on && !(sub.keys && sub.keys.p256dh && sub.keys.auth)) return out({ ok: false, error: 'Subscription is missing its keys' });
+  const lock = LockService.getScriptLock(); lock.waitLock(10000);
+  try {
+    const s = ptab(), v = s.getDataRange().getValues(), now = new Date().toISOString();
+    let row = 0, live = 0;
+    for (let i = 1; i < v.length; i++) { if (String(v[i][0]) === ep) row = i + 1; else if (!String(v[i][4])) live++; }
+    if (on && !row && live >= PUSH_MAX) return out({ ok: false, error: 'Too many phones have alerts on' });
+    const clean = on ? JSON.stringify({ endpoint: ep, keys: { p256dh: String(sub.keys.p256dh), auth: String(sub.keys.auth) } }) : null;
+    const dev = String(b.device || '').slice(0, 40);
+    if (row) {
+      if (on) s.getRange(row, 2, 1, 5).setValues([[clean, dev, String(v[row - 1][3] || now), '', now]]);
+      else s.getRange(row, 5, 1, 2).setValues([['OFF', now]]);
+    } else if (on) s.appendRow([ep, clean, dev, now, '', now]);
+    return out({ ok: true, on: on });
+  } finally { lock.releaseLock(); }
 }
 
 // Sheets can auto-convert text that looks like a date. Read such cells back as the text we wrote.
@@ -138,6 +176,7 @@ function doPost(e) {
   if (b.op === 'check') return out({ ok: true });
   if (b.op === 'bets_mine') return out({ ok: true, bets: betRows().filter(x => x.status !== 'DEL').map(fullBet) });
   if (b.op === 'bet_save') return betSave(b.bet || {});
+  if (b.op === 'push_sub' || b.op === 'push_off') return pushSave(b, b.op === 'push_sub');
   if (b.op === 'bet_del' || b.op === 'bet_edit' || b.op === 'bet_settle') return betChange(b);
 
   const id = String(b.pick_id || ''), choice = String(b.choice || '');

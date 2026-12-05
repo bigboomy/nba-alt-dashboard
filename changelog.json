@@ -1,6 +1,7 @@
 {
  "note": "Newest first. One entry per change to a skill or scheduled task. Written by whoever ships the change (Analyst for strategy, Architect for plumbing). Keep each field to one sentence.",
  "changes": [
+    {"date": "2026-12-05", "version": "dashboard", "component": "dashboard", "title": "Phone alerts revived: Turn on alerts card in My bets", "change": "A Phone alerts card under My bets turns on web-push alerts for the home-screen app (PIN only). The phone saves its subscription to the Sheet's private push tab through the Sheet script (op push_sub / push_off), so no device code is pasted by hand. tools/nba_push.py v2 reads that tab (--subs push.csv) and reports dead devices as gone. The public key is blank until the new key pair is made on the P4 (scripts/New-NbaPushKeys.ps1), so the card says it is being set up.", "why": "Mitch 4 Dec: wants alerts and an icon badge from the web app. The 3 Nov version lost its Enable alerts box in a redesign and its sender was never wired into the P4 pipeline."},
     {
       "date": "2026-12-03",
       "version": "dashboard",
