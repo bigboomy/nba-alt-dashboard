@@ -1,73 +1,29 @@
 {
- "generated": "2026-12-05T02:10:02Z",
- "date": "2026-12-04",
+ "generated": "2026-12-05T23:00:02Z",
+ "date": "2026-12-05",
  "teams": {
-  "ATL": {
-   "confirmed": true,
+  "BOS": {
+   "confirmed": false,
    "starters": [
-    "Nickeil Alexander-Walker",
-    "Dyson Daniels",
-    "Kingston Flemings",
-    "Jalen Johnson",
-    "Onyeka Okongwu"
+    "Hugo González",
+    "Jayson Tatum",
+    "Derrick White",
+    "Paul George",
+    "Neemias Queta"
    ],
-   "at": "2026-12-04T23:40:02Z"
+   "at": "2026-12-05T23:00:02Z"
   },
-  "PHI": {
-   "confirmed": true,
+  "DET": {
+   "confirmed": false,
    "starters": [
-    "VJ Edgecombe",
-    "LeBron James",
-    "Tyrese Maxey",
-    "Dominick Barlow",
-    "Joel Embiid"
+    "Isaiah Joe",
+    "Duncan Robinson",
+    "Daniss Jenkins",
+    "Ausar Thompson",
+    "John Collins"
    ],
-   "at": "2026-12-04T23:40:02Z"
-  },
-  "DAL": {
-   "confirmed": true,
-   "starters": [
-    "Cooper Flagg",
-    "Zaccharie Risacher",
-    "Kyrie Irving",
-    "P.J. Washington",
-    "Daniel Gafford"
-   ],
-   "at": "2026-12-05T02:10:02Z"
-  },
-  "SAS": {
-   "confirmed": true,
-   "starters": [
-    "Dylan Harper",
-    "Stephon Castle",
-    "De'Aaron Fox",
-    "Devin Vassell",
-    "Victor Wembanyama"
-   ],
-   "at": "2026-12-05T02:10:02Z"
+   "at": "2026-12-05T23:00:02Z"
   }
  },
- "items": {
-  "Luguentz Dort|ATL": 0,
-  "Aaron Wiggins|ATL": 0,
-  "Onyeka Okongwu|ATL": 1,
-  "Dyson Daniels|ATL": 1,
-  "Kingston Flemings|ATL": 1,
-  "LeBron James|PHI": 1,
-  "Tyrese Maxey|PHI": 1,
-  "Dominick Barlow|PHI": 1,
-  "VJ Edgecombe|PHI": 1,
-  "Daniel Gafford|DAL": 1,
-  "P.J. Washington|DAL": 1,
-  "Naji Marshall|DAL": 0,
-  "Cooper Flagg|DAL": 1,
-  "Zaccharie Risacher|DAL": 1,
-  "Kyrie Irving|DAL": 1,
-  "De'Aaron Fox|SAS": 1,
-  "Devin Vassell|SAS": 1,
-  "Keldon Johnson|SAS": 0,
-  "Julian Champagnie|SAS": 0,
-  "Stephon Castle|SAS": 1,
-  "Dylan Harper|SAS": 1
- }
+ "items": {}
 }
