@@ -2401,6 +2401,27 @@
           "wowy_keys": "",
           "wowy_mu": 20.887
         },
+        "Stephon Castle|REB|3.5|LSR": {
+          "best_book": "tabtouch",
+          "best_price": 1.27,
+          "mm_min": 33.11,
+          "mm_mu": 4.747,
+          "n_books": 12,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.6881,
+          "p_pin": 0.734,
+          "p_wowy": 0.6881,
+          "pin_edge_pp": -6.0,
+          "pin_line": 5.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 4.747
+        },
         "Zaccharie Risacher|PTS|4.5|WIN": {
           "best_book": "ladbrokes",
           "best_price": 1.26,
@@ -3494,6 +3515,72 @@
           "std": 1.5,
           "t": "SAS",
           "tier": "A"
+        },
+        {
+          "alt": 3.5,
+          "e": -4.3,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-WIN",
+            "WIN:REB|Pinnacle disagrees (5pp+)|+",
+            "QUIET",
+            "DNP-LAST",
+            "RET-ADJ",
+            "MT+",
+            "C0.75",
+            "Z0.70",
+            "PIN-6.0",
+            "RET2:Harper/Wembanyama",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 4,
+          "h": "80% (8/10)",
+          "l5": [
+            null,
+            11,
+            4,
+            4,
+            6
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-02",
+              "dnp": 1
+            },
+            {
+              "d": "2026-11-30",
+              "out": [
+                "Victor Wembanyama"
+              ]
+            },
+            null,
+            null,
+            null
+          ],
+          "o": 1.26,
+          "opp": "DAL 10th most REB allowed · pace -0.1",
+          "p": "Stephon Castle",
+          "pmx": 0.665,
+          "s": "REB",
+          "st": "4",
+          "std": 5.5,
+          "t": "SAS",
+          "tier": "A"
+        }
+      ],
+      "lsr": [
+        {
+          "n": 1,
+          "out": [
+            "Caleb Martin",
+            "Marcus Sasser",
+            "Tobi Lawal (back)"
+          ],
+          "run": "20261205T015002Z_lsr_SAS-DAL",
+          "utc": "2026-12-05T01:50:02Z"
         }
       ],
       "mkt": 224.5,
