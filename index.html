@@ -1795,7 +1795,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     var bx=g&&g.box5&&g.box5[b.p],L=bx&&+bx.n>0&&bx.l5,S=bx&&bx.season,a='';
     if(L&&isFinite(+L.min)){var m=+L.min,sm=S&&isFinite(+S.min)?+S.min:null,ar=sm!==null&&Math.abs(m-sm)>=3?(m>sm?' \u2191':' \u2193'):'';
       var R=function(v){return isFinite(+v)?Math.round(+v):null},st=String(b.s||'').toUpperCase(),bits=[R(m)+'m'+ar];
-      if(st.indexOf('P')>=0&&st!=='3PM'){if(R(L.fga)!==null)bits.push('FG '+R(L.fgm)+'/'+R(L.fga));if(R(L.fg3a)!==null)bits.push('3P '+R(L.fg3)+'/'+R(L.fg3a))}
+      if(st.indexOf('P')>=0&&st!=='3PM'){if(R(L.fga)!==null)bits.push('FG '+R(L.fgm)+'/'+R(L.fga));if(R(L.fg3a))bits.push('3P '+R(L.fg3)+'/'+R(L.fg3a))}
       if(st.indexOf('R')>=0&&R(L.reb)!==null)bits.push(R(L.reb)+' reb');
       if(st.indexOf('A')>=0&&R(L.ast)!==null)bits.push(R(L.ast)+' ast');
       if(st==='3PM'&&R(L.fg3a)!==null)bits.push('3P '+R(L.fg3)+'/'+R(L.fg3a));
