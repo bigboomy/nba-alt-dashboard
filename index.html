@@ -2742,7 +2742,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   /* ---------- phone alerts (web push). Mitch 5 Dec: revived. The phone saves its subscription to the Sheet's
      private push tab (op push_sub, PIN); the P4 slate job reads that tab and sends one alert per run with picks,
      badge = picks on today's dashboard. Sender: tools/nba_push.py. Key pair: scripts/New-NbaPushKeys.ps1 on the P4. ---------- */
-  var VAPID_PUB='';
+  var VAPID_PUB='BGc5e-yIKr0hCZc4LBd6I5dXdOt2vCuM3g0GiCk3hv6ZM5D6Y__UB2xhrjv2OapPb5rdewZwCGSKfwwCKCpIxbY';
   var PUSH_EP_KEY='nba_push_ep';
   function b64u(s){s=s.replace(/-/g,'+').replace(/_/g,'/');while(s.length%4)s+='=';var r=atob(s),a=new Uint8Array(r.length);for(var i=0;i<r.length;i++)a[i]=r.charCodeAt(i);return a}
   function standalone(){return (window.matchMedia&&matchMedia('(display-mode: standalone)').matches)||navigator.standalone===true}
