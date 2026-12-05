@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T01:00:02Z",
+ "generated": "2026-12-05T02:10:02Z",
  "date": "2026-12-04",
  "teams": {
   "ATL": {
@@ -25,7 +25,7 @@
    "at": "2026-12-04T23:40:02Z"
   },
   "DAL": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Cooper Flagg",
     "Zaccharie Risacher",
@@ -33,18 +33,18 @@
     "P.J. Washington",
     "Daniel Gafford"
    ],
-   "at": "2026-12-05T01:00:02Z"
+   "at": "2026-12-05T02:10:02Z"
   },
   "SAS": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
+    "Dylan Harper",
     "Stephon Castle",
-    "Devin Vassell",
     "De'Aaron Fox",
-    "Julian Champagnie",
+    "Devin Vassell",
     "Victor Wembanyama"
    ],
-   "at": "2026-12-05T01:00:02Z"
+   "at": "2026-12-05T02:10:02Z"
   }
  },
  "items": {
@@ -56,6 +56,18 @@
   "LeBron James|PHI": 1,
   "Tyrese Maxey|PHI": 1,
   "Dominick Barlow|PHI": 1,
-  "VJ Edgecombe|PHI": 1
+  "VJ Edgecombe|PHI": 1,
+  "Daniel Gafford|DAL": 1,
+  "P.J. Washington|DAL": 1,
+  "Naji Marshall|DAL": 0,
+  "Cooper Flagg|DAL": 1,
+  "Zaccharie Risacher|DAL": 1,
+  "Kyrie Irving|DAL": 1,
+  "De'Aaron Fox|SAS": 1,
+  "Devin Vassell|SAS": 1,
+  "Keldon Johnson|SAS": 0,
+  "Julian Champagnie|SAS": 0,
+  "Stephon Castle|SAS": 1,
+  "Dylan Harper|SAS": 1
  }
 }
