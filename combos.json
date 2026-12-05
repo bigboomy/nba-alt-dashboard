@@ -37,6 +37,44 @@
     }
    ],
    "price": 1.81,
+   "frozen": true,
+   "result": ""
+  },
+  "SAS@DAL": {
+   "id": "2026-12-05|sgm|SAS@DAL",
+   "date": "2026-12-05",
+   "kind": "sgm",
+   "game": "SAS@DAL",
+   "legs": [
+    {
+     "p": "Cooper Flagg",
+     "t": "DAL",
+     "s": "PTS",
+     "alt": 17.5,
+     "o": 1.21,
+     "game": "SAS@DAL",
+     "tip": "13:30"
+    },
+    {
+     "p": "Zaccharie Risacher",
+     "t": "DAL",
+     "s": "PTS",
+     "alt": 4.5,
+     "o": 1.26,
+     "game": "SAS@DAL",
+     "tip": "13:30"
+    },
+    {
+     "p": "Naji Marshall",
+     "t": "DAL",
+     "s": "PTS",
+     "alt": 6.5,
+     "o": 1.27,
+     "game": "SAS@DAL",
+     "tip": "13:30"
+    }
+   ],
+   "price": 1.94,
    "frozen": false,
    "result": ""
   }
