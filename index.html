@@ -465,7 +465,7 @@ details.cds>summary::before,.scn>summary::before,details.cds[open]>summary::befo
 .sgrp{margin-top:10px;border:1px solid var(--line);border-radius:12px;overflow:hidden}.sh3+.sgrp{margin-top:0}
 .srow{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:52px;padding:10px 14px;border-top:1px solid var(--line);font-size:.9375rem;cursor:default}
 .sgrp>:first-child{border-top:0}.srow>span{min-width:0}.srow b{font-weight:600}.srow small,.sdet small{display:block;margin-top:2px;font-size:.8125rem;color:var(--muted);line-height:1.35}
-.srow .sseg{flex:none;width:auto}.srow .sseg button{min-width:44px}
+.srow .sseg{flex:none;width:auto}@media (max-width:380px){.srow:has(.smul){flex-wrap:wrap}}.srow .sseg button{min-width:44px}
 label.srow{cursor:pointer}
 .stg{flex:none;appearance:none;-webkit-appearance:none;width:51px;height:31px;margin:0;border-radius:999px;background:var(--line);position:relative;cursor:pointer;transition:background .15s}
 .stg::after{content:"";position:absolute;top:2px;left:2px;width:27px;height:27px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.25);transition:transform .15s}
@@ -474,6 +474,8 @@ label.srow{cursor:pointer}
 .sbox{padding:12px 14px;font-size:.875rem;line-height:1.45}.sbox p{margin:0 0 8px}.sbox p:last-child{margin-bottom:0}.sbox .cap{color:var(--muted);font-size:.8125rem}
 .sdet{border-top:1px solid var(--line)}.sdet:first-child{border-top:0}.sdet>summary{list-style:none;cursor:pointer;padding:10px 14px;min-height:52px;display:flex;align-items:center}.sdet>summary::-webkit-details-marker{display:none}
 .sdet ul{margin:0;padding:0 14px 12px 30px;font-size:.8125rem;color:var(--muted)}.sdet li{margin:4px 0}.sdet li b{color:var(--text);font-weight:600}
+.smul{gap:2px}.smul button[aria-pressed="false"]{text-decoration:line-through;opacity:.7}
+.hsn .slk{min-height:0;padding:0;font-size:inherit}
 .sft{margin:8px 2px 0;font-size:.8125rem;color:var(--muted)}
 .blr.cpt{display:grid;grid-template-columns:40px minmax(0,1fr) auto 30px;grid-template-rows:auto;column-gap:10px;row-gap:5px;align-items:center;padding:9px 0;justify-content:stretch}
 .blr.cpt .crg{position:relative;width:40px;height:40px}
@@ -1848,8 +1850,9 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   var TJ=null,LTIER='A',LALLV=false,LCAP=5,STOPEN=false,STGOPEN=false,TIPSIG='',SOON=30;
   /* View settings (Mitch 5 Dec, Settings sheet): card style, what each lean card shows, how many before Show all and the
      page a new day opens on. Per phone (localStorage nba_view). Warnings (teammate out, Avoid, tips soon, scratched) always show. */
-  var VIEW=(function(){var v={c:1,cap:5,ph:1,l5:0,rec:0,ctx:0,open:'games'};try{var o=JSON.parse(localStorage.getItem('nba_view')||'null');if(o&&typeof o==='object')for(var k in v)if(k in o)v[k]=o[k]}catch(e){}
-    if([5,10,999].indexOf(+v.cap)<0)v.cap=5;if(['games','tonight','last'].indexOf(v.open)<0)v.open='games';return v})();
+  var VIEW=(function(){var v={c:1,cap:5,ph:1,l5:0,rec:0,ctx:0,open:'games',hs:[]};try{var o=JSON.parse(localStorage.getItem('nba_view')||'null');if(o&&typeof o==='object')for(var k in v)if(k in o)v[k]=o[k]}catch(e){}
+    if([5,10,999].indexOf(+v.cap)<0)v.cap=5;if(['games','tonight','last'].indexOf(v.open)<0)v.open='games';v.hs=Array.isArray(v.hs)?v.hs.filter(function(x){return ['PTS','REB','AST','3PM'].indexOf(x)>=0}):[];if(v.hs.length>=4)v.hs=[];return v})();
+  function statOn(st){return VIEW.hs.indexOf(st)<0}
   LCAP=+VIEW.cap;
   function viewSave(){try{localStorage.setItem('nba_view',JSON.stringify(VIEW))}catch(e){}}
   function viewApply(){var w=document.querySelector('.wrap');if(!w)return;['ph','l5','rec','ctx'].forEach(function(k){w.classList.toggle('no-'+k,!VIEW[k])});w.classList.toggle('v-compact',!!VIEW.c)}
@@ -1957,6 +1960,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
       return '<button type="button" class="tab" data-band="'+t+'" aria-pressed="'+(cur===t)+'" aria-label="'+B[1]+', '+B[2]+', '+n+(sp?' leans still to tip':' leans')+'"><span class="tnm"><b>'+B[1]+'</b> '+n+'</span><span class="tsh">'+B[2]+'</span></button>'}).join('')+'</div>';
     var nlt=G.reduce(function(a,g){return a+g.leans.filter(function(b){return b.f.indexOf('OUTLIFT')<0}).length},0);
     var h=(np?'':'<p class="nob1"><b>No bets tonight</b> \u00b7 '+nlt+' lean'+(nlt===1?'':'s')+' tracked at 0u</p>')+
+      (VIEW.hs.length?'<p class="nob1 hsn">Hiding '+VIEW.hs.map(function(x){return STW[x]||x}).join(', ')+' leans \u00b7 <button type="button" class="slk" data-opset>Change</button></p>':'')+
       '<div class="lhd"><h2>Leans</h2>'+frow()+'</div>'+
       (ng?'<p class="ntip">Next tip <b>'+esc(ng.tip)+' '+esc(ng.id)+'</b> \u00b7 '+G.filter(hasTipped).length+' of '+G.length+' games started</p>':'')+seg+'<p class="bsub bhd">'+bandHead(cur)+'</p>'+
       (live.length?'<div class="pls">'+(VIEW.c||!VIEW.l5?'':ringKey(list.map(function(x){return x.b})))+shown.map(blRow).join('')+'</div>'+
@@ -2848,7 +2852,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     }).catch(function(){LEANFAIL=true;renderLeans();renderHr();renderPin();renderMm();renderL5();renderFo();renderWt();renderOl();renderLs()});
   }
   /* ---------- phone alerts (web push). Mitch 5 Dec: revived. The phone saves its subscription to the Sheet's
-     private push tab (op push_sub, PIN); the P4 slate job reads that tab and sends one alert per run with picks,
+     private push tab (op push_sub; no PIN needed since 5 Dec so friends can turn alerts on, friend phones are tagged); the P4 slate job reads that tab and sends one alert per run with picks,
      badge = picks on today's dashboard. Sender: tools/nba_push.py. Key pair: scripts/New-NbaPushKeys.ps1 on the P4. ---------- */
   var VAPID_PUB='BGc5e-yIKr0hCZc4LBd6I5dXdOt2vCuM3g0GiCk3hv6ZM5D6Y__UB2xhrjv2OapPb5rdewZwCGSKfwwCKCpIxbY';
   var PUSH_EP_KEY='nba_push_ep';
@@ -2871,14 +2875,13 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
         var on=sub&&Notification.permission==='granted'&&sameKey(sub)&&epSaved()===sub.endpoint;
         if(on){
           box.innerHTML='<p><b>Alerts are on for this '+esc(devName())+'.</b> One alert per slate run that makes picks, and the app icon shows today\u2019s pick count until you open the app.</p>'+
-            '<div class="abtn"><button class="cbtn" id="pushSample" type="button">Show a sample</button>'+(isBoomy()?'<button class="cbtn" id="pushOff" type="button">Turn off</button>':'')+'</div>'+note;
+            '<div class="abtn"><button class="cbtn" id="pushSample" type="button">Show a sample</button><button class="cbtn" id="pushOff" type="button">Turn off</button></div>'+note;
           $('pushSample').onclick=function(){reg.showNotification('NBA picks: 2 new',{body:'BOS@ORL 07:40 \u00b7 Tatum PTS O24.5 @1.83',tag:'nba-sample',icon:'icon-192.png'});if(navigator.setAppBadge)navigator.setAppBadge(2).catch(function(){})};
           var off=$('pushOff');if(off)off.onclick=function(){off.disabled=true;off.textContent='Turning off\u2026';
-            post({op:'push_off',pin:PIN,endpoint:sub.endpoint}).then(function(j){if(!j.ok)throw new Error(j.error||'Not saved');return sub.unsubscribe()})
+            post({op:'push_off',pin:isBoomy()?PIN:'',endpoint:sub.endpoint}).then(function(j){if(!j.ok)throw new Error(j.error||'Not saved');return sub.unsubscribe()})
               .then(function(){epSet('');alertUI('Alerts are off for this phone.')}).catch(function(e){alertUI('Could not turn off: '+(e&&e.message||e))})};
           return;
         }
-        if(!isBoomy()){box.innerHTML='<p>Get an alert and an icon count when a slate run makes picks. Alerts are for boomy\u2019s phone for now: enter your PIN above, then turn them on here.</p>'+note;return}
         if(!standalone()&&ios){box.innerHTML='<p>Open the dashboard from its home-screen icon to turn on alerts.</p>';return}
         box.innerHTML='<p>Get an alert and an icon count when a slate run makes picks.</p><div class="abtn"><button class="cbtn main" id="pushOn" type="button">Turn on alerts</button></div>'+note;
         var btn=$('pushOn');
@@ -2888,8 +2891,8 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
             var old=sub&&!sameKey(sub)?sub.unsubscribe():Promise.resolve();
             return old.then(function(){return reg.pushManager.getSubscription()}).then(function(cur){
               return cur||reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:b64u(VAPID_PUB)})})
-            .then(function(ns){return post({op:'push_sub',pin:PIN,device:devName(),sub:ns.toJSON()}).then(function(j){
-              if(!j.ok)throw new Error(/bad pick/.test(j.error||'')?'the Sheet script needs its latest update':(j.error||'Not saved'));epSet(ns.endpoint);alertUI()})});
+            .then(function(ns){return post({op:'push_sub',pin:isBoomy()?PIN:'',device:devName(),sub:ns.toJSON()}).then(function(j){
+              if(!j.ok)throw new Error(/bad pick|Wrong PIN/.test(j.error||'')?'the Sheet script needs its latest update':(j.error||'Not saved'));epSet(ns.endpoint);alertUI()})});
           }).catch(function(e){alertUI('Could not turn on: '+(e&&e.message||e))});
         };
       });
@@ -2905,6 +2908,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
       '<h3 class="sh3">Appearance</h3>'+segH('theme',window.themeMode?themeMode():'system',[['system','Match phone'],['light','Light'],['dark','Dark']])+
       '<h3 class="sh3">Lean cards</h3>'+segH('c',VIEW.c?1:0,[[0,'Full'],[1,'Compact']])+
       '<div class="sgrp">'+tgH('ph','Player photos')+tgH('l5','Last 5 games','The last 5 results against tonight\u2019s line')+tgH('rec','Type record','e.g. WIN at $1.20-1.35 \u00b7 75% (240 of 321)')+tgH('ctx','Minutes and shooting','e.g. 33m \u2191 \u00b7 FG 9/20 \u00b7 3P 3/8')+
+        '<div class="srow"><span><b>Stats to show</b><small>Hidden stats leave the Leans list and Hot</small></span><div class="sseg smul" role="group" aria-label="Stats to show">'+['PTS','REB','AST','3PM'].map(function(x){return '<button type="button" data-stat="'+x+'" aria-pressed="'+statOn(x)+'">'+x+'</button>'}).join('')+'</div></div>'+
         '<div class="srow"><span><b>Leans before Show all</b></span>'+segH('cap',LCAP,[[5,'5'],[10,'10'],[999,'All']])+'</div></div>'+
       '<p class="sft">Always shown: line, price, model %, teammate out, Avoid, tips soon.</p>'+
       '<h3 class="sh3">Alerts</h3><div class="sgrp"><div class="sbox" id="alertBody" role="status"></div></div>'+
@@ -2920,6 +2924,8 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     Array.prototype.forEach.call(sh.querySelectorAll('[data-set]'),function(b){b.onclick=function(){var k=b.getAttribute('data-set'),v=b.getAttribute('data-v');
       if(k==='theme'){if(window.setThemeMode)setThemeMode(v)}else if(k==='c')VIEW.c=+v;else if(k==='cap'){VIEW.cap=+v;LCAP=+v;LALLV=false}else if(k==='open')VIEW.open=v;
       setDone(k,v)}});
+    Array.prototype.forEach.call(sh.querySelectorAll('[data-stat]'),function(b){b.onclick=function(){var x=b.getAttribute('data-stat'),i=VIEW.hs.indexOf(x);
+      if(i>=0)VIEW.hs.splice(i,1);else if(VIEW.hs.length<3)VIEW.hs.push(x);else return;LALLV=false;viewSave();viewApply();if(D)bestLeans();if(curTab()==='hot')renderHot();renderSettings();var f=$('sheet').querySelector('[data-stat="'+x+'"]');if(f)f.focus()}});
     Array.prototype.forEach.call(sh.querySelectorAll('[data-tg]'),function(i){i.onchange=function(){VIEW[i.getAttribute('data-tg')]=i.checked?1:0;setDone('tg',i.getAttribute('data-tg'))}});
     Array.prototype.forEach.call(sh.querySelectorAll('[data-act]'),function(b){b.onclick=function(){var a=b.getAttribute('data-act');
       if(a==='pinout'){pinForget();renderSettings()}
@@ -2933,7 +2939,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   function openSettings(){var sh=$('sheet');if(!sh)return;RESETARM=false;renderSettings();var was=!sh.hidden;$('shbg').hidden=false;sh.hidden=false;if(!was){sh.scrollTop=0;$('shX').focus()}
     document.body.style.overflow='hidden';SHRET=$('setBtn');
     if(!CLOG)fetch('changelog.json?v='+Date.now()).then(function(r){return r.json()}).then(function(j){CLOG=Array.isArray(j.changes)?j.changes:[];if(!sh.hidden&&$('shT')&&$('shT').textContent==='Settings'){var y=sh.scrollTop;renderSettings();sh.scrollTop=y}}).catch(function(){CLOG=[]})}
-  (function(){var b=$('setBtn');if(b)b.onclick=openSettings;viewApply()})();
+  (function(){var b=$('setBtn');if(b)b.onclick=openSettings;viewApply();document.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('[data-opset]');if(t){e.preventDefault();openSettings()}})})();
   function clearBadge(){try{if(navigator.clearAppBadge)navigator.clearAppBadge()}catch(e){}}
   document.addEventListener('visibilitychange',function(){if(!document.hidden)clearBadge()});
   /* ---------- your calls: Took it / Pass (Apps Script web app on the Sheet; writes need the PIN) ---------- */
@@ -3064,7 +3070,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     /* Critique 27 Nov: one window when both hold the same rungs, so a new type doesn't print the same count twice. */
     var body=!x||!x.n30?'none settled in 30 days':x.n7===x.n30&&x.w7===x.w30?'30 days '+part(x.w30,x.n30):'7 days '+part(x.w7,x.n7)+' \u00b7 30 days '+part(x.w30,x.n30);
     return '<span class="bfm'+(hot?' hot':'')+'">'+(hot?'\ud83d\udd25 ':'')+'<b>'+esc(kindName(k))+'</b> \u00b7 '+body+'</span>'}
-  function fpass(x){var k=kindOf(x.b.f);return (sel==='ALL'||x.g.id===sel)&&(!FL.s||x.b.s===FL.s)&&(!FL.k||k===FL.k)&&(!FL.hot||isHot(k))}
+  function fpass(x){var k=kindOf(x.b.f);return statOn(x.b.s)&&(sel==='ALL'||x.g.id===sel)&&(!FL.s||x.b.s===FL.s)&&(!FL.k||k===FL.k)&&(!FL.hot||isHot(k))}
   function fCount(){return (sel!=='ALL'?1:0)+(FL.s?1:0)+(FL.k?1:0)+(FL.hot?1:0)}
   function frow(){
     var c=[];if(sel!=='ALL')c.push(['g',sel]);if(FL.s)c.push(['s',STW[FL.s]||FL.s]);if(FL.k)c.push(['k',kindName(FL.k)]);if(FL.hot)c.push(['hot','Only \ud83d\udd25']);
@@ -3562,7 +3568,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   function renderHot(){var el=$('paneHot');if(!el)return;var F=formAll();
     var h='<h2 class="sec">Hot</h2>';
     if(!F){el.innerHTML=h+'<p class="load">Loading lean form\u2026</p>';return}
-    var tn={};(G||[]).forEach(function(g){g.leans.forEach(function(b){if(b.tier&&b.f.indexOf('OUTLIFT')<0){var k=kindOf(b.f);(tn[k]=tn[k]||[]).push({g:g,b:b})}})});
+    var tn={};(G||[]).forEach(function(g){g.leans.forEach(function(b){if(b.tier&&b.f.indexOf('OUTLIFT')<0&&statOn(b.s)){var k=kindOf(b.f);(tn[k]=tn[k]||[]).push({g:g,b:b})}})});
     var ks=Object.keys(F).filter(function(k){return F[k].n30>0});
     function hp(k){var x=F[k];return x.n7?x.w7/x.n7:x.w30/x.n30}
     var on=ks.filter(function(k){return (tn[k]||[]).length}).sort(function(a,b){return hp(b)-hp(a)||F[b].n30-F[a].n30}),off=ks.filter(function(k){return !(tn[k]||[]).length}).sort(function(a,b){return hp(b)-hp(a)});

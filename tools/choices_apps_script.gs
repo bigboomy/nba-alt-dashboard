@@ -13,8 +13,9 @@
  * A bet can be deleted or edited only before its first leg tips; after that it can only be marked void or cashed out.
  * A deleted bet keeps its row (status DEL); nothing is ever removed from the tab.
  * Writes only the `choices`, `bets` and `push` tabs (created on first use). Never touches cohort / leans / stats / totals.
- * Phone alerts (Mitch 5 Dec): op push_sub saves this phone's web-push subscription to the private `push` tab (PIN
- * only, never in the public feed). The P4 slate job reads that tab and sends the alert; a dead device is marked GONE.
+ * Phone alerts (Mitch 5 Dec): op push_sub saves this phone's web-push subscription to the private `push` tab (never
+ * in the public feed). No PIN needed, so friends can turn alerts on too; a phone saved without the PIN is tagged
+ * "(friend)" in the device column. Friend saves are capped per hour. The P4 slate job reads that tab and sends the alert; a dead device is marked GONE.
  */
 const PIN = 'CHANGE_ME';   // fallback only: prefer the Script property `PIN`
 const SHEET_ID = '1OfVQgtxsqubqwPgXdnjxndwm4TnAPfOnpPwvPbKmBJA';
@@ -24,7 +25,8 @@ const BOOKS = ['Pointsbet', 'TAB', 'Sportsbet', 'Other'];
 const PUB_DAYS = 8;   // public feed: tonight plus the last 7 days
 const PHEAD = ['endpoint', 'sub', 'device', 'added_at', 'status', 'updated_at'];
 const PUSH_HOSTS = /^https:\/\/([a-z0-9-]+\.)*(push\.apple\.com|fcm\.googleapis\.com|push\.services\.mozilla\.com|notify\.windows\.com)\//;
-const PUSH_MAX = 20;
+const PUSH_MAX = 60;
+const PUSH_FRIEND_HOURLY = 30;
 
 function out(o) { return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON); }
 function thePin() { const p = PropertiesService.getScriptProperties().getProperty('PIN'); return String(p || PIN).trim(); }
@@ -66,7 +68,7 @@ function ptab() {
 }
 
 // One row per phone, keyed by its push endpoint. Turning alerts off keeps the row (status OFF).
-function pushSave(b, on) {
+function pushSave(b, on, boomy) {
   const sub = b.sub || {}, ep = String(sub.endpoint || b.endpoint || '');
   if (!PUSH_HOSTS.test(ep) || ep.length > 1000) return out({ ok: false, error: 'Not a push address this app knows' });
   if (on && !(sub.keys && sub.keys.p256dh && sub.keys.auth)) return out({ ok: false, error: 'Subscription is missing its keys' });
@@ -77,7 +79,7 @@ function pushSave(b, on) {
     for (let i = 1; i < v.length; i++) { if (String(v[i][0]) === ep) row = i + 1; else if (!String(v[i][4])) live++; }
     if (on && !row && live >= PUSH_MAX) return out({ ok: false, error: 'Too many phones have alerts on' });
     const clean = on ? JSON.stringify({ endpoint: ep, keys: { p256dh: String(sub.keys.p256dh), auth: String(sub.keys.auth) } }) : null;
-    const dev = String(b.device || '').slice(0, 40);
+    const dev = String(b.device || '').slice(0, 30) + (boomy ? '' : ' (friend)');
     if (row) {
       if (on) s.getRange(row, 2, 1, 5).setValues([[clean, dev, String(v[row - 1][3] || now), '', now]]);
       else s.getRange(row, 5, 1, 2).setValues([['OFF', now]]);
@@ -169,6 +171,16 @@ function doPost(e) {
   let b;
   try { b = JSON.parse(e.postData.contents); } catch (x) { return out({ ok: false, error: 'bad request' }); }
   const pin = thePin(), pinSet = pin.length >= 4 && !/CHANGE/.test(pin);
+  // Alerts work without the PIN (friends). A wrong PIN here is not counted as a failed try.
+  if (b.op === 'push_sub' || b.op === 'push_off') {
+    const boomy = pinSet && String(b.pin || '').trim() === pin;
+    if (!boomy && b.op === 'push_sub') {
+      const n = Number(cache.get('pushf') || 0);
+      if (n >= PUSH_FRIEND_HOURLY) return out({ ok: false, error: 'Too many phones turned alerts on just now. Try again in an hour' });
+      cache.put('pushf', String(n + 1), 3600);
+    }
+    return pushSave(b, b.op === 'push_sub', boomy);
+  }
   if (!pinSet || String(b.pin || '').trim() !== pin) {
     cache.put('fails', String(fails + 1), 3600);
     return out({ ok: false, error: pinSet ? 'Wrong PIN' : 'PIN not set in the script' });
@@ -176,7 +188,6 @@ function doPost(e) {
   if (b.op === 'check') return out({ ok: true });
   if (b.op === 'bets_mine') return out({ ok: true, bets: betRows().filter(x => x.status !== 'DEL').map(fullBet) });
   if (b.op === 'bet_save') return betSave(b.bet || {});
-  if (b.op === 'push_sub' || b.op === 'push_off') return pushSave(b, b.op === 'push_sub');
   if (b.op === 'bet_del' || b.op === 'bet_edit' || b.op === 'bet_settle') return betChange(b);
 
   const id = String(b.pick_id || ''), choice = String(b.choice || '');
