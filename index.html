@@ -2868,22 +2868,22 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     var ios=/iPhone|iPad|iPod/.test(navigator.userAgent);
     if(!VAPID_PUB){box.innerHTML='<p>Alerts for new picks, with a count on the app icon. Being set up.</p>';return}
     var ok='serviceWorker' in navigator&&'PushManager' in window&&'Notification' in window;
-    if(!ok){box.innerHTML='<p>'+(ios&&!standalone()?'Get an alert and an icon count when a slate run makes picks. Alerts only work from the home-screen app: in Safari tap Share, then <b>Add to Home Screen</b>, and open the dashboard from that icon.':'This browser can\u2019t get alerts. On iPhone you need iOS 16.4 or later and the home-screen app.')+'</p>';return}
+    if(!ok){box.innerHTML='<p>'+(ios&&!standalone()?'Get an alert and an icon count when tonight\u2019s best leans are posted. Alerts only work from the home-screen app: in Safari tap Share, then <b>Add to Home Screen</b>, and open the dashboard from that icon.':'This browser can\u2019t get alerts. On iPhone you need iOS 16.4 or later and the home-screen app.')+'</p>';return}
     if(Notification.permission==='denied'){box.innerHTML='<p>Alerts are blocked for this app. Turn them on in iPhone Settings \u2192 Notifications \u2192 piggy bank, then reopen the app.</p>';return}
     navigator.serviceWorker.register('sw.js').then(function(){return navigator.serviceWorker.ready}).then(function(reg){
       return reg.pushManager.getSubscription().then(function(sub){
         var on=sub&&Notification.permission==='granted'&&sameKey(sub)&&epSaved()===sub.endpoint;
         if(on){
-          box.innerHTML='<p><b>Alerts are on for this '+esc(devName())+'.</b> One alert per slate run that makes picks, and the app icon shows today\u2019s pick count until you open the app.</p>'+
+          box.innerHTML='<p><b>Alerts are on for this '+esc(devName())+'.</b> One alert when tonight\u2019s best leans are posted, and the app icon shows how many until you open the app.</p>'+
             '<div class="abtn"><button class="cbtn" id="pushSample" type="button">Show a sample</button><button class="cbtn" id="pushOff" type="button">Turn off</button></div>'+note;
-          $('pushSample').onclick=function(){reg.showNotification('NBA picks: 2 new',{body:'BOS@ORL 07:40 \u00b7 Tatum PTS O24.5 @1.83',tag:'nba-sample',icon:'icon-192.png'});if(navigator.setAppBadge)navigator.setAppBadge(2).catch(function(){})};
+          $('pushSample').onclick=function(){reg.showNotification('\ud83c\udfc0 NBA leans: 3 tonight',{body:'Wiggins PTS 6.5 @1.25 \u00b7 87%\nEdgecombe PTS 8.5 @1.20 \u00b7 88%\nDaniels REB 5.5 @1.21 \u00b7 84%',tag:'nba-sample',icon:'icon-192.png'});if(navigator.setAppBadge)navigator.setAppBadge(3).catch(function(){})};
           var off=$('pushOff');if(off)off.onclick=function(){off.disabled=true;off.textContent='Turning off\u2026';
             post({op:'push_off',pin:isBoomy()?PIN:'',endpoint:sub.endpoint}).then(function(j){if(!j.ok)throw new Error(j.error||'Not saved');return sub.unsubscribe()})
               .then(function(){epSet('');alertUI('Alerts are off for this phone.')}).catch(function(e){alertUI('Could not turn off: '+(e&&e.message||e))})};
           return;
         }
         if(!standalone()&&ios){box.innerHTML='<p>Open the dashboard from its home-screen icon to turn on alerts.</p>';return}
-        box.innerHTML='<p>Get an alert and an icon count when a slate run makes picks.</p><div class="abtn"><button class="cbtn main" id="pushOn" type="button">Turn on alerts</button></div>'+note;
+        box.innerHTML='<p>Get an alert and an icon count when tonight\u2019s best leans are posted.</p><div class="abtn"><button class="cbtn main" id="pushOn" type="button">Turn on alerts</button></div>'+note;
         var btn=$('pushOn');
         btn.onclick=function(){btn.disabled=true;btn.textContent='Turning on\u2026';
           Notification.requestPermission().then(function(p){
