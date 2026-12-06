@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T22:45:02Z",
+ "generated": "2026-12-06T23:35:02Z",
  "date": "2026-12-06",
  "teams": {
   "HOU": {
@@ -91,29 +91,29 @@
    "at": "2026-12-06T22:40:02Z"
   },
   "LAC": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Brandon Ingram",
     "Derrick Jones Jr.",
+    "Brandon Ingram",
     "Darius Garland",
     "Rui Hachimura",
     "Brook Lopez"
    ],
-   "at": "2026-12-06T22:30:02Z"
+   "at": "2026-12-06T23:35:02Z"
   },
   "MIN": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Ayo Dosunmu",
     "Terrence Shannon Jr",
-    "Bones Hyland",
     "Jonathan Kuminga",
+    "Ayo Dosunmu",
+    "Trey Lyles",
     "Rudy Gobert"
    ],
-   "at": "2026-12-06T22:30:02Z"
+   "at": "2026-12-06T23:35:02Z"
   },
   "LAL": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Austin Reaves",
     "Matisse Thybulle",
@@ -121,21 +121,38 @@
     "Jake LaRavia",
     "Walker Kessler"
    ],
-   "at": "2026-12-06T22:30:02Z"
+   "at": "2026-12-06T23:35:02Z"
   },
   "OKC": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Bennett Stirtz",
+    "Jared McCain",
     "Ajay Mitchell",
     "Shai Gilgeous-Alexander",
-    "Kenrich Williams",
+    "Alex Caruso",
     "Isaiah Hartenstein"
    ],
-   "at": "2026-12-06T22:30:02Z"
+   "at": "2026-12-06T23:35:02Z"
   }
  },
  "items": {
+  "Kris Dunn|LAC": 0,
+  "Brook Lopez|LAC": 1,
+  "Brandon Ingram|LAC": 1,
+  "Derrick Jones Jr.|LAC": 1,
+  "Rui Hachimura|LAC": 1,
+  "Darius Garland|LAC": 1,
+  "Trey Lyles|MIN": 1,
+  "Jonathan Kuminga|MIN": 1,
+  "Bones Hyland|MIN": 0,
+  "Walker Kessler|LAL": 1,
+  "Jake LaRavia|LAL": 1,
+  "Kenrich Williams|OKC": 0,
+  "Isaiah Hartenstein|OKC": 1,
+  "Shai Gilgeous-Alexander|OKC": 1,
+  "Jared McCain|OKC": 1,
+  "Ajay Mitchell|OKC": 1,
+  "Aday Mara|OKC": 0,
   "Kyle Kuzma|MIL": 1,
   "Brayden Burries|MIL": 0,
   "Kel'el Ware|MIL": 1,
