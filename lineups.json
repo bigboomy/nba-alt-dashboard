@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T21:30:02Z",
+ "generated": "2026-12-06T21:40:02Z",
  "date": "2026-12-06",
  "teams": {
   "HOU": {
@@ -25,7 +25,7 @@
    "at": "2026-12-06T20:05:02Z"
   },
   "MIL": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Tyler Herro",
     "Jaime Jaquez Jr.",
@@ -33,10 +33,10 @@
     "Kyle Kuzma",
     "Kel'el Ware"
    ],
-   "at": "2026-12-06T20:30:02Z"
+   "at": "2026-12-06T21:40:02Z"
   },
   "UTA": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Darryn Peterson",
     "Brice Sensabaugh",
@@ -44,7 +44,7 @@
     "Ace Bailey",
     "Jusuf Nurkić"
    ],
-   "at": "2026-12-06T20:30:02Z"
+   "at": "2026-12-06T21:40:02Z"
   },
   "CLE": {
    "confirmed": false,
@@ -71,13 +71,13 @@
   "NYK": {
    "confirmed": false,
    "starters": [
-    "Josh Hart",
+    "Landry Shamet",
     "Mikal Bridges",
     "Jalen Brunson",
-    "OG Anunoby",
+    "Josh Hart",
     "Karl-Anthony Towns"
    ],
-   "at": "2026-12-06T21:30:02Z"
+   "at": "2026-12-06T21:40:02Z"
   },
   "WAS": {
    "confirmed": false,
@@ -92,6 +92,12 @@
   }
  },
  "items": {
+  "Kyle Kuzma|MIL": 1,
+  "Brayden Burries|MIL": 0,
+  "Kel'el Ware|MIL": 1,
+  "Jusuf Nurkic|UTA": 1,
+  "Ace Bailey|UTA": 1,
+  "Darryn Peterson|UTA": 1,
   "Kevin Durant|HOU": 1,
   "Tari Eason|HOU": 0,
   "Amen Thompson|HOU": 1,
