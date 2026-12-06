@@ -1,29 +1,43 @@
 {
- "generated": "2026-12-05T23:00:02Z",
+ "generated": "2026-12-06T00:15:02Z",
  "date": "2026-12-05",
  "teams": {
   "BOS": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Hugo González",
+    "Jordan Walsh",
     "Jayson Tatum",
     "Derrick White",
     "Paul George",
     "Neemias Queta"
    ],
-   "at": "2026-12-05T23:00:02Z"
+   "at": "2026-12-06T00:15:02Z"
   },
   "DET": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Isaiah Joe",
     "Duncan Robinson",
-    "Daniss Jenkins",
     "Ausar Thompson",
+    "Daniss Jenkins",
+    "Isaiah Joe",
     "John Collins"
    ],
-   "at": "2026-12-05T23:00:02Z"
+   "at": "2026-12-06T00:15:02Z"
   }
  },
- "items": {}
+ "items": {
+  "Derrick White|BOS": 1,
+  "Jayson Tatum|BOS": 1,
+  "Sam Hauser|BOS": 0,
+  "Payton Pritchard|BOS": 0,
+  "Mitchell Robinson|BOS": 0,
+  "Neemias Queta|BOS": 1,
+  "Baylor Scheierman|BOS": 0,
+  "John Collins|DET": 1,
+  "Kevin Huerter|DET": 0,
+  "Paul Reed|DET": 0,
+  "Isaiah Joe|DET": 1,
+  "Ausar Thompson|DET": 1,
+  "Daniss Jenkins|DET": 1
+ }
 }
