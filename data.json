@@ -1259,6 +1259,48 @@
           "wowy_L": 1.0,
           "wowy_keys": "",
           "wowy_mu": 15.249
+        },
+        "Ryan Rollins|PTS|11.5|LSR": {
+          "best_book": "tabtouch",
+          "best_price": 1.38,
+          "mm_min": 33.27,
+          "mm_mu": 13.482,
+          "n_books": 8,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.6028,
+          "p_pin": 0.7175,
+          "p_wowy": 0.4476,
+          "pin_edge_pp": -3.4,
+          "pin_line": 15.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 11.428
+        },
+        "Tyler Herro|AST|3.5|LSR": {
+          "best_book": "ladbrokes",
+          "best_price": 1.32,
+          "mm_min": 38.35,
+          "mm_mu": 5.794,
+          "n_books": 11,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.8186,
+          "p_pin": 0.7086,
+          "p_wowy": 0.7114,
+          "pin_edge_pp": -4.9,
+          "pin_line": 4.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 4.911
         }
       },
       "engine": "nba-session v3.50-p4",
@@ -1785,6 +1827,134 @@
           "std": 8.5,
           "t": "UTA",
           "tier": "A"
+        },
+        {
+          "alt": 11.5,
+          "e": -8.9,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-WIN",
+            "WIN:PTS|flag RU|+",
+            "RET-ADJ",
+            "MT+",
+            "C1.07",
+            "Z-0.15",
+            "PIN-3.4",
+            "RET2:Kuzma/Jaquez",
+            "RU",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "50% (5/10)",
+          "l5": [
+            13,
+            21,
+            28,
+            12,
+            2
+          ],
+          "l5x": [
+            null,
+            {
+              "d": "2026-11-30",
+              "out": [
+                "Jaime Jaquez Jr."
+              ]
+            },
+            {
+              "d": "2026-11-28",
+              "out": [
+                "Tyler Herro",
+                "Jaime Jaquez Jr."
+              ]
+            },
+            null,
+            null
+          ],
+          "o": 1.33,
+          "opp": "UTA 14th most PTS allowed · pace +1.0",
+          "p": "Ryan Rollins",
+          "pmx": 0.5784,
+          "s": "PTS",
+          "st": "4",
+          "std": 15.5,
+          "t": "MIL",
+          "tier": "A"
+        },
+        {
+          "alt": 3.5,
+          "e": -5.1,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-WIN",
+            "WIN:AST|regular starter (gs >= 4)|+",
+            "WIN:AST|minutes up L5 (+5%)|+",
+            "[Std?]",
+            "MU-5%",
+            "MT+",
+            "C0.75",
+            "Z0.61",
+            "PIN-4.9",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 4,
+          "h": "70% (7/10)",
+          "l5": [
+            7,
+            6,
+            null,
+            4,
+            5
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-02",
+              "out": [
+                "Kasparas Jakucionis"
+              ]
+            },
+            {
+              "d": "2026-11-30",
+              "out": [
+                "Kasparas Jakucionis"
+              ]
+            },
+            {
+              "d": "2026-11-28",
+              "dnp": 1
+            },
+            {
+              "d": "2026-11-27",
+              "out": [
+                "Kasparas Jakucionis"
+              ]
+            },
+            null
+          ],
+          "o": 1.32,
+          "opp": "UTA 3rd fewest AST allowed · pace +1.0",
+          "p": "Tyler Herro",
+          "pmx": 0.7945,
+          "s": "AST",
+          "st": "4",
+          "std": 4.5,
+          "t": "MIL",
+          "tier": "A"
+        }
+      ],
+      "lsr": [
+        {
+          "n": 2,
+          "out": [
+            "Kasparas Jakucionis (back)"
+          ],
+          "run": "20261206T212002Z_lsr_MIL-UTA",
+          "utc": "2026-12-06T21:20:02Z"
         }
       ],
       "mkt": 231.5,
