@@ -1,73 +1,29 @@
 {
- "generated": "2026-12-06T02:40:02Z",
- "date": "2026-12-05",
+ "generated": "2026-12-06T19:05:02Z",
+ "date": "2026-12-06",
  "teams": {
-  "BOS": {
-   "confirmed": true,
+  "HOU": {
+   "confirmed": false,
    "starters": [
-    "Jordan Walsh",
-    "Jayson Tatum",
-    "Derrick White",
-    "Paul George",
-    "Neemias Queta"
+    "Amen Thompson",
+    "Kevin Durant",
+    "Fred VanVleet",
+    "Jabari Smith Jr.",
+    "Alperen Sengun"
    ],
-   "at": "2026-12-06T00:15:02Z"
+   "at": "2026-12-06T19:05:02Z"
   },
-  "DET": {
-   "confirmed": true,
+  "PHX": {
+   "confirmed": false,
    "starters": [
-    "Duncan Robinson",
-    "Ausar Thompson",
-    "Daniss Jenkins",
-    "Isaiah Joe",
-    "John Collins"
+    "Devin Booker",
+    "Dillon Brooks",
+    "Dejounte Murray",
+    "Miles Bridges",
+    "Oso Ighodaro"
    ],
-   "at": "2026-12-06T00:15:02Z"
-  },
-  "MEM": {
-   "confirmed": true,
-   "starters": [
-    "Ty Jerome",
-    "Jaylen Wells",
-    "Cedric Coward",
-    "Kris Murray",
-    "Zach Edey"
-   ],
-   "at": "2026-12-06T02:40:02Z"
-  },
-  "POR": {
-   "confirmed": true,
-   "starters": [
-    "Deni Avdija",
-    "Toumani Camara",
-    "Ja Morant",
-    "Sidy Cissoko",
-    "Donovan Clingan"
-   ],
-   "at": "2026-12-06T02:40:02Z"
+   "at": "2026-12-06T19:05:02Z"
   }
  },
- "items": {
-  "Derrick White|BOS": 1,
-  "Jayson Tatum|BOS": 1,
-  "Sam Hauser|BOS": 0,
-  "Payton Pritchard|BOS": 0,
-  "Mitchell Robinson|BOS": 0,
-  "Neemias Queta|BOS": 1,
-  "Baylor Scheierman|BOS": 0,
-  "John Collins|DET": 1,
-  "Kevin Huerter|DET": 0,
-  "Paul Reed|DET": 0,
-  "Isaiah Joe|DET": 1,
-  "Ausar Thompson|DET": 1,
-  "Daniss Jenkins|DET": 1,
-  "Isaiah Stewart|MEM": 0,
-  "Taylor Hendricks|MEM": 0,
-  "Cedric Coward|MEM": 1,
-  "Jaylen Wells|MEM": 1,
-  "Robert Williams III|POR": 0,
-  "Toumani Camara|POR": 1,
-  "Deni Avdija|POR": 1,
-  "Sidy Cissoko|POR": 1
- }
+ "items": {}
 }
