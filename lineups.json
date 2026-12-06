@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-06T19:20:02Z",
+ "generated": "2026-12-06T20:05:02Z",
  "date": "2026-12-06",
  "teams": {
   "HOU": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Amen Thompson",
     "Kevin Durant",
@@ -11,19 +11,25 @@
     "Jabari Smith Jr.",
     "Alperen Sengun"
    ],
-   "at": "2026-12-06T19:05:02Z"
+   "at": "2026-12-06T20:05:02Z"
   },
   "PHX": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Devin Booker",
     "Dillon Brooks",
     "Collin Gillespie",
     "Miles Bridges",
-    "Oso Ighodaro"
+    "Khaman Maluach"
    ],
-   "at": "2026-12-06T19:20:02Z"
+   "at": "2026-12-06T20:05:02Z"
   }
  },
- "items": {}
+ "items": {
+  "Kevin Durant|HOU": 1,
+  "Tari Eason|HOU": 0,
+  "Amen Thompson|HOU": 1,
+  "Alperen Sengun|HOU": 1,
+  "Miles Bridges|PHX": 1
+ }
 }
