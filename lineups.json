@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T21:40:02Z",
+ "generated": "2026-12-06T22:30:02Z",
  "date": "2026-12-06",
  "teams": {
   "HOU": {
@@ -47,7 +47,7 @@
    "at": "2026-12-06T21:40:02Z"
   },
   "CLE": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Donovan Mitchell",
     "Jaylon Tyson",
@@ -55,7 +55,7 @@
     "Peyton Watson",
     "Jarrett Allen"
    ],
-   "at": "2026-12-06T21:30:02Z"
+   "at": "2026-12-06T22:30:02Z"
   },
   "ORL": {
    "confirmed": false,
@@ -89,6 +89,50 @@
     "Alex Sarr"
    ],
    "at": "2026-12-06T21:30:02Z"
+  },
+  "LAC": {
+   "confirmed": false,
+   "starters": [
+    "Brandon Ingram",
+    "Derrick Jones Jr.",
+    "Darius Garland",
+    "Rui Hachimura",
+    "Brook Lopez"
+   ],
+   "at": "2026-12-06T22:30:02Z"
+  },
+  "MIN": {
+   "confirmed": false,
+   "starters": [
+    "Ayo Dosunmu",
+    "Terrence Shannon Jr",
+    "Bones Hyland",
+    "Jonathan Kuminga",
+    "Rudy Gobert"
+   ],
+   "at": "2026-12-06T22:30:02Z"
+  },
+  "LAL": {
+   "confirmed": false,
+   "starters": [
+    "Austin Reaves",
+    "Matisse Thybulle",
+    "Luka Dončić",
+    "Jake LaRavia",
+    "Walker Kessler"
+   ],
+   "at": "2026-12-06T22:30:02Z"
+  },
+  "OKC": {
+   "confirmed": false,
+   "starters": [
+    "Bennett Stirtz",
+    "Ajay Mitchell",
+    "Shai Gilgeous-Alexander",
+    "Kenrich Williams",
+    "Isaiah Hartenstein"
+   ],
+   "at": "2026-12-06T22:30:02Z"
   }
  },
  "items": {
@@ -98,6 +142,7 @@
   "Jusuf Nurkic|UTA": 1,
   "Ace Bailey|UTA": 1,
   "Darryn Peterson|UTA": 1,
+  "Donovan Mitchell|CLE": 1,
   "Kevin Durant|HOU": 1,
   "Tari Eason|HOU": 0,
   "Amen Thompson|HOU": 1,
