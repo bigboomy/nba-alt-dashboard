@@ -37,6 +37,44 @@
     }
    ],
    "price": 1.77,
+   "frozen": true,
+   "result": ""
+  },
+  "MEM@POR": {
+   "id": "2026-12-06|sgm|MEM@POR",
+   "date": "2026-12-06",
+   "kind": "sgm",
+   "game": "MEM@POR",
+   "legs": [
+    {
+     "p": "Cedric Coward",
+     "t": "MEM",
+     "s": "PTS",
+     "alt": 11.5,
+     "o": 1.2,
+     "game": "MEM@POR",
+     "tip": "14:00"
+    },
+    {
+     "p": "Isaiah Stewart",
+     "t": "MEM",
+     "s": "REB",
+     "alt": 2.5,
+     "o": 1.2,
+     "game": "MEM@POR",
+     "tip": "14:00"
+    },
+    {
+     "p": "Sidy Cissoko",
+     "t": "POR",
+     "s": "PTS",
+     "alt": 4.5,
+     "o": 1.24,
+     "game": "MEM@POR",
+     "tip": "14:00"
+    }
+   ],
+   "price": 1.79,
    "frozen": false,
    "result": ""
   }
