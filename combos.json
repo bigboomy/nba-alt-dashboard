@@ -1,7 +1,46 @@
 {
  "note": "Best 3 combos: 0u, tracked only. Product-of-odds price. Frozen at first tip.",
  "date": "2026-12-07",
- "sgm": {},
+ "sgm": {
+  "MIL@UTA": {
+   "id": "2026-12-07|sgm|MIL@UTA",
+   "date": "2026-12-07",
+   "kind": "sgm",
+   "game": "MIL@UTA",
+   "legs": [
+    {
+     "p": "Jusuf Nurkic",
+     "t": "UTA",
+     "s": "REB",
+     "alt": 5.5,
+     "o": 1.2,
+     "game": "MIL@UTA",
+     "tip": "09:00"
+    },
+    {
+     "p": "Kyle Kuzma",
+     "t": "MIL",
+     "s": "PTS",
+     "alt": 8.5,
+     "o": 1.22,
+     "game": "MIL@UTA",
+     "tip": "09:00"
+    },
+    {
+     "p": "Kel'el Ware",
+     "t": "MIL",
+     "s": "PTS",
+     "alt": 9.5,
+     "o": 1.29,
+     "game": "MIL@UTA",
+     "tip": "09:00"
+    }
+   ],
+   "price": 1.89,
+   "frozen": false,
+   "result": ""
+  }
+ },
  "xgame": null,
  "record": {
   "sgm": {
