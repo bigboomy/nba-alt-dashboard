@@ -3387,6 +3387,48 @@
           "wowy_keys": "",
           "wowy_mu": 5.451
         },
+        "Karl-Anthony Towns|PTS|14.5|LSR": {
+          "best_book": "ladbrokes",
+          "best_price": 1.2,
+          "mm_min": 37.22,
+          "mm_mu": 26.063,
+          "n_books": 13,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.95,
+          "p_pin": 0.8399,
+          "p_wowy": 0.8702,
+          "pin_edge_pp": 0.7,
+          "pin_line": 20.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.076,
+          "wowy_keys": "OG Anunoby",
+          "wowy_mu": 22.278
+        },
+        "Karl-Anthony Towns|PTS|15.5|LSR": {
+          "best_book": "ladbrokes",
+          "best_price": 1.26,
+          "mm_min": 37.22,
+          "mm_mu": 26.063,
+          "n_books": 5,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.9298,
+          "p_pin": 0.7967,
+          "p_wowy": 0.8304,
+          "pin_edge_pp": 0.3,
+          "pin_line": 20.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.076,
+          "wowy_keys": "OG Anunoby",
+          "wowy_mu": 22.278
+        },
         "Karl-Anthony Towns|PTS|20.5|lean": {
           "best_book": "ladbrokes",
           "best_price": 1.87,
@@ -3491,6 +3533,27 @@
           "wowy_L": 1.0,
           "wowy_keys": "",
           "wowy_mu": 3.268
+        },
+        "Mikal Bridges|PTS|7.5|LSR": {
+          "best_book": "ladbrokes",
+          "best_price": 1.24,
+          "mm_min": 37.99,
+          "mm_mu": 16.08,
+          "n_books": 8,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.9387,
+          "p_pin": 0.8197,
+          "p_wowy": 0.952,
+          "pin_edge_pp": 1.3,
+          "pin_line": 12.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.317,
+          "wowy_keys": "OG Anunoby",
+          "wowy_mu": 16.823
         },
         "Trae Young|PTS|11.5|WIN": {
           "best_book": "tabtouch",
@@ -4072,6 +4135,183 @@
           "std": 2.5,
           "t": "NYK",
           "tier": "A"
+        },
+        {
+          "alt": 15.5,
+          "e": 2.9,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-MM90",
+            "PMM0.93",
+            "[ROLE?]",
+            "OT-ADJ",
+            "C0.70",
+            "Z1.21",
+            "TMO",
+            "PIN+0.3",
+            "RET2:Hart",
+            "BK-ladbrokes",
+            "TIER-C"
+          ],
+          "gs": 4,
+          "h": "90% (9/10)",
+          "l5": [
+            null,
+            23,
+            27,
+            19,
+            12
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-02",
+              "dnp": 1
+            },
+            null,
+            null,
+            {
+              "d": "2026-11-27",
+              "out": [
+                "OG Anunoby"
+              ]
+            },
+            {
+              "d": "2026-11-25",
+              "out": [
+                "OG Anunoby"
+              ]
+            }
+          ],
+          "o": 1.26,
+          "opp": "WAS 6th most PTS allowed · pace -1.8",
+          "p": "Karl-Anthony Towns",
+          "pmx": 0.896,
+          "s": "PTS",
+          "st": "5",
+          "std": 20.5,
+          "t": "NYK",
+          "tier": "C"
+        },
+        {
+          "alt": 7.5,
+          "e": 0.8,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-MM90",
+            "PMM0.94",
+            "[ROLE?]",
+            "OT-ADJ",
+            "MT+",
+            "C0.59",
+            "Z0.90",
+            "TMO",
+            "PIN+1.3",
+            "RET2:McBride",
+            "BK-ladbrokes",
+            "TIER-C"
+          ],
+          "gs": 5,
+          "h": "80% (8/10)",
+          "l5": [
+            16,
+            22,
+            6,
+            16,
+            19
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-02",
+              "out": [
+                "Karl-Anthony Towns"
+              ]
+            },
+            null,
+            null,
+            null,
+            null
+          ],
+          "o": 1.24,
+          "opp": "WAS 6th most PTS allowed · pace -1.8",
+          "p": "Mikal Bridges",
+          "pmx": 0.918,
+          "s": "PTS",
+          "st": "5",
+          "std": 11.5,
+          "t": "NYK",
+          "tier": "C"
+        },
+        {
+          "alt": 14.5,
+          "e": 2.2,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-WIN",
+            "WIN:ALL|minutes mixture >= 90%|+",
+            "[ROLE?]",
+            "OT-ADJ",
+            "C0.66",
+            "Z1.40",
+            "TMO",
+            "PIN+0.7",
+            "RET2:Hart",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 4,
+          "h": "90% (9/10)",
+          "l5": [
+            null,
+            23,
+            27,
+            19,
+            12
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-02",
+              "dnp": 1
+            },
+            null,
+            null,
+            {
+              "d": "2026-11-27",
+              "out": [
+                "OG Anunoby"
+              ]
+            },
+            {
+              "d": "2026-11-25",
+              "out": [
+                "OG Anunoby"
+              ]
+            }
+          ],
+          "o": 1.2,
+          "opp": "WAS 6th most PTS allowed · pace -1.8",
+          "p": "Karl-Anthony Towns",
+          "pmx": 0.9211,
+          "s": "PTS",
+          "st": "5",
+          "std": 20.5,
+          "t": "NYK",
+          "tier": "A"
+        }
+      ],
+      "lsr": [
+        {
+          "n": 3,
+          "out": [
+            "OG Anunoby"
+          ],
+          "run": "20261206T214502Z_lsr_WAS-NYK",
+          "utc": "2026-12-06T21:45:02Z"
         }
       ],
       "mkt": 216.5,
