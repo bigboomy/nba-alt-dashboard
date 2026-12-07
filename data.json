@@ -341,6 +341,27 @@
           "wowy_keys": "",
           "wowy_mu": 3.781
         },
+        "Andrew Nembhard|REB|1.5|LSR": {
+          "best_book": "playup",
+          "best_price": 1.28,
+          "mm_min": 35.61,
+          "mm_mu": 2.31,
+          "n_books": 6,
+          "opp_lift": 0.067,
+          "opp_out": "SC1/REB1:Giannis Antetokounmpo",
+          "p_mm": 0.6621,
+          "p_pin": "",
+          "p_wowy": 0.6162,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 2.118
+        },
         "Bam Adebayo|AST|2.5|WIN": {
           "best_book": "bet365",
           "best_price": 1.35,
@@ -382,6 +403,27 @@
           "wowy_L": 1.0,
           "wowy_keys": "",
           "wowy_mu": 17.377
+        },
+        "Davion Mitchell|PTS|13.5|LSR": {
+          "best_book": "pointsbet",
+          "best_price": 1.63,
+          "mm_min": 42.0,
+          "mm_mu": 21.11,
+          "n_books": 5,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.9147,
+          "p_pin": 0.5858,
+          "p_wowy": 0.7656,
+          "pin_edge_pp": -2.8,
+          "pin_line": 14.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.006,
+          "wowy_keys": "Giannis Antetokounmpo",
+          "wowy_mu": 17.487
         },
         "Davion Mitchell|PTS|9.5|HR80": {
           "best_book": "bet365",
@@ -466,6 +508,27 @@
           "wowy_L": 1.0,
           "wowy_keys": "",
           "wowy_mu": 13.214
+        },
+        "Kelly Oubre Jr.|REB|2.5|LSR": {
+          "best_book": "bet365",
+          "best_price": 1.27,
+          "mm_min": 29.68,
+          "mm_mu": 3.834,
+          "n_books": 8,
+          "opp_lift": 0.067,
+          "opp_out": "SC1/REB1:Giannis Antetokounmpo",
+          "p_mm": 0.7366,
+          "p_pin": "",
+          "p_wowy": 0.6817,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 3.514
         },
         "Obi Toppin|PTS|5.5|MM90": {
           "best_book": "tabtouch",
@@ -1298,6 +1361,129 @@
           "std": 2.5,
           "t": "MIA",
           "tier": "A"
+        },
+        {
+          "alt": 13.5,
+          "e": 5.1,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-LEAN",
+            "CUSH",
+            "[ROLE?]",
+            "C0.79",
+            "Z0.99",
+            "TMO",
+            "PIN-2.8",
+            "FO:Antetokounmpo",
+            "TIER-C"
+          ],
+          "gs": 5,
+          "h": "90% (9/10)",
+          "l5": [
+            16,
+            16,
+            14,
+            12,
+            20
+          ],
+          "o": 1.63,
+          "opp": "IND 15th most PTS allowed · pace +2.8",
+          "p": "Davion Mitchell",
+          "pmx": 0.8751,
+          "s": "PTS",
+          "st": "4",
+          "std": 14.5,
+          "t": "MIA",
+          "tier": "C"
+        },
+        {
+          "alt": 2.5,
+          "e": -0.5,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-WIN",
+            "WIN:REB-OPPOUT",
+            "[Std?]",
+            "REB-ANC",
+            "RET-ADJ",
+            "C0.72",
+            "Z1.21",
+            "RET",
+            "OPP-OUT:SC1/REB1",
+            "REB-OPP",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 3,
+          "h": "80% (8/10)",
+          "l5": [
+            3,
+            4,
+            4,
+            3,
+            4
+          ],
+          "o": 1.22,
+          "opp": "MIA 10th fewest REB allowed · pace +2.8",
+          "p": "Kelly Oubre Jr.",
+          "pmx": 0.6931,
+          "s": "REB",
+          "st": "5",
+          "std": 3.5,
+          "t": "IND",
+          "tier": "A"
+        },
+        {
+          "alt": 1.5,
+          "e": 2.7,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-WIN",
+            "WIN:REB-OPPOUT",
+            "REB-ANC",
+            "RET-ADJ",
+            "C0.71",
+            "Z0.74",
+            "RET",
+            "OPP-OUT:SC1/REB1",
+            "REB-OPP",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "90% (9/10)",
+          "l5": [
+            2,
+            2,
+            1,
+            4,
+            2
+          ],
+          "o": 1.26,
+          "opp": "MIA 10th fewest REB allowed · pace +2.8",
+          "p": "Andrew Nembhard",
+          "pmx": 0.6468,
+          "s": "REB",
+          "st": "5",
+          "std": 2.5,
+          "t": "IND",
+          "tier": "A"
+        }
+      ],
+      "lsr": [
+        {
+          "n": 3,
+          "out": [
+            "Giannis Antetokounmpo"
+          ],
+          "run": "20261207T230502Z_lsr_MIA-IND",
+          "utc": "2026-12-07T23:05:02Z"
         }
       ],
       "mkt": 235.5,
