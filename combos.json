@@ -27,10 +27,10 @@
      "tip": "11:00"
     },
     {
-     "p": "Pelle Larsson",
-     "t": "MIA",
-     "s": "AST",
-     "alt": 1.5,
+     "p": "Kelly Oubre Jr.",
+     "t": "IND",
+     "s": "REB",
+     "alt": 2.5,
      "o": 1.22,
      "game": "MIA@IND",
      "tip": "11:00"
@@ -39,9 +39,122 @@
    "price": 1.79,
    "frozen": false,
    "result": ""
+  },
+  "BKN@CHI": {
+   "id": "2026-12-08|sgm|BKN@CHI",
+   "date": "2026-12-08",
+   "kind": "sgm",
+   "game": "BKN@CHI",
+   "legs": [
+    {
+     "p": "Michael Porter Jr.",
+     "t": "BKN",
+     "s": "PTS",
+     "alt": 15.5,
+     "o": 1.22,
+     "game": "BKN@CHI",
+     "tip": "12:00"
+    },
+    {
+     "p": "Buddy Hield",
+     "t": "CHI",
+     "s": "AST",
+     "alt": 1.5,
+     "o": 1.25,
+     "game": "BKN@CHI",
+     "tip": "12:00"
+    },
+    {
+     "p": "Matas Buzelis",
+     "t": "CHI",
+     "s": "REB",
+     "alt": 3.5,
+     "o": 1.25,
+     "game": "BKN@CHI",
+     "tip": "12:00"
+    }
+   ],
+   "price": 1.91,
+   "frozen": false,
+   "result": ""
+  },
+  "GSW@NOP": {
+   "id": "2026-12-08|sgm|GSW@NOP",
+   "date": "2026-12-08",
+   "kind": "sgm",
+   "game": "GSW@NOP",
+   "legs": [
+    {
+     "p": "Zion Williamson",
+     "t": "NOP",
+     "s": "REB",
+     "alt": 3.5,
+     "o": 1.2,
+     "game": "GSW@NOP",
+     "tip": "12:00"
+    },
+    {
+     "p": "Jalen Green",
+     "t": "NOP",
+     "s": "AST",
+     "alt": 1.5,
+     "o": 1.22,
+     "game": "GSW@NOP",
+     "tip": "12:00"
+    },
+    {
+     "p": "Saddiq Bey",
+     "t": "NOP",
+     "s": "REB",
+     "alt": 2.5,
+     "o": 1.22,
+     "game": "GSW@NOP",
+     "tip": "12:00"
+    }
+   ],
+   "price": 1.79,
+   "frozen": false,
+   "result": ""
   }
  },
- "xgame": null,
+ "xgame": {
+  "id": "2026-12-08|xgame",
+  "date": "2026-12-08",
+  "kind": "xgame",
+  "game": "",
+  "legs": [
+   {
+    "p": "Aaron Nesmith",
+    "t": "IND",
+    "s": "REB",
+    "alt": 2.5,
+    "o": 1.2,
+    "game": "MIA@IND",
+    "tip": "11:00"
+   },
+   {
+    "p": "Zion Williamson",
+    "t": "NOP",
+    "s": "REB",
+    "alt": 3.5,
+    "o": 1.2,
+    "game": "GSW@NOP",
+    "tip": "12:00"
+   },
+   {
+    "p": "Michael Porter Jr.",
+    "t": "BKN",
+    "s": "PTS",
+    "alt": 15.5,
+    "o": 1.22,
+    "game": "BKN@CHI",
+    "tip": "12:00"
+   }
+  ],
+  "price": 1.76,
+  "frozen": false,
+  "result": ""
+ },
  "record": {
   "sgm": {
    "w": 18,
