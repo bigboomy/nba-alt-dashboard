@@ -1,208 +1,29 @@
 {
- "generated": "2026-12-07T01:40:02Z",
- "date": "2026-12-06",
+ "generated": "2026-12-07T22:30:02Z",
+ "date": "2026-12-07",
  "teams": {
-  "HOU": {
-   "confirmed": true,
+  "IND": {
+   "confirmed": false,
    "starters": [
-    "Amen Thompson",
-    "Kevin Durant",
-    "Fred VanVleet",
-    "Jabari Smith Jr.",
-    "Alperen Sengun"
+    "Andrew Nembhard",
+    "Aaron Nesmith",
+    "Tyrese Haliburton",
+    "Pascal Siakam",
+    "Ivica Zubac"
    ],
-   "at": "2026-12-06T20:05:02Z"
+   "at": "2026-12-07T22:30:02Z"
   },
-  "PHX": {
-   "confirmed": true,
+  "MIA": {
+   "confirmed": false,
    "starters": [
-    "Devin Booker",
-    "Dillon Brooks",
-    "Collin Gillespie",
-    "Miles Bridges",
-    "Khaman Maluach"
+    "Klay Thompson",
+    "Pelle Larsson",
+    "Davion Mitchell",
+    "Giannis Antetokounmpo",
+    "Bam Adebayo"
    ],
-   "at": "2026-12-06T20:05:02Z"
-  },
-  "MIL": {
-   "confirmed": true,
-   "starters": [
-    "Tyler Herro",
-    "Jaime Jaquez Jr.",
-    "Ryan Rollins",
-    "Kyle Kuzma",
-    "Kel'el Ware"
-   ],
-   "at": "2026-12-06T21:40:02Z"
-  },
-  "UTA": {
-   "confirmed": true,
-   "starters": [
-    "Darryn Peterson",
-    "Brice Sensabaugh",
-    "Keyonte George",
-    "Ace Bailey",
-    "Jusuf Nurkić"
-   ],
-   "at": "2026-12-06T21:40:02Z"
-  },
-  "CLE": {
-   "confirmed": true,
-   "starters": [
-    "Donovan Mitchell",
-    "Jaylon Tyson",
-    "James Harden",
-    "Peyton Watson",
-    "Jarrett Allen"
-   ],
-   "at": "2026-12-06T22:30:02Z"
-  },
-  "ORL": {
-   "confirmed": true,
-   "starters": [
-    "Desmond Bane",
-    "Franz Wagner",
-    "Jalen Suggs",
-    "Wendell Carter Jr.",
-    "Goga Bitadze"
-   ],
-   "at": "2026-12-06T22:40:02Z"
-  },
-  "NYK": {
-   "confirmed": true,
-   "starters": [
-    "Mikal Bridges",
-    "Mohamed Diawara",
-    "Jalen Brunson",
-    "Josh Hart",
-    "Karl-Anthony Towns"
-   ],
-   "at": "2026-12-06T22:45:02Z"
-  },
-  "WAS": {
-   "confirmed": true,
-   "starters": [
-    "Kyshawn George",
-    "AJ Dybantsa",
-    "Trae Young",
-    "Anthony Davis",
-    "Alex Sarr"
-   ],
-   "at": "2026-12-06T22:40:02Z"
-  },
-  "LAC": {
-   "confirmed": true,
-   "starters": [
-    "Derrick Jones Jr.",
-    "Brandon Ingram",
-    "Darius Garland",
-    "Rui Hachimura",
-    "Brook Lopez"
-   ],
-   "at": "2026-12-06T23:35:02Z"
-  },
-  "MIN": {
-   "confirmed": true,
-   "starters": [
-    "Terrence Shannon Jr",
-    "Jonathan Kuminga",
-    "Ayo Dosunmu",
-    "Trey Lyles",
-    "Rudy Gobert"
-   ],
-   "at": "2026-12-06T23:35:02Z"
-  },
-  "LAL": {
-   "confirmed": true,
-   "starters": [
-    "Austin Reaves",
-    "Matisse Thybulle",
-    "Luka Dončić",
-    "Jake LaRavia",
-    "Walker Kessler"
-   ],
-   "at": "2026-12-06T23:35:02Z"
-  },
-  "OKC": {
-   "confirmed": true,
-   "starters": [
-    "Jared McCain",
-    "Ajay Mitchell",
-    "Shai Gilgeous-Alexander",
-    "Alex Caruso",
-    "Isaiah Hartenstein"
-   ],
-   "at": "2026-12-06T23:35:02Z"
-  },
-  "DEN": {
-   "confirmed": true,
-   "starters": [
-    "Christian Braun",
-    "Cameron Johnson",
-    "Jamal Murray",
-    "Aaron Gordon",
-    "Nikola Jokić"
-   ],
-   "at": "2026-12-07T01:35:02Z"
-  },
-  "SAC": {
-   "confirmed": true,
-   "starters": [
-    "Keegan Murray",
-    "De'Andre Hunter",
-    "Darius Acuff Jr.",
-    "Precious Achiuwa",
-    "Domantas Sabonis"
-   ],
-   "at": "2026-12-07T01:40:02Z"
+   "at": "2026-12-07T22:30:02Z"
   }
  },
- "items": {
-  "Kris Dunn|LAC": 0,
-  "Brook Lopez|LAC": 1,
-  "Brandon Ingram|LAC": 1,
-  "Derrick Jones Jr.|LAC": 1,
-  "Rui Hachimura|LAC": 1,
-  "Darius Garland|LAC": 1,
-  "Trey Lyles|MIN": 1,
-  "Jonathan Kuminga|MIN": 1,
-  "Bones Hyland|MIN": 0,
-  "Walker Kessler|LAL": 1,
-  "Jake LaRavia|LAL": 1,
-  "Kenrich Williams|OKC": 0,
-  "Isaiah Hartenstein|OKC": 1,
-  "Shai Gilgeous-Alexander|OKC": 1,
-  "Jared McCain|OKC": 1,
-  "Ajay Mitchell|OKC": 1,
-  "Aday Mara|OKC": 0,
-  "Kyle Kuzma|MIL": 1,
-  "Brayden Burries|MIL": 0,
-  "Kel'el Ware|MIL": 1,
-  "Jusuf Nurkic|UTA": 1,
-  "Ace Bailey|UTA": 1,
-  "Darryn Peterson|UTA": 1,
-  "Donovan Mitchell|CLE": 1,
-  "Desmond Bane|ORL": 1,
-  "Jalen Suggs|ORL": 1,
-  "Franz Wagner|ORL": 1,
-  "Tristan da Silva|ORL": 0,
-  "Anthony Black|ORL": 0,
-  "Kevin Durant|HOU": 1,
-  "Tari Eason|HOU": 0,
-  "Amen Thompson|HOU": 1,
-  "Alperen Sengun|HOU": 1,
-  "Miles Bridges|PHX": 1,
-  "Cameron Johnson|DEN": 1,
-  "Jamal Murray|DEN": 1,
-  "Christian Braun|DEN": 1,
-  "Domantas Sabonis|SAC": 1,
-  "Maxime Raynaud|SAC": 0,
-  "Emanuel Sharp|SAC": 0,
-  "Karl-Anthony Towns|NYK": 1,
-  "Mikal Bridges|NYK": 1,
-  "Trae Young|WAS": 1,
-  "AJ Dybantsa|WAS": 1,
-  "Kyshawn George|WAS": 1,
-  "Anthony Davis|WAS": 1
- }
+ "items": {}
 }
