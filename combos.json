@@ -75,7 +75,7 @@
     }
    ],
    "price": 2.1,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "WAS@NYK": {
@@ -113,7 +113,7 @@
     }
    ],
    "price": 1.76,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "LAC@MIN": {
@@ -151,7 +151,7 @@
     }
    ],
    "price": 1.94,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "LAL@OKC": {
@@ -189,6 +189,44 @@
     }
    ],
    "price": 1.76,
+   "frozen": true,
+   "result": ""
+  },
+  "SAC@DEN": {
+   "id": "2026-12-07|sgm|SAC@DEN",
+   "date": "2026-12-07",
+   "kind": "sgm",
+   "game": "SAC@DEN",
+   "legs": [
+    {
+     "p": "Jamal Murray",
+     "t": "DEN",
+     "s": "REB",
+     "alt": 2.5,
+     "o": 1.2,
+     "game": "SAC@DEN",
+     "tip": "13:00"
+    },
+    {
+     "p": "Cameron Johnson",
+     "t": "DEN",
+     "s": "PTS",
+     "alt": 8.5,
+     "o": 1.22,
+     "game": "SAC@DEN",
+     "tip": "13:00"
+    },
+    {
+     "p": "Domantas Sabonis",
+     "t": "SAC",
+     "s": "REB",
+     "alt": 8.5,
+     "o": 1.22,
+     "game": "SAC@DEN",
+     "tip": "13:00"
+    }
+   ],
+   "price": 1.79,
    "frozen": false,
    "result": ""
   }
