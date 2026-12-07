@@ -379,7 +379,7 @@ details.cds>summary::before,.scn>summary::before,details.cds[open]>summary::befo
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--pts:#1F5FB0;--reb:#6D3FB5;--ast:#B0357A;--tpm:#0F7A80}
   :root:not([data-theme="light"]) .tab[aria-pressed=true],:root:not([data-theme="light"]) .cbtn.main{color:var(--bg)}}
 .b5h{list-style:none;margin:2px 0 8px;padding:0;font-size:13px;color:var(--muted)}.b5h li{padding:2px 0}.b5h b{color:var(--text);font-weight:600}
-.aut{padding:0 0 12px}.aut h3{font-size:.875rem;margin:14px 0 6px}.aut-h{margin:0 0 4px;font-size:.875rem;line-height:1.45}
+.rpw{margin:0 0 8px;padding:10px 12px;border:1px solid var(--warn);border-radius:10px;font-size:.875rem}.rpw b{font-weight:600}.rvm{font-size:.875rem;line-height:1.5}.rvm h3{font-size:.9375rem;margin:16px 0 6px}.rvm h4{font-size:.875rem;margin:12px 0 4px}.rvm p{margin:0 0 8px}.rvm ul,.rvm ol{margin:0 0 8px;padding-left:20px}.rvm li{margin:2px 0}.rvm table{min-width:0;font-size:.8125rem}.rvm td,.rvm th{white-space:nowrap}.rvm code{font-size:.8125rem}details.rvx{margin:8px 0 0;border-top:1px solid var(--line)}details.rvx>summary{cursor:pointer;padding:10px 2px;font-size:.875rem;color:var(--accent);font-weight:600}.aut{padding:0 0 12px}.aut h3{font-size:.875rem;margin:14px 0 6px}.aut-h{margin:0 0 4px;font-size:.875rem;line-height:1.45}
 .aut-m{padding:8px 0;border-top:1px solid var(--line)}.aut-t{font-size:.875rem;display:flex;flex-wrap:wrap;gap:4px 6px;align-items:baseline}
 .aut-c{margin-left:auto}.aut-w{font-size:.8125rem;color:var(--muted);margin-top:3px;line-height:1.4}
 .aut-l{margin:0;padding-left:18px;font-size:.875rem;line-height:1.45}.aut-l li{margin:3px 0}
@@ -866,11 +866,14 @@ h1,h2,h3,h4,.stat b{font-family:var(--disp);letter-spacing:-.01em}
   <div id="olSec" data-tsec hidden></div>
   </div>
   <section id="cbRec" aria-label="Best 3 combos record" hidden></section>
+  <h3 class="rgh" id="reportsSec">Reports</h3>
+  <p class="rpw" id="rpWait" hidden></p>
+  <div id="autopsySec"></div>
+  <div id="reviewSec"></div>
   <h3 class="rgh">Picks</h3>
   <section id="rec" aria-label="Picks record"><p class="load">Loading record…</p></section>
   <div id="results"></div>
   <h3 class="rgh">Diagnostics</h3>
-  <div id="autopsySec"></div>
   <div id="codeSec"></div>
   <div id="winSec"></div>
   <div id="totalsSec"></div>
@@ -2404,7 +2407,52 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     box.innerHTML=h+'</div></details>';
     var f=$('autFold');if(f) f.addEventListener('toggle',function(){AUT_OPEN=f.open});
     if(location.hash==='#autopsySec'&&f){$('moreRec').open=true;f.scrollIntoView({block:'start'})}
-    renderCodes();
+    renderWait();renderCodes();
+  }
+  /* Reports (Mitch 7 Dec): Telegram is off, so the weekly analyst review and the decisions waiting live here,
+     beside the daily autopsy. review.json is written by the NBA-Review job (jobs/review_publish.py). */
+  var REV=null,REV_OPEN=false;
+  function loadRev(){
+    fetch('review.json?v='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()})
+      .then(function(j){REV=j&&j.reviews&&j.reviews.length?j:null;renderRev()}).catch(function(){});
+  }
+  function mdInline(t){return esc(t).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/(^|[^*])\*([^*\s][^*]*?)\*(?!\*)/g,'$1<i>$2</i>').replace(/`([^`]+)`/g,'<code>$1</code>')}
+  function mdHtml(md){
+    var L=String(md||'').split(/\r?\n/),o=[],i=0,para=[];
+    function flush(){if(para.length){o.push('<p>'+mdInline(para.join(' '))+'</p>');para=[]}}
+    while(i<L.length){
+      var l=L[i],m;
+      if(!l.trim()){flush();i++;continue}
+      if((m=l.match(/^(#{1,6})\s+(.*)$/))){flush();if(m[1].length>1)o.push('<h'+(m[1].length<=2?3:4)+'>'+mdInline(m[2])+'</h'+(m[1].length<=2?3:4)+'>');i++;continue}
+      if(/^\s*\|/.test(l)){flush();var rows=[];while(i<L.length&&/^\s*\|/.test(L[i])){rows.push(L[i]);i++}
+        var cells=function(r){return r.trim().replace(/^\||\|$/g,'').split('|').map(function(c){return c.trim()})};
+        var body=rows.filter(function(r){return !/^\s*\|[\s:|-]+\|\s*$/.test(r)}),hd=cells(body.shift()||'');
+        o.push('<div class="ts"><table><thead><tr>'+hd.map(function(c){return '<th>'+mdInline(c)+'</th>'}).join('')+'</tr></thead><tbody>'+
+          body.map(function(r){return '<tr>'+cells(r).map(function(c){return '<td>'+mdInline(c)+'</td>'}).join('')+'</tr>'}).join('')+'</tbody></table></div>');continue}
+      if(/^\s*([-*]|\d+\.)\s+/.test(l)){flush();var ol=/^\s*\d+\./.test(l),it=[];
+        while(i<L.length&&(/^\s*([-*]|\d+\.)\s+/.test(L[i])||(L[i].trim()&&/^\s{2,}/.test(L[i])))){
+          if(/^\s*([-*]|\d+\.)\s+/.test(L[i]))it.push(L[i].replace(/^\s*([-*]|\d+\.)\s+/,''));else it[it.length-1]+=' '+L[i].trim();i++}
+        o.push((ol?'<ol>':'<ul>')+it.map(function(x){return '<li>'+mdInline(x)+'</li>'}).join('')+(ol?'</ol>':'</ul>'));continue}
+      para.push(l.trim());i++;
+    }
+    flush();return o.join('');
+  }
+  function renderWait(){
+    var w=$('rpWait');if(!w)return;var n=AUT&&AUT.waiting;
+    if(n){w.innerHTML='<b>'+n+' decision'+(n===1?'':'s')+' waiting on your OK.</b> Say “nba review” in NBA P4.';w.hidden=false}else w.hidden=true;
+  }
+  function renderRev(){
+    var box=$('reviewSec');if(!box||!REV)return;
+    var r=REV.reviews[0],h='<details class="fold" id="revFold"'+(REV_OPEN||location.hash==='#reviewSec'?' open':'')+'><summary><span>Weekly review <span class="meta">'+
+      esc(autDate(r.date))+' · the analyst’s read on the week</span></span></summary><div class="aut">';
+    if(r.headline&&r.headline.length)h+='<p class="aut-h">'+r.headline.map(esc).join('<br>')+'</p>';
+    h+='<details class="rvx"><summary>Read the full review</summary><div class="rvm">'+mdHtml(r.md)+'</div></details>';
+    var old=REV.reviews.slice(1);
+    if(old.length)h+='<h3>Earlier reviews</h3>'+old.map(function(x){return '<details class="rvx"><summary>'+esc(autDate(x.date))+'</summary>'+
+      (x.headline&&x.headline.length?'<p class="aut-h">'+x.headline.map(esc).join('<br>')+'</p>':'')+'<div class="rvm">'+mdHtml(x.md)+'</div></details>'}).join('');
+    box.innerHTML=h+'</div></details>';
+    var f=$('revFold');if(f)f.addEventListener('toggle',function(){REV_OPEN=f.open});
+    if(location.hash==='#reviewSec'&&f){if(typeof setTab==='function')setTab('record',false);f.scrollIntoView({block:'start'})}
   }
   /* Hit rate by card code (Mitch 22 Nov). From autopsy.json "codes": every settled pick and lean in the Sheet.
      Meanings come from the Legend rows (data-re), so the two never disagree. Tracking only. */
@@ -3662,7 +3710,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   fetch('data.json?v='+Date.now(),{cache:'no-store'})
     .then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json()})
     .then(function(j){init(j);try{localStorage.setItem('nba_last',JSON.stringify({at:Date.now(),d:j}))}catch(e){}}).catch(slateFail);
-  loadSched();loadHealth();loadAbs();loadScr();loadAut();loadWin();loadTiers();loadCombos();loadHeads();
+  loadSched();loadHealth();loadAbs();loadScr();loadAut();loadRev();loadWin();loadTiers();loadCombos();loadHeads();
   renderTotals();loadTotals();
   renderLeans();renderHr();renderPin();renderOl();renderLs();loadLeans();
   alertUI();clearBadge();loadChoices();
