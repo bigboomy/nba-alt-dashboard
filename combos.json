@@ -1,184 +1,47 @@
 {
  "note": "Best 3 combos: 0u, tracked only. Product-of-odds price. Frozen at first tip.",
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "sgm": {
-  "MIA@IND": {
-   "id": "2026-12-08|sgm|MIA@IND",
-   "date": "2026-12-08",
+  "BOS@ATL": {
+   "id": "2026-12-09|sgm|BOS@ATL",
+   "date": "2026-12-09",
    "kind": "sgm",
-   "game": "MIA@IND",
+   "game": "BOS@ATL",
    "legs": [
     {
-     "p": "Aaron Nesmith",
-     "t": "IND",
-     "s": "REB",
-     "alt": 2.5,
-     "o": 1.2,
-     "game": "MIA@IND",
-     "tip": "11:00"
-    },
-    {
-     "p": "Davion Mitchell",
-     "t": "MIA",
-     "s": "PTS",
-     "alt": 9.5,
-     "o": 1.22,
-     "game": "MIA@IND",
-     "tip": "11:00"
-    },
-    {
-     "p": "Kelly Oubre Jr.",
-     "t": "IND",
-     "s": "REB",
-     "alt": 2.5,
-     "o": 1.22,
-     "game": "MIA@IND",
-     "tip": "11:00"
-    }
-   ],
-   "price": 1.79,
-   "frozen": true,
-   "result": "L",
-   "settled_price": 1.79,
-   "legs_result": [
-    "L",
-    "W",
-    "W"
-   ]
-  },
-  "BKN@CHI": {
-   "id": "2026-12-08|sgm|BKN@CHI",
-   "date": "2026-12-08",
-   "kind": "sgm",
-   "game": "BKN@CHI",
-   "legs": [
-    {
-     "p": "Michael Porter Jr.",
-     "t": "BKN",
+     "p": "Jalen Johnson",
+     "t": "ATL",
      "s": "PTS",
      "alt": 15.5,
      "o": 1.22,
-     "game": "BKN@CHI",
-     "tip": "12:00"
+     "game": "BOS@ATL",
+     "tip": "11:00"
     },
     {
-     "p": "Buddy Hield",
-     "t": "CHI",
-     "s": "AST",
-     "alt": 1.5,
-     "o": 1.25,
-     "game": "BKN@CHI",
-     "tip": "12:00"
-    },
-    {
-     "p": "Matas Buzelis",
-     "t": "CHI",
+     "p": "Nickeil Alexander-Walker",
+     "t": "ATL",
      "s": "REB",
-     "alt": 3.5,
-     "o": 1.25,
-     "game": "BKN@CHI",
-     "tip": "12:00"
-    }
-   ],
-   "price": 1.91,
-   "frozen": true,
-   "result": "L",
-   "settled_price": 1.91,
-   "legs_result": [
-    "W",
-    "L",
-    "W"
-   ]
-  },
-  "GSW@NOP": {
-   "id": "2026-12-08|sgm|GSW@NOP",
-   "date": "2026-12-08",
-   "kind": "sgm",
-   "game": "GSW@NOP",
-   "legs": [
-    {
-     "p": "Zion Williamson",
-     "t": "NOP",
-     "s": "REB",
-     "alt": 3.5,
-     "o": 1.2,
-     "game": "GSW@NOP",
-     "tip": "12:00"
-    },
-    {
-     "p": "Jalen Green",
-     "t": "NOP",
-     "s": "AST",
      "alt": 1.5,
      "o": 1.22,
-     "game": "GSW@NOP",
-     "tip": "12:00"
+     "game": "BOS@ATL",
+     "tip": "11:00"
     },
     {
-     "p": "Saddiq Bey",
-     "t": "NOP",
+     "p": "Baylor Scheierman",
+     "t": "BOS",
      "s": "REB",
-     "alt": 2.5,
-     "o": 1.22,
-     "game": "GSW@NOP",
-     "tip": "12:00"
+     "alt": 1.5,
+     "o": 1.24,
+     "game": "BOS@ATL",
+     "tip": "11:00"
     }
    ],
-   "price": 1.79,
-   "frozen": true,
-   "result": "L",
-   "settled_price": 1.79,
-   "legs_result": [
-    "W",
-    "L",
-    "W"
-   ]
+   "price": 1.85,
+   "frozen": false,
+   "result": ""
   }
  },
- "xgame": {
-  "id": "2026-12-08|xgame",
-  "date": "2026-12-08",
-  "kind": "xgame",
-  "game": "",
-  "legs": [
-   {
-    "p": "Aaron Nesmith",
-    "t": "IND",
-    "s": "REB",
-    "alt": 2.5,
-    "o": 1.2,
-    "game": "MIA@IND",
-    "tip": "11:00"
-   },
-   {
-    "p": "Zion Williamson",
-    "t": "NOP",
-    "s": "REB",
-    "alt": 3.5,
-    "o": 1.2,
-    "game": "GSW@NOP",
-    "tip": "12:00"
-   },
-   {
-    "p": "Michael Porter Jr.",
-    "t": "BKN",
-    "s": "PTS",
-    "alt": 15.5,
-    "o": 1.22,
-    "game": "BKN@CHI",
-    "tip": "12:00"
-   }
-  ],
-  "price": 1.76,
-  "frozen": true,
-  "result": "L",
-  "settled_price": 1.76,
-  "legs_result": [
-   "L",
-   "W",
-   "W"
-  ]
- },
+ "xgame": null,
  "record": {
   "sgm": {
    "w": 18,
