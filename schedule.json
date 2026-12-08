@@ -1,160 +1,160 @@
 {
-  "generated": "2026-12-07T07:07:03Z",
+  "generated": "2026-12-08T07:07:03Z",
   "games": [
     {
-      "away": "Miami Heat",
-      "home": "Indiana Pacers",
-      "tip_utc": "2026-12-08T00:00:00Z",
+      "away": "Boston Celtics",
+      "home": "Atlanta Hawks",
+      "tip_utc": "2026-12-09T00:00:00Z",
       "mx": {
         "teams": {
-          "MIA": {
+          "BOS": {
             "v": {
-              "gp": 21,
-              "rec": "14-7",
-              "home": "8-3",
-              "away": "6-4",
-              "l10": "9-1",
-              "ppg": 118.9,
-              "oppg": 117.5,
-              "fg_pct": 47.5,
-              "opp_fg_pct": 47.4,
-              "fg3_pct": 35.1,
-              "fg3m": 14.0,
-              "fg3a": 39.8,
-              "opp_fg3_pct": 37.4,
-              "ft_pct": 73.4,
-              "fta": 29.0,
-              "ts_pct": 58.9,
-              "ast": 29.1,
-              "stl": 8.0,
-              "reb": 42.7,
-              "oreb": 10.7,
-              "dreb": 32.0,
-              "tov": 14.3,
-              "blk": 5.2,
-              "pf": 20.7,
-              "pace": 104.4,
-              "net": 1.4,
-              "ats": "9-12-0",
-              "ats_home": "6-5-0",
-              "ats_away": "3-7-0",
-              "ats_l10": "7-3-0",
-              "ou": "11-10-0",
-              "ou_l10": "7-3-0"
-            },
-            "rk": {
-              "ppg": 1,
-              "oppg": 25,
-              "fg_pct": 5,
-              "opp_fg_pct": 23,
-              "fg3_pct": 15,
-              "fg3m": 13,
-              "fg3a": 10,
-              "opp_fg3_pct": 28,
-              "ft_pct": 28,
-              "fta": 2,
-              "ts_pct": 4,
-              "ast": 2,
-              "stl": 15,
-              "reb": 19,
-              "oreb": 25,
-              "dreb": 14,
-              "tov": 11,
-              "blk": 11,
-              "pf": 9,
-              "pace": 3,
-              "net": 13
-            },
-            "pace": 103.5,
-            "allow100": {
-              "PTS": 112.0,
-              "REB": 42.7,
-              "AST": 26.9,
-              "3PM": 13.6
-            },
-            "allow_rk": {
-              "PTS": 12,
-              "REB": 21,
-              "AST": 4,
-              "3PM": 4
-            },
-            "out": []
-          },
-          "IND": {
-            "v": {
-              "gp": 22,
-              "rec": "8-14",
-              "home": "3-7",
-              "away": "5-7",
+              "gp": 23,
+              "rec": "15-8",
+              "home": "7-2",
+              "away": "8-6",
               "l10": "4-6",
-              "ppg": 112.2,
-              "oppg": 114.9,
-              "fg_pct": 47.0,
-              "opp_fg_pct": 46.3,
-              "fg3_pct": 32.6,
-              "fg3m": 11.5,
-              "fg3a": 35.2,
-              "opp_fg3_pct": 36.8,
-              "ft_pct": 76.8,
-              "fta": 23.9,
-              "ts_pct": 57.1,
-              "ast": 27.6,
-              "stl": 7.6,
-              "reb": 42.6,
-              "oreb": 10.2,
-              "dreb": 32.4,
-              "tov": 14.0,
-              "blk": 4.4,
-              "pf": 19.4,
-              "pace": 102.6,
-              "net": -2.7,
-              "ats": "12-10-0",
-              "ats_home": "5-5-0",
-              "ats_away": "7-5-0",
-              "ats_l10": "5-5-0",
-              "ou": "9-13-0",
+              "ppg": 111.3,
+              "oppg": 103.0,
+              "fg_pct": 45.0,
+              "opp_fg_pct": 42.7,
+              "fg3_pct": 36.4,
+              "fg3m": 15.8,
+              "fg3a": 43.4,
+              "opp_fg3_pct": 32.7,
+              "ft_pct": 75.5,
+              "fta": 21.1,
+              "ts_pct": 56.9,
+              "ast": 26.7,
+              "stl": 8.3,
+              "reb": 44.7,
+              "oreb": 13.2,
+              "dreb": 31.5,
+              "tov": 15.1,
+              "blk": 4.3,
+              "pf": 21.1,
+              "pace": 98.9,
+              "net": 8.3,
+              "ats": "11-12-0",
+              "ats_home": "3-6-0",
+              "ats_away": "8-6-0",
+              "ats_l10": "3-7-0",
+              "ou": "9-14-0",
               "ou_l10": "5-5-0"
             },
             "rk": {
-              "ppg": 16,
-              "oppg": 21,
-              "fg_pct": 7,
-              "opp_fg_pct": 15,
-              "fg3_pct": 29,
-              "fg3m": 27,
-              "fg3a": 22,
-              "opp_fg3_pct": 27,
-              "ft_pct": 20,
-              "fta": 16,
-              "ts_pct": 16,
-              "ast": 7,
-              "stl": 20,
-              "reb": 20,
-              "oreb": 27,
-              "dreb": 10,
-              "tov": 7,
-              "blk": 24,
-              "pf": 4,
-              "pace": 6,
-              "net": 21
+              "ppg": 19,
+              "oppg": 1,
+              "fg_pct": 23,
+              "opp_fg_pct": 1,
+              "fg3_pct": 7,
+              "fg3m": 1,
+              "fg3a": 3,
+              "opp_fg3_pct": 3,
+              "ft_pct": 25,
+              "fta": 26,
+              "ts_pct": 18,
+              "ast": 13,
+              "stl": 11,
+              "reb": 11,
+              "oreb": 5,
+              "dreb": 18,
+              "tov": 14,
+              "blk": 26,
+              "pf": 11,
+              "pace": 28,
+              "net": 4
             },
-            "pace": 102.2,
+            "pace": 99.7,
             "allow100": {
-              "PTS": 111.2,
-              "REB": 43.7,
-              "AST": 25.6,
-              "3PM": 13.6
+              "PTS": 107.3,
+              "REB": 43.4,
+              "AST": 25.5,
+              "3PM": 13.4
             },
             "allow_rk": {
-              "PTS": 15,
-              "REB": 7,
-              "AST": 22,
-              "3PM": 8
+              "PTS": 29,
+              "REB": 11,
+              "AST": 23,
+              "3PM": 10
+            },
+            "out": []
+          },
+          "ATL": {
+            "v": {
+              "gp": 22,
+              "rec": "14-8",
+              "home": "6-4",
+              "away": "8-4",
+              "l10": "7-3",
+              "ppg": 115.0,
+              "oppg": 111.6,
+              "fg_pct": 45.2,
+              "opp_fg_pct": 46.6,
+              "fg3_pct": 33.5,
+              "fg3m": 14.1,
+              "fg3a": 42.1,
+              "opp_fg3_pct": 33.3,
+              "ft_pct": 77.6,
+              "fta": 20.7,
+              "ts_pct": 55.9,
+              "ast": 29.5,
+              "stl": 9.8,
+              "reb": 45.5,
+              "oreb": 13.5,
+              "dreb": 32.0,
+              "tov": 15.2,
+              "blk": 3.8,
+              "pf": 20.9,
+              "pace": 104.2,
+              "net": 3.4,
+              "ats": "10-12-0",
+              "ats_home": "4-6-0",
+              "ats_away": "6-6-0",
+              "ats_l10": "6-4-0",
+              "ou": "10-12-0",
+              "ou_l10": "3-7-0"
+            },
+            "rk": {
+              "ppg": 8,
+              "oppg": 14,
+              "fg_pct": 22,
+              "opp_fg_pct": 18,
+              "fg3_pct": 27,
+              "fg3m": 11,
+              "fg3a": 5,
+              "opp_fg3_pct": 5,
+              "ft_pct": 17,
+              "fta": 28,
+              "ts_pct": 26,
+              "ast": 1,
+              "stl": 3,
+              "reb": 7,
+              "oreb": 2,
+              "dreb": 14,
+              "tov": 15,
+              "blk": 28,
+              "pf": 10,
+              "pace": 4,
+              "net": 9
+            },
+            "pace": 103.3,
+            "allow100": {
+              "PTS": 108.9,
+              "REB": 43.0,
+              "AST": 26.1,
+              "3PM": 12.3
+            },
+            "allow_rk": {
+              "PTS": 25,
+              "REB": 18,
+              "AST": 16,
+              "3PM": 27
             },
             "out": []
           }
         },
-        "exp_pace": 104.2,
+        "exp_pace": 101.6,
         "home_spread": null,
         "lg": {
           "pace": 101.4,
@@ -164,618 +164,203 @@
           "3PM": 13.1
         },
         "seed": {
-          "MIA": {
+          "BOS": {
             "conf": "E",
             "seed": 2,
-            "rec": "14-7"
+            "rec": "15-8"
           },
-          "IND": {
+          "ATL": {
             "conf": "E",
-            "seed": 11,
-            "rec": "8-14"
+            "seed": 4,
+            "rec": "14-8"
           }
         },
         "win": {
-          "home": 47.4,
-          "away": 52.6,
+          "home": 45.4,
+          "away": 54.6,
           "src": "model"
         }
       },
       "inj": {
-        "MIA": [
+        "BOS": [],
+        "ATL": [
           {
-            "name": "Giannis Antetokounmpo",
-            "status": "Day-To-Day"
-          },
-          {
-            "name": "Pelle Larsson",
-            "status": "Day-To-Day"
-          }
-        ],
-        "IND": [
-          {
-            "name": "Ben Sheppard",
+            "name": "Asa Newell",
             "status": "Out"
           },
           {
-            "name": "Johnny Furphy",
+            "name": "CJ McCollum",
             "status": "Out"
           },
           {
-            "name": "Quenton Jackson",
+            "name": "Henri Veesaar",
+            "status": "Out"
+          },
+          {
+            "name": "Luguentz Dort",
+            "status": "Out"
+          },
+          {
+            "name": "Mouhamed Gueye",
             "status": "Out"
           }
         ]
       }
     },
     {
-      "away": "Charlotte Hornets",
-      "home": "Toronto Raptors",
-      "tip_utc": "2026-12-08T00:30:00Z",
+      "away": "San Antonio Spurs",
+      "home": "Memphis Grizzlies",
+      "tip_utc": "2026-12-09T02:30:00Z",
       "mx": {
         "teams": {
-          "CHA": {
+          "SAS": {
             "v": {
-              "gp": 20,
-              "rec": "5-15",
-              "home": "4-7",
-              "away": "1-8",
-              "l10": "2-8",
-              "ppg": 102.2,
-              "oppg": 110.3,
-              "fg_pct": 41.1,
-              "opp_fg_pct": 47.8,
-              "fg3_pct": 31.8,
-              "fg3m": 14.1,
-              "fg3a": 44.4,
-              "opp_fg3_pct": 40.1,
-              "ft_pct": 82.2,
-              "fta": 19.6,
-              "ts_pct": 53.1,
-              "ast": 22.6,
-              "stl": 7.0,
-              "reb": 45.9,
-              "oreb": 15.1,
-              "dreb": 30.9,
-              "tov": 17.5,
-              "blk": 4.4,
-              "pf": 20.4,
-              "pace": 97.8,
-              "net": -8.1,
-              "ats": "8-12-0",
-              "ats_home": "4-7-0",
-              "ats_away": "4-5-0",
-              "ats_l10": "5-5-0",
-              "ou": "9-11-0",
-              "ou_l10": "6-4-0"
-            },
-            "rk": {
-              "ppg": 30,
-              "oppg": 10,
-              "fg_pct": 30,
-              "opp_fg_pct": 25,
-              "fg3_pct": 30,
-              "fg3m": 11,
-              "fg3a": 1,
-              "opp_fg3_pct": 30,
-              "ft_pct": 3,
-              "fta": 30,
-              "ts_pct": 30,
-              "ast": 30,
-              "stl": 28,
-              "reb": 4,
-              "oreb": 1,
-              "dreb": 22,
-              "tov": 30,
-              "blk": 24,
-              "pf": 7,
-              "pace": 30,
-              "net": 28
-            },
-            "pace": 99.0,
-            "allow100": {
-              "PTS": 112.6,
-              "REB": 41.7,
-              "AST": 26.2,
-              "3PM": 14.2
-            },
-            "allow_rk": {
-              "PTS": 8,
-              "REB": 28,
-              "AST": 13,
-              "3PM": 3
-            },
-            "out": []
-          },
-          "TOR": {
-            "v": {
-              "gp": 21,
-              "rec": "8-13",
-              "home": "4-7",
-              "away": "4-6",
-              "l10": "3-7",
-              "ppg": 112.4,
-              "oppg": 111.5,
-              "fg_pct": 46.5,
-              "opp_fg_pct": 48.2,
-              "fg3_pct": 34.4,
-              "fg3m": 11.6,
-              "fg3a": 33.8,
-              "opp_fg3_pct": 36.4,
-              "ft_pct": 72.6,
-              "fta": 24.5,
-              "ts_pct": 56.1,
-              "ast": 28.0,
-              "stl": 9.5,
-              "reb": 40.7,
-              "oreb": 13.2,
-              "dreb": 27.4,
-              "tov": 13.6,
-              "blk": 4.5,
-              "pf": 25.0,
-              "pace": 100.0,
-              "net": 0.9,
-              "ats": "11-10-0",
-              "ats_home": "5-6-0",
-              "ats_away": "6-4-0",
-              "ats_l10": "6-4-0",
-              "ou": "11-10-0",
-              "ou_l10": "6-4-0"
-            },
-            "rk": {
-              "ppg": 15,
-              "oppg": 13,
-              "fg_pct": 11,
-              "opp_fg_pct": 28,
-              "fg3_pct": 19,
-              "fg3m": 26,
-              "fg3a": 25,
-              "opp_fg3_pct": 24,
-              "ft_pct": 29,
-              "fta": 14,
-              "ts_pct": 24,
-              "ast": 6,
-              "stl": 6,
-              "reb": 28,
-              "oreb": 3,
-              "dreb": 30,
-              "tov": 4,
-              "blk": 20,
-              "pf": 29,
-              "pace": 25,
-              "net": 14
-            },
-            "pace": 100.5,
-            "allow100": {
-              "PTS": 111.6,
-              "REB": 42.1,
-              "AST": 25.5,
-              "3PM": 12.5
-            },
-            "allow_rk": {
-              "PTS": 13,
-              "REB": 27,
-              "AST": 24,
-              "3PM": 25
-            },
-            "out": []
-          }
-        },
-        "exp_pace": 98.1,
-        "home_spread": null,
-        "lg": {
-          "pace": 101.4,
-          "PTS": 111.1,
-          "REB": 43.1,
-          "AST": 26.0,
-          "3PM": 13.1
-        },
-        "seed": {
-          "CHA": {
-            "conf": "E",
-            "seed": 14,
-            "rec": "5-15"
-          },
-          "TOR": {
-            "conf": "E",
-            "seed": 9,
-            "rec": "8-13"
-          }
-        },
-        "win": {
-          "home": 73.9,
-          "away": 26.1,
-          "src": "model"
-        }
-      },
-      "inj": {
-        "CHA": [
-          {
-            "name": "Coby White",
-            "status": "Day-To-Day"
-          },
-          {
-            "name": "Kon Knueppel",
-            "status": "Out"
-          }
-        ],
-        "TOR": [
-          {
-            "name": "Kawhi Leonard",
-            "status": "Out"
-          },
-          {
-            "name": "RJ Barrett",
-            "status": "Out"
-          },
-          {
-            "name": "Trayce Jackson-Davis",
-            "status": "Out"
-          }
-        ]
-      }
-    },
-    {
-      "away": "Brooklyn Nets",
-      "home": "Chicago Bulls",
-      "tip_utc": "2026-12-08T01:00:00Z",
-      "mx": {
-        "teams": {
-          "BKN": {
-            "v": {
-              "gp": 21,
-              "rec": "6-15",
-              "home": "1-7",
-              "away": "5-8",
-              "l10": "3-7",
-              "ppg": 110.5,
-              "oppg": 118.1,
-              "fg_pct": 45.5,
-              "opp_fg_pct": 47.8,
-              "fg3_pct": 36.4,
-              "fg3m": 14.7,
-              "fg3a": 40.2,
-              "opp_fg3_pct": 36.1,
-              "ft_pct": 76.1,
-              "fta": 26.0,
-              "ts_pct": 58.1,
-              "ast": 25.1,
-              "stl": 8.0,
-              "reb": 40.7,
-              "oreb": 11.0,
-              "dreb": 29.7,
-              "tov": 17.1,
-              "blk": 4.5,
-              "pf": 25.0,
-              "pace": 101.1,
-              "net": -7.6,
-              "ats": "12-9-0",
-              "ats_home": "3-5-0",
-              "ats_away": "9-4-0",
-              "ats_l10": "5-5-0",
-              "ou": "13-8-0",
+              "gp": 24,
+              "rec": "19-5",
+              "home": "10-3",
+              "away": "9-2",
+              "l10": "7-3",
+              "ppg": 117.8,
+              "oppg": 107.4,
+              "fg_pct": 47.1,
+              "opp_fg_pct": 44.3,
+              "fg3_pct": 34.3,
+              "fg3m": 12.8,
+              "fg3a": 37.4,
+              "opp_fg3_pct": 36.3,
+              "ft_pct": 80.6,
+              "fta": 25.1,
+              "ts_pct": 58.3,
+              "ast": 28.3,
+              "stl": 8.1,
+              "reb": 47.1,
+              "oreb": 12.2,
+              "dreb": 34.9,
+              "tov": 12.9,
+              "blk": 6.5,
+              "pf": 18.4,
+              "pace": 101.4,
+              "net": 10.4,
+              "ats": "9-15-0",
+              "ats_home": "5-8-0",
+              "ats_away": "4-7-0",
+              "ats_l10": "3-7-0",
+              "ou": "11-13-0",
               "ou_l10": "7-3-0"
             },
             "rk": {
-              "ppg": 22,
-              "oppg": 26,
-              "fg_pct": 20,
-              "opp_fg_pct": 25,
-              "fg3_pct": 6,
-              "fg3m": 5,
-              "fg3a": 8,
-              "opp_fg3_pct": 20,
-              "ft_pct": 23,
-              "fta": 5,
-              "ts_pct": 9,
-              "ast": 23,
-              "stl": 15,
-              "reb": 28,
-              "oreb": 24,
-              "dreb": 29,
-              "tov": 28,
-              "blk": 20,
-              "pf": 29,
-              "pace": 19,
-              "net": 27
-            },
-            "pace": 101.2,
-            "allow100": {
-              "PTS": 114.5,
-              "REB": 42.2,
-              "AST": 26.7,
-              "3PM": 13.6
-            },
-            "allow_rk": {
-              "PTS": 3,
-              "REB": 24,
-              "AST": 7,
-              "3PM": 6
-            },
-            "out": []
-          },
-          "CHI": {
-            "v": {
-              "gp": 21,
-              "rec": "8-13",
-              "home": "4-7",
-              "away": "4-6",
-              "l10": "6-4",
-              "ppg": 115.7,
-              "oppg": 121.2,
-              "fg_pct": 45.5,
-              "opp_fg_pct": 47.7,
-              "fg3_pct": 34.3,
-              "fg3m": 14.3,
-              "fg3a": 41.6,
-              "opp_fg3_pct": 35.8,
-              "ft_pct": 78.2,
-              "fta": 25.3,
-              "ts_pct": 57.4,
-              "ast": 28.3,
-              "stl": 7.8,
-              "reb": 43.1,
-              "oreb": 12.1,
-              "dreb": 31.0,
-              "tov": 16.2,
-              "blk": 5.5,
-              "pf": 22.3,
-              "pace": 105.2,
-              "net": -5.5,
-              "ats": "13-8-0",
-              "ats_home": "8-3-0",
-              "ats_away": "5-5-0",
-              "ats_l10": "7-3-0",
-              "ou": "8-13-0",
-              "ou_l10": "3-7-0"
-            },
-            "rk": {
-              "ppg": 7,
-              "oppg": 30,
-              "fg_pct": 20,
-              "opp_fg_pct": 24,
+              "ppg": 3,
+              "oppg": 5,
+              "fg_pct": 7,
+              "opp_fg_pct": 5,
               "fg3_pct": 22,
-              "fg3m": 8,
-              "fg3a": 7,
-              "opp_fg3_pct": 16,
-              "ft_pct": 13,
-              "fta": 7,
-              "ts_pct": 13,
+              "fg3m": 20,
+              "fg3a": 15,
+              "opp_fg3_pct": 19,
+              "ft_pct": 6,
+              "fta": 8,
+              "ts_pct": 7,
               "ast": 4,
-              "stl": 17,
-              "reb": 18,
-              "oreb": 14,
-              "dreb": 20,
-              "tov": 23,
-              "blk": 5,
-              "pf": 22,
-              "pace": 1,
-              "net": 23
+              "stl": 13,
+              "reb": 1,
+              "oreb": 12,
+              "dreb": 1,
+              "tov": 3,
+              "blk": 1,
+              "pf": 1,
+              "pace": 14,
+              "net": 1
             },
-            "pace": 104.0,
+            "pace": 101.4,
             "allow100": {
-              "PTS": 113.4,
-              "REB": 43.2,
-              "AST": 26.3,
-              "3PM": 12.5
+              "PTS": 108.1,
+              "REB": 43.1,
+              "AST": 25.7,
+              "3PM": 12.8
             },
             "allow_rk": {
-              "PTS": 5,
-              "REB": 12,
-              "AST": 11,
-              "3PM": 23
+              "PTS": 27,
+              "REB": 15,
+              "AST": 21,
+              "3PM": 19
             },
             "out": []
-          }
-        },
-        "exp_pace": 103.8,
-        "home_spread": null,
-        "lg": {
-          "pace": 101.4,
-          "PTS": 111.1,
-          "REB": 43.1,
-          "AST": 26.0,
-          "3PM": 13.1
-        },
-        "seed": {
-          "BKN": {
-            "conf": "E",
-            "seed": 13,
-            "rec": "6-15"
           },
-          "CHI": {
-            "conf": "E",
-            "seed": 10,
-            "rec": "8-13"
-          }
-        },
-        "win": {
-          "home": 60.8,
-          "away": 39.2,
-          "src": "model"
-        }
-      },
-      "inj": {
-        "BKN": [
-          {
-            "name": "Egor Demin",
-            "status": "Day-To-Day"
-          },
-          {
-            "name": "Moritz Wagner",
-            "status": "Out"
-          },
-          {
-            "name": "Nolan Traore",
-            "status": "Out"
-          }
-        ],
-        "CHI": [
-          {
-            "name": "Caleb Wilson",
-            "status": "Out"
-          },
-          {
-            "name": "Norman Powell",
-            "status": "Out"
-          }
-        ]
-      }
-    },
-    {
-      "away": "Golden State Warriors",
-      "home": "New Orleans Pelicans",
-      "tip_utc": "2026-12-08T01:00:00Z",
-      "mx": {
-        "teams": {
-          "GSW": {
+          "MEM": {
             "v": {
-              "gp": 21,
-              "rec": "11-10",
-              "home": "9-2",
-              "away": "2-8",
-              "l10": "3-7",
-              "ppg": 110.9,
-              "oppg": 111.8,
-              "fg_pct": 44.5,
-              "opp_fg_pct": 46.2,
-              "fg3_pct": 35.7,
-              "fg3m": 15.0,
-              "fg3a": 42.0,
-              "opp_fg3_pct": 34.6,
-              "ft_pct": 79.4,
-              "fta": 23.5,
-              "ts_pct": 57.0,
-              "ast": 27.4,
-              "stl": 8.7,
-              "reb": 44.0,
-              "oreb": 13.0,
-              "dreb": 31.0,
-              "tov": 16.7,
-              "blk": 5.4,
-              "pf": 21.1,
-              "pace": 101.1,
-              "net": -0.9,
-              "ats": "10-11-0",
-              "ats_home": "7-4-0",
-              "ats_away": "3-7-0",
-              "ats_l10": "2-8-0",
-              "ou": "9-12-0",
+              "gp": 24,
+              "rec": "16-8",
+              "home": "5-5",
+              "away": "11-3",
+              "l10": "6-4",
+              "ppg": 115.8,
+              "oppg": 108.5,
+              "fg_pct": 47.0,
+              "opp_fg_pct": 44.8,
+              "fg3_pct": 37.0,
+              "fg3m": 14.2,
+              "fg3a": 38.4,
+              "opp_fg3_pct": 32.5,
+              "ft_pct": 83.8,
+              "fta": 22.1,
+              "ts_pct": 59.1,
+              "ast": 26.4,
+              "stl": 7.7,
+              "reb": 45.8,
+              "oreb": 12.4,
+              "dreb": 33.4,
+              "tov": 15.8,
+              "blk": 5.0,
+              "pf": 23.0,
+              "pace": 100.7,
+              "net": 7.3,
+              "ats": "16-8-0",
+              "ats_home": "5-5-0",
+              "ats_away": "11-3-0",
+              "ats_l10": "6-4-0",
+              "ou": "11-13-0",
               "ou_l10": "3-7-0"
             },
             "rk": {
-              "ppg": 21,
-              "oppg": 16,
-              "fg_pct": 28,
-              "opp_fg_pct": 13,
-              "fg3_pct": 12,
-              "fg3m": 3,
-              "fg3a": 6,
-              "opp_fg3_pct": 11,
-              "ft_pct": 8,
-              "fta": 17,
-              "ts_pct": 18,
-              "ast": 9,
-              "stl": 8,
-              "reb": 13,
-              "oreb": 5,
-              "dreb": 20,
-              "tov": 25,
-              "blk": 7,
-              "pf": 11,
-              "pace": 19,
-              "net": 18
+              "ppg": 6,
+              "oppg": 6,
+              "fg_pct": 8,
+              "opp_fg_pct": 9,
+              "fg3_pct": 4,
+              "fg3m": 9,
+              "fg3a": 14,
+              "opp_fg3_pct": 1,
+              "ft_pct": 1,
+              "fta": 21,
+              "ts_pct": 3,
+              "ast": 16,
+              "stl": 18,
+              "reb": 5,
+              "oreb": 10,
+              "dreb": 5,
+              "tov": 19,
+              "blk": 14,
+              "pf": 27,
+              "pace": 22,
+              "net": 5
             },
-            "pace": 101.2,
+            "pace": 100.9,
             "allow100": {
-              "PTS": 110.6,
-              "REB": 43.1,
-              "AST": 27.1,
-              "3PM": 13.2
+              "PTS": 109.5,
+              "REB": 42.1,
+              "AST": 24.9,
+              "3PM": 12.2
             },
             "allow_rk": {
-              "PTS": 18,
-              "REB": 17,
-              "AST": 3,
-              "3PM": 15
-            },
-            "out": []
-          },
-          "NOP": {
-            "v": {
-              "gp": 23,
-              "rec": "7-16",
-              "home": "4-9",
-              "away": "3-7",
-              "l10": "3-7",
-              "ppg": 114.2,
-              "oppg": 120.8,
-              "fg_pct": 45.0,
-              "opp_fg_pct": 47.8,
-              "fg3_pct": 33.2,
-              "fg3m": 10.1,
-              "fg3a": 30.5,
-              "opp_fg3_pct": 34.6,
-              "ft_pct": 80.0,
-              "fta": 30.8,
-              "ts_pct": 56.1,
-              "ast": 23.7,
-              "stl": 9.8,
-              "reb": 43.8,
-              "oreb": 12.5,
-              "dreb": 31.3,
-              "tov": 15.7,
-              "blk": 4.9,
-              "pf": 23.4,
-              "pace": 104.6,
-              "net": -6.6,
-              "ats": "13-10-0",
-              "ats_home": "6-7-0",
-              "ats_away": "7-3-0",
-              "ats_l10": "7-3-0",
-              "ou": "13-10-0",
-              "ou_l10": "4-6-0"
-            },
-            "rk": {
-              "ppg": 11,
-              "oppg": 29,
-              "fg_pct": 23,
-              "opp_fg_pct": 25,
-              "fg3_pct": 28,
-              "fg3m": 30,
-              "fg3a": 30,
-              "opp_fg3_pct": 11,
-              "ft_pct": 7,
-              "fta": 1,
-              "ts_pct": 24,
-              "ast": 28,
-              "stl": 3,
-              "reb": 15,
-              "oreb": 9,
-              "dreb": 19,
-              "tov": 17,
-              "blk": 15,
-              "pf": 28,
-              "pace": 2,
-              "net": 26
-            },
-            "pace": 103.6,
-            "allow100": {
-              "PTS": 113.9,
-              "REB": 43.1,
-              "AST": 26.2,
-              "3PM": 13.1
-            },
-            "allow_rk": {
-              "PTS": 4,
-              "REB": 16,
-              "AST": 14,
-              "3PM": 18
+              "PTS": 23,
+              "REB": 26,
+              "AST": 26,
+              "3PM": 28
             },
             "out": []
           }
         },
-        "exp_pace": 103.4,
+        "exp_pace": 100.8,
         "home_spread": null,
         "lg": {
           "pace": 101.4,
@@ -785,53 +370,61 @@
           "3PM": 13.1
         },
         "seed": {
-          "GSW": {
+          "SAS": {
             "conf": "W",
-            "seed": 9,
-            "rec": "11-10"
+            "seed": 1,
+            "rec": "19-5"
           },
-          "NOP": {
+          "MEM": {
             "conf": "W",
-            "seed": 12,
-            "rec": "7-16"
+            "seed": 5,
+            "rec": "16-8"
           }
         },
         "win": {
-          "home": 43.7,
-          "away": 56.3,
+          "home": 49.4,
+          "away": 50.6,
           "src": "model"
         }
       },
       "inj": {
-        "GSW": [
+        "SAS": [
           {
-            "name": "Jimmy Butler III",
+            "name": "Jayden Quaintance",
             "status": "Out"
           },
           {
-            "name": "Kristaps Porzingis",
-            "status": "Out"
-          },
-          {
-            "name": "Moses Moody",
-            "status": "Out"
-          },
-          {
-            "name": "Stephen Curry",
+            "name": "Tobias Harris",
             "status": "Out"
           }
         ],
-        "NOP": [
+        "MEM": [
           {
-            "name": "Bennedict Mathurin",
+            "name": "Cameron Boozer",
+            "status": "Out"
+          },
+          {
+            "name": "Cedric Coward",
             "status": "Day-To-Day"
           },
           {
-            "name": "Julian Reese",
-            "status": "Day-To-Day"
+            "name": "GG Jackson",
+            "status": "Out"
           },
           {
-            "name": "Karlo Matkovic",
+            "name": "Jerami Grant",
+            "status": "Out"
+          },
+          {
+            "name": "Richie Saunders",
+            "status": "Out"
+          },
+          {
+            "name": "Scotty Pippen Jr.",
+            "status": "Out"
+          },
+          {
+            "name": "Ty Jerome",
             "status": "Day-To-Day"
           }
         ]
