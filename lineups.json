@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-08T22:30:02Z",
+ "generated": "2026-12-08T23:40:02Z",
  "date": "2026-12-08",
  "teams": {
   "ATL": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Nickeil Alexander-Walker",
     "Dyson Daniels",
@@ -11,19 +11,33 @@
     "Jalen Johnson",
     "Onyeka Okongwu"
    ],
-   "at": "2026-12-08T22:30:02Z"
+   "at": "2026-12-08T23:40:02Z"
   },
   "BOS": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Jordan Walsh",
-    "Jayson Tatum",
-    "Derrick White",
     "Paul George",
+    "Derrick White",
+    "Jayson Tatum",
     "Neemias Queta"
    ],
-   "at": "2026-12-08T22:30:02Z"
+   "at": "2026-12-08T23:40:02Z"
   }
  },
- "items": {}
+ "items": {
+  "Nickeil Alexander-Walker|ATL": 1,
+  "Corey Kispert|ATL": 0,
+  "Aaron Wiggins|ATL": 0,
+  "Onyeka Okongwu|ATL": 1,
+  "Jalen Johnson|ATL": 1,
+  "Dyson Daniels|ATL": 1,
+  "Kingston Flemings|ATL": 1,
+  "Derrick White|BOS": 1,
+  "Jayson Tatum|BOS": 1,
+  "Payton Pritchard|BOS": 0,
+  "Mitchell Robinson|BOS": 0,
+  "Neemias Queta|BOS": 1,
+  "Baylor Scheierman|BOS": 0
+ }
 }
