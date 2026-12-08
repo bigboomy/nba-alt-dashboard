@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T00:10:02Z",
+ "generated": "2026-12-08T00:40:02Z",
  "date": "2026-12-07",
  "teams": {
   "IND": {
@@ -47,26 +47,26 @@
    "at": "2026-12-08T00:10:02Z"
   },
   "BKN": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Michael Porter Jr.",
     "Danny Wolf",
+    "Michael Porter Jr.",
     "Mikel Brown Jr.",
     "Julius Randle",
     "Day'Ron Sharpe"
    ],
-   "at": "2026-12-07T23:30:02Z"
+   "at": "2026-12-08T00:40:02Z"
   },
   "CHI": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Buddy Hield",
-    "Isaac Okoro",
-    "Tre Jones",
     "Matas Buzelis",
+    "Tre Jones",
+    "Isaac Okoro",
     "Jalen Smith"
    ],
-   "at": "2026-12-07T23:35:02Z"
+   "at": "2026-12-08T00:40:02Z"
   },
   "GSW": {
    "confirmed": false,
@@ -92,6 +92,17 @@
   }
  },
  "items": {
+  "Julius Randle|BKN": 1,
+  "Michael Porter Jr.|BKN": 1,
+  "Day'Ron Sharpe|BKN": 1,
+  "Noah Clowney|BKN": 0,
+  "Danny Wolf|BKN": 1,
+  "Egor Demin|BKN": 0,
+  "Buddy Hield|CHI": 1,
+  "Tre Jones|CHI": 1,
+  "Jalen Smith|CHI": 1,
+  "Patrick Williams|CHI": 0,
+  "Matas Buzelis|CHI": 1,
   "Coby White|CHA": 1,
   "Naz Reid|CHA": 1,
   "Moussa Diabate|CHA": 1,
