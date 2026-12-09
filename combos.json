@@ -38,7 +38,13 @@
    ],
    "price": 1.85,
    "frozen": true,
-   "result": ""
+   "result": "L",
+   "settled_price": 1.85,
+   "legs_result": [
+    "L",
+    "W",
+    "W"
+   ]
   },
   "SAS@MEM": {
    "id": "2026-12-09|sgm|SAS@MEM",
@@ -75,15 +81,21 @@
     }
    ],
    "price": 1.76,
-   "frozen": false,
-   "result": ""
+   "frozen": true,
+   "result": "W",
+   "settled_price": 1.76,
+   "legs_result": [
+    "W",
+    "W",
+    "W"
+   ]
   }
  },
  "xgame": null,
  "record": {
   "sgm": {
-   "w": 18,
-   "n": 52
+   "w": 19,
+   "n": 54
   },
   "xgame": {
    "w": 4,
@@ -91,6 +103,94 @@
   }
  },
  "recent": [
+  {
+   "id": "2026-12-09|sgm|SAS@MEM",
+   "date": "2026-12-09",
+   "kind": "sgm",
+   "game": "SAS@MEM",
+   "legs": [
+    {
+     "p": "Isaiah Stewart",
+     "t": "MEM",
+     "s": "REB",
+     "alt": 2.5,
+     "o": 1.2,
+     "game": "SAS@MEM",
+     "tip": "13:30"
+    },
+    {
+     "p": "Jaylen Wells",
+     "t": "MEM",
+     "s": "PTS",
+     "alt": 5.5,
+     "o": 1.2,
+     "game": "SAS@MEM",
+     "tip": "13:30"
+    },
+    {
+     "p": "Cedric Coward",
+     "t": "MEM",
+     "s": "PTS",
+     "alt": 11.5,
+     "o": 1.22,
+     "game": "SAS@MEM",
+     "tip": "13:30"
+    }
+   ],
+   "price": 1.76,
+   "frozen": true,
+   "result": "W",
+   "settled_price": 1.76,
+   "legs_result": [
+    "W",
+    "W",
+    "W"
+   ]
+  },
+  {
+   "id": "2026-12-09|sgm|BOS@ATL",
+   "date": "2026-12-09",
+   "kind": "sgm",
+   "game": "BOS@ATL",
+   "legs": [
+    {
+     "p": "Jalen Johnson",
+     "t": "ATL",
+     "s": "PTS",
+     "alt": 15.5,
+     "o": 1.22,
+     "game": "BOS@ATL",
+     "tip": "11:00"
+    },
+    {
+     "p": "Nickeil Alexander-Walker",
+     "t": "ATL",
+     "s": "REB",
+     "alt": 1.5,
+     "o": 1.22,
+     "game": "BOS@ATL",
+     "tip": "11:00"
+    },
+    {
+     "p": "Baylor Scheierman",
+     "t": "BOS",
+     "s": "REB",
+     "alt": 1.5,
+     "o": 1.24,
+     "game": "BOS@ATL",
+     "tip": "11:00"
+    }
+   ],
+   "price": 1.85,
+   "frozen": true,
+   "result": "L",
+   "settled_price": 1.85,
+   "legs_result": [
+    "L",
+    "W",
+    "W"
+   ]
+  },
   {
    "id": "2026-12-08|xgame",
    "date": "2026-12-08",
@@ -880,94 +980,6 @@
    "legs_result": [
     "L",
     "L",
-    "W"
-   ]
-  },
-  {
-   "id": "2026-12-03|xgame",
-   "date": "2026-12-03",
-   "kind": "xgame",
-   "game": "",
-   "legs": [
-    {
-     "p": "Kelly Oubre Jr.",
-     "t": "IND",
-     "s": "REB",
-     "alt": 2.5,
-     "o": 1.2,
-     "game": "IND@ATL",
-     "tip": "12:00"
-    },
-    {
-     "p": "Saddiq Bey",
-     "t": "NOP",
-     "s": "REB",
-     "alt": 2.5,
-     "o": 1.2,
-     "game": "LAL@NOP",
-     "tip": "12:00"
-    },
-    {
-     "p": "Ausar Thompson",
-     "t": "DET",
-     "s": "REB",
-     "alt": 5.5,
-     "o": 1.21,
-     "game": "MEM@DET",
-     "tip": "11:00"
-    }
-   ],
-   "price": 1.74,
-   "frozen": true,
-   "result": "L",
-   "settled_price": 1.74,
-   "legs_result": [
-    "W",
-    "W",
-    "L"
-   ]
-  },
-  {
-   "id": "2026-12-03|sgm|TOR@SAS",
-   "date": "2026-12-03",
-   "kind": "sgm",
-   "game": "TOR@SAS",
-   "legs": [
-    {
-     "p": "Jakob Poeltl",
-     "t": "TOR",
-     "s": "PTS",
-     "alt": 7.5,
-     "o": 1.24,
-     "game": "TOR@SAS",
-     "tip": "12:00"
-    },
-    {
-     "p": "Allen Graves",
-     "t": "TOR",
-     "s": "PTS",
-     "alt": 6.5,
-     "o": 1.25,
-     "game": "TOR@SAS",
-     "tip": "12:00"
-    },
-    {
-     "p": "Jamal Shead",
-     "t": "TOR",
-     "s": "PTS",
-     "alt": 7.5,
-     "o": 1.25,
-     "game": "TOR@SAS",
-     "tip": "12:00"
-    }
-   ],
-   "price": 1.94,
-   "frozen": true,
-   "result": "W",
-   "settled_price": 1.94,
-   "legs_result": [
-    "W",
-    "W",
     "W"
    ]
   }
