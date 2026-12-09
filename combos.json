@@ -37,6 +37,44 @@
     }
    ],
    "price": 1.85,
+   "frozen": true,
+   "result": ""
+  },
+  "SAS@MEM": {
+   "id": "2026-12-09|sgm|SAS@MEM",
+   "date": "2026-12-09",
+   "kind": "sgm",
+   "game": "SAS@MEM",
+   "legs": [
+    {
+     "p": "Isaiah Stewart",
+     "t": "MEM",
+     "s": "REB",
+     "alt": 2.5,
+     "o": 1.2,
+     "game": "SAS@MEM",
+     "tip": "13:30"
+    },
+    {
+     "p": "Jaylen Wells",
+     "t": "MEM",
+     "s": "PTS",
+     "alt": 5.5,
+     "o": 1.2,
+     "game": "SAS@MEM",
+     "tip": "13:30"
+    },
+    {
+     "p": "Cedric Coward",
+     "t": "MEM",
+     "s": "PTS",
+     "alt": 11.5,
+     "o": 1.22,
+     "game": "SAS@MEM",
+     "tip": "13:30"
+    }
+   ],
+   "price": 1.76,
    "frozen": false,
    "result": ""
   }
