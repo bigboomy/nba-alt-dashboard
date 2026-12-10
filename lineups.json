@@ -1,76 +1,95 @@
 {
- "generated": "2026-12-09T02:10:02Z",
- "date": "2026-12-08",
+ "generated": "2026-12-10T22:30:02Z",
+ "date": "2026-12-10",
  "teams": {
-  "ATL": {
-   "confirmed": true,
+  "CHI": {
+   "confirmed": false,
    "starters": [
-    "Nickeil Alexander-Walker",
-    "Dyson Daniels",
-    "Kingston Flemings",
-    "Jalen Johnson",
-    "Onyeka Okongwu"
+    "Norman Powell",
+    "Isaac Okoro",
+    "Josh Giddey",
+    "Matas Buzelis",
+    "Jalen Smith"
    ],
-   "at": "2026-12-08T23:40:02Z"
+   "at": "2026-12-10T22:30:02Z"
   },
-  "BOS": {
-   "confirmed": true,
+  "ORL": {
+   "confirmed": false,
    "starters": [
-    "Jordan Walsh",
-    "Paul George",
-    "Derrick White",
-    "Jayson Tatum",
-    "Neemias Queta"
+    "Desmond Bane",
+    "Franz Wagner",
+    "Jalen Suggs",
+    "Wendell Carter Jr.",
+    "Goga Bitadze"
    ],
-   "at": "2026-12-08T23:40:02Z"
+   "at": "2026-12-10T22:30:02Z"
   },
-  "MEM": {
-   "confirmed": true,
+  "DET": {
+   "confirmed": false,
    "starters": [
-    "Cedric Coward",
-    "Jaylen Wells",
-    "Cam Spencer",
-    "Kris Murray",
-    "Zach Edey"
+    "Isaiah Joe",
+    "Duncan Robinson",
+    "Daniss Jenkins",
+    "Ausar Thompson",
+    "John Collins"
    ],
-   "at": "2026-12-09T02:10:02Z"
+   "at": "2026-12-10T22:30:02Z"
   },
-  "SAS": {
-   "confirmed": true,
+  "PHI": {
+   "confirmed": false,
    "starters": [
-    "Dylan Harper",
-    "Stephon Castle",
-    "De'Aaron Fox",
-    "Devin Vassell",
-    "Victor Wembanyama"
+    "VJ Edgecombe",
+    "LeBron James",
+    "Tyrese Maxey",
+    "Dominick Barlow",
+    "Joel Embiid"
    ],
-   "at": "2026-12-09T02:10:02Z"
+   "at": "2026-12-10T22:30:02Z"
+  },
+  "IND": {
+   "confirmed": false,
+   "starters": [
+    "Andrew Nembhard",
+    "Aaron Nesmith",
+    "Tyrese Haliburton",
+    "Pascal Siakam",
+    "Ivica Zubac"
+   ],
+   "at": "2026-12-10T22:30:02Z"
+  },
+  "WAS": {
+   "confirmed": false,
+   "starters": [
+    "Kyshawn George",
+    "AJ Dybantsa",
+    "Trae Young",
+    "Anthony Davis",
+    "Alex Sarr"
+   ],
+   "at": "2026-12-10T22:30:02Z"
+  },
+  "CHA": {
+   "confirmed": false,
+   "starters": [
+    "Grayson Allen",
+    "Brandon Miller",
+    "Coby White",
+    "Naz Reid",
+    "Moussa Diabaté"
+   ],
+   "at": "2026-12-10T22:30:02Z"
+  },
+  "NYK": {
+   "confirmed": false,
+   "starters": [
+    "Josh Hart",
+    "Mikal Bridges",
+    "Jalen Brunson",
+    "Mohamed Diawara",
+    "Karl-Anthony Towns"
+   ],
+   "at": "2026-12-10T22:30:02Z"
   }
  },
- "items": {
-  "Nickeil Alexander-Walker|ATL": 1,
-  "Corey Kispert|ATL": 0,
-  "Aaron Wiggins|ATL": 0,
-  "Onyeka Okongwu|ATL": 1,
-  "Jalen Johnson|ATL": 1,
-  "Dyson Daniels|ATL": 1,
-  "Kingston Flemings|ATL": 1,
-  "Derrick White|BOS": 1,
-  "Jayson Tatum|BOS": 1,
-  "Payton Pritchard|BOS": 0,
-  "Mitchell Robinson|BOS": 0,
-  "Neemias Queta|BOS": 1,
-  "Baylor Scheierman|BOS": 0,
-  "Isaiah Stewart|MEM": 0,
-  "Cam Spencer|MEM": 1,
-  "Zach Edey|MEM": 1,
-  "Taylor Hendricks|MEM": 0,
-  "Cedric Coward|MEM": 1,
-  "Jaylen Wells|MEM": 1,
-  "Devin Vassell|SAS": 1,
-  "Keldon Johnson|SAS": 0,
-  "Julian Champagnie|SAS": 0,
-  "Stephon Castle|SAS": 1,
-  "Victor Wembanyama|SAS": 1
- }
+ "items": {}
 }
