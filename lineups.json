@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T23:05:02Z",
+ "generated": "2026-12-10T23:30:02Z",
  "date": "2026-12-10",
  "teams": {
   "CHI": {
@@ -80,15 +80,15 @@
    "at": "2026-12-10T22:30:02Z"
   },
   "NYK": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Josh Hart",
+    "Landry Shamet",
     "Mikal Bridges",
     "Jalen Brunson",
-    "Mohamed Diawara",
+    "Josh Hart",
     "Karl-Anthony Towns"
    ],
-   "at": "2026-12-10T22:30:02Z"
+   "at": "2026-12-10T23:30:02Z"
   },
   "CLE": {
    "confirmed": false,
@@ -133,7 +133,56 @@
     "Yves Missi"
    ],
    "at": "2026-12-10T23:05:02Z"
+  },
+  "DAL": {
+   "confirmed": false,
+   "starters": [
+    "Cooper Flagg",
+    "Zaccharie Risacher",
+    "Kyrie Irving",
+    "P.J. Washington",
+    "Daniel Gafford"
+   ],
+   "at": "2026-12-10T23:30:02Z"
+  },
+  "POR": {
+   "confirmed": false,
+   "starters": [
+    "Sidy Cissoko",
+    "Toumani Camara",
+    "Ja Morant",
+    "Deni Avdija",
+    "Donovan Clingan"
+   ],
+   "at": "2026-12-10T23:30:02Z"
+  },
+  "MIL": {
+   "confirmed": false,
+   "starters": [
+    "Tyler Herro",
+    "Jaime Jaquez Jr.",
+    "Ryan Rollins",
+    "Kyle Kuzma",
+    "Kel'el Ware"
+   ],
+   "at": "2026-12-10T23:30:02Z"
+  },
+  "TOR": {
+   "confirmed": false,
+   "starters": [
+    "Ja'Kobe Walter",
+    "RJ Barrett",
+    "Immanuel Quickley",
+    "Scottie Barnes",
+    "Jakob Poeltl"
+   ],
+   "at": "2026-12-10T23:30:02Z"
   }
  },
- "items": {}
+ "items": {
+  "Karl-Anthony Towns|NYK": 1,
+  "Mikal Bridges|NYK": 1,
+  "Landry Shamet|NYK": 1,
+  "Jalen Brunson|NYK": 1
+ }
 }
