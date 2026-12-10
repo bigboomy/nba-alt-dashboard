@@ -153,6 +153,82 @@
    "price": 1.8,
    "frozen": false,
    "result": ""
+  },
+  "CLE@MIA": {
+   "id": "2026-12-11|sgm|CLE@MIA",
+   "date": "2026-12-11",
+   "kind": "sgm",
+   "game": "CLE@MIA",
+   "legs": [
+    {
+     "p": "Davion Mitchell",
+     "t": "MIA",
+     "s": "AST",
+     "alt": 6.5,
+     "o": 1.2,
+     "game": "CLE@MIA",
+     "tip": "11:30"
+    },
+    {
+     "p": "Jarrett Allen",
+     "t": "CLE",
+     "s": "PTS",
+     "alt": 7.5,
+     "o": 1.2,
+     "game": "CLE@MIA",
+     "tip": "11:30"
+    },
+    {
+     "p": "Donovan Mitchell",
+     "t": "CLE",
+     "s": "REB",
+     "alt": 2.5,
+     "o": 1.22,
+     "game": "CLE@MIA",
+     "tip": "11:30"
+    }
+   ],
+   "price": 1.76,
+   "frozen": false,
+   "result": ""
+  },
+  "NOP@BKN": {
+   "id": "2026-12-11|sgm|NOP@BKN",
+   "date": "2026-12-11",
+   "kind": "sgm",
+   "game": "NOP@BKN",
+   "legs": [
+    {
+     "p": "Egor Demin",
+     "t": "BKN",
+     "s": "PTS",
+     "alt": 4.5,
+     "o": 1.2,
+     "game": "NOP@BKN",
+     "tip": "11:30"
+    },
+    {
+     "p": "Jalen Green",
+     "t": "NOP",
+     "s": "PTS",
+     "alt": 8.5,
+     "o": 1.22,
+     "game": "NOP@BKN",
+     "tip": "11:30"
+    },
+    {
+     "p": "Trey Murphy III",
+     "t": "NOP",
+     "s": "AST",
+     "alt": 1.5,
+     "o": 1.24,
+     "game": "NOP@BKN",
+     "tip": "11:30"
+    }
+   ],
+   "price": 1.82,
+   "frozen": false,
+   "result": ""
   }
  },
  "xgame": {
@@ -171,25 +247,25 @@
     "tip": "11:00"
    },
    {
-    "p": "Kelly Oubre Jr.",
-    "t": "IND",
-    "s": "PTS",
-    "alt": 7.5,
+    "p": "Davion Mitchell",
+    "t": "MIA",
+    "s": "AST",
+    "alt": 6.5,
     "o": 1.2,
-    "game": "IND@WAS",
-    "tip": "11:00"
+    "game": "CLE@MIA",
+    "tip": "11:30"
    },
    {
-    "p": "Jalen Brunson",
-    "t": "NYK",
-    "s": "REB",
-    "alt": 1.5,
-    "o": 1.21,
-    "game": "NYK@CHA",
-    "tip": "11:00"
+    "p": "Egor Demin",
+    "t": "BKN",
+    "s": "PTS",
+    "alt": 4.5,
+    "o": 1.2,
+    "game": "NOP@BKN",
+    "tip": "11:30"
    }
   ],
-  "price": 1.74,
+  "price": 1.73,
   "frozen": false,
   "result": ""
  },
