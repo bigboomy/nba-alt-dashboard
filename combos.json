@@ -229,6 +229,82 @@
    "price": 1.82,
    "frozen": false,
    "result": ""
+  },
+  "POR@DAL": {
+   "id": "2026-12-11|sgm|POR@DAL",
+   "date": "2026-12-11",
+   "kind": "sgm",
+   "game": "POR@DAL",
+   "legs": [
+    {
+     "p": "Robert Williams III",
+     "t": "POR",
+     "s": "REB",
+     "alt": 3.5,
+     "o": 1.22,
+     "game": "POR@DAL",
+     "tip": "12:00"
+    },
+    {
+     "p": "Cooper Flagg",
+     "t": "DAL",
+     "s": "REB",
+     "alt": 4.5,
+     "o": 1.24,
+     "game": "POR@DAL",
+     "tip": "12:00"
+    },
+    {
+     "p": "Donovan Clingan",
+     "t": "POR",
+     "s": "PTS",
+     "alt": 7.5,
+     "o": 1.26,
+     "game": "POR@DAL",
+     "tip": "12:00"
+    }
+   ],
+   "price": 1.91,
+   "frozen": false,
+   "result": ""
+  },
+  "TOR@MIL": {
+   "id": "2026-12-11|sgm|TOR@MIL",
+   "date": "2026-12-11",
+   "kind": "sgm",
+   "game": "TOR@MIL",
+   "legs": [
+    {
+     "p": "Brayden Burries",
+     "t": "MIL",
+     "s": "REB",
+     "alt": 2.5,
+     "o": 1.2,
+     "game": "TOR@MIL",
+     "tip": "12:00"
+    },
+    {
+     "p": "Kyle Kuzma",
+     "t": "MIL",
+     "s": "REB",
+     "alt": 2.5,
+     "o": 1.22,
+     "game": "TOR@MIL",
+     "tip": "12:00"
+    },
+    {
+     "p": "Immanuel Quickley",
+     "t": "TOR",
+     "s": "PTS",
+     "alt": 11.5,
+     "o": 1.24,
+     "game": "TOR@MIL",
+     "tip": "12:00"
+    }
+   ],
+   "price": 1.82,
+   "frozen": false,
+   "result": ""
   }
  },
  "xgame": {
@@ -247,21 +323,21 @@
     "tip": "11:00"
    },
    {
+    "p": "Brayden Burries",
+    "t": "MIL",
+    "s": "REB",
+    "alt": 2.5,
+    "o": 1.2,
+    "game": "TOR@MIL",
+    "tip": "12:00"
+   },
+   {
     "p": "Davion Mitchell",
     "t": "MIA",
     "s": "AST",
     "alt": 6.5,
     "o": 1.2,
     "game": "CLE@MIA",
-    "tip": "11:30"
-   },
-   {
-    "p": "Egor Demin",
-    "t": "BKN",
-    "s": "PTS",
-    "alt": 4.5,
-    "o": 1.2,
-    "game": "NOP@BKN",
     "tip": "11:30"
    }
   ],
