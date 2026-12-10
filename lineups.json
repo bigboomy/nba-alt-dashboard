@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T23:30:02Z",
+ "generated": "2026-12-10T23:35:02Z",
  "date": "2026-12-10",
  "teams": {
   "CHI": {
@@ -14,7 +14,7 @@
    "at": "2026-12-10T22:30:02Z"
   },
   "ORL": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Desmond Bane",
     "Franz Wagner",
@@ -22,10 +22,10 @@
     "Wendell Carter Jr.",
     "Goga Bitadze"
    ],
-   "at": "2026-12-10T22:30:02Z"
+   "at": "2026-12-10T23:35:02Z"
   },
   "DET": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Isaiah Joe",
     "Duncan Robinson",
@@ -33,18 +33,18 @@
     "Ausar Thompson",
     "John Collins"
    ],
-   "at": "2026-12-10T22:30:02Z"
+   "at": "2026-12-10T23:35:02Z"
   },
   "PHI": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "VJ Edgecombe",
-    "LeBron James",
-    "Tyrese Maxey",
     "Dominick Barlow",
+    "Tyrese Maxey",
+    "LeBron James",
     "Joel Embiid"
    ],
-   "at": "2026-12-10T22:30:02Z"
+   "at": "2026-12-10T23:35:02Z"
   },
   "IND": {
    "confirmed": false,
@@ -58,7 +58,7 @@
    "at": "2026-12-10T22:30:02Z"
   },
   "WAS": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Kyshawn George",
     "AJ Dybantsa",
@@ -66,7 +66,7 @@
     "Anthony Davis",
     "Alex Sarr"
    ],
-   "at": "2026-12-10T22:30:02Z"
+   "at": "2026-12-10T23:35:02Z"
   },
   "CHA": {
    "confirmed": false,
@@ -180,6 +180,22 @@
   }
  },
  "items": {
+  "Desmond Bane|ORL": 1,
+  "Wendell Carter Jr.|ORL": 1,
+  "Jalen Suggs|ORL": 1,
+  "Franz Wagner|ORL": 1,
+  "Tristan da Silva|ORL": 0,
+  "Duncan Robinson|DET": 1,
+  "Kevin Huerter|DET": 0,
+  "Isaiah Joe|DET": 1,
+  "Ausar Thompson|DET": 1,
+  "LeBron James|PHI": 1,
+  "Joel Embiid|PHI": 1,
+  "Anfernee Simons|PHI": 0,
+  "Tyrese Maxey|PHI": 1,
+  "Dominick Barlow|PHI": 1,
+  "VJ Edgecombe|PHI": 1,
+  "AJ Dybantsa|WAS": 1,
   "Karl-Anthony Towns|NYK": 1,
   "Mikal Bridges|NYK": 1,
   "Landry Shamet|NYK": 1,
