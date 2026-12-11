@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T02:35:02Z",
+ "generated": "2026-12-11T02:45:02Z",
  "date": "2026-12-10",
  "teams": {
   "CHI": {
@@ -245,7 +245,7 @@
    "at": "2026-12-11T02:35:02Z"
   },
   "LAL": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Quentin Grimes",
     "Matisse Thybulle",
@@ -253,10 +253,10 @@
     "Jake LaRavia",
     "Walker Kessler"
    ],
-   "at": "2026-12-11T01:30:02Z"
+   "at": "2026-12-11T02:45:02Z"
   },
   "UTA": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Darryn Peterson",
     "Ace Bailey",
@@ -264,7 +264,7 @@
     "Lauri Markkanen",
     "Jusuf Nurkić"
    ],
-   "at": "2026-12-11T01:30:02Z"
+   "at": "2026-12-11T02:45:02Z"
   },
   "HOU": {
    "confirmed": false,
@@ -393,6 +393,16 @@
   "Jakob Poeltl|TOR": 1,
   "Immanuel Quickley|TOR": 1,
   "Scottie Barnes|TOR": 1,
-  "Ja'Kobe Walter|TOR": 0
+  "Ja'Kobe Walter|TOR": 0,
+  "Austin Reaves|LAL": 1,
+  "Collin Sexton|LAL": 0,
+  "Quentin Grimes|LAL": 1,
+  "Walker Kessler|LAL": 1,
+  "Jusuf Nurkic|UTA": 1,
+  "Jaxson Hayes|UTA": 0,
+  "Keyonte George|UTA": 1,
+  "Ace Bailey|UTA": 1,
+  "Darryn Peterson|UTA": 1,
+  "Brice Sensabaugh|UTA": 0
  }
 }
