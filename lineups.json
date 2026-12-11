@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T02:05:02Z",
+ "generated": "2026-12-11T02:35:02Z",
  "date": "2026-12-10",
  "teams": {
   "CHI": {
@@ -201,18 +201,18 @@
    "at": "2026-12-11T01:35:02Z"
   },
   "DEN": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Christian Braun",
-    "Cameron Johnson",
     "Jamal Murray",
+    "Cameron Johnson",
+    "Christian Braun",
     "Aaron Gordon",
     "Nikola Jokić"
    ],
-   "at": "2026-12-11T01:30:02Z"
+   "at": "2026-12-11T02:35:02Z"
   },
   "GSW": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Brandin Podziemski",
     "Gui Santos",
@@ -220,10 +220,10 @@
     "Yaxel Lendeborg",
     "Draymond Green"
    ],
-   "at": "2026-12-11T01:30:02Z"
+   "at": "2026-12-11T02:35:02Z"
   },
   "MIN": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Ayo Dosunmu",
     "Jonathan Kuminga",
@@ -231,18 +231,18 @@
     "Jaden McDaniels",
     "Rudy Gobert"
    ],
-   "at": "2026-12-11T01:30:02Z"
+   "at": "2026-12-11T02:35:02Z"
   },
   "SAC": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "De'Andre Hunter",
+    "Leaky Black",
     "Keegan Murray",
     "Darius Acuff Jr.",
-    "Precious Achiuwa",
+    "De'Andre Hunter",
     "Domantas Sabonis"
    ],
-   "at": "2026-12-11T01:30:02Z"
+   "at": "2026-12-11T02:35:02Z"
   },
   "LAL": {
    "confirmed": false,
@@ -307,6 +307,14 @@
   "Giannis Antetokounmpo|MIA": 1,
   "Bam Adebayo|MIA": 1,
   "Davion Mitchell|MIA": 1,
+  "Jamal Murray|DEN": 1,
+  "DeMar DeRozan|DEN": 0,
+  "Christian Braun|DEN": 1,
+  "Stephen Curry|GSW": 1,
+  "De'Anthony Melton|GSW": 0,
+  "Charles Bassey|GSW": 0,
+  "Gui Santos|GSW": 1,
+  "Yaxel Lendeborg|GSW": 1,
   "Duncan Robinson|DET": 1,
   "Kevin Huerter|DET": 0,
   "Isaiah Joe|DET": 1,
@@ -324,6 +332,18 @@
   "Aaron Nesmith|IND": 1,
   "Tyrese Haliburton|IND": 1,
   "AJ Dybantsa|WAS": 1,
+  "Rudy Gobert|MIN": 1,
+  "Trey Lyles|MIN": 0,
+  "Ayo Dosunmu|MIN": 1,
+  "Jaden McDaniels|MIN": 1,
+  "Jonathan Kuminga|MIN": 1,
+  "Bones Hyland|MIN": 0,
+  "Domantas Sabonis|SAC": 1,
+  "De'Andre Hunter|SAC": 1,
+  "Precious Achiuwa|SAC": 0,
+  "Keegan Murray|SAC": 1,
+  "Maxime Raynaud|SAC": 0,
+  "Darius Acuff Jr.|SAC": 1,
   "Julius Randle|BKN": 1,
   "Noah Clowney|BKN": 0,
   "Egor Demin|BKN": 0,
