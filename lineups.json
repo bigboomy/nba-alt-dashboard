@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T00:30:02Z",
+ "generated": "2026-12-11T00:40:02Z",
  "date": "2026-12-10",
  "teams": {
   "CHI": {
@@ -135,18 +135,18 @@
    "at": "2026-12-11T00:10:02Z"
   },
   "DAL": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Cooper Flagg",
-    "Zaccharie Risacher",
+    "Caleb Martin",
     "Kyrie Irving",
     "P.J. Washington",
     "Daniel Gafford"
    ],
-   "at": "2026-12-10T23:30:02Z"
+   "at": "2026-12-11T00:40:02Z"
   },
   "POR": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Sidy Cissoko",
     "Toumani Camara",
@@ -154,10 +154,10 @@
     "Deni Avdija",
     "Donovan Clingan"
    ],
-   "at": "2026-12-10T23:30:02Z"
+   "at": "2026-12-11T00:40:02Z"
   },
   "MIL": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Tyler Herro",
     "Jaime Jaquez Jr.",
@@ -165,18 +165,18 @@
     "Kyle Kuzma",
     "Kel'el Ware"
    ],
-   "at": "2026-12-10T23:30:02Z"
+   "at": "2026-12-11T00:40:02Z"
   },
   "TOR": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Ja'Kobe Walter",
     "RJ Barrett",
-    "Immanuel Quickley",
     "Scottie Barnes",
+    "Immanuel Quickley",
+    "Allen Graves",
     "Jakob Poeltl"
    ],
-   "at": "2026-12-10T23:30:02Z"
+   "at": "2026-12-11T00:40:02Z"
   },
   "OKC": {
    "confirmed": false,
@@ -254,6 +254,26 @@
   "Karl-Anthony Towns|NYK": 1,
   "Mikal Bridges|NYK": 1,
   "Landry Shamet|NYK": 1,
-  "Jalen Brunson|NYK": 1
+  "Jalen Brunson|NYK": 1,
+  "Caleb Martin|DAL": 1,
+  "P.J. Washington|DAL": 1,
+  "Cooper Flagg|DAL": 1,
+  "Zaccharie Risacher|DAL": 0,
+  "Robert Williams III|POR": 0,
+  "Toumani Camara|POR": 1,
+  "Deni Avdija|POR": 1,
+  "Scoot Henderson|POR": 0,
+  "Sidy Cissoko|POR": 1,
+  "Donovan Clingan|POR": 1,
+  "Kyle Kuzma|MIL": 1,
+  "Tyler Herro|MIL": 1,
+  "Ryan Rollins|MIL": 1,
+  "Ousmane Dieng|MIL": 0,
+  "Brayden Burries|MIL": 0,
+  "Kel'el Ware|MIL": 1,
+  "Jakob Poeltl|TOR": 1,
+  "Immanuel Quickley|TOR": 1,
+  "Scottie Barnes|TOR": 1,
+  "Ja'Kobe Walter|TOR": 0
  }
 }
