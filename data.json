@@ -20807,6 +20807,69 @@
           "wowy_keys": "",
           "wowy_mu": 21.556
         },
+        "Lauri Markkanen|PTS|11.5|LSR": {
+          "best_book": "tabtouch",
+          "best_price": 1.24,
+          "mm_min": 31.19,
+          "mm_mu": 18.769,
+          "n_books": 7,
+          "opp_lift": 0.074,
+          "opp_out": "SC1/AST1:Luka Doncic",
+          "p_mm": 0.8958,
+          "p_pin": 0.8169,
+          "p_wowy": 0.8051,
+          "pin_edge_pp": -0.3,
+          "pin_line": 17.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 16.449
+        },
+        "Lauri Markkanen|PTS|14.5|LSR": {
+          "best_book": "betdeluxe",
+          "best_price": 1.55,
+          "mm_min": 31.19,
+          "mm_mu": 18.769,
+          "n_books": 12,
+          "opp_lift": 0.074,
+          "opp_out": "SC1/AST1:Luka Doncic",
+          "p_mm": 0.7476,
+          "p_pin": 0.646,
+          "p_wowy": 0.6054,
+          "pin_edge_pp": 0.1,
+          "pin_line": 17.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 16.449
+        },
+        "Lauri Markkanen|REB|4.5|LSR": {
+          "best_book": "ladbrokes",
+          "best_price": 1.77,
+          "mm_min": 31.19,
+          "mm_mu": 6.675,
+          "n_books": 8,
+          "opp_lift": 0.0,
+          "opp_out": "SC1/AST1:Luka Doncic",
+          "p_mm": 0.7474,
+          "p_pin": 0.5381,
+          "p_wowy": 0.6802,
+          "pin_edge_pp": -2.7,
+          "pin_line": 5.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 6.08
+        },
         "Quentin Grimes|AST|2.5|FO": {
           "best_book": "bet365",
           "best_price": 1.32,
@@ -21865,6 +21928,195 @@
           "std": 2.5,
           "t": "LAL",
           "tier": "C"
+        },
+        {
+          "alt": 4.5,
+          "e": 4.4,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-LEAN",
+            "MISS",
+            "[Std?]",
+            "OT-ADJ",
+            "MT-",
+            "C0.69",
+            "Z0.70",
+            "PIN-2.7",
+            "OPP-OUT:SC1/AST1",
+            "RET2:Bamba",
+            "BK-ladbrokes",
+            "TIER-B"
+          ],
+          "gs": 0,
+          "h": "88% (7/8)",
+          "l5": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-06",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-03",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-01",
+              "dnp": 1
+            },
+            {
+              "d": "2026-11-29",
+              "dnp": 1
+            },
+            {
+              "d": "2026-11-27",
+              "dnp": 1
+            }
+          ],
+          "o": 1.77,
+          "opp": "LAL 8th fewest REB allowed · pace +1.0",
+          "p": "Lauri Markkanen",
+          "pmx": 0.7226,
+          "s": "REB",
+          "st": "2",
+          "std": 4.5,
+          "t": "UTA",
+          "tier": "B"
+        },
+        {
+          "alt": 14.5,
+          "e": 3.1,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-LEAN",
+            "OT-ADJ",
+            "MT-",
+            "C0.82",
+            "Z0.39",
+            "PIN+0.1",
+            "OPP-OUT:SC1/AST1",
+            "RET2:Bamba",
+            "BK-sportsbet",
+            "TIER-B"
+          ],
+          "gs": 0,
+          "h": "75% (6/8)",
+          "l5": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-06",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-03",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-01",
+              "dnp": 1
+            },
+            {
+              "d": "2026-11-29",
+              "dnp": 1
+            },
+            {
+              "d": "2026-11-27",
+              "dnp": 1
+            }
+          ],
+          "o": 1.55,
+          "opp": "LAL 10th fewest PTS allowed · pace +1.0",
+          "p": "Lauri Markkanen",
+          "pmx": 0.7085,
+          "s": "PTS",
+          "st": "3",
+          "std": 16.5,
+          "t": "UTA",
+          "tier": "B"
+        },
+        {
+          "alt": 11.5,
+          "e": 0.9,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-WIN",
+            "WIN:PTS|flag RET2|+",
+            "OT-ADJ",
+            "MT-",
+            "C0.65",
+            "Z0.77",
+            "PIN-0.3",
+            "OPP-OUT:SC1/AST1",
+            "RET2:Bamba",
+            "TIER-A"
+          ],
+          "gs": 0,
+          "h": "88% (7/8)",
+          "l5": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-06",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-03",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-01",
+              "dnp": 1
+            },
+            {
+              "d": "2026-11-29",
+              "dnp": 1
+            },
+            {
+              "d": "2026-11-27",
+              "dnp": 1
+            }
+          ],
+          "o": 1.22,
+          "opp": "LAL 10th fewest PTS allowed · pace +1.0",
+          "p": "Lauri Markkanen",
+          "pmx": 0.8616,
+          "s": "PTS",
+          "st": "4",
+          "std": 16.5,
+          "t": "UTA",
+          "tier": "A"
+        }
+      ],
+      "lsr": [
+        {
+          "n": 3,
+          "out": [
+            "Lauri Markkanen (back)"
+          ],
+          "run": "20261211T014002Z_lsr_UTA-LAL",
+          "utc": "2026-12-11T01:40:02Z"
         }
       ],
       "mkt": 223.5,
