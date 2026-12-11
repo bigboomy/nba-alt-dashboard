@@ -37,7 +37,7 @@
     }
    ],
    "price": 1.85,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "DET@PHI": {
@@ -75,7 +75,7 @@
     }
    ],
    "price": 1.79,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "IND@WAS": {
@@ -113,7 +113,7 @@
     }
    ],
    "price": 1.76,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "NYK@CHA": {
@@ -151,7 +151,7 @@
     }
    ],
    "price": 1.8,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "CLE@MIA": {
@@ -189,7 +189,7 @@
     }
    ],
    "price": 1.76,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "NOP@BKN": {
@@ -227,7 +227,7 @@
     }
    ],
    "price": 1.82,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "POR@DAL": {
@@ -305,6 +305,44 @@
    "price": 1.82,
    "frozen": false,
    "result": ""
+  },
+  "OKC@PHX": {
+   "id": "2026-12-11|sgm|OKC@PHX",
+   "date": "2026-12-11",
+   "kind": "sgm",
+   "game": "OKC@PHX",
+   "legs": [
+    {
+     "p": "Ajay Mitchell",
+     "t": "OKC",
+     "s": "PTS",
+     "alt": 11.5,
+     "o": 1.2,
+     "game": "OKC@PHX",
+     "tip": "13:00"
+    },
+    {
+     "p": "Khaman Maluach",
+     "t": "PHX",
+     "s": "PTS",
+     "alt": 4.5,
+     "o": 1.2,
+     "game": "OKC@PHX",
+     "tip": "13:00"
+    },
+    {
+     "p": "Aday Mara",
+     "t": "OKC",
+     "s": "PTS",
+     "alt": 6.5,
+     "o": 1.22,
+     "game": "OKC@PHX",
+     "tip": "13:00"
+    }
+   ],
+   "price": 1.76,
+   "frozen": false,
+   "result": ""
   }
  },
  "xgame": {
@@ -342,7 +380,7 @@
    }
   ],
   "price": 1.73,
-  "frozen": false,
+  "frozen": true,
   "result": ""
  },
  "record": {
