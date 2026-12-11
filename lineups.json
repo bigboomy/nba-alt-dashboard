@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T02:45:02Z",
+ "generated": "2026-12-11T03:05:02Z",
  "date": "2026-12-10",
  "teams": {
   "CHI": {
@@ -267,26 +267,26 @@
    "at": "2026-12-11T02:45:02Z"
   },
   "HOU": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Amen Thompson",
-    "Kevin Durant",
     "Fred VanVleet",
+    "Kevin Durant",
+    "Amen Thompson",
     "Jabari Smith Jr.",
     "Alperen Sengun"
    ],
-   "at": "2026-12-11T02:05:02Z"
+   "at": "2026-12-11T03:05:02Z"
   },
   "LAC": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Brandon Ingram",
     "Derrick Jones Jr.",
+    "Brandon Ingram",
     "Darius Garland",
     "Rui Hachimura",
     "Brook Lopez"
    ],
-   "at": "2026-12-11T02:05:02Z"
+   "at": "2026-12-11T03:05:02Z"
   }
  },
  "items": {
@@ -325,6 +325,19 @@
   "Tyrese Maxey|PHI": 1,
   "Dominick Barlow|PHI": 1,
   "VJ Edgecombe|PHI": 1,
+  "Marcus Smart|HOU": 0,
+  "Kevin Durant|HOU": 1,
+  "Jabari Smith Jr.|HOU": 1,
+  "Tari Eason|HOU": 0,
+  "Amen Thompson|HOU": 1,
+  "Reed Sheppard|HOU": 0,
+  "Alperen Sengun|HOU": 1,
+  "Kris Dunn|LAC": 0,
+  "Brook Lopez|LAC": 1,
+  "Brandon Ingram|LAC": 1,
+  "Derrick Jones Jr.|LAC": 1,
+  "Max Strus|LAC": 0,
+  "Keaton Wagler|LAC": 0,
   "T.J. McConnell|IND": 0,
   "Kelly Oubre Jr.|IND": 0,
   "Pascal Siakam|IND": 1,
