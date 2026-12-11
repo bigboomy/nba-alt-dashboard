@@ -341,7 +341,7 @@
     }
    ],
    "price": 1.76,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "DEN@GSW": {
@@ -455,6 +455,44 @@
     }
    ],
    "price": 1.73,
+   "frozen": false,
+   "result": ""
+  },
+  "HOU@LAC": {
+   "id": "2026-12-11|sgm|HOU@LAC",
+   "date": "2026-12-11",
+   "kind": "sgm",
+   "game": "HOU@LAC",
+   "legs": [
+    {
+     "p": "Alperen Sengun",
+     "t": "HOU",
+     "s": "PTS",
+     "alt": 14.5,
+     "o": 1.2,
+     "game": "HOU@LAC",
+     "tip": "14:30"
+    },
+    {
+     "p": "Jabari Smith Jr.",
+     "t": "HOU",
+     "s": "PTS",
+     "alt": 8.5,
+     "o": 1.2,
+     "game": "HOU@LAC",
+     "tip": "14:30"
+    },
+    {
+     "p": "Kevin Durant",
+     "t": "HOU",
+     "s": "PTS",
+     "alt": 14.5,
+     "o": 1.21,
+     "game": "HOU@LAC",
+     "tip": "14:30"
+    }
+   ],
+   "price": 1.74,
    "frozen": false,
    "result": ""
   }
