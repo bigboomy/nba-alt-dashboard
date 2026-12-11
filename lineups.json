@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T23:50:02Z",
+ "generated": "2026-12-11T00:10:02Z",
  "date": "2026-12-10",
  "teams": {
   "CHI": {
@@ -91,18 +91,18 @@
    "at": "2026-12-10T23:30:02Z"
   },
   "CLE": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Donovan Mitchell",
-    "Peyton Watson",
-    "James Harden",
     "Evan Mobley",
+    "James Harden",
+    "Peyton Watson",
     "Jarrett Allen"
    ],
-   "at": "2026-12-10T23:05:02Z"
+   "at": "2026-12-11T00:10:02Z"
   },
   "MIA": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Klay Thompson",
     "Pelle Larsson",
@@ -110,29 +110,29 @@
     "Giannis Antetokounmpo",
     "Bam Adebayo"
    ],
-   "at": "2026-12-10T23:05:02Z"
+   "at": "2026-12-11T00:10:02Z"
   },
   "BKN": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Michael Porter Jr.",
     "Danny Wolf",
+    "Michael Porter Jr.",
     "Mikel Brown Jr.",
     "Julius Randle",
     "Day'Ron Sharpe"
    ],
-   "at": "2026-12-10T23:05:02Z"
+   "at": "2026-12-11T00:10:02Z"
   },
   "NOP": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Trey Murphy III",
     "Herbert Jones",
+    "Trey Murphy III",
     "Jeremiah Fears",
     "Zion Williamson",
     "Yves Missi"
    ],
-   "at": "2026-12-10T23:05:02Z"
+   "at": "2026-12-11T00:10:02Z"
   },
   "DAL": {
    "confirmed": false,
@@ -190,6 +190,13 @@
   "Jalen Suggs|ORL": 1,
   "Franz Wagner|ORL": 1,
   "Tristan da Silva|ORL": 0,
+  "Donovan Mitchell|CLE": 1,
+  "Jarrett Allen|CLE": 1,
+  "Peyton Watson|CLE": 1,
+  "Jaylon Tyson|CLE": 0,
+  "Giannis Antetokounmpo|MIA": 1,
+  "Bam Adebayo|MIA": 1,
+  "Davion Mitchell|MIA": 1,
   "Duncan Robinson|DET": 1,
   "Kevin Huerter|DET": 0,
   "Isaiah Joe|DET": 1,
@@ -207,6 +214,16 @@
   "Aaron Nesmith|IND": 1,
   "Tyrese Haliburton|IND": 1,
   "AJ Dybantsa|WAS": 1,
+  "Julius Randle|BKN": 1,
+  "Noah Clowney|BKN": 0,
+  "Egor Demin|BKN": 0,
+  "Zion Williamson|NOP": 1,
+  "Saddiq Bey|NOP": 0,
+  "Trey Murphy III|NOP": 1,
+  "Jalen Green|NOP": 0,
+  "Derik Queen|NOP": 0,
+  "Yves Missi|NOP": 1,
+  "Jeremiah Fears|NOP": 1,
   "Grayson Allen|CHA": 1,
   "Coby White|CHA": 1,
   "Naz Reid|CHA": 1,
