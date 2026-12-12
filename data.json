@@ -4485,9 +4485,1567 @@
         "PHI": []
       },
       "tip": "11:30"
+    },
+    {
+      "abs": {
+        "CLE": [],
+        "GSW": [
+          {
+            "min": 25.8,
+            "name": "Draymond Green",
+            "roles": [
+              "AST1"
+            ]
+          }
+        ]
+      },
+      "b2b": [],
+      "box5": {
+        "Brandin Podziemski": {
+          "gp": 21,
+          "l5": {
+            "ast": 3.8,
+            "blk": 0.2,
+            "fg3": 3.4,
+            "fg3a": 7.2,
+            "fg_pct": 56.7,
+            "fga": 12.0,
+            "fgm": 6.8,
+            "fta": 4.4,
+            "ftm": 2.2,
+            "min": 35.0,
+            "pts": 19.2,
+            "reb": 5.0,
+            "stl": 1.0,
+            "to": 1.6
+          },
+          "n": 5,
+          "season": {
+            "ast": 3.7,
+            "blk": 0.4,
+            "fg3": 2.8,
+            "fg3a": 7.0,
+            "fg_pct": 47.5,
+            "fga": 12.1,
+            "fgm": 5.8,
+            "fta": 3.5,
+            "ftm": 2.3,
+            "min": 33.0,
+            "pts": 16.6,
+            "reb": 4.8,
+            "stl": 1.0,
+            "to": 1.6
+          },
+          "tg": 5
+        },
+        "De'Anthony Melton": {
+          "gp": 22,
+          "l5": {
+            "ast": 4.5,
+            "blk": 0.5,
+            "fg3": 1.8,
+            "fg3a": 5.5,
+            "fg_pct": 34.1,
+            "fga": 10.2,
+            "fgm": 3.5,
+            "fta": 1.2,
+            "ftm": 1.0,
+            "min": 25.8,
+            "pts": 9.8,
+            "reb": 4.8,
+            "stl": 2.2,
+            "to": 2.2
+          },
+          "n": 4,
+          "season": {
+            "ast": 3.2,
+            "blk": 0.5,
+            "fg3": 2.1,
+            "fg3a": 5.5,
+            "fg_pct": 37.2,
+            "fga": 8.3,
+            "fgm": 3.1,
+            "fta": 1.5,
+            "ftm": 1.3,
+            "min": 23.1,
+            "pts": 9.6,
+            "reb": 3.9,
+            "stl": 1.5,
+            "to": 1.9
+          },
+          "tg": 5
+        },
+        "Donovan Mitchell": {
+          "gp": 23,
+          "l5": {
+            "ast": 5.4,
+            "blk": 0.2,
+            "fg3": 2.2,
+            "fg3a": 6.6,
+            "fg_pct": 46.6,
+            "fga": 20.6,
+            "fgm": 9.6,
+            "fta": 4.8,
+            "ftm": 4.0,
+            "min": 34.6,
+            "pts": 25.4,
+            "reb": 4.2,
+            "stl": 2.0,
+            "to": 2.6
+          },
+          "n": 5,
+          "season": {
+            "ast": 5.2,
+            "blk": 0.5,
+            "fg3": 2.4,
+            "fg3a": 7.1,
+            "fg_pct": 48.8,
+            "fga": 18.6,
+            "fgm": 9.1,
+            "fta": 5.6,
+            "ftm": 4.5,
+            "min": 33.5,
+            "pts": 25.1,
+            "reb": 4.5,
+            "stl": 1.5,
+            "to": 2.8
+          },
+          "tg": 5
+        },
+        "Evan Mobley": {
+          "gp": 13,
+          "l5": {
+            "ast": 1.0,
+            "blk": 1.0,
+            "fg3": 0.0,
+            "fg3a": 1.0,
+            "fg_pct": 12.5,
+            "fga": 8.0,
+            "fgm": 1.0,
+            "fta": 0.0,
+            "ftm": 0.0,
+            "min": 25.0,
+            "pts": 2.0,
+            "reb": 6.0,
+            "stl": 0.0,
+            "to": 2.0
+          },
+          "n": 1,
+          "season": {
+            "ast": 3.4,
+            "blk": 1.1,
+            "fg3": 1.8,
+            "fg3a": 3.8,
+            "fg_pct": 53.1,
+            "fga": 11.2,
+            "fgm": 5.9,
+            "fta": 3.5,
+            "ftm": 2.2,
+            "min": 31.5,
+            "pts": 15.8,
+            "reb": 7.2,
+            "stl": 0.5,
+            "to": 1.5
+          },
+          "tg": 5
+        },
+        "Peyton Watson": {
+          "gp": 20,
+          "l5": {
+            "ast": 1.4,
+            "blk": 0.6,
+            "fg3": 1.6,
+            "fg3a": 5.0,
+            "fg_pct": 44.8,
+            "fga": 11.6,
+            "fgm": 5.2,
+            "fta": 2.2,
+            "ftm": 1.2,
+            "min": 27.2,
+            "pts": 13.2,
+            "reb": 3.2,
+            "stl": 1.2,
+            "to": 0.8
+          },
+          "n": 5,
+          "season": {
+            "ast": 2.2,
+            "blk": 1.5,
+            "fg3": 1.3,
+            "fg3a": 4.3,
+            "fg_pct": 41.3,
+            "fga": 10.3,
+            "fgm": 4.2,
+            "fta": 2.4,
+            "ftm": 1.4,
+            "min": 27.6,
+            "pts": 11.2,
+            "reb": 4.5,
+            "stl": 0.9,
+            "to": 1.6
+          },
+          "tg": 5
+        },
+        "Sam Merrill": {
+          "gp": 18,
+          "l5": {
+            "ast": 2.6,
+            "blk": 0.4,
+            "fg3": 2.0,
+            "fg3a": 4.4,
+            "fg_pct": 51.5,
+            "fga": 6.6,
+            "fgm": 3.4,
+            "fta": 0.4,
+            "ftm": 0.4,
+            "min": 23.2,
+            "pts": 9.2,
+            "reb": 2.0,
+            "stl": 0.8,
+            "to": 0.4
+          },
+          "n": 5,
+          "season": {
+            "ast": 2.0,
+            "blk": 0.2,
+            "fg3": 1.7,
+            "fg3a": 4.8,
+            "fg_pct": 41.0,
+            "fga": 6.5,
+            "fgm": 2.7,
+            "fta": 1.2,
+            "ftm": 1.1,
+            "min": 23.4,
+            "pts": 8.1,
+            "reb": 2.7,
+            "stl": 0.9,
+            "to": 0.4
+          },
+          "tg": 5
+        },
+        "Stephen Curry": {
+          "gp": 12,
+          "l5": {
+            "ast": 4.5,
+            "blk": 0.5,
+            "fg3": 7.5,
+            "fg3a": 12.0,
+            "fg_pct": 58.3,
+            "fga": 18.0,
+            "fgm": 10.5,
+            "fta": 7.0,
+            "ftm": 6.5,
+            "min": 29.0,
+            "pts": 35.0,
+            "reb": 1.5,
+            "stl": 1.0,
+            "to": 3.5
+          },
+          "n": 2,
+          "season": {
+            "ast": 4.0,
+            "blk": 0.2,
+            "fg3": 4.8,
+            "fg3a": 9.8,
+            "fg_pct": 51.5,
+            "fga": 16.3,
+            "fgm": 8.4,
+            "fta": 7.5,
+            "ftm": 7.3,
+            "min": 26.9,
+            "pts": 29.0,
+            "reb": 3.3,
+            "stl": 0.9,
+            "to": 2.0
+          },
+          "tg": 5
+        },
+        "Yaxel Lendeborg": {
+          "gp": 23,
+          "l5": {
+            "ast": 4.6,
+            "blk": 0.4,
+            "fg3": 1.6,
+            "fg3a": 4.6,
+            "fg_pct": 49.3,
+            "fga": 14.6,
+            "fgm": 7.2,
+            "fta": 5.4,
+            "ftm": 3.8,
+            "min": 32.2,
+            "pts": 19.8,
+            "reb": 8.2,
+            "stl": 0.8,
+            "to": 3.2
+          },
+          "n": 5,
+          "season": {
+            "ast": 3.8,
+            "blk": 0.7,
+            "fg3": 1.8,
+            "fg3a": 5.0,
+            "fg_pct": 46.4,
+            "fga": 14.4,
+            "fgm": 6.7,
+            "fta": 5.3,
+            "ftm": 4.0,
+            "min": 31.8,
+            "pts": 19.2,
+            "reb": 7.6,
+            "stl": 1.0,
+            "to": 3.1
+          },
+          "tg": 5
+        }
+      },
+      "cov": {
+        "players": [
+          13,
+          14
+        ],
+        "skipped": [
+          "Draymond Green REB (ruled OUT)",
+          "Draymond Green AST (ruled OUT)"
+        ],
+        "stats": [
+          34,
+          36
+        ]
+      },
+      "ctx": "Out TOP3: none; Returning: Stephen Curry, Evan Mobley; Depleted: none; missed last game: De'Anthony Melton. Coverage: evaluated 13 of 14 players (34 of 36 player-stats); skipped: Draymond Green REB (ruled OUT), Draymond Green AST (ruled OUT)",
+      "cx": {
+        "Brandin Podziemski|AST|2.5|WIN": {
+          "best_book": "ladbrokes",
+          "best_price": 1.26,
+          "mm_min": 38.88,
+          "mm_mu": 4.251,
+          "n_books": 7,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.7422,
+          "p_pin": 0.7441,
+          "p_wowy": 0.813,
+          "pin_edge_pp": -5.0,
+          "pin_line": 3.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.36,
+          "wowy_keys": "Draymond Green",
+          "wowy_mu": 4.869
+        },
+        "Brandin Podziemski|PTS|9.5|HR80": {
+          "best_book": "tabtouch",
+          "best_price": 1.22,
+          "mm_min": 38.88,
+          "mm_mu": 19.555,
+          "n_books": 14,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.966,
+          "p_pin": 0.8422,
+          "p_wowy": 0.9461,
+          "pin_edge_pp": 0.9,
+          "pin_line": 14.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.107,
+          "wowy_keys": "Draymond Green",
+          "wowy_mu": 18.233
+        },
+        "De'Anthony Melton|AST|1.5|MM90": {
+          "best_book": "pointsbet",
+          "best_price": 1.21,
+          "mm_min": 28.45,
+          "mm_mu": 4.541,
+          "n_books": 5,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.9221,
+          "p_pin": "",
+          "p_wowy": 0.9097,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.134,
+          "wowy_keys": "Draymond Green",
+          "wowy_mu": 4.338
+        },
+        "Donovan Mitchell|PTS|17.5|HR80": {
+          "best_book": "tabtouch",
+          "best_price": 1.23,
+          "mm_min": 34.52,
+          "mm_mu": 28.491,
+          "n_books": 7,
+          "opp_lift": 0.074,
+          "opp_out": "AST1:Draymond Green",
+          "p_mm": 0.9513,
+          "p_pin": 0.8101,
+          "p_wowy": 0.9513,
+          "pin_edge_pp": -1.0,
+          "pin_line": 24.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 28.491
+        },
+        "Evan Mobley|AST|2.5|lean": {
+          "best_book": "bet365",
+          "best_price": 1.58,
+          "mm_min": 29.76,
+          "mm_mu": 3.558,
+          "n_books": 8,
+          "opp_lift": 0.0,
+          "opp_out": "AST1:Draymond Green",
+          "p_mm": 0.6748,
+          "p_pin": "",
+          "p_wowy": 0.6748,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 3.558
+        },
+        "Evan Mobley|PTS|9.5|WIN": {
+          "best_book": "tabtouch",
+          "best_price": 1.29,
+          "mm_min": 29.76,
+          "mm_mu": 14.251,
+          "n_books": 14,
+          "opp_lift": 0.074,
+          "opp_out": "AST1:Draymond Green",
+          "p_mm": 0.7294,
+          "p_pin": 0.7922,
+          "p_wowy": 0.7294,
+          "pin_edge_pp": 0.5,
+          "pin_line": 13.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 14.251
+        },
+        "Evan Mobley|REB|4.5|WIN": {
+          "best_book": "ladbrokes",
+          "best_price": 1.22,
+          "mm_min": 29.76,
+          "mm_mu": 6.207,
+          "n_books": 7,
+          "opp_lift": 0.0,
+          "opp_out": "AST1:Draymond Green",
+          "p_mm": 0.7075,
+          "p_pin": 0.79,
+          "p_wowy": 0.7075,
+          "pin_edge_pp": -3.0,
+          "pin_line": 6.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 6.207
+        },
+        "Peyton Watson|REB|2.5|WIN": {
+          "best_book": "tabtouch",
+          "best_price": 1.21,
+          "mm_min": 27.24,
+          "mm_mu": 4.272,
+          "n_books": 6,
+          "opp_lift": 0.0,
+          "opp_out": "AST1:Draymond Green",
+          "p_mm": 0.7625,
+          "p_pin": 0.7645,
+          "p_wowy": 0.7625,
+          "pin_edge_pp": -6.9,
+          "pin_line": 4.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 4.272
+        },
+        "Sam Merrill|PTS|4.5|WIN": {
+          "best_book": "pointsbet",
+          "best_price": 1.33,
+          "mm_min": 22.96,
+          "mm_mu": 7.098,
+          "n_books": 10,
+          "opp_lift": 0.074,
+          "opp_out": "AST1:Draymond Green",
+          "p_mm": 0.6978,
+          "p_pin": 0.7694,
+          "p_wowy": 0.6978,
+          "pin_edge_pp": 1.7,
+          "pin_line": 7.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 7.098
+        },
+        "Stephen Curry|PTS|19.5|MM90": {
+          "best_book": "betdeluxe",
+          "best_price": 1.28,
+          "mm_min": 28.06,
+          "mm_mu": 33.391,
+          "n_books": 14,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.958,
+          "p_pin": 0.7951,
+          "p_wowy": 0.9138,
+          "pin_edge_pp": 1.4,
+          "pin_line": 25.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.078,
+          "wowy_keys": "Draymond Green",
+          "wowy_mu": 30.318
+        },
+        "Stephen Curry|PTS|23.5|lean": {
+          "best_book": "pointsbet",
+          "best_price": 1.63,
+          "mm_min": 28.06,
+          "mm_mu": 33.391,
+          "n_books": 5,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.8765,
+          "p_pin": 0.6088,
+          "p_wowy": 0.7867,
+          "pin_edge_pp": -0.5,
+          "pin_line": 25.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.078,
+          "wowy_keys": "Draymond Green",
+          "wowy_mu": 30.318
+        },
+        "Yaxel Lendeborg|REB|6.5|L5P": {
+          "best_book": "tabtouch",
+          "best_price": 1.67,
+          "mm_min": 36.35,
+          "mm_mu": 9.023,
+          "n_books": 7,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.7953,
+          "p_pin": 0.5824,
+          "p_wowy": 0.6915,
+          "pin_edge_pp": -5.0,
+          "pin_line": 7.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.006,
+          "wowy_keys": "Draymond Green",
+          "wowy_mu": 8.04
+        },
+        "Yaxel Lendeborg|REB|7.5|lean": {
+          "best_book": "tabtouch",
+          "best_price": 2.12,
+          "mm_min": 36.35,
+          "mm_mu": 9.023,
+          "n_books": 14,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.6788,
+          "p_pin": 0.4649,
+          "p_wowy": 0.5526,
+          "pin_edge_pp": -1.6,
+          "pin_line": 7.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.006,
+          "wowy_keys": "Draymond Green",
+          "wowy_mu": 8.04
+        }
+      },
+      "engine": "nba-session v3.50-p4",
+      "id": "GSW@CLE",
+      "leans": [
+        {
+          "alt": 7.5,
+          "e": 6.8,
+          "f": [
+            "LEAN",
+            "U0",
+            "CUSH",
+            "CAP",
+            "RET-ADJ",
+            "C0.94",
+            "Z0.45",
+            "RET",
+            "PIN-1.6",
+            "BK-sportsbet",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "80% (8/10)",
+          "l5": [
+            9,
+            9,
+            8,
+            8,
+            7
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-10",
+              "out": [
+                "Draymond Green"
+              ]
+            },
+            null,
+            null,
+            null,
+            null
+          ],
+          "o": 2.08,
+          "opp": "CLE 15th fewest REB allowed · pace +0.8",
+          "p": "Yaxel Lendeborg",
+          "pmx": 0.6415,
+          "s": "REB",
+          "st": "2",
+          "std": 7.5,
+          "t": "GSW",
+          "tier": "B"
+        },
+        {
+          "alt": 23.5,
+          "e": 4.3,
+          "f": [
+            "LEAN",
+            "U0",
+            "CUSH",
+            "MU+3%",
+            "OT-ADJ",
+            "MT-",
+            "C0.77",
+            "Z0.54",
+            "PIN-0.5",
+            "TIER-B"
+          ],
+          "gs": 2,
+          "h": "80% (8/10)",
+          "l5": [
+            23,
+            47,
+            null,
+            null,
+            null
+          ],
+          "l5x": [
+            null,
+            null,
+            {
+              "d": "2026-12-01",
+              "dnp": 1
+            },
+            {
+              "d": "2026-11-29",
+              "dnp": 1
+            },
+            {
+              "d": "2026-11-27",
+              "dnp": 1
+            }
+          ],
+          "o": 1.63,
+          "opp": "CLE 4th most PTS allowed · pace +0.8",
+          "p": "Stephen Curry",
+          "pmx": 0.7746,
+          "s": "PTS",
+          "st": "4",
+          "std": 25.5,
+          "t": "GSW",
+          "tier": "B"
+        },
+        {
+          "alt": 2.5,
+          "e": 3.9,
+          "f": [
+            "LEAN",
+            "U0",
+            "[Std?]",
+            "MU+5%",
+            "C0.69",
+            "Z0.65",
+            "OPP-OUT:AST1",
+            "RET1:Thomas",
+            "AVOID",
+            "BK-sportsbet",
+            "TIER-C"
+          ],
+          "gs": 1,
+          "h": "80% (8/10)",
+          "l5": [
+            1,
+            null,
+            null,
+            null,
+            null
+          ],
+          "l5x": [
+            null,
+            {
+              "d": "2026-12-06",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-03",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-01",
+              "dnp": 1
+            },
+            {
+              "d": "2026-11-29",
+              "dnp": 1
+            }
+          ],
+          "o": 1.58,
+          "opp": "GSW 5th most AST allowed · pace +0.8",
+          "p": "Evan Mobley",
+          "pmx": 0.6545,
+          "s": "AST",
+          "st": "4",
+          "std": 3.5,
+          "t": "CLE",
+          "tier": "C"
+        },
+        {
+          "alt": 17.5,
+          "e": 3.8,
+          "f": [
+            "LEAN",
+            "U0",
+            "HR80",
+            "RET-ADJ",
+            "C0.62",
+            "Z1.65",
+            "RET",
+            "PIN-1.0",
+            "OPP-OUT:AST1",
+            "MM90-ALSO",
+            "PMM0.95",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "100% (10/10)",
+          "l5": [
+            20,
+            31,
+            22,
+            27,
+            27
+          ],
+          "l5x": [
+            null,
+            {
+              "d": "2026-12-06",
+              "out": [
+                "Evan Mobley"
+              ]
+            },
+            {
+              "d": "2026-12-03",
+              "out": [
+                "Evan Mobley"
+              ]
+            },
+            {
+              "d": "2026-12-01",
+              "out": [
+                "James Harden",
+                "Evan Mobley"
+              ]
+            },
+            {
+              "d": "2026-11-29",
+              "out": [
+                "Evan Mobley"
+              ]
+            }
+          ],
+          "o": 1.22,
+          "opp": "GSW 14th fewest PTS allowed · pace +0.8",
+          "p": "Donovan Mitchell",
+          "pmx": 0.9103,
+          "s": "PTS",
+          "st": "5",
+          "std": 23.5,
+          "t": "CLE",
+          "tier": "A"
+        },
+        {
+          "alt": 9.5,
+          "e": 4.8,
+          "f": [
+            "LEAN",
+            "U0",
+            "HR80",
+            "MU+3%",
+            "RET-ADJ",
+            "C0.59",
+            "Z1.39",
+            "RET",
+            "PIN+0.9",
+            "BK-ladbrokes",
+            "MM90-ALSO",
+            "PMM0.97",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "100% (10/10)",
+          "l5": [
+            23,
+            12,
+            21,
+            24,
+            16
+          ],
+          "l5x": [
+            null,
+            null,
+            {
+              "d": "2026-12-01",
+              "out": [
+                "Stephen Curry"
+              ]
+            },
+            {
+              "d": "2026-11-29",
+              "out": [
+                "Stephen Curry"
+              ]
+            },
+            {
+              "d": "2026-11-27",
+              "out": [
+                "Stephen Curry"
+              ]
+            }
+          ],
+          "o": 1.2,
+          "opp": "CLE 4th most PTS allowed · pace +0.8",
+          "p": "Brandin Podziemski",
+          "pmx": 0.9431,
+          "s": "PTS",
+          "st": "5",
+          "std": 14.5,
+          "t": "GSW",
+          "tier": "A"
+        },
+        {
+          "alt": 19.5,
+          "e": 4.0,
+          "f": [
+            "LEAN",
+            "U0",
+            "MM90",
+            "PMM0.96",
+            "MU+3%",
+            "OT-ADJ",
+            "MT-",
+            "C0.64",
+            "Z0.85",
+            "PIN+1.4",
+            "BK-sportsbet",
+            "TIER-A"
+          ],
+          "gs": 2,
+          "h": "90% (9/10)",
+          "l5": [
+            23,
+            47,
+            null,
+            null,
+            null
+          ],
+          "l5x": [
+            null,
+            null,
+            {
+              "d": "2026-12-01",
+              "dnp": 1
+            },
+            {
+              "d": "2026-11-29",
+              "dnp": 1
+            },
+            {
+              "d": "2026-11-27",
+              "dnp": 1
+            }
+          ],
+          "o": 1.28,
+          "opp": "CLE 4th most PTS allowed · pace +0.8",
+          "p": "Stephen Curry",
+          "pmx": 0.8751,
+          "s": "PTS",
+          "st": "5",
+          "std": 25.5,
+          "t": "GSW",
+          "tier": "A"
+        },
+        {
+          "alt": 1.5,
+          "e": 1.8,
+          "f": [
+            "LEAN",
+            "U0",
+            "MM90",
+            "PMM0.92",
+            "[Std?]",
+            "MU+5%",
+            "DNP-LAST",
+            "RET-ADJ",
+            "MT+",
+            "C0.41",
+            "Z1.03",
+            "RET",
+            "TIER-A"
+          ],
+          "gs": 3,
+          "h": "90% (9/10)",
+          "kout": {
+            "l5": 0,
+            "names": [
+              "Draymond Green"
+            ]
+          },
+          "l5": [
+            null,
+            3,
+            3,
+            9,
+            3
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-10",
+              "dnp": 1
+            },
+            null,
+            {
+              "d": "2026-12-01",
+              "out": [
+                "Stephen Curry"
+              ]
+            },
+            {
+              "d": "2026-11-29",
+              "out": [
+                "Stephen Curry"
+              ]
+            },
+            {
+              "d": "2026-11-27",
+              "out": [
+                "Stephen Curry"
+              ]
+            }
+          ],
+          "o": 1.21,
+          "opp": "CLE 3rd most AST allowed · pace +0.8",
+          "p": "De'Anthony Melton",
+          "pmx": 0.8903,
+          "s": "AST",
+          "st": "5",
+          "std": 3.5,
+          "t": "GSW",
+          "tier": "A"
+        },
+        {
+          "alt": 6.5,
+          "e": 2.9,
+          "f": [
+            "LEAN",
+            "U0",
+            "L5P",
+            "L5LOW7",
+            "RET-ADJ",
+            "C0.81",
+            "Z1.36",
+            "RET",
+            "PIN-5.0",
+            "BK-ladbrokes",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "90% (9/10)",
+          "l5": [
+            9,
+            9,
+            8,
+            8,
+            7
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-10",
+              "out": [
+                "Draymond Green"
+              ]
+            },
+            null,
+            null,
+            null,
+            null
+          ],
+          "o": 1.58,
+          "opp": "CLE 15th fewest REB allowed · pace +0.8",
+          "p": "Yaxel Lendeborg",
+          "pmx": 0.7567,
+          "s": "REB",
+          "st": "4",
+          "std": 7.5,
+          "t": "GSW",
+          "tier": "B"
+        },
+        {
+          "alt": 9.5,
+          "e": 0.7,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:PTS|bench, close game (spread within 5)|+",
+            "C0.65",
+            "Z0.69",
+            "PIN+0.5",
+            "OPP-OUT:AST1",
+            "TIER-A"
+          ],
+          "gs": 1,
+          "h": "80% (8/10)",
+          "l5": [
+            2,
+            null,
+            null,
+            null,
+            null
+          ],
+          "l5x": [
+            null,
+            {
+              "d": "2026-12-06",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-03",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-01",
+              "dnp": 1
+            },
+            {
+              "d": "2026-11-29",
+              "dnp": 1
+            }
+          ],
+          "o": 1.27,
+          "opp": "GSW 14th fewest PTS allowed · pace +0.8",
+          "p": "Evan Mobley",
+          "pmx": 0.7043,
+          "s": "PTS",
+          "st": "4",
+          "std": 13.5,
+          "t": "CLE",
+          "tier": "A"
+        },
+        {
+          "alt": 4.5,
+          "e": 0.0,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:PTS|bench, close game (spread within 5)|+",
+            "RET-ADJ",
+            "C0.64",
+            "Z0.52",
+            "RET",
+            "PIN+1.7",
+            "OPP-OUT:AST1",
+            "RET2:Mobley",
+            "TIER-A"
+          ],
+          "gs": 1,
+          "h": "70% (7/10)",
+          "l5": [
+            4,
+            5,
+            14,
+            20,
+            3
+          ],
+          "l5x": [
+            null,
+            null,
+            null,
+            {
+              "d": "2026-12-01",
+              "out": [
+                "James Harden"
+              ]
+            },
+            null
+          ],
+          "o": 1.33,
+          "opp": "GSW 14th fewest PTS allowed · pace +0.8",
+          "p": "Sam Merrill",
+          "pmx": 0.6595,
+          "s": "PTS",
+          "st": "4",
+          "std": 7.5,
+          "t": "CLE",
+          "tier": "A"
+        },
+        {
+          "alt": 4.5,
+          "e": -2.7,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:REB-OPPOUT",
+            "WIN:REB|bench, close game (spread within 5)|+",
+            "WIN:REB|FG% cold L5 (-4pp v L10)|+",
+            "C0.71",
+            "Z0.65",
+            "PIN-3.0",
+            "OPP-OUT:AST1",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 1,
+          "h": "80% (8/10)",
+          "l5": [
+            6,
+            null,
+            null,
+            null,
+            null
+          ],
+          "l5x": [
+            null,
+            {
+              "d": "2026-12-06",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-03",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-01",
+              "dnp": 1
+            },
+            {
+              "d": "2026-11-29",
+              "dnp": 1
+            }
+          ],
+          "o": 1.22,
+          "opp": "GSW 9th fewest REB allowed · pace +0.8",
+          "p": "Evan Mobley",
+          "pmx": 0.6811,
+          "s": "REB",
+          "st": "4",
+          "std": 6.5,
+          "t": "CLE",
+          "tier": "A"
+        },
+        {
+          "alt": 2.5,
+          "e": -8.6,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:AST|regular starter (gs >= 4)|+",
+            "[Std?]",
+            "MU+5%",
+            "RET-ADJ",
+            "C0.72",
+            "Z0.52",
+            "RET",
+            "PIN-5.0",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "60% (6/10)",
+          "kout": {
+            "l5": 1,
+            "names": [
+              "Draymond Green"
+            ]
+          },
+          "l5": [
+            7,
+            1,
+            5,
+            2,
+            4
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-10",
+              "out": [
+                "Draymond Green"
+              ]
+            },
+            null,
+            {
+              "d": "2026-12-01",
+              "out": [
+                "Stephen Curry"
+              ]
+            },
+            {
+              "d": "2026-11-29",
+              "out": [
+                "Stephen Curry"
+              ]
+            },
+            {
+              "d": "2026-11-27",
+              "out": [
+                "Stephen Curry"
+              ]
+            }
+          ],
+          "o": 1.26,
+          "opp": "CLE 3rd most AST allowed · pace +0.8",
+          "p": "Brandin Podziemski",
+          "pmx": 0.7225,
+          "s": "AST",
+          "st": "4",
+          "std": 3.5,
+          "t": "GSW",
+          "tier": "A"
+        },
+        {
+          "alt": 2.5,
+          "e": -6.0,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:REB-OPPOUT",
+            "WIN:REB|Pinnacle disagrees (5pp+)|+",
+            "[Std?]",
+            "RET-ADJ",
+            "C0.58",
+            "Z0.83",
+            "RET",
+            "PIN-6.9",
+            "OPP-OUT:AST1",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "80% (8/10)",
+          "l5": [
+            4,
+            4,
+            4,
+            2,
+            2
+          ],
+          "l5x": [
+            null,
+            {
+              "d": "2026-12-06",
+              "out": [
+                "Evan Mobley"
+              ]
+            },
+            {
+              "d": "2026-12-03",
+              "out": [
+                "Evan Mobley"
+              ]
+            },
+            {
+              "d": "2026-12-01",
+              "out": [
+                "Evan Mobley"
+              ]
+            },
+            {
+              "d": "2026-11-29",
+              "out": [
+                "Evan Mobley"
+              ]
+            }
+          ],
+          "o": 1.2,
+          "opp": "GSW 9th fewest REB allowed · pace +0.8",
+          "p": "Peyton Watson",
+          "pmx": 0.7207,
+          "s": "REB",
+          "st": "4",
+          "std": 4.5,
+          "t": "CLE",
+          "tier": "A"
+        }
+      ],
+      "mkt": 233.5,
+      "mkt_o": 1.9,
+      "mkt_u": 1.9,
+      "mx": {
+        "exp_pace": 102.1,
+        "home_spread": -2.5,
+        "lg": {
+          "3PM": 13.1,
+          "AST": 25.9,
+          "PTS": 111.1,
+          "REB": 43.1,
+          "pace": 101.4
+        },
+        "seed": {
+          "CLE": {
+            "conf": "E",
+            "rec": "10-14",
+            "seed": 9
+          },
+          "GSW": {
+            "conf": "W",
+            "rec": "13-10",
+            "seed": 8
+          }
+        },
+        "teams": {
+          "CLE": {
+            "allow100": {
+              "3PM": 13.8,
+              "AST": 27.0,
+              "PTS": 113.8,
+              "REB": 43.1
+            },
+            "allow_rk": {
+              "3PM": 4,
+              "AST": 3,
+              "PTS": 4,
+              "REB": 16
+            },
+            "out": [],
+            "pace": 102.1,
+            "rk": {
+              "ast": 20,
+              "blk": 13,
+              "dreb": 11,
+              "fg3_pct": 14,
+              "fg3a": 9,
+              "fg3m": 7,
+              "fg_pct": 11,
+              "ft_pct": 21,
+              "fta": 16,
+              "net": 21,
+              "opp_fg3_pct": 26,
+              "opp_fg_pct": 20,
+              "oppg": 26,
+              "oreb": 17,
+              "pace": 8,
+              "pf": 20,
+              "ppg": 5,
+              "reb": 14,
+              "stl": 19,
+              "tov": 12,
+              "ts_pct": 8
+            },
+            "v": {
+              "ast": 26.0,
+              "ats": "8-16-0",
+              "ats_away": "3-8-0",
+              "ats_home": "5-8-0",
+              "ats_l10": "3-7-0",
+              "away": "3-8",
+              "blk": 5.1,
+              "dreb": 32.3,
+              "fg3_pct": 35.7,
+              "fg3a": 39.7,
+              "fg3m": 14.2,
+              "fg_pct": 46.4,
+              "ft_pct": 77.1,
+              "fta": 23.7,
+              "gp": 24,
+              "home": "7-6",
+              "l10": "3-7",
+              "net": -2.8,
+              "opp_fg3_pct": 36.9,
+              "opp_fg_pct": 46.8,
+              "oppg": 118.0,
+              "oreb": 11.7,
+              "ou": "13-11-0",
+              "ou_l10": "5-5-0",
+              "pace": 102.3,
+              "pf": 22.0,
+              "ppg": 115.2,
+              "reb": 44.0,
+              "rec": "10-14",
+              "stl": 7.6,
+              "tov": 14.5,
+              "ts_pct": 57.8
+            }
+          },
+          "GSW": {
+            "allow100": {
+              "3PM": 13.2,
+              "AST": 26.9,
+              "PTS": 110.8,
+              "REB": 42.5
+            },
+            "allow_rk": {
+              "3PM": 16,
+              "AST": 5,
+              "PTS": 17,
+              "REB": 22
+            },
+            "out": [
+              {
+                "min": 25.8,
+                "name": "Draymond Green",
+                "roles": [
+                  "AST1"
+                ]
+              }
+            ],
+            "pace": 101.5,
+            "rk": {
+              "ast": 6,
+              "blk": 9,
+              "dreb": 18,
+              "fg3_pct": 6,
+              "fg3a": 6,
+              "fg3m": 2,
+              "fg_pct": 23,
+              "ft_pct": 11,
+              "fta": 16,
+              "net": 16,
+              "opp_fg3_pct": 11,
+              "opp_fg_pct": 15,
+              "oppg": 17,
+              "oreb": 3,
+              "pace": 14,
+              "pf": 12,
+              "ppg": 16,
+              "reb": 10,
+              "stl": 9,
+              "tov": 26,
+              "ts_pct": 12
+            },
+            "v": {
+              "ast": 27.9,
+              "ats": "11-12-0",
+              "ats_away": "3-8-0",
+              "ats_home": "8-4-0",
+              "ats_l10": "3-7-0",
+              "away": "3-8",
+              "blk": 5.3,
+              "dreb": 31.5,
+              "fg3_pct": 36.5,
+              "fg3a": 41.7,
+              "fg3m": 15.2,
+              "fg_pct": 45.0,
+              "ft_pct": 78.6,
+              "fta": 23.7,
+              "gp": 23,
+              "home": "10-2",
+              "l10": "5-5",
+              "net": 0.3,
+              "opp_fg3_pct": 34.7,
+              "opp_fg_pct": 46.3,
+              "oppg": 112.3,
+              "oreb": 13.4,
+              "ou": "11-12-0",
+              "ou_l10": "4-6-0",
+              "pace": 101.5,
+              "pf": 21.2,
+              "ppg": 112.7,
+              "reb": 44.9,
+              "rec": "13-10",
+              "stl": 8.4,
+              "tov": 16.7,
+              "ts_pct": 57.4
+            }
+          }
+        },
+        "win": {
+          "away": 42.1,
+          "home": 57.9,
+          "src": "market"
+        }
+      },
+      "out": {
+        "CLE": [
+          "Nae'Qwan Tomlin (Tomlin was recently re-evaluated, with imaging revealing no significant improvement in the back injury.)",
+          "Norchad Omier (Omier has agreed to a two-way contract with the Timberwolves, Michael Scotto of HoopsHype.com reports.)"
+        ],
+        "GSW": [
+          "Draymond Green (Green (shoulder) is listed as out for Saturday's game in Cleveland.)",
+          "Jimmy Butler III (Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks.)",
+          "Kristaps Porzingis (Porzingis announced on his social media that he's stepping away from basketball.)",
+          "Moses Moody (Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks.)"
+        ]
+      },
+      "picks": [],
+      "proj": null,
+      "q": {
+        "CLE": [
+          "Craig Porter Jr. (Porter (illness) is questionable for Saturday's game against the Warriors.)",
+          "Meleek Thomas (Thomas (illness) is questionable for Saturday's game against the Warriors.)"
+        ],
+        "GSW": [
+          "Charles Bassey (Bassey is questionable for Saturday's game against the Cavaliers due to left quadriceps soreness.)",
+          "De'Anthony Melton (Melton (back) is listed as probable for Saturday's game versus the Cavaliers.)"
+        ]
+      },
+      "ret": {
+        "CLE": [
+          "Evan Mobley"
+        ],
+        "GSW": [
+          "Stephen Curry"
+        ]
+      },
+      "tip": "12:00"
     }
   ],
-  "generated": "2026-12-12T23:05:02Z",
+  "generated": "2026-12-12T23:30:02Z",
   "totals": [
     [
       "MIL@MEM",
@@ -4503,6 +6061,11 @@
       "ORL@PHI",
       null,
       212.5
+    ],
+    [
+      "GSW@CLE",
+      null,
+      233.5
     ]
   ],
   "tz": "Melbourne time (AEDT)"
