@@ -1,50 +1,44 @@
 {
  "note": "Best 3 combos: 0u, tracked only. Product-of-odds price. Frozen at first tip.",
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "sgm": {
-  "SAS@BOS": {
-   "id": "2026-12-12|sgm|SAS@BOS",
-   "date": "2026-12-12",
+  "MIL@MEM": {
+   "id": "2026-12-13|sgm|MIL@MEM",
+   "date": "2026-12-13",
    "kind": "sgm",
-   "game": "SAS@BOS",
+   "game": "MIL@MEM",
    "legs": [
     {
-     "p": "Mitchell Robinson",
-     "t": "BOS",
-     "s": "REB",
-     "alt": 4.5,
-     "o": 1.2,
-     "game": "SAS@BOS",
-     "tip": "12:00"
-    },
-    {
-     "p": "Jayson Tatum",
-     "t": "BOS",
+     "p": "Brayden Burries",
+     "t": "MIL",
      "s": "PTS",
-     "alt": 19.5,
-     "o": 1.22,
-     "game": "SAS@BOS",
-     "tip": "12:00"
+     "alt": 6.5,
+     "o": 1.2,
+     "game": "MIL@MEM",
+     "tip": "09:00"
     },
     {
-     "p": "Neemias Queta",
-     "t": "BOS",
+     "p": "Tyler Herro",
+     "t": "MIL",
      "s": "REB",
-     "alt": 4.5,
-     "o": 1.22,
-     "game": "SAS@BOS",
-     "tip": "12:00"
+     "alt": 2.5,
+     "o": 1.2,
+     "game": "MIL@MEM",
+     "tip": "09:00"
+    },
+    {
+     "p": "Isaiah Stewart",
+     "t": "MEM",
+     "s": "PTS",
+     "alt": 6.5,
+     "o": 1.27,
+     "game": "MIL@MEM",
+     "tip": "09:00"
     }
    ],
-   "price": 1.79,
-   "frozen": true,
-   "result": "L",
-   "settled_price": 1.79,
-   "legs_result": [
-    "W",
-    "L",
-    "W"
-   ]
+   "price": 1.83,
+   "frozen": false,
+   "result": ""
   }
  },
  "xgame": null,
