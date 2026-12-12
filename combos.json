@@ -77,6 +77,44 @@
    "price": 2.03,
    "frozen": false,
    "result": ""
+  },
+  "ORL@PHI": {
+   "id": "2026-12-13|sgm|ORL@PHI",
+   "date": "2026-12-13",
+   "kind": "sgm",
+   "game": "ORL@PHI",
+   "legs": [
+    {
+     "p": "Joel Embiid",
+     "t": "PHI",
+     "s": "REB",
+     "alt": 5.5,
+     "o": 1.2,
+     "game": "ORL@PHI",
+     "tip": "11:30"
+    },
+    {
+     "p": "Desmond Bane",
+     "t": "ORL",
+     "s": "AST",
+     "alt": 1.5,
+     "o": 1.21,
+     "game": "ORL@PHI",
+     "tip": "11:30"
+    },
+    {
+     "p": "Dominick Barlow",
+     "t": "PHI",
+     "s": "PTS",
+     "alt": 4.5,
+     "o": 1.26,
+     "game": "ORL@PHI",
+     "tip": "11:30"
+    }
+   ],
+   "price": 1.83,
+   "frozen": false,
+   "result": ""
   }
  },
  "xgame": null,
