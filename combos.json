@@ -37,15 +37,21 @@
     }
    ],
    "price": 1.79,
-   "frozen": false,
-   "result": ""
+   "frozen": true,
+   "result": "L",
+   "settled_price": 1.79,
+   "legs_result": [
+    "W",
+    "L",
+    "W"
+   ]
   }
  },
  "xgame": null,
  "record": {
   "sgm": {
    "w": 25,
-   "n": 67
+   "n": 68
   },
   "xgame": {
    "w": 4,
@@ -53,6 +59,50 @@
   }
  },
  "recent": [
+  {
+   "id": "2026-12-12|sgm|SAS@BOS",
+   "date": "2026-12-12",
+   "kind": "sgm",
+   "game": "SAS@BOS",
+   "legs": [
+    {
+     "p": "Mitchell Robinson",
+     "t": "BOS",
+     "s": "REB",
+     "alt": 4.5,
+     "o": 1.2,
+     "game": "SAS@BOS",
+     "tip": "12:00"
+    },
+    {
+     "p": "Jayson Tatum",
+     "t": "BOS",
+     "s": "PTS",
+     "alt": 19.5,
+     "o": 1.22,
+     "game": "SAS@BOS",
+     "tip": "12:00"
+    },
+    {
+     "p": "Neemias Queta",
+     "t": "BOS",
+     "s": "REB",
+     "alt": 4.5,
+     "o": 1.22,
+     "game": "SAS@BOS",
+     "tip": "12:00"
+    }
+   ],
+   "price": 1.79,
+   "frozen": true,
+   "result": "L",
+   "settled_price": 1.79,
+   "legs_result": [
+    "W",
+    "L",
+    "W"
+   ]
+  },
   {
    "id": "2026-12-11|xgame",
    "date": "2026-12-11",
@@ -883,50 +933,6 @@
    "frozen": true,
    "result": "L",
    "settled_price": 1.79,
-   "legs_result": [
-    "W",
-    "L",
-    "W"
-   ]
-  },
-  {
-   "id": "2026-12-08|sgm|BKN@CHI",
-   "date": "2026-12-08",
-   "kind": "sgm",
-   "game": "BKN@CHI",
-   "legs": [
-    {
-     "p": "Michael Porter Jr.",
-     "t": "BKN",
-     "s": "PTS",
-     "alt": 15.5,
-     "o": 1.22,
-     "game": "BKN@CHI",
-     "tip": "12:00"
-    },
-    {
-     "p": "Buddy Hield",
-     "t": "CHI",
-     "s": "AST",
-     "alt": 1.5,
-     "o": 1.25,
-     "game": "BKN@CHI",
-     "tip": "12:00"
-    },
-    {
-     "p": "Matas Buzelis",
-     "t": "CHI",
-     "s": "REB",
-     "alt": 3.5,
-     "o": 1.25,
-     "game": "BKN@CHI",
-     "tip": "12:00"
-    }
-   ],
-   "price": 1.91,
-   "frozen": true,
-   "result": "L",
-   "settled_price": 1.91,
    "legs_result": [
     "W",
     "L",
