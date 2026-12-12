@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-12T20:30:02Z",
+ "generated": "2026-12-12T21:40:02Z",
  "date": "2026-12-12",
  "teams": {
   "MEM": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Cedric Coward",
     "Jaylen Wells",
@@ -11,19 +11,26 @@
     "Kris Murray",
     "Zach Edey"
    ],
-   "at": "2026-12-12T20:30:02Z"
+   "at": "2026-12-12T21:40:02Z"
   },
   "MIL": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Tyler Herro",
     "Jaime Jaquez Jr.",
     "Ryan Rollins",
-    "Ousmane Dieng",
+    "Pete Nance",
     "Kel'el Ware"
    ],
-   "at": "2026-12-12T20:30:02Z"
+   "at": "2026-12-12T21:40:02Z"
   }
  },
- "items": {}
+ "items": {
+  "Isaiah Stewart|MEM": 0,
+  "Taylor Hendricks|MEM": 0,
+  "Jaylen Wells|MEM": 1,
+  "Tyler Herro|MIL": 1,
+  "Jaime Jaquez Jr.|MIL": 1,
+  "Brayden Burries|MIL": 0
+ }
 }
