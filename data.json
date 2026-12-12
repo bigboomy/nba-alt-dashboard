@@ -285,6 +285,27 @@
           "wowy_keys": "Kyle Kuzma",
           "wowy_mu": 16.694
         },
+        "Cedric Coward|PTS|13.5|LSR": {
+          "best_book": "tabtouch",
+          "best_price": 1.33,
+          "mm_min": 34.31,
+          "mm_mu": 22.473,
+          "n_books": 5,
+          "opp_lift": 0.074,
+          "opp_out": "SC3:Kyle Kuzma",
+          "p_mm": 0.9096,
+          "p_pin": 0.7668,
+          "p_wowy": 0.8735,
+          "pin_edge_pp": -2.7,
+          "pin_line": 17.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.126,
+          "wowy_keys": "Ty Jerome",
+          "wowy_mu": 21.126
+        },
         "Isaiah Stewart|PTS|6.5|HR80": {
           "best_book": "pointsbet",
           "best_price": 1.27,
@@ -297,6 +318,27 @@
           "p_pin": 0.8078,
           "p_wowy": 0.9588,
           "pin_edge_pp": 2.0,
+          "pin_line": 10.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.3,
+          "wowy_keys": "Ty Jerome",
+          "wowy_mu": 14.151
+        },
+        "Isaiah Stewart|PTS|7.5|LSR": {
+          "best_book": "pointsbet",
+          "best_price": 1.4,
+          "mm_min": 22.4,
+          "mm_mu": 13.039,
+          "n_books": 8,
+          "opp_lift": 0.074,
+          "opp_out": "SC3:Kyle Kuzma",
+          "p_mm": 0.8909,
+          "p_pin": 0.7356,
+          "p_wowy": 0.9278,
+          "pin_edge_pp": 2.1,
           "pin_line": 10.5,
           "v_score": "",
           "v_text": "",
@@ -368,6 +410,27 @@
           "wowy_L": 0.959,
           "wowy_keys": "Kyle Kuzma",
           "wowy_mu": 3.038
+        },
+        "Jaylen Wells|PTS|6.5|LSR": {
+          "best_book": "ladbrokes",
+          "best_price": 1.24,
+          "mm_min": 28.95,
+          "mm_mu": 12.685,
+          "n_books": 3,
+          "opp_lift": 0.074,
+          "opp_out": "SC3:Kyle Kuzma",
+          "p_mm": 0.9035,
+          "p_pin": 0.8188,
+          "p_wowy": 0.8005,
+          "pin_edge_pp": 1.2,
+          "pin_line": 10.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 0.99,
+          "wowy_keys": "Ty Jerome",
+          "wowy_mu": 10.484
         },
         "Jaylen Wells|REB|2.5|lean": {
           "best_book": "tabtouch",
@@ -1053,6 +1116,231 @@
           "std": 4.5,
           "t": "MIL",
           "tier": "A"
+        },
+        {
+          "alt": 7.5,
+          "e": 6.2,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-LEAN",
+            "CUSH",
+            "[ROLE?]",
+            "MU+3%",
+            "C0.72",
+            "Z1.22",
+            "TMO",
+            "PIN+2.1",
+            "OPP-OUT:SC3",
+            "TIER-B"
+          ],
+          "gs": 1,
+          "h": "90% (9/10)",
+          "l5": [
+            8,
+            13,
+            6,
+            9,
+            14
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-08",
+              "out": [
+                "Ty Jerome",
+                "Cameron Boozer"
+              ]
+            },
+            {
+              "d": "2026-12-05",
+              "out": [
+                "Cameron Boozer"
+              ]
+            },
+            {
+              "d": "2026-12-02",
+              "out": [
+                "Cameron Boozer"
+              ]
+            },
+            {
+              "d": "2026-12-01",
+              "out": [
+                "Cameron Boozer"
+              ]
+            },
+            {
+              "d": "2026-11-29",
+              "out": [
+                "Cameron Boozer"
+              ]
+            }
+          ],
+          "o": 1.4,
+          "opp": "MIL 1st most PTS allowed · pace -0.1",
+          "p": "Isaiah Stewart",
+          "pmx": 0.8187,
+          "s": "PTS",
+          "st": "4",
+          "std": 9.5,
+          "t": "MEM",
+          "tier": "B"
+        },
+        {
+          "alt": 13.5,
+          "e": -1.9,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-MM90",
+            "PMM0.91",
+            "[ROLE?]",
+            "MU+3%",
+            "MT+",
+            "C0.74",
+            "Z0.90",
+            "TMO",
+            "PIN-2.7",
+            "OPP-OUT:SC3",
+            "RET2:Edey",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "80% (8/10)",
+          "l5": [
+            17,
+            9,
+            12,
+            24,
+            16
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-08",
+              "out": [
+                "Ty Jerome",
+                "Cameron Boozer"
+              ]
+            },
+            {
+              "d": "2026-12-05",
+              "out": [
+                "Cameron Boozer"
+              ]
+            },
+            {
+              "d": "2026-12-02",
+              "out": [
+                "Cameron Boozer"
+              ]
+            },
+            {
+              "d": "2026-12-01",
+              "out": [
+                "Cameron Boozer"
+              ]
+            },
+            {
+              "d": "2026-11-29",
+              "out": [
+                "Cameron Boozer"
+              ]
+            }
+          ],
+          "o": 1.26,
+          "opp": "MIL 1st most PTS allowed · pace -0.1",
+          "p": "Cedric Coward",
+          "pmx": 0.8733,
+          "s": "PTS",
+          "st": "4",
+          "std": 18.5,
+          "t": "MEM",
+          "tier": "A"
+        },
+        {
+          "alt": 6.5,
+          "e": 2.9,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-MM90",
+            "PMM0.90",
+            "[OUT]",
+            "[ROLE?]",
+            "MU+3%",
+            "C0.62",
+            "Z0.95",
+            "TMO",
+            "PIN+1.2",
+            "OPP-OUT:SC3",
+            "RET2:Edey",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "89% (8/9)",
+          "l5": [
+            7,
+            9,
+            10,
+            5,
+            13
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-08",
+              "out": [
+                "Ty Jerome",
+                "Cameron Boozer"
+              ]
+            },
+            {
+              "d": "2026-12-05",
+              "out": [
+                "Cameron Boozer"
+              ]
+            },
+            {
+              "d": "2026-12-02",
+              "out": [
+                "Cameron Boozer"
+              ]
+            },
+            {
+              "d": "2026-12-01",
+              "out": [
+                "Cameron Boozer"
+              ]
+            },
+            {
+              "d": "2026-11-29",
+              "out": [
+                "Cameron Boozer"
+              ]
+            }
+          ],
+          "o": 1.24,
+          "opp": "MIL 1st most PTS allowed · pace -0.1",
+          "p": "Jaylen Wells",
+          "pmx": 0.8472,
+          "s": "PTS",
+          "st": "5",
+          "std": 10.5,
+          "t": "MEM",
+          "tier": "A"
+        }
+      ],
+      "lsr": [
+        {
+          "n": 3,
+          "out": [
+            "Gary Trent Jr."
+          ],
+          "run": "20261212T213002Z_lsr_MIL-MEM",
+          "utc": "2026-12-12T21:30:02Z"
         }
       ],
       "mkt": 226.5,
