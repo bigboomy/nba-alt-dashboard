@@ -115,9 +115,84 @@
    "price": 1.83,
    "frozen": false,
    "result": ""
+  },
+  "GSW@CLE": {
+   "id": "2026-12-13|sgm|GSW@CLE",
+   "date": "2026-12-13",
+   "kind": "sgm",
+   "game": "GSW@CLE",
+   "legs": [
+    {
+     "p": "Brandin Podziemski",
+     "t": "GSW",
+     "s": "PTS",
+     "alt": 9.5,
+     "o": 1.2,
+     "game": "GSW@CLE",
+     "tip": "12:00"
+    },
+    {
+     "p": "Peyton Watson",
+     "t": "CLE",
+     "s": "REB",
+     "alt": 2.5,
+     "o": 1.2,
+     "game": "GSW@CLE",
+     "tip": "12:00"
+    },
+    {
+     "p": "De'Anthony Melton",
+     "t": "GSW",
+     "s": "AST",
+     "alt": 1.5,
+     "o": 1.21,
+     "game": "GSW@CLE",
+     "tip": "12:00"
+    }
+   ],
+   "price": 1.74,
+   "frozen": false,
+   "result": ""
   }
  },
- "xgame": null,
+ "xgame": {
+  "id": "2026-12-13|xgame",
+  "date": "2026-12-13",
+  "kind": "xgame",
+  "game": "",
+  "legs": [
+   {
+    "p": "Brandin Podziemski",
+    "t": "GSW",
+    "s": "PTS",
+    "alt": 9.5,
+    "o": 1.2,
+    "game": "GSW@CLE",
+    "tip": "12:00"
+   },
+   {
+    "p": "Joel Embiid",
+    "t": "PHI",
+    "s": "REB",
+    "alt": 5.5,
+    "o": 1.2,
+    "game": "ORL@PHI",
+    "tip": "11:30"
+   },
+   {
+    "p": "AJ Dybantsa",
+    "t": "WAS",
+    "s": "REB",
+    "alt": 4.5,
+    "o": 1.22,
+    "game": "CHA@WAS",
+    "tip": "11:00"
+   }
+  ],
+  "price": 1.76,
+  "frozen": false,
+  "result": ""
+ },
  "record": {
   "sgm": {
    "w": 25,
