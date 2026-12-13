@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T19:40:02Z",
+ "generated": "2026-12-13T20:10:02Z",
  "date": "2026-12-13",
  "teams": {
   "BKN": {
@@ -25,7 +25,7 @@
    "at": "2026-12-13T19:40:02Z"
   },
   "OKC": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Jared McCain",
     "Ajay Mitchell",
@@ -33,10 +33,10 @@
     "Alex Caruso",
     "Aday Mara"
    ],
-   "at": "2026-12-13T19:15:02Z"
+   "at": "2026-12-13T20:10:02Z"
   },
   "TOR": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Ja'Kobe Walter",
     "RJ Barrett",
@@ -44,7 +44,7 @@
     "Scottie Barnes",
     "Jakob Poeltl"
    ],
-   "at": "2026-12-13T19:05:02Z"
+   "at": "2026-12-13T20:10:02Z"
   }
  },
  "items": {
@@ -58,6 +58,17 @@
   "Derrick White|BOS": 1,
   "Jayson Tatum|BOS": 1,
   "Paul George|BOS": 0,
-  "Neemias Queta|BOS": 0
+  "Neemias Queta|BOS": 0,
+  "Alex Caruso|OKC": 1,
+  "Kenrich Williams|OKC": 0,
+  "Shai Gilgeous-Alexander|OKC": 1,
+  "Jared McCain|OKC": 1,
+  "Ajay Mitchell|OKC": 1,
+  "Aday Mara|OKC": 1,
+  "Jakob Poeltl|TOR": 1,
+  "RJ Barrett|TOR": 1,
+  "Immanuel Quickley|TOR": 1,
+  "Scottie Barnes|TOR": 1,
+  "Collin Murray-Boyles|TOR": 0
  }
 }
