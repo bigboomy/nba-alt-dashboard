@@ -151,7 +151,7 @@
     }
    ],
    "price": 1.74,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "NYK@MIA": {
@@ -227,6 +227,44 @@
     }
    ],
    "price": 1.77,
+   "frozen": false,
+   "result": ""
+  },
+  "DEN@UTA": {
+   "id": "2026-12-13|sgm|DEN@UTA",
+   "date": "2026-12-13",
+   "kind": "sgm",
+   "game": "DEN@UTA",
+   "legs": [
+    {
+     "p": "Jusuf Nurkic",
+     "t": "UTA",
+     "s": "AST",
+     "alt": 3.5,
+     "o": 1.21,
+     "game": "DEN@UTA",
+     "tip": "13:30"
+    },
+    {
+     "p": "Keyonte George",
+     "t": "UTA",
+     "s": "PTS",
+     "alt": 13.5,
+     "o": 1.22,
+     "game": "DEN@UTA",
+     "tip": "13:30"
+    },
+    {
+     "p": "Ace Bailey",
+     "t": "UTA",
+     "s": "REB",
+     "alt": 3.5,
+     "o": 1.26,
+     "game": "DEN@UTA",
+     "tip": "13:30"
+    }
+   ],
+   "price": 1.86,
    "frozen": false,
    "result": ""
   }
