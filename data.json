@@ -10777,6 +10777,27 @@
           "wowy_keys": "",
           "wowy_mu": 5.428
         },
+        "Brice Sensabaugh|PTS|9.5|LSR": {
+          "best_book": "playup",
+          "best_price": 2.0,
+          "mm_min": 27.12,
+          "mm_mu": 10.375,
+          "n_books": 4,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.5545,
+          "p_pin": "",
+          "p_wowy": 0.5545,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 10.375
+        },
         "Cameron Johnson|PTS|8.5|WIN": {
           "best_book": "pointsbet",
           "best_price": 1.33,
@@ -10818,6 +10839,27 @@
           "wowy_L": 1.0,
           "wowy_keys": "",
           "wowy_mu": 12.164
+        },
+        "DeMar DeRozan|PTS|6.5|LSR": {
+          "best_book": "",
+          "best_price": "",
+          "mm_min": 20.73,
+          "mm_mu": 10.917,
+          "n_books": 0,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.8133,
+          "p_pin": 0.8188,
+          "p_wowy": 0.8133,
+          "pin_edge_pp": 1.2,
+          "pin_line": 10.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 10.917
         },
         "DeMar DeRozan|PTS|7.5|WIN": {
           "best_book": "",
@@ -11375,6 +11417,124 @@
           "std": 3.5,
           "t": "UTA",
           "tier": "A"
+        },
+        {
+          "alt": 9.5,
+          "e": -9.7,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-L5P",
+            "L5LOW12",
+            "RET-ADJ",
+            "MT+",
+            "C1.03",
+            "Z-0.10",
+            "RET",
+            "RET1:Mykhailiuk/Collier",
+            "RU",
+            "TIER-B"
+          ],
+          "gs": 2,
+          "h": "40% (4/10)",
+          "l5": [
+            13,
+            19,
+            12,
+            18,
+            12
+          ],
+          "l5x": [
+            null,
+            {
+              "d": "2026-12-06",
+              "out": [
+                "Lauri Markkanen"
+              ]
+            },
+            {
+              "d": "2026-12-03",
+              "out": [
+                "Lauri Markkanen"
+              ]
+            },
+            {
+              "d": "2026-12-01",
+              "out": [
+                "Lauri Markkanen"
+              ]
+            },
+            {
+              "d": "2026-11-29",
+              "out": [
+                "Lauri Markkanen"
+              ]
+            }
+          ],
+          "o": 1.9,
+          "opp": "DEN 8th most PTS allowed · pace +0.9",
+          "p": "Brice Sensabaugh",
+          "pmx": 0.512,
+          "s": "PTS",
+          "st": "2",
+          "std": 9.5,
+          "t": "UTA",
+          "tier": "B"
+        },
+        {
+          "alt": 6.5,
+          "e": -4.2,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-WIN",
+            "WIN:PTS|fewer shots, hot (FGA -10%, FG% +4pp)|+",
+            "OT-ADJ",
+            "C0.62",
+            "Z0.65",
+            "PIN+1.2",
+            "TIER-A"
+          ],
+          "gs": 0,
+          "h": "60% (6/10)",
+          "l5": [
+            15,
+            19,
+            6,
+            null,
+            6
+          ],
+          "l5x": [
+            null,
+            null,
+            null,
+            {
+              "d": "2026-11-30",
+              "dnp": 1
+            },
+            null
+          ],
+          "o": 1.24,
+          "opp": "UTA 14th most PTS allowed · pace +0.9",
+          "p": "DeMar DeRozan",
+          "pmx": 0.7589,
+          "s": "PTS",
+          "st": "4",
+          "std": 10.5,
+          "t": "DEN",
+          "tier": "A"
+        }
+      ],
+      "lsr": [
+        {
+          "n": 2,
+          "out": [
+            "Svi Mykhailiuk (back)"
+          ],
+          "run": "20261213T015502Z_lsr_DEN-UTA",
+          "utc": "2026-12-13T01:55:02Z"
         }
       ],
       "mkt": null,
