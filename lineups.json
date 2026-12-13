@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T01:35:02Z",
+ "generated": "2026-12-13T01:45:02Z",
  "date": "2026-12-12",
  "teams": {
   "MEM": {
@@ -113,26 +113,26 @@
    "at": "2026-12-13T01:15:02Z"
   },
   "MIN": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Ayo Dosunmu",
-    "Jonathan Kuminga",
     "Bones Hyland",
     "Jaden McDaniels",
+    "Ayo Dosunmu",
+    "Jonathan Kuminga",
     "Rudy Gobert"
    ],
-   "at": "2026-12-13T00:30:02Z"
+   "at": "2026-12-13T01:45:02Z"
   },
   "PHX": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Devin Booker",
     "Dillon Brooks",
-    "Dejounte Murray",
+    "Collin Gillespie",
     "Miles Bridges",
     "Khaman Maluach"
    ],
-   "at": "2026-12-13T00:30:02Z"
+   "at": "2026-12-13T01:45:02Z"
   },
   "DEN": {
    "confirmed": false,
@@ -201,6 +201,18 @@
   "Tyler Herro|MIL": 1,
   "Jaime Jaquez Jr.|MIL": 1,
   "Brayden Burries|MIL": 0,
+  "Rudy Gobert|MIN": 1,
+  "Ayo Dosunmu|MIN": 1,
+  "Jaden McDaniels|MIN": 1,
+  "Jonathan Kuminga|MIN": 1,
+  "Bones Hyland|MIN": 1,
+  "Devin Booker|PHX": 1,
+  "Dillon Brooks|PHX": 1,
+  "Dejounte Murray|PHX": 0,
+  "Miles Bridges|PHX": 1,
+  "Jordan Goodwin|PHX": 0,
+  "Collin Gillespie|PHX": 1,
+  "Khaman Maluach|PHX": 1,
   "Giannis Antetokounmpo|MIA": 1,
   "Andrew Wiggins|MIA": 0,
   "Bobby Portis|MIA": 0,
