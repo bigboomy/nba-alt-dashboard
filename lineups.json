@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T01:45:02Z",
+ "generated": "2026-12-13T02:10:02Z",
  "date": "2026-12-12",
  "teams": {
   "MEM": {
@@ -135,7 +135,7 @@
    "at": "2026-12-13T01:45:02Z"
   },
   "DEN": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Christian Braun",
     "Cameron Johnson",
@@ -143,10 +143,10 @@
     "Aaron Gordon",
     "Nikola Jokić"
    ],
-   "at": "2026-12-13T01:00:02Z"
+   "at": "2026-12-13T02:10:02Z"
   },
   "UTA": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Darryn Peterson",
     "Ace Bailey",
@@ -154,7 +154,7 @@
     "Lauri Markkanen",
     "Jusuf Nurkić"
    ],
-   "at": "2026-12-13T01:00:02Z"
+   "at": "2026-12-13T02:10:02Z"
   },
   "ATL": {
    "confirmed": false,
@@ -187,6 +187,11 @@
   "AJ Dybantsa|WAS": 1,
   "Kyshawn George|WAS": 1,
   "Anthony Davis|WAS": 1,
+  "Cameron Johnson|DEN": 1,
+  "DeMar DeRozan|DEN": 0,
+  "Jusuf Nurkic|UTA": 1,
+  "Keyonte George|UTA": 1,
+  "Ace Bailey|UTA": 1,
   "Donovan Mitchell|CLE": 1,
   "Sam Merrill|CLE": 0,
   "Evan Mobley|CLE": 1,
