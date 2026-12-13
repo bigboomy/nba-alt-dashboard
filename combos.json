@@ -113,7 +113,7 @@
     }
    ],
    "price": 1.83,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "GSW@CLE": {
@@ -189,6 +189,44 @@
     }
    ],
    "price": 1.76,
+   "frozen": false,
+   "result": ""
+  },
+  "MIN@PHX": {
+   "id": "2026-12-13|sgm|MIN@PHX",
+   "date": "2026-12-13",
+   "kind": "sgm",
+   "game": "MIN@PHX",
+   "legs": [
+    {
+     "p": "Jaden McDaniels",
+     "t": "MIN",
+     "s": "REB",
+     "alt": 3.5,
+     "o": 1.2,
+     "game": "MIN@PHX",
+     "tip": "13:00"
+    },
+    {
+     "p": "Jonathan Kuminga",
+     "t": "MIN",
+     "s": "REB",
+     "alt": 3.5,
+     "o": 1.21,
+     "game": "MIN@PHX",
+     "tip": "13:00"
+    },
+    {
+     "p": "Bones Hyland",
+     "t": "MIN",
+     "s": "PTS",
+     "alt": 11.5,
+     "o": 1.22,
+     "game": "MIN@PHX",
+     "tip": "13:00"
+    }
+   ],
+   "price": 1.77,
    "frozen": false,
    "result": ""
   }
