@@ -2676,6 +2676,27 @@
           "wowy_keys": "",
           "wowy_mu": 15.682
         },
+        "Jakob Poeltl|PTS|6.5|LSR": {
+          "best_book": "ladbrokes",
+          "best_price": 1.25,
+          "mm_min": 31.69,
+          "mm_mu": 13.344,
+          "n_books": 3,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.9279,
+          "p_pin": 0.7944,
+          "p_wowy": 0.8576,
+          "pin_edge_pp": -0.6,
+          "pin_line": 10.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 11.427
+        },
         "Jakob Poeltl|REB|5.5|HR80": {
           "best_book": "tabtouch",
           "best_price": 1.23,
@@ -2822,6 +2843,27 @@
           "wowy_L": 1.0,
           "wowy_keys": "",
           "wowy_mu": 20.218
+        },
+        "Scottie Barnes|PTS|19.5|LSR": {
+          "best_book": "tabtouch",
+          "best_price": 1.29,
+          "mm_min": 41.5,
+          "mm_mu": 32.919,
+          "n_books": 15,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.9683,
+          "p_pin": 0.7363,
+          "p_wowy": 0.8913,
+          "pin_edge_pp": -4.5,
+          "pin_line": 25.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 28.189
         },
         "Scottie Barnes|PTS|24.5|lean": {
           "best_book": "playup",
@@ -3846,6 +3888,147 @@
           "std": 1.5,
           "t": "OKC",
           "tier": "A"
+        },
+        {
+          "alt": 19.5,
+          "e": -1.0,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-MM90",
+            "PMM0.97",
+            "[OUT]",
+            "OT-ADJ",
+            "RET-ADJ",
+            "MT+",
+            "C0.72",
+            "Z1.24",
+            "PIN-4.5",
+            "MAIN-U+3.0",
+            "RET2:Barrett",
+            "FO:Murray-Boyles",
+            "BK-sportsbet",
+            "TIER-A"
+          ],
+          "gs": 4,
+          "h": "89% (8/9)",
+          "l5": [
+            27,
+            54,
+            null,
+            39,
+            41
+          ],
+          "l5x": [
+            null,
+            {
+              "d": "2026-12-07",
+              "out": [
+                "RJ Barrett"
+              ]
+            },
+            {
+              "d": "2026-12-02",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-01",
+              "out": [
+                "RJ Barrett"
+              ]
+            },
+            {
+              "d": "2026-11-29",
+              "out": [
+                "RJ Barrett"
+              ]
+            }
+          ],
+          "o": 1.28,
+          "opp": "OKC 12th fewest PTS allowed · pace -1.2",
+          "p": "Scottie Barnes",
+          "pmx": 0.9277,
+          "s": "PTS",
+          "st": "4",
+          "std": 25.5,
+          "t": "TOR",
+          "tier": "A"
+        },
+        {
+          "alt": 6.5,
+          "e": -0.4,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-MM90",
+            "PMM0.93",
+            "RET-ADJ",
+            "C0.57",
+            "Z0.98",
+            "RET",
+            "PIN-0.6",
+            "RET2:Barrett",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "80% (8/10)",
+          "l5": [
+            10,
+            18,
+            16,
+            11,
+            6
+          ],
+          "l5x": [
+            null,
+            {
+              "d": "2026-12-07",
+              "out": [
+                "RJ Barrett"
+              ]
+            },
+            {
+              "d": "2026-12-02",
+              "out": [
+                "Scottie Barnes",
+                "RJ Barrett"
+              ]
+            },
+            {
+              "d": "2026-12-01",
+              "out": [
+                "RJ Barrett"
+              ]
+            },
+            {
+              "d": "2026-11-29",
+              "out": [
+                "RJ Barrett"
+              ]
+            }
+          ],
+          "o": 1.25,
+          "opp": "OKC 12th fewest PTS allowed · pace -1.2",
+          "p": "Jakob Poeltl",
+          "pmx": 0.901,
+          "s": "PTS",
+          "st": "4",
+          "std": 10.5,
+          "t": "TOR",
+          "tier": "A"
+        }
+      ],
+      "lsr": [
+        {
+          "n": 2,
+          "out": [
+            "Collin Murray-Boyles"
+          ],
+          "run": "20261213T192502Z_lsr_TOR-OKC",
+          "utc": "2026-12-13T19:25:02Z"
         }
       ],
       "mkt": 221.5,
