@@ -75,7 +75,7 @@
     }
    ],
    "price": 2.03,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "ORL@PHI": {
@@ -153,6 +153,44 @@
    "price": 1.74,
    "frozen": false,
    "result": ""
+  },
+  "NYK@MIA": {
+   "id": "2026-12-13|sgm|NYK@MIA",
+   "date": "2026-12-13",
+   "kind": "sgm",
+   "game": "NYK@MIA",
+   "legs": [
+    {
+     "p": "Davion Mitchell",
+     "t": "MIA",
+     "s": "PTS",
+     "alt": 8.5,
+     "o": 1.2,
+     "game": "NYK@MIA",
+     "tip": "12:30"
+    },
+    {
+     "p": "Ryan Conwell",
+     "t": "MIA",
+     "s": "PTS",
+     "alt": 4.5,
+     "o": 1.2,
+     "game": "NYK@MIA",
+     "tip": "12:30"
+    },
+    {
+     "p": "Jalen Brunson",
+     "t": "NYK",
+     "s": "REB",
+     "alt": 1.5,
+     "o": 1.22,
+     "game": "NYK@MIA",
+     "tip": "12:30"
+    }
+   ],
+   "price": 1.76,
+   "frozen": false,
+   "result": ""
   }
  },
  "xgame": {
@@ -190,7 +228,7 @@
    }
   ],
   "price": 1.76,
-  "frozen": false,
+  "frozen": true,
   "result": ""
  },
  "record": {
