@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T00:30:02Z",
+ "generated": "2026-12-13T00:40:02Z",
  "date": "2026-12-12",
  "teams": {
   "MEM": {
@@ -69,18 +69,18 @@
    "at": "2026-12-13T00:05:02Z"
   },
   "CLE": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Donovan Mitchell",
-    "Peyton Watson",
+    "Meleek Thomas",
     "James Harden",
     "Evan Mobley",
     "Jarrett Allen"
    ],
-   "at": "2026-12-12T23:30:02Z"
+   "at": "2026-12-13T00:40:02Z"
   },
   "GSW": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Brandin Podziemski",
     "Gui Santos",
@@ -88,7 +88,7 @@
     "Yaxel Lendeborg",
     "Charles Bassey"
    ],
-   "at": "2026-12-12T23:30:02Z"
+   "at": "2026-12-13T00:40:02Z"
   },
   "MIA": {
    "confirmed": false,
@@ -143,6 +143,14 @@
   "AJ Dybantsa|WAS": 1,
   "Kyshawn George|WAS": 1,
   "Anthony Davis|WAS": 1,
+  "Donovan Mitchell|CLE": 1,
+  "Sam Merrill|CLE": 0,
+  "Evan Mobley|CLE": 1,
+  "Peyton Watson|CLE": 0,
+  "Stephen Curry|GSW": 1,
+  "De'Anthony Melton|GSW": 0,
+  "Brandin Podziemski|GSW": 1,
+  "Yaxel Lendeborg|GSW": 1,
   "Isaiah Stewart|MEM": 0,
   "Taylor Hendricks|MEM": 0,
   "Jaylen Wells|MEM": 1,
