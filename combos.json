@@ -189,7 +189,7 @@
     }
    ],
    "price": 1.76,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "MIN@PHX": {
@@ -208,6 +208,15 @@
      "tip": "13:00"
     },
     {
+     "p": "Khaman Maluach",
+     "t": "PHX",
+     "s": "PTS",
+     "alt": 4.5,
+     "o": 1.2,
+     "game": "MIN@PHX",
+     "tip": "13:00"
+    },
+    {
      "p": "Jonathan Kuminga",
      "t": "MIN",
      "s": "REB",
@@ -215,18 +224,9 @@
      "o": 1.21,
      "game": "MIN@PHX",
      "tip": "13:00"
-    },
-    {
-     "p": "Bones Hyland",
-     "t": "MIN",
-     "s": "PTS",
-     "alt": 11.5,
-     "o": 1.22,
-     "game": "MIN@PHX",
-     "tip": "13:00"
     }
    ],
-   "price": 1.77,
+   "price": 1.74,
    "frozen": false,
    "result": ""
   },
@@ -265,6 +265,44 @@
     }
    ],
    "price": 1.86,
+   "frozen": false,
+   "result": ""
+  },
+  "ATL@POR": {
+   "id": "2026-12-13|sgm|ATL@POR",
+   "date": "2026-12-13",
+   "kind": "sgm",
+   "game": "ATL@POR",
+   "legs": [
+    {
+     "p": "Donovan Clingan",
+     "t": "POR",
+     "s": "PTS",
+     "alt": 7.5,
+     "o": 1.2,
+     "game": "ATL@POR",
+     "tip": "14:00"
+    },
+    {
+     "p": "Corey Kispert",
+     "t": "ATL",
+     "s": "PTS",
+     "alt": 5.5,
+     "o": 1.21,
+     "game": "ATL@POR",
+     "tip": "14:00"
+    },
+    {
+     "p": "Jalen Johnson",
+     "t": "ATL",
+     "s": "REB",
+     "alt": 6.5,
+     "o": 1.22,
+     "game": "ATL@POR",
+     "tip": "14:00"
+    }
+   ],
+   "price": 1.77,
    "frozen": false,
    "result": ""
   }
