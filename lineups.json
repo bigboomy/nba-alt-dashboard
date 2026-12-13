@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T01:10:02Z",
+ "generated": "2026-12-13T01:15:02Z",
  "date": "2026-12-12",
  "teams": {
   "MEM": {
@@ -102,15 +102,15 @@
    "at": "2026-12-13T01:10:02Z"
   },
   "NYK": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Josh Hart",
     "Mikal Bridges",
+    "Josh Hart",
     "Jalen Brunson",
     "OG Anunoby",
     "Karl-Anthony Towns"
    ],
-   "at": "2026-12-13T00:05:02Z"
+   "at": "2026-12-13T01:15:02Z"
   },
   "MIN": {
    "confirmed": false,
@@ -184,6 +184,10 @@
   "Bobby Portis|MIA": 0,
   "Davion Mitchell|MIA": 1,
   "Ryan Conwell|MIA": 0,
+  "Karl-Anthony Towns|NYK": 1,
+  "Mikal Bridges|NYK": 1,
+  "Landry Shamet|NYK": 0,
+  "Jalen Brunson|NYK": 1,
   "Desmond Bane|ORL": 1,
   "Wendell Carter Jr.|ORL": 1,
   "Jalen Suggs|ORL": 1,
