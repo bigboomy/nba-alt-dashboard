@@ -113,7 +113,7 @@
     }
    ],
    "price": 1.76,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "HOU@CHI": {
@@ -151,6 +151,44 @@
     }
    ],
    "price": 1.76,
+   "frozen": false,
+   "result": ""
+  },
+  "LAC@SAS": {
+   "id": "2026-12-14|sgm|LAC@SAS",
+   "date": "2026-12-14",
+   "kind": "sgm",
+   "game": "LAC@SAS",
+   "legs": [
+    {
+     "p": "Rui Hachimura",
+     "t": "LAC",
+     "s": "PTS",
+     "alt": 7.5,
+     "o": 1.21,
+     "game": "LAC@SAS",
+     "tip": "11:00"
+    },
+    {
+     "p": "Victor Wembanyama",
+     "t": "SAS",
+     "s": "AST",
+     "alt": 1.5,
+     "o": 1.21,
+     "game": "LAC@SAS",
+     "tip": "11:00"
+    },
+    {
+     "p": "Derrick Jones Jr.",
+     "t": "LAC",
+     "s": "REB",
+     "alt": 2.5,
+     "o": 1.22,
+     "game": "LAC@SAS",
+     "tip": "11:00"
+    }
+   ],
+   "price": 1.79,
    "frozen": false,
    "result": ""
   }
