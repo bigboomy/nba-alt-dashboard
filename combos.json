@@ -115,6 +115,44 @@
    "price": 1.73,
    "frozen": false,
    "result": ""
+  },
+  "WAS@BOS": {
+   "id": "2026-12-15|sgm|WAS@BOS",
+   "date": "2026-12-15",
+   "kind": "sgm",
+   "game": "WAS@BOS",
+   "legs": [
+    {
+     "p": "Anthony Davis",
+     "t": "WAS",
+     "s": "REB",
+     "alt": 7.5,
+     "o": 1.24,
+     "game": "WAS@BOS",
+     "tip": "11:30"
+    },
+    {
+     "p": "Alexandre Sarr",
+     "t": "WAS",
+     "s": "PTS",
+     "alt": 4.5,
+     "o": 1.26,
+     "game": "WAS@BOS",
+     "tip": "11:30"
+    },
+    {
+     "p": "Trae Young",
+     "t": "WAS",
+     "s": "PTS",
+     "alt": 11.5,
+     "o": 1.28,
+     "game": "WAS@BOS",
+     "tip": "11:30"
+    }
+   ],
+   "price": 2.0,
+   "frozen": false,
+   "result": ""
   }
  },
  "xgame": {
