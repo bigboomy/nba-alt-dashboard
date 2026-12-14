@@ -151,7 +151,7 @@
     }
    ],
    "price": 1.76,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "LAC@SAS": {
@@ -189,6 +189,44 @@
     }
    ],
    "price": 1.79,
+   "frozen": true,
+   "result": ""
+  },
+  "NOP@SAC": {
+   "id": "2026-12-14|sgm|NOP@SAC",
+   "date": "2026-12-14",
+   "kind": "sgm",
+   "game": "NOP@SAC",
+   "legs": [
+    {
+     "p": "Jalen Green",
+     "t": "NOP",
+     "s": "PTS",
+     "alt": 9.5,
+     "o": 1.2,
+     "game": "NOP@SAC",
+     "tip": "13:00"
+    },
+    {
+     "p": "Domantas Sabonis",
+     "t": "SAC",
+     "s": "PTS",
+     "alt": 9.5,
+     "o": 1.22,
+     "game": "NOP@SAC",
+     "tip": "13:00"
+    },
+    {
+     "p": "Yves Missi",
+     "t": "NOP",
+     "s": "REB",
+     "alt": 3.5,
+     "o": 1.24,
+     "game": "NOP@SAC",
+     "tip": "13:00"
+    }
+   ],
+   "price": 1.82,
    "frozen": false,
    "result": ""
   }
