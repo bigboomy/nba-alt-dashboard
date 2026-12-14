@@ -38,7 +38,13 @@
    ],
    "price": 1.77,
    "frozen": true,
-   "result": ""
+   "result": "W",
+   "settled_price": 1.48,
+   "legs_result": [
+    "VOID",
+    "W",
+    "W"
+   ]
   },
   "TOR@OKC": {
    "id": "2026-12-14|sgm|TOR@OKC",
@@ -76,7 +82,13 @@
    ],
    "price": 1.73,
    "frozen": true,
-   "result": ""
+   "result": "W",
+   "settled_price": 1.73,
+   "legs_result": [
+    "W",
+    "W",
+    "W"
+   ]
   },
   "DET@IND": {
    "id": "2026-12-14|sgm|DET@IND",
@@ -114,7 +126,13 @@
    ],
    "price": 1.76,
    "frozen": true,
-   "result": ""
+   "result": "W",
+   "settled_price": 1.76,
+   "legs_result": [
+    "W",
+    "W",
+    "W"
+   ]
   },
   "HOU@CHI": {
    "id": "2026-12-14|sgm|HOU@CHI",
@@ -152,7 +170,13 @@
    ],
    "price": 1.76,
    "frozen": true,
-   "result": ""
+   "result": "W",
+   "settled_price": 1.76,
+   "legs_result": [
+    "W",
+    "W",
+    "W"
+   ]
   },
   "LAC@SAS": {
    "id": "2026-12-14|sgm|LAC@SAS",
@@ -190,7 +214,13 @@
    ],
    "price": 1.79,
    "frozen": true,
-   "result": ""
+   "result": "W",
+   "settled_price": 1.79,
+   "legs_result": [
+    "W",
+    "W",
+    "W"
+   ]
   },
   "NOP@SAC": {
    "id": "2026-12-14|sgm|NOP@SAC",
@@ -227,15 +257,21 @@
     }
    ],
    "price": 1.82,
-   "frozen": false,
-   "result": ""
+   "frozen": true,
+   "result": "L",
+   "settled_price": 1.82,
+   "legs_result": [
+    "L",
+    "L",
+    "W"
+   ]
   }
  },
  "xgame": null,
  "record": {
   "sgm": {
-   "w": 29,
-   "n": 76
+   "w": 34,
+   "n": 82
   },
   "xgame": {
    "w": 5,
@@ -243,6 +279,270 @@
   }
  },
  "recent": [
+  {
+   "id": "2026-12-14|sgm|TOR@OKC",
+   "date": "2026-12-14",
+   "kind": "sgm",
+   "game": "TOR@OKC",
+   "legs": [
+    {
+     "p": "Ajay Mitchell",
+     "t": "OKC",
+     "s": "PTS",
+     "alt": 11.5,
+     "o": 1.2,
+     "game": "TOR@OKC",
+     "tip": "07:30"
+    },
+    {
+     "p": "Alex Caruso",
+     "t": "OKC",
+     "s": "PTS",
+     "alt": 4.5,
+     "o": 1.2,
+     "game": "TOR@OKC",
+     "tip": "07:30"
+    },
+    {
+     "p": "Jakob Poeltl",
+     "t": "TOR",
+     "s": "REB",
+     "alt": 5.5,
+     "o": 1.2,
+     "game": "TOR@OKC",
+     "tip": "07:30"
+    }
+   ],
+   "price": 1.73,
+   "frozen": true,
+   "result": "W",
+   "settled_price": 1.73,
+   "legs_result": [
+    "W",
+    "W",
+    "W"
+   ]
+  },
+  {
+   "id": "2026-12-14|sgm|NOP@SAC",
+   "date": "2026-12-14",
+   "kind": "sgm",
+   "game": "NOP@SAC",
+   "legs": [
+    {
+     "p": "Jalen Green",
+     "t": "NOP",
+     "s": "PTS",
+     "alt": 9.5,
+     "o": 1.2,
+     "game": "NOP@SAC",
+     "tip": "13:00"
+    },
+    {
+     "p": "Domantas Sabonis",
+     "t": "SAC",
+     "s": "PTS",
+     "alt": 9.5,
+     "o": 1.22,
+     "game": "NOP@SAC",
+     "tip": "13:00"
+    },
+    {
+     "p": "Yves Missi",
+     "t": "NOP",
+     "s": "REB",
+     "alt": 3.5,
+     "o": 1.24,
+     "game": "NOP@SAC",
+     "tip": "13:00"
+    }
+   ],
+   "price": 1.82,
+   "frozen": true,
+   "result": "L",
+   "settled_price": 1.82,
+   "legs_result": [
+    "L",
+    "L",
+    "W"
+   ]
+  },
+  {
+   "id": "2026-12-14|sgm|LAC@SAS",
+   "date": "2026-12-14",
+   "kind": "sgm",
+   "game": "LAC@SAS",
+   "legs": [
+    {
+     "p": "Rui Hachimura",
+     "t": "LAC",
+     "s": "PTS",
+     "alt": 7.5,
+     "o": 1.21,
+     "game": "LAC@SAS",
+     "tip": "11:00"
+    },
+    {
+     "p": "Victor Wembanyama",
+     "t": "SAS",
+     "s": "AST",
+     "alt": 1.5,
+     "o": 1.21,
+     "game": "LAC@SAS",
+     "tip": "11:00"
+    },
+    {
+     "p": "Derrick Jones Jr.",
+     "t": "LAC",
+     "s": "REB",
+     "alt": 2.5,
+     "o": 1.22,
+     "game": "LAC@SAS",
+     "tip": "11:00"
+    }
+   ],
+   "price": 1.79,
+   "frozen": true,
+   "result": "W",
+   "settled_price": 1.79,
+   "legs_result": [
+    "W",
+    "W",
+    "W"
+   ]
+  },
+  {
+   "id": "2026-12-14|sgm|HOU@CHI",
+   "date": "2026-12-14",
+   "kind": "sgm",
+   "game": "HOU@CHI",
+   "legs": [
+    {
+     "p": "Alperen Sengun",
+     "t": "HOU",
+     "s": "PTS",
+     "alt": 15.5,
+     "o": 1.2,
+     "game": "HOU@CHI",
+     "tip": "10:00"
+    },
+    {
+     "p": "Tre Jones",
+     "t": "CHI",
+     "s": "PTS",
+     "alt": 7.5,
+     "o": 1.2,
+     "game": "HOU@CHI",
+     "tip": "10:00"
+    },
+    {
+     "p": "Kevin Durant",
+     "t": "HOU",
+     "s": "PTS",
+     "alt": 14.5,
+     "o": 1.22,
+     "game": "HOU@CHI",
+     "tip": "10:00"
+    }
+   ],
+   "price": 1.76,
+   "frozen": true,
+   "result": "W",
+   "settled_price": 1.76,
+   "legs_result": [
+    "W",
+    "W",
+    "W"
+   ]
+  },
+  {
+   "id": "2026-12-14|sgm|DET@IND",
+   "date": "2026-12-14",
+   "kind": "sgm",
+   "game": "DET@IND",
+   "legs": [
+    {
+     "p": "Ausar Thompson",
+     "t": "DET",
+     "s": "PTS",
+     "alt": 6.5,
+     "o": 1.2,
+     "game": "DET@IND",
+     "tip": "09:00"
+    },
+    {
+     "p": "Pascal Siakam",
+     "t": "IND",
+     "s": "AST",
+     "alt": 1.5,
+     "o": 1.2,
+     "game": "DET@IND",
+     "tip": "09:00"
+    },
+    {
+     "p": "John Collins",
+     "t": "DET",
+     "s": "PTS",
+     "alt": 8.5,
+     "o": 1.22,
+     "game": "DET@IND",
+     "tip": "09:00"
+    }
+   ],
+   "price": 1.76,
+   "frozen": true,
+   "result": "W",
+   "settled_price": 1.76,
+   "legs_result": [
+    "W",
+    "W",
+    "W"
+   ]
+  },
+  {
+   "id": "2026-12-14|sgm|BOS@BKN",
+   "date": "2026-12-14",
+   "kind": "sgm",
+   "game": "BOS@BKN",
+   "legs": [
+    {
+     "p": "Neemias Queta",
+     "t": "BOS",
+     "s": "REB",
+     "alt": 4.5,
+     "o": 1.2,
+     "game": "BOS@BKN",
+     "tip": "07:00"
+    },
+    {
+     "p": "Mikel Brown Jr.",
+     "t": "BKN",
+     "s": "PTS",
+     "alt": 8.5,
+     "o": 1.21,
+     "game": "BOS@BKN",
+     "tip": "07:00"
+    },
+    {
+     "p": "Jayson Tatum",
+     "t": "BOS",
+     "s": "PTS",
+     "alt": 19.5,
+     "o": 1.22,
+     "game": "BOS@BKN",
+     "tip": "07:00"
+    }
+   ],
+   "price": 1.77,
+   "frozen": true,
+   "result": "W",
+   "settled_price": 1.48,
+   "legs_result": [
+    "VOID",
+    "W",
+    "W"
+   ]
+  },
   {
    "id": "2026-12-13|xgame",
    "date": "2026-12-13",
@@ -857,270 +1157,6 @@
     "W",
     "W",
     "L"
-   ]
-  },
-  {
-   "id": "2026-12-11|sgm|OKC@PHX",
-   "date": "2026-12-11",
-   "kind": "sgm",
-   "game": "OKC@PHX",
-   "legs": [
-    {
-     "p": "Ajay Mitchell",
-     "t": "OKC",
-     "s": "PTS",
-     "alt": 11.5,
-     "o": 1.2,
-     "game": "OKC@PHX",
-     "tip": "13:00"
-    },
-    {
-     "p": "Khaman Maluach",
-     "t": "PHX",
-     "s": "PTS",
-     "alt": 4.5,
-     "o": 1.2,
-     "game": "OKC@PHX",
-     "tip": "13:00"
-    },
-    {
-     "p": "Aday Mara",
-     "t": "OKC",
-     "s": "PTS",
-     "alt": 6.5,
-     "o": 1.22,
-     "game": "OKC@PHX",
-     "tip": "13:00"
-    }
-   ],
-   "price": 1.76,
-   "frozen": true,
-   "result": "L",
-   "settled_price": 1.76,
-   "legs_result": [
-    "W",
-    "L",
-    "W"
-   ]
-  },
-  {
-   "id": "2026-12-11|sgm|NYK@CHA",
-   "date": "2026-12-11",
-   "kind": "sgm",
-   "game": "NYK@CHA",
-   "legs": [
-    {
-     "p": "Jalen Brunson",
-     "t": "NYK",
-     "s": "REB",
-     "alt": 1.5,
-     "o": 1.21,
-     "game": "NYK@CHA",
-     "tip": "11:00"
-    },
-    {
-     "p": "Grayson Allen",
-     "t": "CHA",
-     "s": "REB",
-     "alt": 1.5,
-     "o": 1.22,
-     "game": "NYK@CHA",
-     "tip": "11:00"
-    },
-    {
-     "p": "Karl-Anthony Towns",
-     "t": "NYK",
-     "s": "PTS",
-     "alt": 14.5,
-     "o": 1.22,
-     "game": "NYK@CHA",
-     "tip": "11:00"
-    }
-   ],
-   "price": 1.8,
-   "frozen": true,
-   "result": "L",
-   "settled_price": 1.8,
-   "legs_result": [
-    "L",
-    "W",
-    "W"
-   ]
-  },
-  {
-   "id": "2026-12-11|sgm|NOP@BKN",
-   "date": "2026-12-11",
-   "kind": "sgm",
-   "game": "NOP@BKN",
-   "legs": [
-    {
-     "p": "Egor Demin",
-     "t": "BKN",
-     "s": "PTS",
-     "alt": 4.5,
-     "o": 1.2,
-     "game": "NOP@BKN",
-     "tip": "11:30"
-    },
-    {
-     "p": "Jalen Green",
-     "t": "NOP",
-     "s": "PTS",
-     "alt": 8.5,
-     "o": 1.22,
-     "game": "NOP@BKN",
-     "tip": "11:30"
-    },
-    {
-     "p": "Trey Murphy III",
-     "t": "NOP",
-     "s": "AST",
-     "alt": 1.5,
-     "o": 1.24,
-     "game": "NOP@BKN",
-     "tip": "11:30"
-    }
-   ],
-   "price": 1.82,
-   "frozen": true,
-   "result": "W",
-   "settled_price": 1.82,
-   "legs_result": [
-    "W",
-    "W",
-    "W"
-   ]
-  },
-  {
-   "id": "2026-12-11|sgm|MIN@SAC",
-   "date": "2026-12-11",
-   "kind": "sgm",
-   "game": "MIN@SAC",
-   "legs": [
-    {
-     "p": "Domantas Sabonis",
-     "t": "SAC",
-     "s": "REB",
-     "alt": 7.5,
-     "o": 1.2,
-     "game": "MIN@SAC",
-     "tip": "14:00"
-    },
-    {
-     "p": "Maxime Raynaud",
-     "t": "SAC",
-     "s": "REB",
-     "alt": 2.5,
-     "o": 1.2,
-     "game": "MIN@SAC",
-     "tip": "14:00"
-    },
-    {
-     "p": "De'Andre Hunter",
-     "t": "SAC",
-     "s": "PTS",
-     "alt": 9.5,
-     "o": 1.22,
-     "game": "MIN@SAC",
-     "tip": "14:00"
-    }
-   ],
-   "price": 1.76,
-   "frozen": true,
-   "result": "W",
-   "settled_price": 1.76,
-   "legs_result": [
-    "W",
-    "W",
-    "W"
-   ]
-  },
-  {
-   "id": "2026-12-11|sgm|IND@WAS",
-   "date": "2026-12-11",
-   "kind": "sgm",
-   "game": "IND@WAS",
-   "legs": [
-    {
-     "p": "Kelly Oubre Jr.",
-     "t": "IND",
-     "s": "PTS",
-     "alt": 7.5,
-     "o": 1.2,
-     "game": "IND@WAS",
-     "tip": "11:00"
-    },
-    {
-     "p": "T.J. McConnell",
-     "t": "IND",
-     "s": "PTS",
-     "alt": 4.5,
-     "o": 1.2,
-     "game": "IND@WAS",
-     "tip": "11:00"
-    },
-    {
-     "p": "AJ Dybantsa",
-     "t": "WAS",
-     "s": "REB",
-     "alt": 4.5,
-     "o": 1.22,
-     "game": "IND@WAS",
-     "tip": "11:00"
-    }
-   ],
-   "price": 1.76,
-   "frozen": true,
-   "result": "L",
-   "settled_price": 1.76,
-   "legs_result": [
-    "W",
-    "L",
-    "W"
-   ]
-  },
-  {
-   "id": "2026-12-11|sgm|HOU@LAC",
-   "date": "2026-12-11",
-   "kind": "sgm",
-   "game": "HOU@LAC",
-   "legs": [
-    {
-     "p": "Alperen Sengun",
-     "t": "HOU",
-     "s": "PTS",
-     "alt": 14.5,
-     "o": 1.2,
-     "game": "HOU@LAC",
-     "tip": "14:30"
-    },
-    {
-     "p": "Jabari Smith Jr.",
-     "t": "HOU",
-     "s": "PTS",
-     "alt": 8.5,
-     "o": 1.2,
-     "game": "HOU@LAC",
-     "tip": "14:30"
-    },
-    {
-     "p": "Kevin Durant",
-     "t": "HOU",
-     "s": "PTS",
-     "alt": 14.5,
-     "o": 1.21,
-     "game": "HOU@LAC",
-     "tip": "14:30"
-    }
-   ],
-   "price": 1.74,
-   "frozen": true,
-   "result": "W",
-   "settled_price": 1.74,
-   "legs_result": [
-    "W",
-    "W",
-    "W"
    ]
   }
  ]
