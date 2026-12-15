@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T01:30:02Z",
+ "generated": "2026-12-15T01:35:02Z",
  "date": "2026-12-14",
  "teams": {
   "BKN": {
@@ -179,18 +179,18 @@
    "at": "2026-12-15T01:15:02Z"
   },
   "ATL": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Nickeil Alexander-Walker",
     "Dyson Daniels",
     "Kingston Flemings",
-    "Aaron Wiggins",
+    "Luguentz Dort",
     "Onyeka Okongwu"
    ],
-   "at": "2026-12-15T00:35:02Z"
+   "at": "2026-12-15T01:35:02Z"
   },
   "PHX": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Devin Booker",
     "Dillon Brooks",
@@ -198,7 +198,7 @@
     "Miles Bridges",
     "Khaman Maluach"
    ],
-   "at": "2026-12-15T00:35:02Z"
+   "at": "2026-12-15T01:35:02Z"
   },
   "MIN": {
    "confirmed": false,
@@ -246,6 +246,14 @@
   }
  },
  "items": {
+  "Luguentz Dort|ATL": 1,
+  "Aaron Wiggins|ATL": 0,
+  "Onyeka Okongwu|ATL": 1,
+  "Dyson Daniels|ATL": 1,
+  "Kingston Flemings|ATL": 1,
+  "Dillon Brooks|PHX": 1,
+  "Miles Bridges|PHX": 1,
+  "Jordan Goodwin|PHX": 0,
   "Julius Randle|BKN": 1,
   "Day'Ron Sharpe|BKN": 1,
   "Noah Clowney|BKN": 1,
