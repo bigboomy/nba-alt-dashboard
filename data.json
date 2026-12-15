@@ -15550,6 +15550,48 @@
           "wowy_keys": "",
           "wowy_mu": 4.219
         },
+        "LaMelo Ball|PTS|11.5|LSR": {
+          "best_book": "tabtouch",
+          "best_price": 1.26,
+          "mm_min": 35.48,
+          "mm_mu": 21.942,
+          "n_books": 8,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.9466,
+          "p_pin": 0.8243,
+          "p_wowy": 0.8477,
+          "pin_edge_pp": 0.5,
+          "pin_line": 16.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 18.022
+        },
+        "LaMelo Ball|PTS|15.5|LSR": {
+          "best_book": "pointsbet",
+          "best_price": 1.69,
+          "mm_min": 35.48,
+          "mm_mu": 21.942,
+          "n_books": 5,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.8147,
+          "p_pin": 0.5944,
+          "p_wowy": 0.6216,
+          "pin_edge_pp": 0.3,
+          "pin_line": 16.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 18.022
+        },
         "Rudy Gobert|PTS|5.5|HR80": {
           "best_book": "ladbrokes",
           "best_price": 1.22,
@@ -16353,6 +16395,132 @@
           "std": 4.5,
           "t": "UTA",
           "tier": "A"
+        },
+        {
+          "alt": 15.5,
+          "e": 5.4,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-LEAN",
+            "CUSH",
+            "[ROLE?]",
+            "DNP-LAST",
+            "C0.88",
+            "Z0.40",
+            "TMO",
+            "PIN+0.3",
+            "TIER-B"
+          ],
+          "gs": 0,
+          "h": "80% (8/10)",
+          "l5": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-12",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-10",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-06",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-02",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-01",
+              "dnp": 1
+            }
+          ],
+          "o": 1.69,
+          "opp": "UTA 13th most PTS allowed · pace +2.0",
+          "p": "LaMelo Ball",
+          "pmx": 0.7685,
+          "s": "PTS",
+          "st": "3",
+          "std": 16.5,
+          "t": "MIN",
+          "tier": "B"
+        },
+        {
+          "alt": 11.5,
+          "e": 2.4,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-MM90",
+            "PMM0.95",
+            "[ROLE?]",
+            "DNP-LAST",
+            "C0.65",
+            "Z1.16",
+            "TMO",
+            "PIN+0.5",
+            "TIER-A"
+          ],
+          "gs": 0,
+          "h": "90% (9/10)",
+          "l5": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-12",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-10",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-06",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-02",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-01",
+              "dnp": 1
+            }
+          ],
+          "o": 1.22,
+          "opp": "UTA 13th most PTS allowed · pace +2.0",
+          "p": "LaMelo Ball",
+          "pmx": 0.9155,
+          "s": "PTS",
+          "st": "5",
+          "std": 16.5,
+          "t": "MIN",
+          "tier": "A"
+        }
+      ],
+      "lsr": [
+        {
+          "n": 2,
+          "out": [
+            "LaMelo Ball (back)"
+          ],
+          "run": "20261215T004002Z_lsr_MIN-UTA",
+          "utc": "2026-12-15T00:40:02Z"
         }
       ],
       "mkt": 228.5,
