@@ -15549,6 +15549,27 @@
           "wowy_keys": "",
           "wowy_mu": 4.656
         },
+        "Ace Bailey|REB|3.5|LSR": {
+          "best_book": "tabtouch",
+          "best_price": 1.54,
+          "mm_min": 31.2,
+          "mm_mu": 6.296,
+          "n_books": 9,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.8504,
+          "p_pin": "",
+          "p_wowy": 0.8504,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 6.296
+        },
         "Ayo Dosunmu|PTS|11.5|MM90": {
           "best_book": "tabtouch",
           "best_price": 1.23,
@@ -15590,6 +15611,27 @@
           "wowy_L": 1.0,
           "wowy_keys": "",
           "wowy_mu": 18.478
+        },
+        "Brice Sensabaugh|PTS|10.5|LSR": {
+          "best_book": "pointsbet",
+          "best_price": 1.87,
+          "mm_min": 28.24,
+          "mm_mu": 9.146,
+          "n_books": 3,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.3281,
+          "p_pin": "",
+          "p_wowy": 0.3281,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 9.146
         },
         "Brice Sensabaugh|PTS|11.5|L5P": {
           "best_book": "tabtouch",
@@ -15716,6 +15758,27 @@
           "wowy_L": 1.0,
           "wowy_keys": "",
           "wowy_mu": 5.248
+        },
+        "Jusuf Nurkic|REB|5.5|LSR": {
+          "best_book": "tabtouch",
+          "best_price": 1.28,
+          "mm_min": 21.36,
+          "mm_mu": 10.337,
+          "n_books": 10,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.9102,
+          "p_pin": 0.7749,
+          "p_wowy": 0.9102,
+          "pin_edge_pp": -1.2,
+          "pin_line": 8.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 10.337
         },
         "Keyonte George|REB|3.5|lean": {
           "best_book": "ladbrokes",
@@ -16699,6 +16762,157 @@
           "std": 16.5,
           "t": "MIN",
           "tier": "A"
+        },
+        {
+          "alt": 3.5,
+          "e": 5.8,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-LEAN",
+            "MISS",
+            "[Std?]",
+            "RET-ADJ",
+            "C0.57",
+            "Z1.20",
+            "RET",
+            "RET2:Mykhailiuk",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "90% (9/10)",
+          "l5": [
+            3,
+            2,
+            5,
+            8,
+            6
+          ],
+          "o": 1.5,
+          "opp": "MIN 6th fewest REB allowed · pace +2.0",
+          "p": "Ace Bailey",
+          "pmx": 0.8224,
+          "s": "REB",
+          "st": "4",
+          "std": 4.5,
+          "t": "UTA",
+          "tier": "B"
+        },
+        {
+          "alt": 5.5,
+          "e": 0.3,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-MM90",
+            "PMM0.91",
+            "RET-ADJ",
+            "C0.54",
+            "Z1.25",
+            "RET",
+            "PIN-1.2",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "86% (6/7)",
+          "l5": [
+            11,
+            11,
+            8,
+            4,
+            7
+          ],
+          "l5x": [
+            null,
+            null,
+            {
+              "d": "2026-12-06",
+              "out": [
+                "Lauri Markkanen"
+              ]
+            },
+            {
+              "d": "2026-12-03",
+              "out": [
+                "Lauri Markkanen"
+              ]
+            },
+            {
+              "d": "2026-12-01",
+              "out": [
+                "Lauri Markkanen"
+              ]
+            }
+          ],
+          "o": 1.27,
+          "opp": "MIN 6th fewest REB allowed · pace +2.0",
+          "p": "Jusuf Nurkic",
+          "pmx": 0.8534,
+          "s": "REB",
+          "st": "4",
+          "std": 7.5,
+          "t": "UTA",
+          "tier": "A"
+        },
+        {
+          "alt": 10.5,
+          "e": -11.1,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-L5P",
+            "L5LOW12",
+            "[OUT]",
+            "RET-ADJ",
+            "MT+",
+            "C1.29",
+            "Z-0.94",
+            "RET",
+            "TIER-B"
+          ],
+          "gs": 2,
+          "h": "33% (3/9)",
+          "l5": [
+            35,
+            13,
+            19,
+            12,
+            18
+          ],
+          "l5x": [
+            null,
+            null,
+            {
+              "d": "2026-12-06",
+              "out": [
+                "Lauri Markkanen"
+              ]
+            },
+            {
+              "d": "2026-12-03",
+              "out": [
+                "Lauri Markkanen"
+              ]
+            },
+            {
+              "d": "2026-12-01",
+              "out": [
+                "Lauri Markkanen"
+              ]
+            }
+          ],
+          "o": 1.87,
+          "opp": "MIN 1st fewest PTS allowed · pace +2.0",
+          "p": "Brice Sensabaugh",
+          "pmx": 0.3144,
+          "s": "PTS",
+          "st": "2",
+          "std": 10.5,
+          "t": "UTA",
+          "tier": "B"
         }
       ],
       "lsr": [
@@ -16709,6 +16923,14 @@
           ],
           "run": "20261215T004002Z_lsr_MIN-UTA",
           "utc": "2026-12-15T00:40:02Z"
+        },
+        {
+          "n": 3,
+          "out": [
+            "Jaren Jackson Jr. (back)"
+          ],
+          "run": "20261215T012002Z_lsr_MIN-UTA",
+          "utc": "2026-12-15T01:20:02Z"
         }
       ],
       "mkt": 228.5,
