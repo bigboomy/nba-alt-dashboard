@@ -151,7 +151,7 @@
     }
    ],
    "price": 2.0,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "GSW@MEM": {
@@ -303,6 +303,82 @@
     }
    ],
    "price": 1.73,
+   "frozen": false,
+   "result": ""
+  },
+  "ATL@PHX": {
+   "id": "2026-12-15|sgm|ATL@PHX",
+   "date": "2026-12-15",
+   "kind": "sgm",
+   "game": "ATL@PHX",
+   "legs": [
+    {
+     "p": "Luguentz Dort",
+     "t": "ATL",
+     "s": "PTS",
+     "alt": 5.5,
+     "o": 1.24,
+     "game": "ATL@PHX",
+     "tip": "13:00"
+    },
+    {
+     "p": "Aaron Wiggins",
+     "t": "ATL",
+     "s": "PTS",
+     "alt": 11.5,
+     "o": 1.25,
+     "game": "ATL@PHX",
+     "tip": "13:00"
+    },
+    {
+     "p": "Miles Bridges",
+     "t": "PHX",
+     "s": "PTS",
+     "alt": 9.5,
+     "o": 1.26,
+     "game": "ATL@PHX",
+     "tip": "13:00"
+    }
+   ],
+   "price": 1.95,
+   "frozen": false,
+   "result": ""
+  },
+  "MIN@UTA": {
+   "id": "2026-12-15|sgm|MIN@UTA",
+   "date": "2026-12-15",
+   "kind": "sgm",
+   "game": "MIN@UTA",
+   "legs": [
+    {
+     "p": "Ace Bailey",
+     "t": "UTA",
+     "s": "REB",
+     "alt": 2.5,
+     "o": 1.2,
+     "game": "MIN@UTA",
+     "tip": "13:00"
+    },
+    {
+     "p": "Jusuf Nurkic",
+     "t": "UTA",
+     "s": "AST",
+     "alt": 3.5,
+     "o": 1.21,
+     "game": "MIN@UTA",
+     "tip": "13:00"
+    },
+    {
+     "p": "Ayo Dosunmu",
+     "t": "MIN",
+     "s": "PTS",
+     "alt": 11.5,
+     "o": 1.22,
+     "game": "MIN@UTA",
+     "tip": "13:00"
+    }
+   ],
+   "price": 1.77,
    "frozen": false,
    "result": ""
   }
