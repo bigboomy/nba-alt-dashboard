@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T00:40:02Z",
+ "generated": "2026-12-15T01:15:02Z",
  "date": "2026-12-14",
  "teams": {
   "BKN": {
@@ -157,26 +157,26 @@
    "at": "2026-12-15T00:40:02Z"
   },
   "HOU": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Amen Thompson",
-    "Kevin Durant",
+    "Tari Eason",
     "Marcus Smart",
-    "Jabari Smith Jr.",
-    "Steven Adams"
+    "Kevin Durant",
+    "Jabari Smith Jr."
    ],
-   "at": "2026-12-15T00:40:02Z"
+   "at": "2026-12-15T01:15:02Z"
   },
   "NYK": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Josh Hart",
     "Mikal Bridges",
+    "Josh Hart",
     "Jalen Brunson",
     "OG Anunoby",
     "Karl-Anthony Towns"
    ],
-   "at": "2026-12-15T00:00:02Z"
+   "at": "2026-12-15T01:15:02Z"
   },
   "ATL": {
    "confirmed": false,
@@ -256,6 +256,19 @@
   "Brayden Burries|MIL": 0,
   "Kel'el Ware|MIL": 1,
   "Nate Ament|MIL": 1,
+  "Marcus Smart|HOU": 1,
+  "Kevin Durant|HOU": 1,
+  "Jabari Smith Jr.|HOU": 1,
+  "Tari Eason|HOU": 1,
+  "Amen Thompson|HOU": 1,
+  "Reed Sheppard|HOU": 0,
+  "Alperen Sengun|HOU": 0,
+  "Josh Hart|NYK": 1,
+  "Karl-Anthony Towns|NYK": 1,
+  "Mikal Bridges|NYK": 1,
+  "Landry Shamet|NYK": 0,
+  "Jalen Brunson|NYK": 1,
+  "OG Anunoby|NYK": 1,
   "Desmond Bane|ORL": 1,
   "Jalen Suggs|ORL": 1,
   "Tristan da Silva|ORL": 1,
