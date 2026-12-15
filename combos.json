@@ -37,7 +37,7 @@
     }
    ],
    "price": 1.82,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "PHI@ORL": {
@@ -75,7 +75,7 @@
     }
    ],
    "price": 1.82,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "TOR@CHA": {
@@ -113,7 +113,7 @@
     }
    ],
    "price": 1.73,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "WAS@BOS": {
@@ -267,6 +267,44 @@
    "price": 1.83,
    "frozen": false,
    "result": ""
+  },
+  "NYK@HOU": {
+   "id": "2026-12-15|sgm|NYK@HOU",
+   "date": "2026-12-15",
+   "kind": "sgm",
+   "game": "NYK@HOU",
+   "legs": [
+    {
+     "p": "Jabari Smith Jr.",
+     "t": "HOU",
+     "s": "REB",
+     "alt": 3.5,
+     "o": 1.2,
+     "game": "NYK@HOU",
+     "tip": "12:30"
+    },
+    {
+     "p": "Karl-Anthony Towns",
+     "t": "NYK",
+     "s": "REB",
+     "alt": 8.5,
+     "o": 1.2,
+     "game": "NYK@HOU",
+     "tip": "12:30"
+    },
+    {
+     "p": "Tari Eason",
+     "t": "HOU",
+     "s": "REB",
+     "alt": 3.5,
+     "o": 1.2,
+     "game": "NYK@HOU",
+     "tip": "12:30"
+    }
+   ],
+   "price": 1.73,
+   "frozen": false,
+   "result": ""
   }
  },
  "xgame": {
@@ -304,7 +342,7 @@
    }
   ],
   "price": 1.73,
-  "frozen": false,
+  "frozen": true,
   "result": ""
  },
  "record": {
