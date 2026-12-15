@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T04:00:02Z",
+  "generated": "2026-12-15T07:13:22Z",
   "engine": "nba-session v3.50-p4",
   "jobs": {
     "tick": {
@@ -8,9 +8,9 @@
       "last_run": "2026-12-15T04:00:02Z"
     },
     "resolve": {
-      "status": "ok",
-      "detail": "cohort resolve: nothing; totals daily: totals: 6 game(s) settled (6 same night), 6 new game(s) recorded (2026-12-14) - verified; leans settle: 118 new leans recorded; settled 118: 88-27, 3 void, +1.49",
-      "last_run": "2026-12-14T07:12:36Z"
+      "status": "fail",
+      "detail": "leans: SheetError: PUT https://sheets.googleapis.com/v4/spreadsheets/1OfVQgtxsqubqwPgXdnjxndwm4TnAPfOnpPwvPbKmBJA/values/leans%21A2034%3AS2093 -> 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Ra",
+      "last_run": "2026-12-15T07:13:22Z"
     }
   }
 }
