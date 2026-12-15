@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T00:00:02Z",
+ "generated": "2026-12-15T00:10:02Z",
  "date": "2026-12-14",
  "teams": {
   "BKN": {
@@ -69,26 +69,26 @@
    "at": "2026-12-14T23:45:02Z"
   },
   "BOS": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Jordan Walsh",
-    "Ron Harper Jr.",
-    "Derrick White",
     "Paul George",
+    "Derrick White",
+    "Sam Hauser",
     "Neemias Queta"
    ],
-   "at": "2026-12-14T23:05:02Z"
+   "at": "2026-12-15T00:10:02Z"
   },
   "WAS": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Kyshawn George",
     "AJ Dybantsa",
+    "Kyshawn George",
     "Trae Young",
     "Anthony Davis",
     "Alex Sarr"
    ],
-   "at": "2026-12-14T23:05:02Z"
+   "at": "2026-12-15T00:10:02Z"
   },
   "GSW": {
    "confirmed": false,
@@ -205,6 +205,12 @@
   "Immanuel Quickley|TOR": 1,
   "Scottie Barnes|TOR": 1,
   "Ja'Kobe Walter|TOR": 1,
-  "Collin Murray-Boyles|TOR": 0
+  "Collin Murray-Boyles|TOR": 0,
+  "Derrick White|BOS": 1,
+  "Trae Young|WAS": 1,
+  "AJ Dybantsa|WAS": 1,
+  "Alexandre Sarr|WAS": 1,
+  "Kyshawn George|WAS": 1,
+  "Anthony Davis|WAS": 1
  }
 }
