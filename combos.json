@@ -189,7 +189,7 @@
     }
    ],
    "price": 1.83,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "MIA@CHI": {
@@ -227,7 +227,7 @@
     }
    ],
    "price": 1.84,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "MIL@DAL": {
@@ -265,7 +265,7 @@
     }
    ],
    "price": 1.83,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "NYK@HOU": {
@@ -303,7 +303,7 @@
     }
    ],
    "price": 1.73,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "ATL@PHX": {
@@ -379,6 +379,44 @@
     }
    ],
    "price": 1.77,
+   "frozen": false,
+   "result": ""
+  },
+  "NOP@LAL": {
+   "id": "2026-12-15|sgm|NOP@LAL",
+   "date": "2026-12-15",
+   "kind": "sgm",
+   "game": "NOP@LAL",
+   "legs": [
+    {
+     "p": "Austin Reaves",
+     "t": "LAL",
+     "s": "REB",
+     "alt": 2.5,
+     "o": 1.2,
+     "game": "NOP@LAL",
+     "tip": "14:00"
+    },
+    {
+     "p": "Derik Queen",
+     "t": "NOP",
+     "s": "PTS",
+     "alt": 5.5,
+     "o": 1.2,
+     "game": "NOP@LAL",
+     "tip": "14:00"
+    },
+    {
+     "p": "Zion Williamson",
+     "t": "NOP",
+     "s": "PTS",
+     "alt": 15.5,
+     "o": 1.2,
+     "game": "NOP@LAL",
+     "tip": "14:00"
+    }
+   ],
+   "price": 1.73,
    "frozen": false,
    "result": ""
   }
