@@ -11219,6 +11219,27 @@
           "wowy_keys": "",
           "wowy_mu": 18.265
         },
+        "Amen Thompson|PTS|16.5|LSR": {
+          "best_book": "pointsbet",
+          "best_price": 1.83,
+          "mm_min": 38.06,
+          "mm_mu": 23.718,
+          "n_books": 5,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.8488,
+          "p_pin": 0.5233,
+          "p_wowy": 0.6728,
+          "pin_edge_pp": -2.3,
+          "pin_line": 16.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.084,
+          "wowy_keys": "Alperen Sengun",
+          "wowy_mu": 19.799
+        },
         "Amen Thompson|REB|4.5|WIN": {
           "best_book": "ladbrokes",
           "best_price": 1.22,
@@ -11764,6 +11785,27 @@
           "wowy_L": 1.0,
           "wowy_keys": "",
           "wowy_mu": 9.175
+        },
+        "Tari Eason|PTS|6.5|LSR": {
+          "best_book": "ladbrokes",
+          "best_price": 1.22,
+          "mm_min": 26.31,
+          "mm_mu": 12.196,
+          "n_books": 3,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.9037,
+          "p_pin": 0.7927,
+          "p_wowy": 0.7367,
+          "pin_edge_pp": -2.7,
+          "pin_line": 10.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.075,
+          "wowy_keys": "Alperen Sengun",
+          "wowy_mu": 9.282
         },
         "Tari Eason|PTS|7.5|WIN": {
           "best_book": "ladbrokes",
@@ -13449,6 +13491,93 @@
           "std": 2.5,
           "t": "HOU",
           "tier": "A"
+        },
+        {
+          "alt": 16.5,
+          "e": 3.6,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-LEAN",
+            "[ROLE?]",
+            "B2B",
+            "MU-5%",
+            "MT+",
+            "C0.92",
+            "Z0.29",
+            "TMO",
+            "PIN-2.3",
+            "FO:VanVleet/Sengun",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "70% (7/10)",
+          "l5": [
+            31,
+            12,
+            11,
+            18,
+            22
+          ],
+          "o": 1.83,
+          "opp": "NYK 6th fewest PTS allowed · pace -3.3",
+          "p": "Amen Thompson",
+          "pmx": 0.7941,
+          "s": "PTS",
+          "st": "2.5",
+          "std": 16.5,
+          "t": "HOU",
+          "tier": "B"
+        },
+        {
+          "alt": 6.5,
+          "e": -0.0,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-MM90",
+            "PMM0.90",
+            "[ROLE?]",
+            "B2B",
+            "MU-5%",
+            "C0.72",
+            "Z0.71",
+            "TMO",
+            "PIN-2.7",
+            "FO:VanVleet/Sengun",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 0,
+          "h": "90% (9/10)",
+          "l5": [
+            10,
+            11,
+            8,
+            13,
+            2
+          ],
+          "o": 1.22,
+          "opp": "NYK 6th fewest PTS allowed · pace -3.3",
+          "p": "Tari Eason",
+          "pmx": 0.8523,
+          "s": "PTS",
+          "st": "4.5",
+          "std": 10.5,
+          "t": "HOU",
+          "tier": "A"
+        }
+      ],
+      "lsr": [
+        {
+          "n": 2,
+          "out": [
+            "Alperen Sengun"
+          ],
+          "run": "20261215T004502Z_lsr_NYK-HOU",
+          "utc": "2026-12-15T00:45:02Z"
         }
       ],
       "mkt": 216.5,
