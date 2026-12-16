@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T03:35:02Z",
+  "generated": "2026-12-16T07:13:48Z",
   "engine": "nba-session v3.50-p4",
   "jobs": {
     "tick": {
@@ -9,8 +9,8 @@
     },
     "resolve": {
       "status": "fail",
-      "detail": "leans: SheetError: PUT https://sheets.googleapis.com/v4/spreadsheets/1OfVQgtxsqubqwPgXdnjxndwm4TnAPfOnpPwvPbKmBJA/values/leans%21A2034%3AS2093 -> 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Ra",
-      "last_run": "2026-12-15T07:13:22Z"
+      "detail": "leans: SheetError: PUT https://sheets.googleapis.com/v4/spreadsheets/1OfVQgtxsqubqwPgXdnjxndwm4TnAPfOnpPwvPbKmBJA/values/leans%21A2034%3AS2059 -> 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Ra",
+      "last_run": "2026-12-16T07:13:48Z"
     }
   }
 }
