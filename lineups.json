@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T23:40:02Z",
+ "generated": "2026-12-16T23:45:02Z",
  "date": "2026-12-16",
  "teams": {
   "CLE": {
@@ -47,7 +47,7 @@
    "at": "2026-12-16T23:40:02Z"
   },
   "CHA": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Grayson Allen",
     "Brandon Miller",
@@ -55,10 +55,10 @@
     "Naz Reid",
     "Moussa Diabaté"
    ],
-   "at": "2026-12-16T22:30:02Z"
+   "at": "2026-12-16T23:45:02Z"
   },
   "LAC": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Brandon Ingram",
     "Derrick Jones Jr.",
@@ -66,7 +66,7 @@
     "Rui Hachimura",
     "Brook Lopez"
    ],
-   "at": "2026-12-16T22:30:02Z"
+   "at": "2026-12-16T23:45:02Z"
   },
   "DET": {
    "confirmed": true,
@@ -263,6 +263,15 @@
   "Obi Toppin|IND": 0,
   "Aaron Nesmith|IND": 1,
   "Tyrese Haliburton|IND": 1,
+  "Grayson Allen|CHA": 1,
+  "Naz Reid|CHA": 1,
+  "Moussa Diabate|CHA": 1,
+  "Brandon Miller|CHA": 1,
+  "Derrick Jones Jr.|LAC": 1,
+  "Max Strus|LAC": 0,
+  "Rui Hachimura|LAC": 1,
+  "Darius Garland|LAC": 1,
+  "Keaton Wagler|LAC": 0,
   "Duncan Robinson|DET": 1,
   "Isaiah Joe|DET": 0,
   "Ausar Thompson|DET": 1,
