@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T23:15:02Z",
+ "generated": "2026-12-16T23:50:02Z",
  "out": [
   {
    "kind": "out",
@@ -12,6 +12,18 @@
    "status": "Out",
    "utc": "2026-12-15T23:45:02Z",
    "mins_to_tip": 74
+  },
+  {
+   "kind": "out",
+   "date": "2026-12-16",
+   "game": "GSW@IND",
+   "id": "4066436",
+   "player": "De'Anthony Melton",
+   "espn_name": "De'Anthony Melton",
+   "team": "GSW",
+   "status": "Out",
+   "utc": "2026-12-16T23:50:02Z",
+   "mins_to_tip": 9
   },
   {
    "kind": "in",
@@ -47,6 +59,18 @@
    "status": "Out",
    "utc": "2026-12-16T23:15:02Z",
    "mins_to_tip": 74
+  },
+  {
+   "kind": "out",
+   "date": "2026-12-16",
+   "game": "WAS@BOS",
+   "id": "4251",
+   "player": "Paul George",
+   "espn_name": "Paul George",
+   "team": "BOS",
+   "status": "Out",
+   "utc": "2026-12-16T23:50:02Z",
+   "mins_to_tip": 9
   }
  ]
 }
