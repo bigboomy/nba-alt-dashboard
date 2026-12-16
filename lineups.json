@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T23:35:02Z",
+ "generated": "2026-12-16T23:40:02Z",
  "date": "2026-12-16",
  "teams": {
   "CLE": {
@@ -25,18 +25,18 @@
    "at": "2026-12-16T23:35:02Z"
   },
   "GSW": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Brandin Podziemski",
     "Gui Santos",
-    "Brandon Williams",
     "Yaxel Lendeborg",
-    "Draymond Green"
+    "Brandin Podziemski",
+    "Draymond Green",
+    "Charles Bassey"
    ],
-   "at": "2026-12-16T23:35:02Z"
+   "at": "2026-12-16T23:40:02Z"
   },
   "IND": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Andrew Nembhard",
     "Aaron Nesmith",
@@ -44,7 +44,7 @@
     "Pascal Siakam",
     "Ivica Zubac"
    ],
-   "at": "2026-12-16T22:30:02Z"
+   "at": "2026-12-16T23:40:02Z"
   },
   "CHA": {
    "confirmed": false,
@@ -69,48 +69,48 @@
    "at": "2026-12-16T22:30:02Z"
   },
   "DET": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Kevin Huerter",
     "Duncan Robinson",
-    "Daniss Jenkins",
     "Ausar Thompson",
+    "Daniss Jenkins",
+    "John Collins",
     "Jalen Duren"
    ],
-   "at": "2026-12-16T23:10:02Z"
+   "at": "2026-12-16T23:40:02Z"
   },
   "PHX": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
+    "Dejounte Murray",
     "Devin Booker",
     "Dillon Brooks",
-    "Dejounte Murray",
     "Miles Bridges",
     "Khaman Maluach"
    ],
-   "at": "2026-12-16T22:30:02Z"
+   "at": "2026-12-16T23:40:02Z"
   },
   "BOS": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Jordan Walsh",
-    "Jayson Tatum",
-    "Payton Pritchard",
     "Paul George",
+    "Payton Pritchard",
+    "Jayson Tatum",
     "Neemias Queta"
    ],
-   "at": "2026-12-16T22:30:02Z"
+   "at": "2026-12-16T23:40:02Z"
   },
   "WAS": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Kyshawn George",
     "AJ Dybantsa",
+    "Kyshawn George",
     "Trae Young",
     "Anthony Davis",
     "Alex Sarr"
    ],
-   "at": "2026-12-16T22:30:02Z"
+   "at": "2026-12-16T23:40:02Z"
   },
   "BKN": {
    "confirmed": false,
@@ -254,6 +254,34 @@
   "Wendell Carter Jr.|ORL": 1,
   "Kevin Porter Jr.|ORL": 0,
   "Tristan da Silva|ORL": 1,
-  "Anthony Black|ORL": 0
+  "Anthony Black|ORL": 0,
+  "Charles Bassey|GSW": 1,
+  "Brandin Podziemski|GSW": 1,
+  "Yaxel Lendeborg|GSW": 1,
+  "Kelly Oubre Jr.|IND": 0,
+  "Ivica Zubac|IND": 1,
+  "Obi Toppin|IND": 0,
+  "Aaron Nesmith|IND": 1,
+  "Tyrese Haliburton|IND": 1,
+  "Duncan Robinson|DET": 1,
+  "Isaiah Joe|DET": 0,
+  "Ausar Thompson|DET": 1,
+  "Daniss Jenkins|DET": 1,
+  "Devin Booker|PHX": 1,
+  "Dillon Brooks|PHX": 1,
+  "Dejounte Murray|PHX": 1,
+  "Miles Bridges|PHX": 1,
+  "Jordan Goodwin|PHX": 0,
+  "Khaman Maluach|PHX": 1,
+  "Jayson Tatum|BOS": 1,
+  "Payton Pritchard|BOS": 1,
+  "Paul George|BOS": 1,
+  "Neemias Queta|BOS": 1,
+  "Trae Young|WAS": 1,
+  "Bilal Coulibaly|WAS": 0,
+  "AJ Dybantsa|WAS": 1,
+  "Alexandre Sarr|WAS": 1,
+  "Kyshawn George|WAS": 1,
+  "Anthony Davis|WAS": 1
  }
 }
