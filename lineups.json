@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-16T23:10:02Z",
+ "generated": "2026-12-16T23:25:02Z",
  "date": "2026-12-16",
  "teams": {
   "CLE": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Donovan Mitchell",
-    "Meleek Thomas",
+    "Sam Merrill",
     "James Harden",
     "Evan Mobley",
     "Jarrett Allen"
    ],
-   "at": "2026-12-16T22:30:02Z"
+   "at": "2026-12-16T23:25:02Z"
   },
   "ORL": {
    "confirmed": false,
@@ -157,5 +157,10 @@
    "at": "2026-12-16T23:05:02Z"
   }
  },
- "items": {}
+ "items": {
+  "Donovan Mitchell|CLE": 1,
+  "James Harden|CLE": 1,
+  "Peyton Watson|CLE": 0,
+  "Meleek Thomas|CLE": 0
+ }
 }
