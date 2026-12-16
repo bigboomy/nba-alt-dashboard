@@ -1,64 +1,6 @@
 {
- "generated": "2026-12-15T23:45:02Z",
+ "generated": "2026-12-16T23:15:02Z",
  "out": [
-  {
-   "kind": "out",
-   "date": "2026-12-14",
-   "game": "ATL@PHX",
-   "id": "5041953",
-   "player": "Koa Peat",
-   "espn_name": "Koa Peat",
-   "team": "PHX",
-   "status": "Out",
-   "utc": "2026-12-15T00:40:02Z",
-   "mins_to_tip": 79
-  },
-  {
-   "kind": "in",
-   "date": "2026-12-14",
-   "game": "MIN@UTA",
-   "id": "4277961",
-   "player": "Jaren Jackson Jr.",
-   "team": "UTA",
-   "status": "",
-   "utc": "2026-12-15T01:20:02Z",
-   "mins_to_tip": 39
-  },
-  {
-   "kind": "in",
-   "date": "2026-12-14",
-   "game": "MIN@UTA",
-   "id": "4432816",
-   "player": "LaMelo Ball",
-   "team": "MIN",
-   "status": "",
-   "utc": "2026-12-15T00:40:02Z",
-   "mins_to_tip": 79
-  },
-  {
-   "kind": "out",
-   "date": "2026-12-14",
-   "game": "NYK@HOU",
-   "id": "4871144",
-   "player": "Alperen Sengun",
-   "espn_name": "Alperen Sengun",
-   "team": "HOU",
-   "status": "Out",
-   "utc": "2026-12-15T00:45:02Z",
-   "mins_to_tip": 44
-  },
-  {
-   "kind": "out",
-   "date": "2026-12-14",
-   "game": "TOR@CHA",
-   "id": "5093267",
-   "player": "Collin Murray-Boyles",
-   "espn_name": "Collin Murray-Boyles",
-   "team": "TOR",
-   "status": "Out",
-   "utc": "2026-12-14T22:45:02Z",
-   "mins_to_tip": 74
-  },
   {
    "kind": "out",
    "date": "2026-12-15",
@@ -69,6 +11,41 @@
    "team": "SAS",
    "status": "Out",
    "utc": "2026-12-15T23:45:02Z",
+   "mins_to_tip": 74
+  },
+  {
+   "kind": "in",
+   "date": "2026-12-16",
+   "game": "PHX@DET",
+   "id": "4433621",
+   "player": "Jalen Duren",
+   "team": "DET",
+   "status": "",
+   "utc": "2026-12-16T23:15:02Z",
+   "mins_to_tip": 44
+  },
+  {
+   "kind": "out",
+   "date": "2026-12-16",
+   "game": "PHX@DET",
+   "id": "4395702",
+   "player": "Isaiah Joe",
+   "espn_name": "Isaiah Joe",
+   "team": "DET",
+   "status": "Out",
+   "utc": "2026-12-16T23:15:02Z",
+   "mins_to_tip": 44
+  },
+  {
+   "kind": "out",
+   "date": "2026-12-16",
+   "game": "SAS@TOR",
+   "id": "4431893",
+   "player": "Jamison Battle",
+   "espn_name": "Jamison Battle",
+   "team": "TOR",
+   "status": "Out",
+   "utc": "2026-12-16T23:15:02Z",
    "mins_to_tip": 74
   }
  ]
