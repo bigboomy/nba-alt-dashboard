@@ -37,6 +37,44 @@
     }
    ],
    "price": 1.79,
+   "frozen": true,
+   "result": ""
+  },
+  "DEN@POR": {
+   "id": "2026-12-16|sgm|DEN@POR",
+   "date": "2026-12-16",
+   "kind": "sgm",
+   "game": "DEN@POR",
+   "legs": [
+    {
+     "p": "Cameron Johnson",
+     "t": "DEN",
+     "s": "REB",
+     "alt": 1.5,
+     "o": 1.22,
+     "game": "DEN@POR",
+     "tip": "15:00"
+    },
+    {
+     "p": "Scoot Henderson",
+     "t": "POR",
+     "s": "REB",
+     "alt": 1.5,
+     "o": 1.24,
+     "game": "DEN@POR",
+     "tip": "15:00"
+    },
+    {
+     "p": "Julian Strawther",
+     "t": "DEN",
+     "s": "PTS",
+     "alt": 4.5,
+     "o": 1.27,
+     "game": "DEN@POR",
+     "tip": "15:00"
+    }
+   ],
+   "price": 1.92,
    "frozen": false,
    "result": ""
   }
