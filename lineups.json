@@ -1,29 +1,37 @@
 {
- "generated": "2026-12-15T23:40:02Z",
+ "generated": "2026-12-16T00:40:02Z",
  "date": "2026-12-15",
  "teams": {
   "CLE": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Donovan Mitchell",
-    "Meleek Thomas",
+    "Sam Merrill",
     "James Harden",
     "Evan Mobley",
     "Jarrett Allen"
    ],
-   "at": "2026-12-15T23:30:02Z"
+   "at": "2026-12-16T00:40:02Z"
   },
   "SAS": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Julian Champagnie",
     "Devin Vassell",
+    "Julian Champagnie",
     "Stephon Castle",
-    "Harrison Barnes",
+    "Carter Bryant",
     "Victor Wembanyama"
    ],
-   "at": "2026-12-15T23:40:02Z"
+   "at": "2026-12-16T00:40:02Z"
   }
  },
- "items": {}
+ "items": {
+  "Donovan Mitchell|CLE": 1,
+  "Peyton Watson|CLE": 0,
+  "Devin Vassell|SAS": 1,
+  "Julian Champagnie|SAS": 1,
+  "Stephon Castle|SAS": 1,
+  "Dylan Harper|SAS": 0,
+  "Victor Wembanyama|SAS": 1
+ }
 }
