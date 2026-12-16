@@ -191,6 +191,82 @@
    "price": 1.88,
    "frozen": false,
    "result": ""
+  },
+  "DAL@BKN": {
+   "id": "2026-12-17|sgm|DAL@BKN",
+   "date": "2026-12-17",
+   "kind": "sgm",
+   "game": "DAL@BKN",
+   "legs": [
+    {
+     "p": "Caleb Martin",
+     "t": "DAL",
+     "s": "AST",
+     "alt": 1.5,
+     "o": 1.25,
+     "game": "DAL@BKN",
+     "tip": "11:30"
+    },
+    {
+     "p": "Egor Demin",
+     "t": "BKN",
+     "s": "PTS",
+     "alt": 4.5,
+     "o": 1.25,
+     "game": "DAL@BKN",
+     "tip": "11:30"
+    },
+    {
+     "p": "Cooper Flagg",
+     "t": "DAL",
+     "s": "REB",
+     "alt": 4.5,
+     "o": 1.26,
+     "game": "DAL@BKN",
+     "tip": "11:30"
+    }
+   ],
+   "price": 1.97,
+   "frozen": false,
+   "result": ""
+  },
+  "SAS@TOR": {
+   "id": "2026-12-17|sgm|SAS@TOR",
+   "date": "2026-12-17",
+   "kind": "sgm",
+   "game": "SAS@TOR",
+   "legs": [
+    {
+     "p": "Devin Vassell",
+     "t": "SAS",
+     "s": "PTS",
+     "alt": 8.5,
+     "o": 1.2,
+     "game": "SAS@TOR",
+     "tip": "11:30"
+    },
+    {
+     "p": "Scottie Barnes",
+     "t": "TOR",
+     "s": "PTS",
+     "alt": 19.5,
+     "o": 1.2,
+     "game": "SAS@TOR",
+     "tip": "11:30"
+    },
+    {
+     "p": "Stephon Castle",
+     "t": "SAS",
+     "s": "PTS",
+     "alt": 13.5,
+     "o": 1.2,
+     "game": "SAS@TOR",
+     "tip": "11:30"
+    }
+   ],
+   "price": 1.73,
+   "frozen": false,
+   "result": ""
   }
  },
  "xgame": {
@@ -218,13 +294,13 @@
     "tip": "11:00"
    },
    {
-    "p": "Isaiah Joe",
-    "t": "DET",
-    "s": "AST",
-    "alt": 1.5,
+    "p": "Devin Vassell",
+    "t": "SAS",
+    "s": "PTS",
+    "alt": 8.5,
     "o": 1.2,
-    "game": "PHX@DET",
-    "tip": "11:00"
+    "game": "SAS@TOR",
+    "tip": "11:30"
    }
   ],
   "price": 1.73,
