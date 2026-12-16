@@ -1,85 +1,236 @@
 {
  "note": "Best 3 combos: 0u, tracked only. Product-of-odds price. Frozen at first tip.",
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "sgm": {
-  "SAS@CLE": {
-   "id": "2026-12-16|sgm|SAS@CLE",
-   "date": "2026-12-16",
+  "CLE@ORL": {
+   "id": "2026-12-17|sgm|CLE@ORL",
+   "date": "2026-12-17",
    "kind": "sgm",
-   "game": "SAS@CLE",
+   "game": "CLE@ORL",
    "legs": [
     {
-     "p": "Peyton Watson",
+     "p": "Desmond Bane",
+     "t": "ORL",
+     "s": "PTS",
+     "alt": 14.5,
+     "o": 1.2,
+     "game": "CLE@ORL",
+     "tip": "11:00"
+    },
+    {
+     "p": "Anthony Black",
+     "t": "ORL",
+     "s": "PTS",
+     "alt": 9.5,
+     "o": 1.22,
+     "game": "CLE@ORL",
+     "tip": "11:00"
+    },
+    {
+     "p": "Donovan Mitchell",
      "t": "CLE",
      "s": "REB",
      "alt": 2.5,
-     "o": 1.2,
-     "game": "SAS@CLE",
-     "tip": "12:00"
-    },
-    {
-     "p": "Devin Vassell",
-     "t": "SAS",
-     "s": "REB",
-     "alt": 2.5,
      "o": 1.22,
-     "game": "SAS@CLE",
-     "tip": "12:00"
-    },
-    {
-     "p": "Stephon Castle",
-     "t": "SAS",
-     "s": "REB",
-     "alt": 3.5,
-     "o": 1.22,
-     "game": "SAS@CLE",
-     "tip": "12:00"
+     "game": "CLE@ORL",
+     "tip": "11:00"
     }
    ],
    "price": 1.79,
-   "frozen": true,
+   "frozen": false,
    "result": ""
   },
-  "DEN@POR": {
-   "id": "2026-12-16|sgm|DEN@POR",
-   "date": "2026-12-16",
+  "GSW@IND": {
+   "id": "2026-12-17|sgm|GSW@IND",
+   "date": "2026-12-17",
    "kind": "sgm",
-   "game": "DEN@POR",
+   "game": "GSW@IND",
    "legs": [
     {
-     "p": "Cameron Johnson",
-     "t": "DEN",
+     "p": "Kelly Oubre Jr.",
+     "t": "IND",
+     "s": "PTS",
+     "alt": 7.5,
+     "o": 1.21,
+     "game": "GSW@IND",
+     "tip": "11:00"
+    },
+    {
+     "p": "Aaron Nesmith",
+     "t": "IND",
+     "s": "REB",
+     "alt": 2.5,
+     "o": 1.22,
+     "game": "GSW@IND",
+     "tip": "11:00"
+    },
+    {
+     "p": "Tyrese Haliburton",
+     "t": "IND",
      "s": "REB",
      "alt": 1.5,
      "o": 1.22,
-     "game": "DEN@POR",
-     "tip": "15:00"
-    },
-    {
-     "p": "Scoot Henderson",
-     "t": "POR",
-     "s": "REB",
-     "alt": 1.5,
-     "o": 1.24,
-     "game": "DEN@POR",
-     "tip": "15:00"
-    },
-    {
-     "p": "Julian Strawther",
-     "t": "DEN",
-     "s": "PTS",
-     "alt": 4.5,
-     "o": 1.27,
-     "game": "DEN@POR",
-     "tip": "15:00"
+     "game": "GSW@IND",
+     "tip": "11:00"
     }
    ],
-   "price": 1.92,
-   "frozen": true,
+   "price": 1.8,
+   "frozen": false,
+   "result": ""
+  },
+  "LAC@CHA": {
+   "id": "2026-12-17|sgm|LAC@CHA",
+   "date": "2026-12-17",
+   "kind": "sgm",
+   "game": "LAC@CHA",
+   "legs": [
+    {
+     "p": "Brandon Miller",
+     "t": "CHA",
+     "s": "REB",
+     "alt": 2.5,
+     "o": 1.2,
+     "game": "LAC@CHA",
+     "tip": "11:00"
+    },
+    {
+     "p": "Derrick Jones Jr.",
+     "t": "LAC",
+     "s": "PTS",
+     "alt": 4.5,
+     "o": 1.2,
+     "game": "LAC@CHA",
+     "tip": "11:00"
+    },
+    {
+     "p": "Moussa Diabate",
+     "t": "CHA",
+     "s": "PTS",
+     "alt": 5.5,
+     "o": 1.2,
+     "game": "LAC@CHA",
+     "tip": "11:00"
+    }
+   ],
+   "price": 1.73,
+   "frozen": false,
+   "result": ""
+  },
+  "PHX@DET": {
+   "id": "2026-12-17|sgm|PHX@DET",
+   "date": "2026-12-17",
+   "kind": "sgm",
+   "game": "PHX@DET",
+   "legs": [
+    {
+     "p": "Isaiah Joe",
+     "t": "DET",
+     "s": "AST",
+     "alt": 1.5,
+     "o": 1.2,
+     "game": "PHX@DET",
+     "tip": "11:00"
+    },
+    {
+     "p": "Miles Bridges",
+     "t": "PHX",
+     "s": "PTS",
+     "alt": 9.5,
+     "o": 1.22,
+     "game": "PHX@DET",
+     "tip": "11:00"
+    },
+    {
+     "p": "Ausar Thompson",
+     "t": "DET",
+     "s": "PTS",
+     "alt": 7.5,
+     "o": 1.25,
+     "game": "PHX@DET",
+     "tip": "11:00"
+    }
+   ],
+   "price": 1.83,
+   "frozen": false,
+   "result": ""
+  },
+  "WAS@BOS": {
+   "id": "2026-12-17|sgm|WAS@BOS",
+   "date": "2026-12-17",
+   "kind": "sgm",
+   "game": "WAS@BOS",
+   "legs": [
+    {
+     "p": "Bilal Coulibaly",
+     "t": "WAS",
+     "s": "REB",
+     "alt": 1.5,
+     "o": 1.22,
+     "game": "WAS@BOS",
+     "tip": "11:00"
+    },
+    {
+     "p": "AJ Dybantsa",
+     "t": "WAS",
+     "s": "PTS",
+     "alt": 11.5,
+     "o": 1.24,
+     "game": "WAS@BOS",
+     "tip": "11:00"
+    },
+    {
+     "p": "Jayson Tatum",
+     "t": "BOS",
+     "s": "REB",
+     "alt": 5.5,
+     "o": 1.24,
+     "game": "WAS@BOS",
+     "tip": "11:00"
+    }
+   ],
+   "price": 1.88,
+   "frozen": false,
    "result": ""
   }
  },
- "xgame": null,
+ "xgame": {
+  "id": "2026-12-17|xgame",
+  "date": "2026-12-17",
+  "kind": "xgame",
+  "game": "",
+  "legs": [
+   {
+    "p": "Brandon Miller",
+    "t": "CHA",
+    "s": "REB",
+    "alt": 2.5,
+    "o": 1.2,
+    "game": "LAC@CHA",
+    "tip": "11:00"
+   },
+   {
+    "p": "Desmond Bane",
+    "t": "ORL",
+    "s": "PTS",
+    "alt": 14.5,
+    "o": 1.2,
+    "game": "CLE@ORL",
+    "tip": "11:00"
+   },
+   {
+    "p": "Isaiah Joe",
+    "t": "DET",
+    "s": "AST",
+    "alt": 1.5,
+    "o": 1.2,
+    "game": "PHX@DET",
+    "tip": "11:00"
+   }
+  ],
+  "price": 1.73,
+  "frozen": false,
+  "result": ""
+ },
  "record": {
   "sgm": {
    "w": 34,
