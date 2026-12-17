@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T23:45:02Z",
+ "generated": "2026-12-17T00:00:02Z",
  "date": "2026-12-16",
  "teams": {
   "CLE": {
@@ -135,7 +135,7 @@
    "at": "2026-12-16T23:05:02Z"
   },
   "SAS": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Stephon Castle",
     "Julian Champagnie",
@@ -143,7 +143,7 @@
     "Devin Vassell",
     "Victor Wembanyama"
    ],
-   "at": "2026-12-16T23:05:02Z"
+   "at": "2026-12-17T00:00:02Z"
   },
   "TOR": {
    "confirmed": false,
@@ -243,6 +243,28 @@
     "Jusuf Nurkić"
    ],
    "at": "2026-12-16T23:30:02Z"
+  },
+  "HOU": {
+   "confirmed": false,
+   "starters": [
+    "Amen Thompson",
+    "Kevin Durant",
+    "Fred VanVleet",
+    "Jabari Smith Jr.",
+    "Alperen Sengun"
+   ],
+   "at": "2026-12-17T00:00:02Z"
+  },
+  "MIL": {
+   "confirmed": false,
+   "starters": [
+    "Tyler Herro",
+    "Caris LeVert",
+    "Ryan Rollins",
+    "Kyle Kuzma",
+    "Kel'el Ware"
+   ],
+   "at": "2026-12-17T00:00:02Z"
   }
  },
  "items": {
@@ -282,6 +304,11 @@
   "Miles Bridges|PHX": 1,
   "Jordan Goodwin|PHX": 0,
   "Khaman Maluach|PHX": 1,
+  "Devin Vassell|SAS": 1,
+  "Julian Champagnie|SAS": 1,
+  "Stephon Castle|SAS": 1,
+  "Dylan Harper|SAS": 1,
+  "Victor Wembanyama|SAS": 1,
   "Jayson Tatum|BOS": 1,
   "Payton Pritchard|BOS": 1,
   "Paul George|BOS": 1,
