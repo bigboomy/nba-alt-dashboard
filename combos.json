@@ -227,7 +227,7 @@
     }
    ],
    "price": 1.97,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "SAS@TOR": {
@@ -265,7 +265,7 @@
     }
    ],
    "price": 1.73,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "MIA@MEM": {
@@ -303,7 +303,7 @@
     }
    ],
    "price": 1.82,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "NYK@NOP": {
@@ -341,7 +341,7 @@
     }
    ],
    "price": 1.73,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "SAC@OKC": {
@@ -379,7 +379,7 @@
     }
    ],
    "price": 1.79,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "UTA@CHI": {
@@ -417,7 +417,7 @@
     }
    ],
    "price": 1.74,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "MIL@HOU": {
@@ -445,16 +445,54 @@
      "tip": "12:30"
     },
     {
-     "p": "Amen Thompson",
+     "p": "Kevin Durant",
      "t": "HOU",
      "s": "PTS",
-     "alt": 11.5,
-     "o": 1.22,
+     "alt": 15.5,
+     "o": 1.2,
      "game": "MIL@HOU",
      "tip": "12:30"
     }
    ],
-   "price": 1.76,
+   "price": 1.73,
+   "frozen": false,
+   "result": ""
+  },
+  "LAL@MIN": {
+   "id": "2026-12-17|sgm|LAL@MIN",
+   "date": "2026-12-17",
+   "kind": "sgm",
+   "game": "LAL@MIN",
+   "legs": [
+    {
+     "p": "Rudy Gobert",
+     "t": "MIN",
+     "s": "PTS",
+     "alt": 5.5,
+     "o": 1.2,
+     "game": "LAL@MIN",
+     "tip": "13:30"
+    },
+    {
+     "p": "Trey Lyles",
+     "t": "MIN",
+     "s": "PTS",
+     "alt": 4.5,
+     "o": 1.21,
+     "game": "LAL@MIN",
+     "tip": "13:30"
+    },
+    {
+     "p": "LaMelo Ball",
+     "t": "MIN",
+     "s": "PTS",
+     "alt": 13.5,
+     "o": 1.22,
+     "game": "LAL@MIN",
+     "tip": "13:30"
+    }
+   ],
+   "price": 1.77,
    "frozen": false,
    "result": ""
   }
