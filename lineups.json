@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T00:00:02Z",
+ "generated": "2026-12-17T00:10:02Z",
  "date": "2026-12-16",
  "teams": {
   "CLE": {
@@ -113,26 +113,26 @@
    "at": "2026-12-16T23:40:02Z"
   },
   "BKN": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Trey Murphy III",
     "Danny Wolf",
+    "Trey Murphy III",
     "Mikel Brown Jr.",
     "Julius Randle",
     "Day'Ron Sharpe"
    ],
-   "at": "2026-12-16T23:05:02Z"
+   "at": "2026-12-17T00:10:02Z"
   },
   "DAL": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Caleb Martin",
     "Cooper Flagg",
+    "Caleb Martin",
     "Kyrie Irving",
-    "Santi Aldama",
+    "Morez Johnson Jr.",
     "Daniel Gafford"
    ],
-   "at": "2026-12-16T23:05:02Z"
+   "at": "2026-12-17T00:10:02Z"
   },
   "SAS": {
    "confirmed": true,
@@ -146,15 +146,15 @@
    "at": "2026-12-17T00:00:02Z"
   },
   "TOR": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Ja'Kobe Walter",
     "RJ Barrett",
-    "Immanuel Quickley",
     "Scottie Barnes",
+    "Immanuel Quickley",
+    "Allen Graves",
     "Jakob Poeltl"
    ],
-   "at": "2026-12-16T23:05:02Z"
+   "at": "2026-12-17T00:10:02Z"
   },
   "MEM": {
    "confirmed": false,
@@ -277,6 +277,14 @@
   "Kevin Porter Jr.|ORL": 0,
   "Tristan da Silva|ORL": 1,
   "Anthony Black|ORL": 0,
+  "Julius Randle|BKN": 1,
+  "Noah Clowney|BKN": 0,
+  "Egor Demin|BKN": 0,
+  "Caleb Martin|DAL": 1,
+  "Daniel Gafford|DAL": 1,
+  "Santi Aldama|DAL": 0,
+  "Cooper Flagg|DAL": 1,
+  "Kyrie Irving|DAL": 1,
   "Charles Bassey|GSW": 1,
   "Brandin Podziemski|GSW": 1,
   "Yaxel Lendeborg|GSW": 1,
@@ -309,6 +317,11 @@
   "Stephon Castle|SAS": 1,
   "Dylan Harper|SAS": 1,
   "Victor Wembanyama|SAS": 1,
+  "Jakob Poeltl|TOR": 1,
+  "RJ Barrett|TOR": 1,
+  "Immanuel Quickley|TOR": 1,
+  "Scottie Barnes|TOR": 1,
+  "Ja'Kobe Walter|TOR": 0,
   "Jayson Tatum|BOS": 1,
   "Payton Pritchard|BOS": 1,
   "Paul George|BOS": 1,
