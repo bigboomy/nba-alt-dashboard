@@ -21869,6 +21869,48 @@
       },
       "ctx": "Out TOP3: Anthony Edwards (MIN); Returning: LaMelo Ball; Depleted: MIN (3 rotation out); missed last game: none. Coverage: evaluated 11 of 11 players (25 of 26 player-stats); skipped: LaMelo Ball REB (no rung priced 1.40+ at or below std)",
       "cx": {
+        "Austin Reaves|PTS|17.5|LSR": {
+          "best_book": "tabtouch",
+          "best_price": 1.28,
+          "mm_min": 37.0,
+          "mm_mu": 24.398,
+          "n_books": 8,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.8445,
+          "p_pin": 0.7845,
+          "p_wowy": 0.8445,
+          "pin_edge_pp": -3.5,
+          "pin_line": 25.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 24.398
+        },
+        "Austin Reaves|REB|2.5|LSR": {
+          "best_book": "tabtouch",
+          "best_price": 1.25,
+          "mm_min": 37.0,
+          "mm_mu": 4.251,
+          "n_books": 7,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.7372,
+          "p_pin": 0.7474,
+          "p_wowy": 0.7372,
+          "pin_edge_pp": -8.6,
+          "pin_line": 4.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 4.251
+        },
         "Jaden McDaniels|AST|3.5|lean": {
           "best_book": "ladbrokes",
           "best_price": 1.98,
@@ -21910,6 +21952,27 @@
           "wowy_L": 1.0,
           "wowy_keys": "",
           "wowy_mu": 5.546
+        },
+        "Jake LaRavia|REB|2.5|LSR": {
+          "best_book": "tabtouch",
+          "best_price": 1.3,
+          "mm_min": 24.92,
+          "mm_mu": 4.393,
+          "n_books": 7,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.7934,
+          "p_pin": 0.7527,
+          "p_wowy": 0.7934,
+          "pin_edge_pp": -4.1,
+          "pin_line": 4.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 4.393
         },
         "Jonathan Kuminga|REB|3.5|WIN": {
           "best_book": "tab",
@@ -21994,6 +22057,48 @@
           "wowy_L": 1.0,
           "wowy_keys": "",
           "wowy_mu": 18.488
+        },
+        "Quentin Grimes|AST|1.5|LSR": {
+          "best_book": "pointsbet",
+          "best_price": 1.56,
+          "mm_min": 30.64,
+          "mm_mu": 3.048,
+          "n_books": 8,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.7568,
+          "p_pin": "",
+          "p_wowy": 0.7568,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 3.048
+        },
+        "Quentin Grimes|PTS|5.5|LSR": {
+          "best_book": "ladbrokes",
+          "best_price": 1.24,
+          "mm_min": 30.64,
+          "mm_mu": 10.854,
+          "n_books": 5,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.89,
+          "p_pin": "",
+          "p_wowy": 0.89,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 10.854
         },
         "Rudy Gobert|PTS|5.5|HR80": {
           "best_book": "ladbrokes",
@@ -22100,6 +22205,27 @@
           "wowy_keys": "",
           "wowy_mu": 7.847
         },
+        "Walker Kessler|PTS|7.5|LSR": {
+          "best_book": "ladbrokes",
+          "best_price": 1.25,
+          "mm_min": 33.24,
+          "mm_mu": 9.92,
+          "n_books": 8,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.7179,
+          "p_pin": 0.7894,
+          "p_wowy": 0.7179,
+          "pin_edge_pp": -1.1,
+          "pin_line": 12.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 9.92
+        },
         "Walker Kessler|PTS|8.5|WIN": {
           "best_book": "neds",
           "best_price": 1.36,
@@ -22121,6 +22247,27 @@
           "wowy_keys": "",
           "wowy_mu": 9.92
         },
+        "Walker Kessler|REB|8.5|LSR": {
+          "best_book": "ladbrokes",
+          "best_price": 1.3,
+          "mm_min": 33.24,
+          "mm_mu": 11.202,
+          "n_books": 4,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.7839,
+          "p_pin": 0.7387,
+          "p_wowy": 0.7839,
+          "pin_edge_pp": -3.1,
+          "pin_line": 11.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 11.202
+        },
         "Walker Kessler|REB|9.5|L5P": {
           "best_book": "bet365",
           "best_price": 1.55,
@@ -22141,6 +22288,27 @@
           "wowy_L": 1.0,
           "wowy_keys": "",
           "wowy_mu": 11.202
+        },
+        "Ziaire Williams|REB|1.5|LSR": {
+          "best_book": "tab",
+          "best_price": 1.45,
+          "mm_min": 21.0,
+          "mm_mu": 2.973,
+          "n_books": 6,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.7564,
+          "p_pin": "",
+          "p_wowy": 0.7564,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 2.973
         }
       },
       "engine": "nba-session v3.50-p4",
@@ -22897,6 +23065,438 @@
           "std": 5.5,
           "t": "MIN",
           "tier": "A"
+        },
+        {
+          "alt": 1.5,
+          "e": 4.1,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-LEAN",
+            "[Std?]",
+            "MU-6%",
+            "RET-ADJ",
+            "C0.50",
+            "Z0.84",
+            "L5P-ALSO",
+            "TIER-B"
+          ],
+          "gs": 2,
+          "h": "80% (8/10)",
+          "l5": [
+            5,
+            3,
+            2,
+            4,
+            4
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-14",
+              "out": [
+                "Luka Doncic"
+              ]
+            },
+            {
+              "d": "2026-12-10",
+              "out": [
+                "Luka Doncic"
+              ]
+            },
+            null,
+            null,
+            null
+          ],
+          "o": 1.56,
+          "opp": "MIN 2nd fewest AST allowed · pace +1.5",
+          "p": "Quentin Grimes",
+          "pmx": 0.7352,
+          "s": "AST",
+          "st": "4",
+          "std": 1.5,
+          "t": "LAL",
+          "tier": "B"
+        },
+        {
+          "alt": 5.5,
+          "e": 4.8,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-HR80",
+            "RET-ADJ",
+            "C0.51",
+            "Z1.27",
+            "RET1:Doncic",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 2,
+          "h": "100% (10/10)",
+          "l5": [
+            19,
+            24,
+            14,
+            14,
+            6
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-14",
+              "out": [
+                "Luka Doncic"
+              ]
+            },
+            {
+              "d": "2026-12-10",
+              "out": [
+                "Luka Doncic"
+              ]
+            },
+            null,
+            null,
+            null
+          ],
+          "o": 1.24,
+          "opp": "MIN 1st fewest PTS allowed · pace +1.5",
+          "p": "Quentin Grimes",
+          "pmx": 0.8595,
+          "s": "PTS",
+          "st": "5",
+          "std": 9.5,
+          "t": "LAL",
+          "tier": "A"
+        },
+        {
+          "alt": 17.5,
+          "e": -0.6,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-WIN",
+            "WIN:PTS|L10 rate >= 90%|+",
+            "RET-ADJ",
+            "MT+",
+            "C0.74",
+            "Z1.05",
+            "PIN-3.5",
+            "RET1:Doncic",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "90% (9/10)",
+          "l5": [
+            31,
+            34,
+            26,
+            19,
+            18
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-14",
+              "out": [
+                "Luka Doncic"
+              ]
+            },
+            {
+              "d": "2026-12-10",
+              "out": [
+                "Luka Doncic"
+              ]
+            },
+            null,
+            null,
+            null
+          ],
+          "o": 1.22,
+          "opp": "MIN 1st fewest PTS allowed · pace +1.5",
+          "p": "Austin Reaves",
+          "pmx": 0.7846,
+          "s": "PTS",
+          "st": "5",
+          "std": 23.5,
+          "t": "LAL",
+          "tier": "A"
+        },
+        {
+          "alt": 8.5,
+          "e": 1.0,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-WIN",
+            "WIN:REB|L10 rate >= 90%|+",
+            "RET-ADJ",
+            "C0.76",
+            "Z1.09",
+            "PIN-3.1",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "90% (9/10)",
+          "l5": [
+            10,
+            12,
+            11,
+            10,
+            12
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-14",
+              "out": [
+                "Luka Doncic"
+              ]
+            },
+            {
+              "d": "2026-12-10",
+              "out": [
+                "Luka Doncic"
+              ]
+            },
+            null,
+            null,
+            null
+          ],
+          "o": 1.3,
+          "opp": "MIN 6th fewest REB allowed · pace +1.5",
+          "p": "Walker Kessler",
+          "pmx": 0.7281,
+          "s": "REB",
+          "st": "4",
+          "std": 10.5,
+          "t": "LAL",
+          "tier": "A"
+        },
+        {
+          "alt": 7.5,
+          "e": 1.7,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-WIN",
+            "WIN:PTS|L10 rate >= 90%|+",
+            "RET-ADJ",
+            "C0.75",
+            "Z1.26",
+            "PIN-1.1",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "90% (9/10)",
+          "l5": [
+            10,
+            12,
+            6,
+            11,
+            10
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-14",
+              "out": [
+                "Luka Doncic"
+              ]
+            },
+            {
+              "d": "2026-12-10",
+              "out": [
+                "Luka Doncic"
+              ]
+            },
+            null,
+            null,
+            null
+          ],
+          "o": 1.25,
+          "opp": "MIN 1st fewest PTS allowed · pace +1.5",
+          "p": "Walker Kessler",
+          "pmx": 0.676,
+          "s": "PTS",
+          "st": "5",
+          "std": 11.5,
+          "t": "LAL",
+          "tier": "A"
+        },
+        {
+          "alt": 2.5,
+          "e": -2.9,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-WIN",
+            "WIN:REB|flag RET1, starter (gs >= 4)|+",
+            "[Std?]",
+            "RET-ADJ",
+            "MT-",
+            "C0.53",
+            "Z1.03",
+            "PIN-4.1",
+            "RET1:Doncic",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "80% (8/10)",
+          "l5": [
+            8,
+            4,
+            2,
+            4,
+            7
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-14",
+              "out": [
+                "Luka Doncic"
+              ]
+            },
+            {
+              "d": "2026-12-10",
+              "out": [
+                "Luka Doncic"
+              ]
+            },
+            null,
+            null,
+            null
+          ],
+          "o": 1.26,
+          "opp": "MIN 6th fewest REB allowed · pace +1.5",
+          "p": "Jake LaRavia",
+          "pmx": 0.7514,
+          "s": "REB",
+          "st": "4",
+          "std": 3.5,
+          "t": "LAL",
+          "tier": "A"
+        },
+        {
+          "alt": 2.5,
+          "e": -4.8,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-WIN",
+            "WIN:REB|L10 rate >= 90%|+",
+            "[Std?]",
+            "RET-ADJ",
+            "MT+",
+            "C0.60",
+            "Z0.68",
+            "PIN-8.6",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "90% (9/10)",
+          "l5": [
+            3,
+            3,
+            5,
+            4,
+            0
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-14",
+              "out": [
+                "Luka Doncic"
+              ]
+            },
+            {
+              "d": "2026-12-10",
+              "out": [
+                "Luka Doncic"
+              ]
+            },
+            null,
+            null,
+            null
+          ],
+          "o": 1.2,
+          "opp": "MIN 6th fewest REB allowed · pace +1.5",
+          "p": "Austin Reaves",
+          "pmx": 0.7113,
+          "s": "REB",
+          "st": "4",
+          "std": 3.5,
+          "t": "LAL",
+          "tier": "A"
+        },
+        {
+          "alt": 1.5,
+          "e": 3.7,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-WIN",
+            "WIN:REB|bench, close game (spread within 5)|+",
+            "WIN:REB|L10 rate >= 90%|+",
+            "RET-ADJ",
+            "C0.51",
+            "Z0.94",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 0,
+          "h": "90% (9/10)",
+          "l5": [
+            3,
+            2,
+            3,
+            4,
+            5
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-14",
+              "out": [
+                "Luka Doncic"
+              ]
+            },
+            {
+              "d": "2026-12-10",
+              "out": [
+                "Luka Doncic"
+              ]
+            },
+            null,
+            null,
+            null
+          ],
+          "o": 1.33,
+          "opp": "MIN 6th fewest REB allowed · pace +1.5",
+          "p": "Ziaire Williams",
+          "pmx": 0.7248,
+          "s": "REB",
+          "st": "4",
+          "std": 2.5,
+          "t": "LAL",
+          "tier": "A"
+        }
+      ],
+      "lsr": [
+        {
+          "n": 8,
+          "out": [
+            "Bones Hyland"
+          ],
+          "run": "20261217T015002Z_lsr_LAL-MIN",
+          "utc": "2026-12-17T01:50:02Z"
         }
       ],
       "mkt": 224.5,
