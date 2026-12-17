@@ -1,575 +1,809 @@
 {
  "note": "Newest first. One entry per change to a skill or scheduled task. Written by whoever ships the change (Analyst for strategy, Architect for plumbing). Keep each field to one sentence.",
  "changes": [
-    {"date": "2026-12-07", "version": "notify", "component": "dashboard", "title": "NBAboomybot silenced; autopsy and weekly review live in Record > Reports", "change": "Nothing goes to the betting group any more (the private ops bot is unchanged); the Record tab has a Reports section with the daily lean autopsy, the weekly analyst review (latest plus earlier ones) and a count of decisions waiting.", "why": "Mitch 7 Dec: silence NBAboomybot and put the autopsy and review in the app, in their own section under Record."},
-    {"date": "2026-12-06", "version": "window", "component": "pipeline", "title": "Points blocked when a top creator returns; RET1-starter boost narrowed to rebounds", "change": "PTS overs become AVOID when one of the team's top-2 usage teammates is back tonight after missing the last game; the all-stats RET1 starter + window is now REB-only (AST keeps its own window, PTS no longer gets extra leans from it).", "why": "Mitch 6 Dec nba review: creator-back PTS short rungs hit 72.2% v 75.5% for the rest at the same prices (48 team-games), all rungs 4pp worse; RET1-starter PTS hit 75.6% v 75.1%, under the 77.8% needed, while REB hit 80.0% v 75.4%."},
-    {"date": "2026-12-05", "version": "v3.50", "component": "pipeline", "title": "Role-up block narrowed to rebounds; first-night-out add narrowed to assists", "change": "RU (last-3 minutes 4+ above L10) now blocks REB overs only, and AST and PTS role-up leans come back (still tagged RU); the FO add (rotation teammate out for the first time) now adds the AST short rung only, and REB keeps the FO tag for the record.", "why": "Mitch 5 Dec nba review: short rungs flagged v rest since 1 Oct, RU REB 63.0% v 76.1% but AST 90.9% v 77.0% and PTS 77.1% v 75.0%; FO AST 82.4% v 77.2% but REB 73.6% v 75.7%, under its 78.6% price."},
-    {"date": "2026-12-05", "version": "window", "component": "pipeline", "title": "Rebounds blocked against tough rebounding matchups", "change": "REB overs where the opponent environment is 0.97 or lower become AVOID (0u lean); the PTS Pinnacle-disagrees candidate was rejected and moved to history.", "why": "Mitch 5 Dec nba review: flagged REB short rungs hit 70.1% v 76.3% for the rest at the same prices (134 rungs, 40 team-games); the PTS Pinnacle block was still only 3-2."},
-    {"date": "2026-12-05", "version": "pipeline", "component": "pipeline", "title": "Phone alerts go out with each slate run", "change": "After the Telegram alert, each slate run sends one web-push alert to every phone with alerts on (Mitch and friends), listing the same leans as Telegram (8.0+ or a hot type, plus 0u picks) with the badge set to that count; a failure only warns, and dead phones are marked GONE in the push tab.", "why": "Mitch 5 Dec: \"Yes, wire it in\"; the dashboard's sender keyed on staked picks, which were retired in v3.46, so it would almost never have fired."},
-    {"date": "2026-12-05", "version": "dashboard", "component": "dashboard", "title": "Stat picker; friends can turn on alerts", "change": "Settings > Lean cards has Stats to show (PTS, REB, AST, 3PM): a hidden stat leaves the Leans list, its price tabs and Hot, with a 'Hiding ... leans · Change' line so it is never silent; at least one stat stays on. Phone alerts no longer need the PIN: anyone with the home-screen app can turn them on or off. The Sheet script saves a no-PIN phone tagged '(friend)' in the push tab, caps friend saves at 30 an hour, and raises the phone limit to 60. A wrong PIN on an alert save no longer counts as a failed try.", "why": "Mitch: friends should get alerts too, and he wants to choose which lean stats he sees. Display only; no betting rule changes. The Sheet script needs a redeploy."},
-    {"date": "2026-12-05", "version": "dashboard", "component": "dashboard", "title": "Settings, compact lean rows, Games list, new Hot", "change": "Gear in the header opens Settings: appearance, Full or Compact lean cards, switches for player photos, last 5, type record and minutes and shooting (both card styles), leans before Show all, phone alerts, opening page, PIN, clear multi, reset this phone, what's new. Compact rows are the default: photo inside the model-% ring, matchup and type, line and price. Leans: one-line no-bets status, Games as a list of rows that open in place, Last 3 days line linking to Record (the Scoreboard moved there). Hot shows only types with leans tonight, best hit rate first, tonight's count as the headline; bars open on tap.", "why": "Mitch: the phone view was noisy and he wanted every worthwhile setting in one place, with control over what each lean card shows. Display only."},
-    {"date": "2026-12-05", "version": "v3.49", "component": "windows", "title": "PTS cold-shooting block", "change": "Points overs are blocked (0u, Avoid, no HR80/MM90/L5P rescue) when the player's last-5 FG% is 4+ points below his last-10; built in as PTS-FG-COLD from the 6 Dec slate, with the usual kill switch.", "why": "Mitch 5 Dec, \"Yes, block them\" / \"Yes, build it\": on 9,489 board points rungs cold shooters hit 3.5 points below the rest at the same prices (4.8 on short picks), in both halves of the period."},
-    {"date": "2026-12-05", "version": "v3.49", "component": "pipeline", "title": "Shooting-form numbers reach the pre-game windows", "change": "L5 v L10 shot volume, FG% and minutes now feed the pre-game condition checks as well as the board log, so shooting-form windows (the cold block, the sweep's fewer-shots-hot lean) can act on tonight's leans.", "why": "Without it those conditions could only be measured after the games, never applied."},
-    {"date": "2026-12-05", "version": "dashboard", "component": "dashboard", "title": "Phone alerts: public key in place", "change": "The dashboard now carries the public key from the P4's new key pair, so Turn on alerts in My bets works on the home-screen app (PIN). Alerts reach the phone once the Sheet script is redeployed and NBA P4 wires the sender into the slate job.", "why": "Mitch 5 Dec: made the key pair with scripts/New-NbaPushKeys.ps1."},
-    {"date": "2026-12-05", "version": "dashboard", "component": "dashboard", "title": "Lean context line: no 3P 0/0", "change": "The 3P part of the lean context line is left out when the player's rounded L5 three-point attempts are 0 (Barlow: '21m ↑ · FG 6/9').", "why": "Mitch 5 Dec (via NBA P4): \"Yes, hide 3P 0/0\"."},
-    {"date": "2026-12-05", "version": "dashboard", "component": "dashboard", "title": "Lean context line: L5 minutes and shooting, key teammate out", "change": "Each lean row in Leans gets one small grey line from game.box5 (L5 only, whole numbers). PTS: minutes, FG and 3P makes/attempts. REB / AST: minutes and the stat. A minutes arrow shows only when L5 is 3+ minutes off the season average. REB and AST leans with the new kout field (pipeline f2702f8) end the line with an amber marker, e.g. 'Stewart out (2 of L5 without him)' or '(new)'. Surnames only, two joined with '/'. The line never wraps: names shorten first, then the tail. No box5 and no kout means no line.", "why": "Mitch 5 Dec (via NBA P4): give each lean its context with no extra noise."},
-    {"date": "2026-12-05", "version": "dashboard", "component": "dashboard", "title": "Phone alerts revived: Turn on alerts card in My bets", "change": "A Phone alerts card under My bets turns on web-push alerts for the home-screen app (PIN only). The phone saves its subscription to the Sheet's private push tab through the Sheet script (op push_sub / push_off), so no device code is pasted by hand. tools/nba_push.py v2 reads that tab (--subs push.csv) and reports dead devices as gone. The public key is blank until the new key pair is made on the P4 (scripts/New-NbaPushKeys.ps1), so the card says it is being set up.", "why": "Mitch 4 Dec: wants alerts and an icon badge from the web app. The 3 Nov version lost its Enable alerts box in a redesign and its sender was never wired into the P4 pipeline."},
-    {
-      "date": "2026-12-03",
-      "version": "dashboard",
-      "component": "dashboard",
-      "title": "Game tiles: leans button and Leans / Matchup toggle",
-      "change": "Each analysed game tile on the Games tab has a leans button (e.g. '8 leans'). Tapping the game opens its sheet on Matchup; tapping the leans button opens it on Leans (that game's leans with + to add to My bets). A Leans / Matchup toggle sits at the top of the sheet in both cases.",
-      "why": "Mitch, 3 Dec: the lean count was only a statement; he wanted a button that opens the game on its leans, with the usual toggle between leans and matchup. Mocked first, approved."
-    },
-    {
-      "date": "2026-12-03",
-      "version": "dashboard",
-      "component": "dashboard",
-      "title": "Games and Leans tabs; Save bet works before tip",
-      "change": "The bottom bar is now Games, Leans, Hot, My bets, Record. Games holds today's game tiles (logos, tip, win %, pick status; tap for matchup stats). Leans is the old Tonight tab: tonight's leans, still to come and matchups ahead. The first visit each Melbourne day opens on Games; after that the last tab sticks. Save bet no longer fails with 'isn't in the Sheet yet': the dashboard builds the lean id (date|game|player|stat|alt, the same shape nba_leans_io writes) and sends the tip with it; the Sheet script accepts that id when the leans tab has no row yet (needs the script redeploy).",
-      "why": "Mitch, 3 Dec: 'Ty Jerome isn't in the Sheet yet' on Save bet; today's leans only reach the leans tab at the resolve run. And: make Tonight = Leans (current leans and upcoming) and make Games show the games display."
-    },
-    {
-      "date": "2026-12-03",
-      "version": "dashboard",
-      "component": "dashboard",
-      "title": "Tonight opens with today's games",
-      "change": "The Tonight tab now starts with a tile for each of today's games from the schedule: both team logos, tip time, the favourite's win %, and when picks are due (or the pick and lean count once analysed). Tapping a tile opens that game's Matchup stats (records, injuries, season team stats) in a sheet, with a link to its leans once the slate has run. Today's games no longer repeat under Ahead, and the empty Games fold is hidden until the first game is analysed.",
-      "why": "Mitch, 3 Dec: each new day the Tonight page should show the games first with their logos, and tapping one should show its matchup stats. Display only."
-    },
-    {"date": "2026-12-02", "version": "dashboard", "component": "dashboard", "title": "Saved bets: one-tap save, swipe to delete", "change": "Save bet now saves straight away with no pop-up: no stake, odds or bookie to enter. It saves at the dashboard's own combined price and counts each bet as 1 unit, so the Record ledger shows bets, W-L, units and ROI instead of dollars. The Edit button is gone. Swipe a bet left to delete it (with a confirm). boomy's Sheet bets can be deleted until the first leg tips; bets saved only on a phone can be deleted any time. Cashed out no longer asks for an amount and counts as no win, no loss. The Apps Script no longer requires a stake or bookie once redeployed; until then the dashboard sends stake 1 and bookie Other, which is hidden.", "why": "Mitch wants saving a bet to be one tap, and to swipe a bet away to delete it."},
-    {"date": "2026-12-02", "version": "dashboard", "component": "dashboard", "title": "Saved bets: headshots, logos, Share picture, no stake", "change": "Saved bet cards (tonight, Last 7 days, friends' view) now show each leg with the player headshot and team logo, a W/L chip once settled, and a header with the game logos, combined odds, bookie and status. The stake, returns and profit lines are gone from the cards. New Share button draws the bet as a PNG (robot logo, date, games, odds, bookie, legs with headshots and logos, W/L and WON/LOST) and opens the phone's share sheet, or shows the picture to press and hold. The Apps Script's public feed now includes odds and bookie (never the stake) once redeployed.", "why": "Mitch wants to see his bets with player and team logos and share them as a picture, without showing his stake."},
-    {"date": "2026-12-02", "version": "dashboard", "component": "dashboard", "title": "Saved bets: slate date fix", "change": "The dashboard now reads every saved bet's slate back as a yyyy-mm-dd Melbourne date (and times as ISO), even when Google Sheets has turned the cell into a Date. The Apps Script reads date cells back as text and writes bet rows as plain text from now on.", "why": "Sheets auto-converted the slate on Mitch's first saved bets, so they never showed in My bets and would never age out of the friends' feed."},
-    {"date": "2026-12-02", "version": "dashboard", "component": "dashboard", "title": "Record charts: last 7 game nights", "change": "Record tab now opens with three charts over the last 7 game nights: nightly hit % bars against what the prices needed (with 7-night, 3-night and units boxes), a lean type by night grid coloured over/under needs, and a hit % against needs dot chart (7 nights filled, 3 nights hollow) that groups by Type, Price or Stat. W/L only, AVOID and voids excluded, flat 1u.", "why": "Mitch wanted recent records (3 and 7 days) readable at a glance on his phone. Display only."},
-    {"date": "2026-12-02", "version": "dashboard", "component": "dashboard", "title": "Saved bets: boomy's bets on the Sheet, friends' bets on their phone", "change": "My bets has a Save bet button. It asks for the stake, the odds you got and the bookie. boomy's bets go to a new bets tab in the Sheet through the choices web app; the PIN is asked on the Save step the first time and remembered on that phone, which replaces the hidden footer unlock. Anyone without the PIN saves on their own phone only. Saved legs are marked Taken, and every Taken tile now reads \"boomy's bet\" for everyone. Friends see a read-only \"boomy's bets tonight\" list (legs only, no odds, stake or bookie) with Copy to my slip, plus a collapsed Last 7 days. Bets settle from the legs' results in the Sheet (a void leg reprices the multi). Before the first tip a bet can be edited or deleted; after it, it can only be marked cashed out or void. Record shows a betting ledger by week. tools/choices_apps_script.gs is updated; nothing saves to the Sheet until Mitch deploys it.", "why": "Mitch 2 Dec: save the bets he places, ask for the PIN at save time, keep friends' bets on their device, and show his bets to friends on the tiles and in their My bets. Display and record only: no pick, lean, tier or stake rule changes."},
-    {"date": "2026-12-02", "version": "v3.48", "component": "windows", "title": "AST blocks approved, RET2-AST retired", "change": "Approved the AST Pinnacle-disagrees and AST bench-player blocks; rejected the PTS L10<=70%, REB opponent-B2B and PTS opponent-key-out blocks; held PTS Pinnacle-disagrees; retired the built-in RET2-AST block.", "why": "Mitch judged each block on its flagged leans against the rest at the same prices: the two AST blocks sit 7-9 points below the rest, the three rejected ones only about 2, and RET2-AST was blocking winners (55-11, 83% v 79% needed)."},
-    {"date": "2026-12-02", "version": "v3.48", "component": "critic", "title": "nba review: one queue for decisions", "change": "Block windows waiting on approval and the sweep and autopsy PROPOSALS now go to one decisions queue, and their Telegram headlines end with how many are waiting; Mitch says nba review in the NBA P4 session to clear them, and a rejected window can no longer be restarted by the sweep.", "why": "Mitch saw the daily wrap-ups but had no way to act on them, so approvals piled up unseen."},
-    {"date": "2026-12-02", "version": "dashboard", "component": "dashboard", "title": "Tonight's leans in price tabs, with each type's record at that price", "change": "The A/B/C tier buttons on Tonight are replaced by three price tabs: Short ($1.20-1.35, the default), Mid ($1.36-1.70) and Long ($1.71+). Each tab shows its count and the band's 30-day record against the average price it needs. Every lean shows its type's 30-day record at that price (W/L only; voids and AVOID rows out; under 10 settled falls back to the whole band), what its own price needs, and a +/- margin pill. Leans sort by margin, then player hit %, and AVOID leans go last. The tier filter has also been removed from the filter sheet and the floating menu. The last tab is remembered on this device.", "why": "Mitch 2 Dec: \"Three tabs\", then \"Yes, replace them\". A lean's price decides what hit rate it needs, so a type's record at that price is a fairer guide than a tier. Display only: tiers still run in the pipeline (Best 3, AVOID)."},
-    {"date": "2026-12-02", "version": "dashboard", "component": "dashboard", "title": "Robot logo: MW antenna, full icon set, link previews", "change": "Home-screen and notification icons now carry the MW circuit monogram cut into the antenna tip (dropped on the small tab icon and header logo, where it can't be read). Adds favicon.ico plus 16 and 32px PNG favicons for browsers without SVG icons, a 192px maskable icon in the manifest, and Open Graph/Twitter tags with a 1200x630 card so shared links show the robot and name. Source: the nba-robot-logo suite on the NAS.", "why": "Mitch 2 Dec: approved the MW logo suite and asked for it to replace the dashboard icons. On iPhone, delete and re-add the home-screen app to pick up the new icon."},
-    {"date": "2026-12-02", "version": "dashboard", "component": "dashboard", "title": "New robot logo: basketball head", "change": "The logo and app icons are now a robot whose head is a basketball (seams, grip, dark visor, teal happy eyes, short antenna with a yellow tip), filling the tile. Used for the header logo, the browser tab icon (new icon.svg), the home-screen icons and notifications. The maskable Android icon keeps the whole ball inside the safe zone.", "why": "Mitch 2 Dec: chose \"Full ball, fills tile\" from the redesign mocks, after asking for a shorter antenna."},
-    {"date": "2026-12-02", "version": "dashboard", "component": "dashboard", "title": "Team logos in My bets game headers", "change": "Each My bets game card header shows both team logos next to the abbreviations, the same size as the Games list. A missing logo falls back to the abbreviation alone.", "why": "Mitch 2 Dec: \"show logos of team names when in mybets\". Display only."},
-    {"date": "2026-12-02", "version": "dashboard", "component": "dashboard", "title": "My bets grouped by game", "change": "My bets now groups legs by game in tip order, one bordered card per game. The game and tip time show once as the card header, with a tick that selects or clears every leg in that game (a dash when only some are ticked). The game name no longer repeats on each leg. Ticks stay in the same per-device slip and clear with the slate.", "why": "Mitch 2 Dec: \"by default sort the mybets by game with a small boarder to indicate game - when grouped by the border, the game name shows once with a optional tick to be able to select all or clear ticks from selection\". Display only."},
-    {"date": "2026-12-01", "version": "dashboard", "component": "dashboard", "title": "Tab bar: Hot and My bets (multi builder)", "change": "Tab bar is now Tonight, Games, Hot, My bets, Record. Results and Ahead moved onto Tonight (below the games). A blue + on every lean tile adds it to My bets (green tick when added, tap again to remove), with a toast and a red count badge. My bets lists the legs with round tick boxes (new legs ticked), combined price of ticked legs, model chance all hit, fair price, a stake calculator, a same-game warning, swipe left to remove (Undo in the toast), Copy slip and Clear all with a confirm sheet. Live tick/cross once legs settle. Hot groups every lean type by 7- and 30-day hit rate (On fire / Steady / Cold); tap one for tonight's leans of that type.", "why": "Mitch 1 Dec: only Games was really used in the bar; wanted Hot and a My bets multi builder with obvious + buttons, saved per device, clearing each day, new legs ticked straight away. Display and a per-device slip only: no tier, stake rule or pick changes."},
-    {"date": "2026-12-01", "version": "v3.47", "component": "telegram", "title": "Leans-first Telegram alert", "change": "Each run now sends the leans as the subject: per game, every lean at confidence 8.0+ or whose lean type hit over 80% (5+ settled) in the last 3 slates (marked with a flame), best first; staking-retired 0u picks follow; AVOID leans are never sent.", "why": "Mitch wants one short message per run built around the leans now that staking is retired."},
-    {"date": "2026-12-01", "version": "dashboard", "component": "dashboard", "title": "Fix: Matchup toggle did nothing", "change": "The Games list (28 Nov) added a function named outNames that replaced the Matchup view's own outNames, so switching a game to Matchup threw an error and the card vanished. The Games list helper is now gmOuts. Matchup checked on all six games.", "why": "Mitch reported the Matchup toggle doing nothing."},
-    {"date": "2026-12-01", "version": "dashboard", "component": "dashboard", "title": "iOS restyle and top 4 leans per game", "change": "Apple system font and iOS colours (light and true-black dark); segmented controls for tiers and Leans/Matchup; tinted buttons; translucent tab bar; filter sheet with grouped rows, ticks and a real switch. Tiles show the model's hit chance as an Activity-style ring instead of the score badge. Each game card shows its 4 leans most likely to hit, the rest behind 'N more leans'. Also fixes the desktop theme button label clash from the logos change.", "why": "Mitch asked for iOS / Watch styling and leans limited to the top 4 per game; mocked, then 'Build it'."},
-    {
-      "date": "2026-12-01",
-      "version": "v3.46",
-      "component": "nba-pipeline",
-      "title": "Cushion-gate test abandoned, staking retired",
-      "change": "A would-be staked pick is now logged as a 0u lean flagged PICK0U (same rung and numbers); the review reports the v3.14 gate as abandoned at 36/50 and the model-totals tracker as retired.",
-      "why": "Mitch 1 Dec: v3.12+ staked picks went 36-30 (54.5% v 68.3% break-even, -13.07u), the engine's Brier loses to the price, and with no picks since 21 Nov the gate could never reach 50; leans and tiers are the product."
-    },
-    {
-      "date": "2026-12-01",
-      "version": "v3.46",
-      "component": "nba-pipeline",
-      "title": "PTS minutes-model block approved; RET1 starter window allowed",
-      "change": "The pending block on PTS overs where our minutes model sits 10pp+ above the price now applies (AVOID), and the sweep may start a 0u + window on RET1 starters (gs >= 4) through a new scan condition.",
-      "why": "Mitch 1 Dec: the minutes-model block's all-rungs interval is clear of zero (-2.6 [-4.8..-0.3]); RET1 starters scan positive (RET1 live 99-24) while v3.43 already blocks the bench half."
-    },
-    {"date": "2026-12-01", "version": "dashboard", "component": "dashboard", "title": "Team logos and player headshots", "change": "Matchups show team logos (game cards, Games list, Tonight leans). Leans and player rows show a headshot, or initials when there is none. Images live in this repo under img/; scripts/fetch_images.py adds missing ones when a new slate lands (GitHub Action), from NBA's and ESPN's public image CDNs.", "why": "Mitch asked for logos instead of written matchups, and headshots stored as they come, pulling only new players each day."},
-    {
-      "date": "2026-11-29",
-      "version": "v3.45",
-      "component": "nba-pipeline",
-      "title": "Sportsbet fallback when Pointsbet is missing",
-      "change": "A game with no Pointsbet ladders in the feed is now anchored on Sportsbet (best held price across Pointsbet, Ladbrokes and Sportsbet as before), every lean there is flagged PBX, and the slate sends a Telegram alert naming those games.",
-      "why": "Pointsbet vanished from the HaterPicks feed on 29 Nov and the first two games produced zero leans; Mitch chose a Sportsbet fallback, with PBX so those leans can be judged apart from the Pointsbet record."
-    },
-    {
-      "date": "2026-11-28",
-      "version": "dashboard",
-      "component": "dashboard",
-      "title": "Best 3 combos display",
-      "change": "Reads combos.json (pipeline v3.44). A game card shows a dashed 'Best 3 same game' block under its leans when that game has a ticket: three legs (player, line as N+, stat, price), the combined price, and Open, Frozen, Won, Lost or Void, with a tick or cross per leg once settled. Tonight shows one 'Best 3 across games' ticket under the leans list, with each leg's game and tip and a note that it can change until its first leg tips. Record gets a 'Best 3 combos' section after the tiers: 'Best 3 same game x of y' and 'Across games x of y' with %, and a Recent tickets fold. Everything is labelled 0u, tracked only, and styled quieter than the leans. A missing combos.json, or one for another date, shows nothing.",
-      "why": "NBA P4 brief 28 Nov, Mitch approved v3.44 directly. Backtest SGM 43.8% and across games 41.5% against tier-A singles 73.5%, hence the quiet styling. Display only."
-    },
-    {
-      "date": "2026-11-28",
-      "version": "v3.44",
-      "component": "nba-pipeline",
-      "title": "Best 3 combos: per-game SGM and across games, 0u tracked",
-      "change": "Each slate run builds a Best 3 from tier-A leans (three players per game, or the best leg from three untipped games), shortest price first with legs at $1.25 or less (else $1.35), freezes it at first tip, settles it from the leans tab (void legs drop out), logs it once to the combos Sheet tab, publishes combos.json and adds a Best 3 record line to the results message.",
-      "why": "Mitch asked for it on 28 Nov for attention and the record; the critic's backtest (6-28 Nov) shows no edge (SGM 43.8% ROI -18%, across games 41.5% ROI -25%, against A singles 73.5% ROI -7%), so it stays 0u."
-    },
-    {
-      "date": "2026-11-27",
-      "version": "dashboard",
-      "component": "dashboard",
-      "title": "Games tab",
-      "change": "A Games button sits second in the tab bar (bottom on phones, top on desktop). It opens a sheet listing tonight's games earliest tip first: tip time (once per time slot), matchup, key players out, a Started tag once a game tips, and the pick and lean counts. Choosing a game switches to Tonight, opens the Games list, that game's card and its leans (and the Started games fold if it has tipped), outlines the card, and puts a Back to games link above it that reopens the sheet. A game filter on a different game is cleared so the card can show. Escape or Done closes the sheet and returns focus to the Games button.",
-      "why": "Mitch 28 Nov asked for a Games button that lists every game by tip and jumps to its leans; he approved the mock. Display only."
-    },
-    {
-      "date": "2026-11-27",
-      "version": "dashboard",
-      "component": "dashboard",
-      "title": "Tonight hover menu",
-      "change": "A round button appears at the bottom right of Tonight once the tier buttons scroll out of view, or after a lean jumps into its game. It opens a small menu: tier A/B/C with how many leans are left in each, Filter (with the active-filter count), What the codes mean (the legend opens over the page instead of switching to Record), and Back to top with the next tip time. It shows 'Back to best leans' after a jump and returns to the lean you came from. It replaces the old floating Back to best leans button. Escape or a tap outside closes it, and focus returns to the button. Tonight only.",
-      "why": "Mitch 27 Nov asked what belongs on a hover menu and chose these four items. Halfway down a long list, the tier buttons, Filter and the legend were a scroll or a tab switch away. Display only."
-    },
-    {
-      "date": "2026-11-27",
-      "version": "dashboard",
-      "component": "dashboard",
-      "title": "Polish, clarify and layout passes",
-      "change": "Polish: the stylesheet's 34 font sizes snap to one scale (11, 12, 13, 14, 15, 17px plus display sizes), text selection, focus rings, scrollbars and table numerals use the page's colours, pointer hover states on rows and buttons, and the theme toggle uses drawn sun and moon icons. Clarify: the scoreboard stops calling leans bets ('All picks and leans', 'Flat 1u each', 'none settled'), '(0u)' moves from every tier row to the 'Leans by tier, all 0u' heading, the Record scorecard gap is in pp like the tables, and the no-bets line and the Only hot explanation are shorter. Layout: on desktop, jumps (scorecard rows, scoreboard rows, Back to best leans, deep links) land below the sticky tab bar; lean tiles sit next to their player instead of 440px away; scoreboard values sit beside their labels; header, tabs, content and footer share one column (Record wider). Filter moves onto the Leans heading row, so the first lean sits about 30px higher on a phone. Record groups are tight inside and spaced between, the game card's absences line aligns with the matchup line, empty stat strips no longer leave a gap on Results, and an empty Ahead tab shows its message as a card.",
-      "why": "Mitch 27 Nov asked for the polish, clarify and layout passes to be run properly after the noise clean-up. Display only: it changes no tier, stake, sort or verdict."
-    },
-    {
-      "date": "2026-11-27",
-      "version": "dashboard",
-      "component": "dashboard",
-      "title": "Noise clean-up: tier scorecard on Record, leaner lean rows",
-      "change": "Record now opens on one 'Tiers on test' list: each 0u tier with its hit %, the break-even it needs, the gap in points, and the verdict line its own section writes (Collecting, KILL, killed). Tap a tier to open its full breakdown under the list, one at a time. Below that, Picks (picks record, latest picks, recent 1.80+) and Diagnostics (autopsy, hit rate by code, windows, model totals, projected totals). Lean rows drop the 'Starting' pill (Bench and Usual starter still show), and the form line shows one window when 7 and 30 days hold the same rungs. The intro under Leans is just the tier definition, and the tonight tally lives only on the Started fold. Game cards name team absences once in the header instead of on every player, and the lean count shows once. The results banner no longer repeats the scoreboard's lean tally. The scoreboard uses W-L everywhere and shows one line when 3 and 7 days match. The header is the date and posting time; time zone and books moved to the footer. 'Mark my picks' shows only on Tonight. Theme and Filter buttons are 44px tap targets. Tier buttons keep raw hit % (Mitch's call).",
-      "why": "Mitch 27 Nov: the dashboard still felt noisy after the tabs build. The critique scored minimalism 1/4: 8-9 badges per lean row, one night tallied four ways, and 19 folds on Record. Display only: it changes no tier, stake, sort or verdict."
-    },
-    {
-      "date": "2026-11-26",
-      "version": "dashboard",
-      "component": "dashboard",
-      "title": "Tonight-first tabs, filters and recent form per lean type",
-      "change": "The page shows one section at a time: Tonight, Results, Ahead and Record, with a bar at the bottom on phones and at the top on wide screens. Tonight holds the leans (No bets box, tier buttons, top 5, Started fold, Next tip) plus a collapsed Games and picks fold, which opens itself on a night with picks. Results has the status line, today's W-L and the scoreboard. Ahead has the next-games line, Still to come and Matchups ahead. Record has projected totals, the full record, autopsy, hit rate by code, every tier and the guide. A Filter button opens a sheet with tier, game, stat, lean type and Only hot. Active filters show as removable chips, and the old game tabs are gone. Each lean shows its type's recent form, e.g. 'FO · 7 days 9 of 11 (82%) · 30 days 24 of 34 (71%)'. That is W/L from the leans tab, rolling to the latest settled slate. 🔥 shows only when 7 days has 8+ settled and beats 30 days by 10pp+. Deep links, scoreboard rows and code links switch to the right tab. The tab and filters are remembered on this device. The tier still starts on A every load.",
-      "why": "Mitch 26 Nov: most nights he only uses tonight's leans and tiers, the page had about 25 folds on one scroll, and a hot run like FO 4 for 4 was invisible. Display only: it changes no tier, stake or sort."
-    },
-    {
-      "date": "2026-11-26",
-      "version": "nba-session v3.43-p4",
-      "component": "engine",
-      "title": "RET1 block now covers bench players only",
-      "change": "When a rotation teammate returns, overs are blocked only for players with 1 or fewer starts in their last 10. Starters keep the RET1 tag but are logged normally. Also approved: REB L10 <= 70% and AST opponent key player out window blocks.",
-      "why": "Mitch 26 Nov: since 24 Nov starters went 65-7 on blocked RET1 overs and bench players 10-6 (-15pp under price). The kill switch keeps measuring tagged starters."
-    },
-    {
-      "date": "2026-11-26",
-      "version": "dashboard",
-      "component": "dashboard",
-      "title": "Started games move out of the way",
-      "change": "While a slate is part-way through, leans from games that have tipped leave the leans list and sit in a collapsed 'Started (n)' fold that shows the W-L so far. The top 5 refills from games still to tip, and the tier buttons count what's left. A 'Next tip' line shows the next game and how many have started. Leans whose game tips within 30 minutes get a 'tips soon' tag. In All games, started game cards (picks included) move into a collapsed 'Started games' fold, and their filter tabs go grey. Before the first tip and after the last, everything shows as one list as before. Started means the scheduled tip on the Melbourne clock, the same check that locks Took it / Pass. The page re-checks every minute.",
-      "why": "Mitch 26 Nov: once a game starts its leans can't be bet, so the list should show what's still bettable first."
-    },
-    {
-      "date": "2026-11-25",
-      "version": "dashboard",
-      "component": "dashboard",
-      "title": "Dashboard critique fixes",
-      "change": "Game filter sits above the leans list. On a 0-pick night a 'No bets tonight' box comes first. The leans list shows the top 5 with a Show all button. Tier buttons read A strong, B middling, C weak, and the line under Leans says what the tier means. The banner says 'All leans', and the list names its tier. Tiles show a tick or cross and his number instead of 'Won 10'. A 0-pick game's tab says Leans. Lean autopsy and Hit rate by code moved inside Full record (their links still open them) and say when tonight's isn't in yet. Mark my picks moved to the bottom. A failed load shows the last saved copy with a Retry button. Smaller fixes: heading sizes, shorter tier buttons, outlined under chips in the last 5, larger L10 text.",
-      "why": "Tell in seconds what to bet tonight, with numbers that match (Mitch approved the critique fixes 25 Nov)."
-    },
-    {
-      "date": "2026-11-25",
-      "version": "nba-session v3.42-p4",
-      "component": "windows",
-      "title": "Bench-points block on, starter window swapped",
-      "change": "Points overs on bench players (gs <= 1) are now blocked. The [late] confirmed-starting window is stopped and AST regular starter (gs >= 4) replaces it. The AST soft-matchup and REB L10 <= 70% blocks are recorded but not applied yet.",
-      "why": "Mitch 25 Nov: the bench block is 21-11 live against a 77.9% break-even. The [late] window could never fire because lineups are only known after the run. The two new blocks have no live record yet."
-    },
-    {
-      "date": "2026-11-24",
-      "version": "nba-session v3.42-p4",
-      "component": "engine",
-      "title": "Lean tier rules put hit % first",
-      "change": "A tier now allows a type up to 10pp under its price (was 5) at 70%+ hits, and C needs 10 settled leans (was 15); LSR moves from C to B.",
-      "why": "Mitch 24 Nov, critic recommendation: the v3.41 rules would have dropped FO and HR85 out of Core on 1 Dec despite 71-72% hits. The new rules reproduce the seed on the 30-day record."
-    },
-    {
-      "date": "2026-11-24",
-      "version": "dashboard",
-      "component": "dashboard",
-      "title": "Leans tier filter A / B / C",
-      "detail": "Replaces Core leans and the More leans fold. The leans box has three buttons, A, B and C, each with its count and 30-day hit %. A shows on every fresh load; tap B or C to see only that tier, shortest price first, with no cap. Days without tiers look as before."
-    },
-    {
-      "date": "2026-11-24",
-      "version": "dashboard",
-      "component": "dashboard",
-      "title": "Core leans and More leans (v3.41 tiers)",
-      "detail": "When leans carry a tier, the top box shows Core leans (tier A), shortest price first, top 20 with a Show all button. Tier B and C sit in a collapsed More leans fold with counts and 30-day hit %, from tiers.json or the leans tab until that file exists. The TIER flag is hidden from the pills. Days without tiers look as before."
-    },
-    {
-      "date": "2026-11-24",
-      "version": "nba-session v3.41-p4",
-      "component": "engine",
-      "title": "Leans sorted into Core, More and Noise tiers",
-      "change": "Every lean gets a tier: A Core (MM90, WIN, HR85, FO), C noise (CUSH, OUTLIFT, LSR, L5P, HR80, any Avoid), B the rest; tiers are recomputed weekly from each type's 30-day record and published as tiers.json, the Telegram run summary counts Core leans only, and the results message adds a tier hit % line.",
-      "why": "Mitch 24 Nov: 112 leans in a day is too many to read. Before 24 Nov the split was A 74.3% (35), B 60.1% (188), C 53.2% (158). Display only: every lean is still 0u and recorded."
-    },
-    {
-      "date": "2026-11-24",
-      "version": "dashboard",
-      "component": "dashboard",
-      "title": "Renamed to bigboomy's NBA piggy bank",
-      "detail": "New name in the page header, browser tab and home-screen app (icon label: piggy bank). Matchups ahead rows now show the same seed and win-chance line as Still to come."
-    },
-    {
-      "date": "2026-11-24",
-      "version": "nba-session v3.40-p4",
-      "component": "engine",
-      "title": "One player, one name across bookies",
-      "change": "When bookies spell a player differently (Diabate / Diabaté, Day'ron / Day'Ron), all spellings now become one player, so he gets one set of leans and results count once.",
-      "why": "Mitch's 24 Nov manual run showed the same player listed twice with duplicate leans."
-    },
-    {
-      "date": "2026-11-24",
-      "version": "dashboard",
-      "component": "dashboard",
-      "title": "Seed and win chance on games",
-      "detail": "Still to come rows and game cards show each team's conference seed and record, and the favourite's chance to win, marked market or est. Nothing shows when the slate files have no seed or win data."
-    },
-    {
-      "date": "2026-11-24",
-      "version": "nba-session v3.40-p4",
-      "component": "engine",
-      "title": "Conference seed and expected win % on every matchup",
-      "change": "Each game's matchup block now carries both teams' conference seed and record, plus an expected win %: from the market handicap once odds exist, otherwise from net ratings plus home court.",
-      "why": "Mitch 24 Nov: see the standings and who should win on the still-to-come list. Display only, nothing feeds a pick or lean."
-    },
-    {
-      "date": "2026-11-24",
-      "version": "dashboard",
-      "component": "dashboard",
-      "title": "Windows scorecard shows the alone record",
-      "detail": "Each window can now show its alone record (picks where only that window fired) under its name. When the engine gives a promotion verdict, the scorecard uses it: Ready to promote, Passed but waiting on alone sample, or Passed but the alone record does not beat the price."
-    },
-    {
-      "date": "2026-11-24",
-      "version": "nba-session v3.40-p4",
-      "component": "engine",
-      "title": "Windows must earn promotion on their own nights",
-      "change": "A condition window is flagged ready to promote only if its full record passes (30+, P(beats) > 0.8) and its record on nights no other window fired also beats the price (10+ results, P(beats) > 0.5); under 10 it shows waiting on alone sample.",
-      "why": "Mitch 24 Nov, critic proposal: a window that only wins when another window also fires is a duplicate, not a second edge. The kill switch is unchanged."
-    },
-    {
-      "date": "2026-11-24",
-      "version": "dashboard",
-      "component": "dashboard",
-      "title": "RET2-BLK and windows scorecard fix",
-      "detail": "Adds the RET2-BLK meaning, RET2 now reads Back for 1-3 games, and the windows scorecard reads hit, break-even and gap as percentages always, so a small gap like -0.4pp is no longer scaled up."
-    },
-    {
-      "date": "2026-11-23",
-      "version": "nba-session v3.39-p4",
-      "component": "engine",
-      "title": "Assists blocked for a few nights after a teammate returns",
-      "change": "When a rotation teammate came back 1-3 games ago and the player's assists ran 15%+ higher without him, assist overs can't be a staked pick or an MM90/HR80/L5P item: logged as a 0u lean tagged RET2:<name> AVOID. Points and rebounds stay display only. Switches itself off if it loses to doing nothing.",
-      "aim": "Mitch 23 Nov (critic: the Davion Mitchell case)."
-    },
-    {
-      "date": "2026-11-23",
-      "version": "nba-session v3.38-p4",
-      "component": "telegram",
-      "title": "Results message shows hit % only, leans first",
-      "change": "The nightly results message now opens with All (today's hits and %, plus the rolling 3-day %), then Leans, then Picks, then the best and worst lean type for the day. No break-even, pp, units or ROI.",
-      "aim": "Mitch 23 Nov: picks are rare, so leans get the attention."
-    },
-    {
-      "date": "2026-11-24",
-      "version": "dashboard",
-      "component": "dashboard",
-      "title": "Scoreboard All block, WIN tier, RU-BLK and WIN-BLK",
-      "detail": "Scoreboard opens with All bets (picks plus every lean: last slate day and last 3 slate days as hits of settled), then leans, then picks, then each lean tier; adds the WIN tier fold, code meanings for WIN, WIN:<id>, RU-BLK and WIN-BLK, pending windows in the scorecard, and fixes the Record window defaulting to season."
-    },
-    {
-      "date": "2026-11-23",
-      "version": "nba-session v3.38-p4",
-      "component": "engine",
-      "title": "Condition windows: PTS-TOUGH, REB-OPPOUT, sweep candidates",
-      "change": "Points overs v a tough matchup (env <= 0.97) and rebound overs when an opposing key player is out each log the highest short rung ($1.20-1.34) as a 0u WIN lean tagged WIN:<id>. Windows the daily critic sweep starts apply automatically when they add 0u leans; a sweep window that would block picks waits for Mitch's OK. All switch themselves off if they lose to doing nothing.",
-      "aim": "Mitch 23 Nov: act on what the board scan finds, with the kill switch as the guard."
-    },
-    {
-      "date": "2026-11-24",
-      "version": "dashboard",
-      "component": "dashboard",
-      "title": "v3.36 windows on the dashboard",
-      "detail": "Adds the FO tier (own fold and scoreboard row), a red Avoid pill on AVOID items, code meanings for FO, RET1, AVOID, RET2 and RU, the minutes-mixture figure beside PMM, and a Windows scorecard fold from windows.json that highlights switched-off, signal and ready-to-promote rows."
-    },
-    {
-      "date": "2026-11-23",
-      "version": "nba-session v3.37-p4",
-      "component": "engine",
-      "title": "RU block, RET1 on every pick stat",
-      "change": "When a player's last-3 minutes are 4+ above his L10 average (and no teammate is newly out), his overs can't be a staked pick or an MM90/HR80/L5P item: logged as a 0u lean tagged RU AVOID. RET1 now covers every pick stat, and a late-scratch re-run never surfaces an AVOID item. Both switch themselves off if they lose to doing nothing.",
-      "aim": "Mitch 23 Nov: act on the windows, not just log them (critic addendum)."
-    },
-    {
-      "date": "2026-11-23",
-      "version": "nba-session v3.36-p4",
-      "component": "engine",
-      "title": "Window layer: RET1 block and FO REB/AST leans",
-      "change": "RET1: when a rotation teammate is back tonight after missing the last game and the player's stat ran 15%+ higher without him, overs on that stat can't be a staked pick or an MM90/HR80/L5P item (logged as a 0u lean tagged RET1:<name> AVOID). FO: when a 20+ minute teammate is out for the first time, the highest REB/AST rung at $1.20-1.34 is logged as a 0u lean. Every window and display flag keeps its own record from 24 Nov; an action window that loses to its counterfactual (15+ items, 6+ team-games, P < 0.2) switches itself off with a Telegram note.",
-      "aim": "Mitch 23 Nov (critic WINDOW-2026-11-23): returning players' impact should have been caught; no silent display flags."
-    },
-    {
-      "date": "2026-11-23",
-      "version": "nba-session v3.35-p4",
-      "component": "engine",
-      "title": "p_mm_mix calibration column",
-      "change": "Board and data.json (pmx) log a minutes-mixture P(over): the minutes model averaged over how actual minutes have varied from projection, fitted on the engine's own projections. Display and logging only.",
-      "aim": "Critic MM-MIX-2026-11-23 (Mitch's go-ahead)."
-    },
-    {
-      "date": "2026-11-23",
-      "version": "dashboard",
-      "component": "dashboard",
-      "title": "Tile layout for picks and leans",
-      "detail": "Each player stat is one row of tiles in fixed Shortest/Longer/Longest columns (line, $price, hit score badge, grey-to-green shade, solid PICK tag); lines under 7 show as outlined ghost tiles; tapping a tile opens what each code means with Took it / Pass inside, and the toast offers Undo."
-    },
-    {
-      "date": "2026-11-23",
-      "version": "nba-session v3.35-p4",
-      "component": "dashboard",
-      "title": "Starter badge on picks and leans",
-      "detail": "Shows Starter (4+ of last 5 starts), Starting (confirmed lineup) or Bench (confirmed not starting) beside the player; reads optional gs and lu fields from data.json and shows nothing until the pipeline adds them."
-    },
-    {
-      "date": "2026-11-23",
-      "version": "nba-session v3.35-p4",
-      "component": "dashboard",
-      "title": "Tap the ring to mark a pick or lean taken or passed",
-      "detail": "Each tap on the ring cycles taken, passed, no call; the ring stays as it is, and a green or amber bar plus a Taken / Passed pill show the call. Saves to the choices tab like Took it / Pass, now on leans too (needs the updated Apps Script); a pass locks at tip."
-    },
-    {
-      "date": "2026-11-23",
-      "version": "nba-session v3.35-p4",
-      "component": "engine",
-      "title": "Late returns re-run the game",
-      "change": "When a player who was OUT at the run is no longer OUT 10+ minutes before tip, the game is re-run like a late scratch: anything new is logged as a 0u LSR lean. Original picks and leans stand.",
-      "aim": "Mitch 23 Nov (Norman Powell)."
-    },
-    {
-      "date": "2026-11-23",
-      "version": "nba-session v3.35-p4",
-      "component": "dashboard",
-      "title": "MM90 test extended to 120 when unclear",
-      "change": "If MM90 is neither confirmed nor rejected at 60 team-games, the same test runs again at 120 before Mitch decides.",
-      "aim": "Mitch 23 Nov."
-    },
-    {
-      "date": "2026-11-23",
-      "version": "nba-session v3.35-p4",
-      "component": "engine",
-      "title": "Calibrated minutes-model chance logged (p_mm_cal)",
-      "change": "The board file now also logs the minutes model's chance corrected per stat. At 90%+ the raw model claimed about 95% and landed about 89%; the corrected figure says about 90%. Logging only: MM90 still selects on the raw figure.",
-      "aim": "Mitch 23 Nov. Refit monthly."
-    },
-    {
-      "date": "2026-11-23",
-      "version": "nba-session v3.34-p4",
-      "component": "engine",
-      "title": "Rebound and assist picks logged at 0u",
-      "change": "A pick on rebounds or assists is now logged as a 0u lean flagged STAT0U, on the same rung. Points picks stake as before. Test tiers are unchanged.",
-      "aim": "Mitch 23 Nov (queued for 27 Nov, checked first). 13-22 Nov our REB/AST picks and leans: assists -23pp, rebounds -8pp v price; points -2pp. Re-stake when REB/AST get within 2pp of break-even over 30+ team-games."
-    },
-    {
-      "date": "2026-11-23",
-      "version": "nba-session v3.34-p4",
-      "component": "engine",
-      "title": "REB-ANC flag (display only)",
-      "change": "Rebound items against an opponent whose top rebounder takes 17.8+ boards per 48 get a REB-ANC flag. Nothing else changes.",
-      "aim": "Mitch 23 Nov (queued for 27 Nov). The proposed one-rung haircut was not shipped: against the price these rungs ran -5.4pp v -4.8pp otherwise, so the books already price it."
-    },
-    {
-      "date": "2026-11-23",
-      "version": "nba-session v3.33-p4",
-      "component": "engine",
-      "title": "L5P tier (0u test)",
-      "change": "New tracked tier shown as leans: for points, rebounds and assists, the highest best-held price at $1.50-1.99 that he went over in each of his last 5 games played. If another item already has that line, that item carries L5P-ALSO instead. Verdict at 60 team-games: confirm at break-even or better with the 80% range above -2pp; reject at 3pp or more under.",
-      "aim": "Mitch 23 Nov. Backtest 13-22 Nov: a perfect 10 of 10 ran about 10pp under its price (76 rungs); a perfect last 5 at $1.50-1.99 about level (107 rungs) against about -4pp for an average rung there. The perfect-10 pick rule is unchanged."
-    },
-    {
-      "date": "2026-11-23",
-      "version": "nba-session v3.32-p4",
-      "component": "dashboard",
-      "title": "Late returns flagged",
-      "change": "A player who was OUT at the run and is no longer OUT on ESPN before tip gets a Late return note on his game and a Telegram alert. The bets on that game were built with him out.",
-      "aim": "Mitch 23 Nov (Norman Powell). Alert and display only: no re-run, stake or rule change."
-    },
-    {
-      "date": "2026-11-23",
-      "version": "nba-session v3.32-p4",
-      "component": "dashboard",
-      "title": "Last 5 counts team games, missed games shown as a dash",
-      "change": "The last-5 boxes beside each bet are now his team's last 5 games; a game he did not play shows as a dash. The Last 5 games averages cover the games he played in that window and say how many he missed. A traded player's games before he joined are not counted as missed.",
-      "aim": "Mitch 23 Nov. Display only: the engine's hit-rate sample (last 10 games played) is unchanged."
-    },
-    {
-      "date": "2026-11-23",
-      "version": "nba-session v3.32-p4",
-      "component": "dashboard",
-      "title": "Late scratches struck through",
-      "change": "When a player with a pick or lean is ruled OUT between the run and tip, his name, line and odds are struck through with a Late scratch tag. Anyone with an item is now always on the late-scratch watch list.",
-      "aim": "Mitch 23 Nov. Display only: no stake, rule or record change (books normally void these)."
-    },
-    {
-      "date": "2026-11-22",
-      "version": "nba-session v3.32-p4",
-      "component": "dashboard",
-      "title": "MM90 fold: results by stat",
-      "detail": "The MM90 fold now splits hit, break-even, gap and units by stat, with MM90-ALSO rungs (held by HR80, PIN or leans) shown apart and never counted in MM90; display only, the verdict stays on the whole tier."
-    },
-    {
-      "date": "2026-11-22",
-      "version": "nba-session v3.32-p4",
-      "component": "dashboard",
-      "title": "MM90 tier shown on its own",
-      "detail": "MM90 leans are kept out of the regular lean counts and record and get their own fold and scoreboard row with the pre-registered verdict; legend rows added for MM90, MM90-ALSO, PMM, BIGEDGE?, RET-ADJ and BK-, and the header names the three-book best price from v3.32."
-    },
-    {
-      "date": "2026-11-22",
-      "version": "nba-session v3.32-p4",
-      "component": "engine",
-      "title": "Return discount for a key teammate back (switched on)",
-      "change": "When a key teammate (top-3 scorer, top rebounder or top passer, 24+ min) plays tonight, every recent game the player had without him is scaled down by 75% of the player's own with/without difference, shrunk to a league prior. Points, rebounds and assists only; nothing changes when that teammate is out. The RET-ADJ flag shows when 3 or more of the sample games are affected.",
-      "aim": "Mitch 22 Nov via the critic (2 seasons, 1,476 games: padded samples clear the 80% line 4-8pp less often). Replay 13-22 Nov: about break-even, too few bets to judge."
-    },
-    {
-      "date": "2026-11-22",
-      "version": "nba-session v3.32-p4",
-      "component": "engine",
-      "title": "Rebound and assist estimates with a key player out, refitted",
-      "change": "Starting estimates for a teammate's lift when the key rebounder or passer sits: rebounds x1.24 to x1.15 (starters) and x1.31 to x1.25 (bench); assists x1.36 to x1.28 (starters). Points unchanged. Used by the shadow model and the return discount.",
-      "aim": "Mitch 22 Nov via the critic (same 1,476 games)."
-    },
-    {
-      "date": "2026-11-22",
-      "version": "nba-session v3.32-p4",
-      "component": "engine",
-      "title": "Best price across the books Mitch holds",
-      "change": "Every pick, lean and tier item now takes, logs and settles at the best price for that line across Pointsbet, Ladbrokes and Sportsbet. A BK- flag names the book when it isn't Pointsbet.",
-      "aim": "Mitch 22 Nov via the critic: the best price is worth about 2pp on its own (179,122 settled rungs, 13-22 Nov)."
-    },
-    {
-      "date": "2026-11-22",
-      "version": "nba-session v3.32-p4",
-      "component": "engine",
-      "title": "Pinnacle as the starting probability",
-      "change": "Where Pinnacle has a two-way line for the prop, the engine's probability starts from Pinnacle's fair chance at that line instead of the local price less a margin. With no Pinnacle line nothing changes.",
-      "aim": "Mitch 22 Nov via the critic: Pinnacle is the only signal better calibrated than the local price."
-    },
-    {
-      "date": "2026-11-22",
-      "version": "nba-session v3.32-p4",
-      "component": "engine",
-      "title": "BIGEDGE? caution",
-      "change": "An item whose edge over the price is more than 10 points gets a BIGEDGE? flag, and that edge no longer pushes it up the order. Big disagreements with the market were the worst buckets (-7 to -20pp).",
-      "aim": "Mitch 22 Nov via the critic. Display and ordering only."
-    },
-    {
-      "date": "2026-11-22",
-      "version": "nba-session v3.32-p4",
-      "component": "engine",
-      "title": "MM90 tier (0u test)",
-      "change": "New tracked tier beside HR80: the highest-priced rung at $1.20-1.29 (best held price) where the minutes model gives 90%+. If another item already has that line, that item carries MM90-ALSO instead. Verdict at 60 team-games: confirm at break-even or better with the 80% range above -2pp; reject at 3pp or more under.",
-      "aim": "Mitch 22 Nov via the critic: the only positive pocket on the board (+3.4pp, 156 props), a candidate rather than proof."
-    },
-    {
-      "date": "2026-11-21",
-      "version": "nba-session v3.31-p4",
-      "component": "dashboard",
-      "title": "Robot mascot: new app icon and header",
-      "change": "An original 8-bit robot (blue, visor, waving, basketball at the hip) is the new home-screen and notification icon, and sits beside the dashboard title.",
-      "aim": "Mitch 21 Nov. Display only. On iPhone, delete and re-add the home-screen app to pick up the new icon."
-    },
-    {
-      "date": "2026-11-21",
-      "version": "nba-session v3.31-p4",
-      "component": "dashboard",
-      "title": "Losses in red",
-      "change": "A lost bet now shows red on its result chip and on its line (and the actual it settled on); they were amber or plain.",
-      "aim": "Mitch 21 Nov. Display only."
-    },
-    {
-      "date": "2026-11-21",
-      "version": "nba-session v3.31-p4",
-      "component": "dashboard",
-      "title": "Matchups ahead: tomorrow's games from the resolve run",
-      "change": "Below the games, a Matchups ahead section lists every scheduled game still to tip that the slate hasn't analysed yet. Tap one for its Matchup tab: records, season team stats with ranks and edge bars, what each defence allows, expected pace and the ESPN injury list. It appears after the 18:07 resolve, before any odds exist; once the slate run analyses a game, its full card takes over.",
-      "aim": "Mitch 21 Nov. Display only; data from schedule.json game.mx and game.inj (pipeline resolve, from 21 Nov)."
-    },
-    {
-      "date": "2026-11-21",
-      "version": "nba-session v3.31-p4",
-      "component": "dashboard",
-      "title": "Key teammate back pill",
-      "change": "Next to the key-teammate-out pill, a blue 'back' pill names a top-3 teammate who missed most of his recent games and plays tonight (the RET code), so his share of the usage may drop.",
-      "aim": "Mitch 21 Nov. Display only; names from data.json game.ret (pipeline, from 21 Nov runs)."
-    },
-    {
-      "date": "2026-11-21",
-      "version": "nba-session v3.31-p4",
-      "component": "dashboard",
-      "title": "Last 5: key teammate out (amber) and overtime (dot)",
-      "change": "A last-5 number has an amber outline when one of his team's top two in that stat sat out that game, and a dot when it went to overtime. The numbers are now the real box score (OT games were shown scaled to 48 minutes). The player fold names who was out and which games went to OT.",
-      "aim": "Mitch 21 Nov: see at a glance whether a clear came from extra minutes or opportunities. Display only; data from data.json l5x (pipeline l5tags)."
-    },
-    {
-      "date": "2026-11-21",
-      "version": "nba-session v3.31-p4",
-      "component": "dashboard",
-      "title": "Scoreboard shows last 3 and last 7 days only",
-      "change": "Each scoreboard row (picks and every 0u tier) shows two lines, last 3 days and last 7 days (W-L, hit %, units), counted back from the latest settled day. Season totals, direction tags and verdict progress bars moved off the scoreboard; they stay in each section's breakdown.",
-      "aim": "Mitch 21 Nov. Display only."
-    },
-    {
-      "date": "2026-11-21",
-      "version": "nba-session v3.31-p4",
-      "component": "dashboard",
-      "title": "Last 5 reads oldest to newest",
-      "change": "The last-5 number strip on each bet now reads oldest to newest, left to right, so the most recent game is on the right. Data unchanged.",
-      "aim": "Mitch 21 Nov. Display only."
-    },
-    {
-      "date": "2026-11-21",
-      "version": "nba-session v3.31-p4",
-      "component": "dashboard",
-      "title": "Light/dark toggle",
-      "change": "Button beside the title switches light and dark; the choice is saved on that device. With nothing saved the page still follows the phone or browser setting.",
-      "aim": "Mitch 21 Nov: phone and browser are dark, he wants the dashboard light. Display only."
-    },
-    {
-      "date": "2026-11-20",
-      "version": "nba-session v3.31-p4",
-      "component": "dashboard",
-      "title": "Rings keep their colour; hit count moves into the player fold",
-      "change": "Settled rings keep their chance colour (grey-out reverted, Mitch). The 'L10 x/10' count under each ring is gone; each player's fold now lists every line with 'cleared in x of his last 10 games', above the last-5 averages when those are in the data (box5 and l5 start with the next slate). The fold is titled 'Recent form' until last-5 data exists.",
-      "aim": "Display only (Mitch, 20 Nov)."
-    },
-    {
-      "date": "2026-11-20",
-      "version": "nba-session v3.31-p4",
-      "component": "dashboard",
-      "title": "Lost lines keep their normal colour",
-      "change": "A lost line no longer turns orange; it stays the normal ink colour with the actual number in brackets underneath. Only a win turns the line green. Push and void stay grey.",
-      "aim": "Display only (Mitch, 20 Nov)."
-    },
-    {
-      "date": "2026-11-20",
-      "version": "nba-session v3.31-p4",
-      "component": "dashboard",
-      "title": "Re-score fixes: honest lean tally, grey settled rings, killed rows dimmed, dark-mode contrast",
-      "change": "Killed OUTLIFT no longer counts in the status-line lean tally or the best-leans strip. Once a bet settles its ring turns grey, so on a settled row colour means only the result. The last-10 count reads 'L10 7/10' so it isn't mistaken for a rating. Killed OUTLIFT rows are dimmed with a 'killed' tag. Settled game cards show 'Final · leans W-L' instead of the tip time. Bets/Matchup toggle is compact. Dark mode: pressed tabs and stat chips now pass 4.5:1. Mark my picks button is 44px. Tier glosses no longer repeat the code beside them.",
-      "aim": "Display only, from the 20 Nov re-score (28/40). No gate, tier, stake or price change."
-    },
-    {
-      "date": "2026-11-20",
-      "version": "nba-session v3.31-p4",
-      "component": "dashboard",
-      "title": "Chance /10 key removed; minor fixes from the re-score",
-      "change": "The Chance /10 column label and ring colour key are gone (Mitch); the last-5 over/under key shows once per page when there is data. Each bet button reads as one clear sentence to screen readers. After jumping from the best leans, a Back to best leans button returns you to the row you tapped. Killed OUTLIFT no longer counts in a game's lean total: the header and fold show it separately as record only.",
-      "aim": "Display only. No gate, tier, stake or price change."
-    },
-    {
-      "date": "2026-11-20",
-      "version": "nba-session v3.31-p4",
-      "component": "dashboard",
-      "title": "Results on the line, bigger names, scoreboard direction, desktop columns",
-      "change": "Settled lines turn green (won) or orange (lost) with the actual number in brackets underneath; the W/L pill is gone. Player names 22px. Status line follows the night (set, coming in, results are in) and counts leans; settled best-leans strip shows its W-L. Header says when picks were posted; footer says when the record was read. Scoreboard rows show break-even and a direction tag (Too early under 15, above or below break-even; HR80 against its 80/76 target), bar coloured to match. Tier codes get a one-line meaning in the tap detail. Stats tiles hidden on 0-pick days, next-slate line moved below the games. Two columns at 1100px+ (slate left, scoreboard right).",
-      "aim": "Display only, from the 20 Nov re-score critique and Mitch's mock. No gate, tier, stake or price change."
-    },
+  {
+   "date": "2026-12-17",
+   "version": "v3.51",
+   "component": "engine",
+   "title": "L5P leans retired",
+   "change": "The engine no longer builds L5P leans (or the L5P-ALSO tag). The rule code stays for the record.",
+   "why": "Mitch 17 Dec nba review: its pre-registered 60-team-game verdict failed. At 99 team-games L5P went 66-52 (55.9%) against 60.4% needed, 4.5pp under; the reject line was 3pp."
+  },
+  {
+   "date": "2026-12-17",
+   "version": "tiers",
+   "component": "tiers",
+   "title": "CAP leans drop to tier C",
+   "change": "CAP leans now sort in tier C. The weekly tier recompute (next 22 Dec) takes over from here; MISS is left to it.",
+   "why": "Mitch 17 Dec nba review: CAP went 26-27 (49.1%) over 30 days against 50.7% needed, a coin flip while still tier B."
+  },
+  {
+   "date": "2026-12-17",
+   "version": "notify",
+   "component": "pipeline",
+   "title": "Evening results back on NBAboomybot",
+   "change": "The Resolve results message goes to the betting group again. Everything else from NBAboomybot stays silenced.",
+   "why": "Mitch 17 Dec: wants the results in the group."
+  },
+  {
+   "date": "2026-12-07",
+   "version": "notify",
+   "component": "dashboard",
+   "title": "NBAboomybot silenced; autopsy and weekly review live in Record > Reports",
+   "change": "Nothing goes to the betting group any more (the private ops bot is unchanged); the Record tab has a Reports section with the daily lean autopsy, the weekly analyst review (latest plus earlier ones) and a count of decisions waiting.",
+   "why": "Mitch 7 Dec: silence NBAboomybot and put the autopsy and review in the app, in their own section under Record."
+  },
+  {
+   "date": "2026-12-06",
+   "version": "window",
+   "component": "pipeline",
+   "title": "Points blocked when a top creator returns; RET1-starter boost narrowed to rebounds",
+   "change": "PTS overs become AVOID when one of the team's top-2 usage teammates is back tonight after missing the last game; the all-stats RET1 starter + window is now REB-only (AST keeps its own window, PTS no longer gets extra leans from it).",
+   "why": "Mitch 6 Dec nba review: creator-back PTS short rungs hit 72.2% v 75.5% for the rest at the same prices (48 team-games), all rungs 4pp worse; RET1-starter PTS hit 75.6% v 75.1%, under the 77.8% needed, while REB hit 80.0% v 75.4%."
+  },
+  {
+   "date": "2026-12-05",
+   "version": "v3.50",
+   "component": "pipeline",
+   "title": "Role-up block narrowed to rebounds; first-night-out add narrowed to assists",
+   "change": "RU (last-3 minutes 4+ above L10) now blocks REB overs only, and AST and PTS role-up leans come back (still tagged RU); the FO add (rotation teammate out for the first time) now adds the AST short rung only, and REB keeps the FO tag for the record.",
+   "why": "Mitch 5 Dec nba review: short rungs flagged v rest since 1 Oct, RU REB 63.0% v 76.1% but AST 90.9% v 77.0% and PTS 77.1% v 75.0%; FO AST 82.4% v 77.2% but REB 73.6% v 75.7%, under its 78.6% price."
+  },
+  {
+   "date": "2026-12-05",
+   "version": "window",
+   "component": "pipeline",
+   "title": "Rebounds blocked against tough rebounding matchups",
+   "change": "REB overs where the opponent environment is 0.97 or lower become AVOID (0u lean); the PTS Pinnacle-disagrees candidate was rejected and moved to history.",
+   "why": "Mitch 5 Dec nba review: flagged REB short rungs hit 70.1% v 76.3% for the rest at the same prices (134 rungs, 40 team-games); the PTS Pinnacle block was still only 3-2."
+  },
+  {
+   "date": "2026-12-05",
+   "version": "pipeline",
+   "component": "pipeline",
+   "title": "Phone alerts go out with each slate run",
+   "change": "After the Telegram alert, each slate run sends one web-push alert to every phone with alerts on (Mitch and friends), listing the same leans as Telegram (8.0+ or a hot type, plus 0u picks) with the badge set to that count; a failure only warns, and dead phones are marked GONE in the push tab.",
+   "why": "Mitch 5 Dec: \"Yes, wire it in\"; the dashboard's sender keyed on staked picks, which were retired in v3.46, so it would almost never have fired."
+  },
+  {
+   "date": "2026-12-05",
+   "version": "dashboard",
+   "component": "dashboard",
+   "title": "Stat picker; friends can turn on alerts",
+   "change": "Settings > Lean cards has Stats to show (PTS, REB, AST, 3PM): a hidden stat leaves the Leans list, its price tabs and Hot, with a 'Hiding ... leans · Change' line so it is never silent; at least one stat stays on. Phone alerts no longer need the PIN: anyone with the home-screen app can turn them on or off. The Sheet script saves a no-PIN phone tagged '(friend)' in the push tab, caps friend saves at 30 an hour, and raises the phone limit to 60. A wrong PIN on an alert save no longer counts as a failed try.",
+   "why": "Mitch: friends should get alerts too, and he wants to choose which lean stats he sees. Display only; no betting rule changes. The Sheet script needs a redeploy."
+  },
+  {
+   "date": "2026-12-05",
+   "version": "dashboard",
+   "component": "dashboard",
+   "title": "Settings, compact lean rows, Games list, new Hot",
+   "change": "Gear in the header opens Settings: appearance, Full or Compact lean cards, switches for player photos, last 5, type record and minutes and shooting (both card styles), leans before Show all, phone alerts, opening page, PIN, clear multi, reset this phone, what's new. Compact rows are the default: photo inside the model-% ring, matchup and type, line and price. Leans: one-line no-bets status, Games as a list of rows that open in place, Last 3 days line linking to Record (the Scoreboard moved there). Hot shows only types with leans tonight, best hit rate first, tonight's count as the headline; bars open on tap.",
+   "why": "Mitch: the phone view was noisy and he wanted every worthwhile setting in one place, with control over what each lean card shows. Display only."
+  },
+  {
+   "date": "2026-12-05",
+   "version": "v3.49",
+   "component": "windows",
+   "title": "PTS cold-shooting block",
+   "change": "Points overs are blocked (0u, Avoid, no HR80/MM90/L5P rescue) when the player's last-5 FG% is 4+ points below his last-10; built in as PTS-FG-COLD from the 6 Dec slate, with the usual kill switch.",
+   "why": "Mitch 5 Dec, \"Yes, block them\" / \"Yes, build it\": on 9,489 board points rungs cold shooters hit 3.5 points below the rest at the same prices (4.8 on short picks), in both halves of the period."
+  },
+  {
+   "date": "2026-12-05",
+   "version": "v3.49",
+   "component": "pipeline",
+   "title": "Shooting-form numbers reach the pre-game windows",
+   "change": "L5 v L10 shot volume, FG% and minutes now feed the pre-game condition checks as well as the board log, so shooting-form windows (the cold block, the sweep's fewer-shots-hot lean) can act on tonight's leans.",
+   "why": "Without it those conditions could only be measured after the games, never applied."
+  },
+  {
+   "date": "2026-12-05",
+   "version": "dashboard",
+   "component": "dashboard",
+   "title": "Phone alerts: public key in place",
+   "change": "The dashboard now carries the public key from the P4's new key pair, so Turn on alerts in My bets works on the home-screen app (PIN). Alerts reach the phone once the Sheet script is redeployed and NBA P4 wires the sender into the slate job.",
+   "why": "Mitch 5 Dec: made the key pair with scripts/New-NbaPushKeys.ps1."
+  },
+  {
+   "date": "2026-12-05",
+   "version": "dashboard",
+   "component": "dashboard",
+   "title": "Lean context line: no 3P 0/0",
+   "change": "The 3P part of the lean context line is left out when the player's rounded L5 three-point attempts are 0 (Barlow: '21m ↑ · FG 6/9').",
+   "why": "Mitch 5 Dec (via NBA P4): \"Yes, hide 3P 0/0\"."
+  },
+  {
+   "date": "2026-12-05",
+   "version": "dashboard",
+   "component": "dashboard",
+   "title": "Lean context line: L5 minutes and shooting, key teammate out",
+   "change": "Each lean row in Leans gets one small grey line from game.box5 (L5 only, whole numbers). PTS: minutes, FG and 3P makes/attempts. REB / AST: minutes and the stat. A minutes arrow shows only when L5 is 3+ minutes off the season average. REB and AST leans with the new kout field (pipeline f2702f8) end the line with an amber marker, e.g. 'Stewart out (2 of L5 without him)' or '(new)'. Surnames only, two joined with '/'. The line never wraps: names shorten first, then the tail. No box5 and no kout means no line.",
+   "why": "Mitch 5 Dec (via NBA P4): give each lean its context with no extra noise."
+  },
+  {
+   "date": "2026-12-05",
+   "version": "dashboard",
+   "component": "dashboard",
+   "title": "Phone alerts revived: Turn on alerts card in My bets",
+   "change": "A Phone alerts card under My bets turns on web-push alerts for the home-screen app (PIN only). The phone saves its subscription to the Sheet's private push tab through the Sheet script (op push_sub / push_off), so no device code is pasted by hand. tools/nba_push.py v2 reads that tab (--subs push.csv) and reports dead devices as gone. The public key is blank until the new key pair is made on the P4 (scripts/New-NbaPushKeys.ps1), so the card says it is being set up.",
+   "why": "Mitch 4 Dec: wants alerts and an icon badge from the web app. The 3 Nov version lost its Enable alerts box in a redesign and its sender was never wired into the P4 pipeline."
+  },
+  {
+   "date": "2026-12-03",
+   "version": "dashboard",
+   "component": "dashboard",
+   "title": "Game tiles: leans button and Leans / Matchup toggle",
+   "change": "Each analysed game tile on the Games tab has a leans button (e.g. '8 leans'). Tapping the game opens its sheet on Matchup; tapping the leans button opens it on Leans (that game's leans with + to add to My bets). A Leans / Matchup toggle sits at the top of the sheet in both cases.",
+   "why": "Mitch, 3 Dec: the lean count was only a statement; he wanted a button that opens the game on its leans, with the usual toggle between leans and matchup. Mocked first, approved."
+  },
+  {
+   "date": "2026-12-03",
+   "version": "dashboard",
+   "component": "dashboard",
+   "title": "Games and Leans tabs; Save bet works before tip",
+   "change": "The bottom bar is now Games, Leans, Hot, My bets, Record. Games holds today's game tiles (logos, tip, win %, pick status; tap for matchup stats). Leans is the old Tonight tab: tonight's leans, still to come and matchups ahead. The first visit each Melbourne day opens on Games; after that the last tab sticks. Save bet no longer fails with 'isn't in the Sheet yet': the dashboard builds the lean id (date|game|player|stat|alt, the same shape nba_leans_io writes) and sends the tip with it; the Sheet script accepts that id when the leans tab has no row yet (needs the script redeploy).",
+   "why": "Mitch, 3 Dec: 'Ty Jerome isn't in the Sheet yet' on Save bet; today's leans only reach the leans tab at the resolve run. And: make Tonight = Leans (current leans and upcoming) and make Games show the games display."
+  },
+  {
+   "date": "2026-12-03",
+   "version": "dashboard",
+   "component": "dashboard",
+   "title": "Tonight opens with today's games",
+   "change": "The Tonight tab now starts with a tile for each of today's games from the schedule: both team logos, tip time, the favourite's win %, and when picks are due (or the pick and lean count once analysed). Tapping a tile opens that game's Matchup stats (records, injuries, season team stats) in a sheet, with a link to its leans once the slate has run. Today's games no longer repeat under Ahead, and the empty Games fold is hidden until the first game is analysed.",
+   "why": "Mitch, 3 Dec: each new day the Tonight page should show the games first with their logos, and tapping one should show its matchup stats. Display only."
+  },
+  {
+   "date": "2026-12-02",
+   "version": "dashboard",
+   "component": "dashboard",
+   "title": "Saved bets: one-tap save, swipe to delete",
+   "change": "Save bet now saves straight away with no pop-up: no stake, odds or bookie to enter. It saves at the dashboard's own combined price and counts each bet as 1 unit, so the Record ledger shows bets, W-L, units and ROI instead of dollars. The Edit button is gone. Swipe a bet left to delete it (with a confirm). boomy's Sheet bets can be deleted until the first leg tips; bets saved only on a phone can be deleted any time. Cashed out no longer asks for an amount and counts as no win, no loss. The Apps Script no longer requires a stake or bookie once redeployed; until then the dashboard sends stake 1 and bookie Other, which is hidden.",
+   "why": "Mitch wants saving a bet to be one tap, and to swipe a bet away to delete it."
+  },
+  {
+   "date": "2026-12-02",
+   "version": "dashboard",
+   "component": "dashboard",
+   "title": "Saved bets: headshots, logos, Share picture, no stake",
+   "change": "Saved bet cards (tonight, Last 7 days, friends' view) now show each leg with the player headshot and team logo, a W/L chip once settled, and a header with the game logos, combined odds, bookie and status. The stake, returns and profit lines are gone from the cards. New Share button draws the bet as a PNG (robot logo, date, games, odds, bookie, legs with headshots and logos, W/L and WON/LOST) and opens the phone's share sheet, or shows the picture to press and hold. The Apps Script's public feed now includes odds and bookie (never the stake) once redeployed.",
+   "why": "Mitch wants to see his bets with player and team logos and share them as a picture, without showing his stake."
+  },
+  {
+   "date": "2026-12-02",
+   "version": "dashboard",
+   "component": "dashboard",
+   "title": "Saved bets: slate date fix",
+   "change": "The dashboard now reads every saved bet's slate back as a yyyy-mm-dd Melbourne date (and times as ISO), even when Google Sheets has turned the cell into a Date. The Apps Script reads date cells back as text and writes bet rows as plain text from now on.",
+   "why": "Sheets auto-converted the slate on Mitch's first saved bets, so they never showed in My bets and would never age out of the friends' feed."
+  },
+  {
+   "date": "2026-12-02",
+   "version": "dashboard",
+   "component": "dashboard",
+   "title": "Record charts: last 7 game nights",
+   "change": "Record tab now opens with three charts over the last 7 game nights: nightly hit % bars against what the prices needed (with 7-night, 3-night and units boxes), a lean type by night grid coloured over/under needs, and a hit % against needs dot chart (7 nights filled, 3 nights hollow) that groups by Type, Price or Stat. W/L only, AVOID and voids excluded, flat 1u.",
+   "why": "Mitch wanted recent records (3 and 7 days) readable at a glance on his phone. Display only."
+  },
+  {
+   "date": "2026-12-02",
+   "version": "dashboard",
+   "component": "dashboard",
+   "title": "Saved bets: boomy's bets on the Sheet, friends' bets on their phone",
+   "change": "My bets has a Save bet button. It asks for the stake, the odds you got and the bookie. boomy's bets go to a new bets tab in the Sheet through the choices web app; the PIN is asked on the Save step the first time and remembered on that phone, which replaces the hidden footer unlock. Anyone without the PIN saves on their own phone only. Saved legs are marked Taken, and every Taken tile now reads \"boomy's bet\" for everyone. Friends see a read-only \"boomy's bets tonight\" list (legs only, no odds, stake or bookie) with Copy to my slip, plus a collapsed Last 7 days. Bets settle from the legs' results in the Sheet (a void leg reprices the multi). Before the first tip a bet can be edited or deleted; after it, it can only be marked cashed out or void. Record shows a betting ledger by week. tools/choices_apps_script.gs is updated; nothing saves to the Sheet until Mitch deploys it.",
+   "why": "Mitch 2 Dec: save the bets he places, ask for the PIN at save time, keep friends' bets on their device, and show his bets to friends on the tiles and in their My bets. Display and record only: no pick, lean, tier or stake rule changes."
+  },
+  {
+   "date": "2026-12-02",
+   "version": "v3.48",
+   "component": "windows",
+   "title": "AST blocks approved, RET2-AST retired",
+   "change": "Approved the AST Pinnacle-disagrees and AST bench-player blocks; rejected the PTS L10<=70%, REB opponent-B2B and PTS opponent-key-out blocks; held PTS Pinnacle-disagrees; retired the built-in RET2-AST block.",
+   "why": "Mitch judged each block on its flagged leans against the rest at the same prices: the two AST blocks sit 7-9 points below the rest, the three rejected ones only about 2, and RET2-AST was blocking winners (55-11, 83% v 79% needed)."
+  },
+  {
+   "date": "2026-12-02",
+   "version": "v3.48",
+   "component": "critic",
+   "title": "nba review: one queue for decisions",
+   "change": "Block windows waiting on approval and the sweep and autopsy PROPOSALS now go to one decisions queue, and their Telegram headlines end with how many are waiting; Mitch says nba review in the NBA P4 session to clear them, and a rejected window can no longer be restarted by the sweep.",
+   "why": "Mitch saw the daily wrap-ups but had no way to act on them, so approvals piled up unseen."
+  },
+  {
+   "date": "2026-12-02",
+   "version": "dashboard",
+   "component": "dashboard",
+   "title": "Tonight's leans in price tabs, with each type's record at that price",
+   "change": "The A/B/C tier buttons on Tonight are replaced by three price tabs: Short ($1.20-1.35, the default), Mid ($1.36-1.70) and Long ($1.71+). Each tab shows its count and the band's 30-day record against the average price it needs. Every lean shows its type's 30-day record at that price (W/L only; voids and AVOID rows out; under 10 settled falls back to the whole band), what its own price needs, and a +/- margin pill. Leans sort by margin, then player hit %, and AVOID leans go last. The tier filter has also been removed from the filter sheet and the floating menu. The last tab is remembered on this device.",
+   "why": "Mitch 2 Dec: \"Three tabs\", then \"Yes, replace them\". A lean's price decides what hit rate it needs, so a type's record at that price is a fairer guide than a tier. Display only: tiers still run in the pipeline (Best 3, AVOID)."
+  },
+  {
+   "date": "2026-12-02",
+   "version": "dashboard",
+   "component": "dashboard",
+   "title": "Robot logo: MW antenna, full icon set, link previews",
+   "change": "Home-screen and notification icons now carry the MW circuit monogram cut into the antenna tip (dropped on the small tab icon and header logo, where it can't be read). Adds favicon.ico plus 16 and 32px PNG favicons for browsers without SVG icons, a 192px maskable icon in the manifest, and Open Graph/Twitter tags with a 1200x630 card so shared links show the robot and name. Source: the nba-robot-logo suite on the NAS.",
+   "why": "Mitch 2 Dec: approved the MW logo suite and asked for it to replace the dashboard icons. On iPhone, delete and re-add the home-screen app to pick up the new icon."
+  },
+  {
+   "date": "2026-12-02",
+   "version": "dashboard",
+   "component": "dashboard",
+   "title": "New robot logo: basketball head",
+   "change": "The logo and app icons are now a robot whose head is a basketball (seams, grip, dark visor, teal happy eyes, short antenna with a yellow tip), filling the tile. Used for the header logo, the browser tab icon (new icon.svg), the home-screen icons and notifications. The maskable Android icon keeps the whole ball inside the safe zone.",
+   "why": "Mitch 2 Dec: chose \"Full ball, fills tile\" from the redesign mocks, after asking for a shorter antenna."
+  },
+  {
+   "date": "2026-12-02",
+   "version": "dashboard",
+   "component": "dashboard",
+   "title": "Team logos in My bets game headers",
+   "change": "Each My bets game card header shows both team logos next to the abbreviations, the same size as the Games list. A missing logo falls back to the abbreviation alone.",
+   "why": "Mitch 2 Dec: \"show logos of team names when in mybets\". Display only."
+  },
+  {
+   "date": "2026-12-02",
+   "version": "dashboard",
+   "component": "dashboard",
+   "title": "My bets grouped by game",
+   "change": "My bets now groups legs by game in tip order, one bordered card per game. The game and tip time show once as the card header, with a tick that selects or clears every leg in that game (a dash when only some are ticked). The game name no longer repeats on each leg. Ticks stay in the same per-device slip and clear with the slate.",
+   "why": "Mitch 2 Dec: \"by default sort the mybets by game with a small boarder to indicate game - when grouped by the border, the game name shows once with a optional tick to be able to select all or clear ticks from selection\". Display only."
+  },
+  {
+   "date": "2026-12-01",
+   "version": "dashboard",
+   "component": "dashboard",
+   "title": "Tab bar: Hot and My bets (multi builder)",
+   "change": "Tab bar is now Tonight, Games, Hot, My bets, Record. Results and Ahead moved onto Tonight (below the games). A blue + on every lean tile adds it to My bets (green tick when added, tap again to remove), with a toast and a red count badge. My bets lists the legs with round tick boxes (new legs ticked), combined price of ticked legs, model chance all hit, fair price, a stake calculator, a same-game warning, swipe left to remove (Undo in the toast), Copy slip and Clear all with a confirm sheet. Live tick/cross once legs settle. Hot groups every lean type by 7- and 30-day hit rate (On fire / Steady / Cold); tap one for tonight's leans of that type.",
+   "why": "Mitch 1 Dec: only Games was really used in the bar; wanted Hot and a My bets multi builder with obvious + buttons, saved per device, clearing each day, new legs ticked straight away. Display and a per-device slip only: no tier, stake rule or pick changes."
+  },
+  {
+   "date": "2026-12-01",
+   "version": "v3.47",
+   "component": "telegram",
+   "title": "Leans-first Telegram alert",
+   "change": "Each run now sends the leans as the subject: per game, every lean at confidence 8.0+ or whose lean type hit over 80% (5+ settled) in the last 3 slates (marked with a flame), best first; staking-retired 0u picks follow; AVOID leans are never sent.",
+   "why": "Mitch wants one short message per run built around the leans now that staking is retired."
+  },
+  {
+   "date": "2026-12-01",
+   "version": "dashboard",
+   "component": "dashboard",
+   "title": "Fix: Matchup toggle did nothing",
+   "change": "The Games list (28 Nov) added a function named outNames that replaced the Matchup view's own outNames, so switching a game to Matchup threw an error and the card vanished. The Games list helper is now gmOuts. Matchup checked on all six games.",
+   "why": "Mitch reported the Matchup toggle doing nothing."
+  },
+  {
+   "date": "2026-12-01",
+   "version": "dashboard",
+   "component": "dashboard",
+   "title": "iOS restyle and top 4 leans per game",
+   "change": "Apple system font and iOS colours (light and true-black dark); segmented controls for tiers and Leans/Matchup; tinted buttons; translucent tab bar; filter sheet with grouped rows, ticks and a real switch. Tiles show the model's hit chance as an Activity-style ring instead of the score badge. Each game card shows its 4 leans most likely to hit, the rest behind 'N more leans'. Also fixes the desktop theme button label clash from the logos change.",
+   "why": "Mitch asked for iOS / Watch styling and leans limited to the top 4 per game; mocked, then 'Build it'."
+  },
+  {
+   "date": "2026-12-01",
+   "version": "v3.46",
+   "component": "nba-pipeline",
+   "title": "Cushion-gate test abandoned, staking retired",
+   "change": "A would-be staked pick is now logged as a 0u lean flagged PICK0U (same rung and numbers); the review reports the v3.14 gate as abandoned at 36/50 and the model-totals tracker as retired.",
+   "why": "Mitch 1 Dec: v3.12+ staked picks went 36-30 (54.5% v 68.3% break-even, -13.07u), the engine's Brier loses to the price, and with no picks since 21 Nov the gate could never reach 50; leans and tiers are the product."
+  },
+  {
+   "date": "2026-12-01",
+   "version": "v3.46",
+   "component": "nba-pipeline",
+   "title": "PTS minutes-model block approved; RET1 starter window allowed",
+   "change": "The pending block on PTS overs where our minutes model sits 10pp+ above the price now applies (AVOID), and the sweep may start a 0u + window on RET1 starters (gs >= 4) through a new scan condition.",
+   "why": "Mitch 1 Dec: the minutes-model block's all-rungs interval is clear of zero (-2.6 [-4.8..-0.3]); RET1 starters scan positive (RET1 live 99-24) while v3.43 already blocks the bench half."
+  },
+  {
+   "date": "2026-12-01",
+   "version": "dashboard",
+   "component": "dashboard",
+   "title": "Team logos and player headshots",
+   "change": "Matchups show team logos (game cards, Games list, Tonight leans). Leans and player rows show a headshot, or initials when there is none. Images live in this repo under img/; scripts/fetch_images.py adds missing ones when a new slate lands (GitHub Action), from NBA's and ESPN's public image CDNs.",
+   "why": "Mitch asked for logos instead of written matchups, and headshots stored as they come, pulling only new players each day."
+  },
+  {
+   "date": "2026-11-29",
+   "version": "v3.45",
+   "component": "nba-pipeline",
+   "title": "Sportsbet fallback when Pointsbet is missing",
+   "change": "A game with no Pointsbet ladders in the feed is now anchored on Sportsbet (best held price across Pointsbet, Ladbrokes and Sportsbet as before), every lean there is flagged PBX, and the slate sends a Telegram alert naming those games.",
+   "why": "Pointsbet vanished from the HaterPicks feed on 29 Nov and the first two games produced zero leans; Mitch chose a Sportsbet fallback, with PBX so those leans can be judged apart from the Pointsbet record."
+  },
+  {
+   "date": "2026-11-28",
+   "version": "dashboard",
+   "component": "dashboard",
+   "title": "Best 3 combos display",
+   "change": "Reads combos.json (pipeline v3.44). A game card shows a dashed 'Best 3 same game' block under its leans when that game has a ticket: three legs (player, line as N+, stat, price), the combined price, and Open, Frozen, Won, Lost or Void, with a tick or cross per leg once settled. Tonight shows one 'Best 3 across games' ticket under the leans list, with each leg's game and tip and a note that it can change until its first leg tips. Record gets a 'Best 3 combos' section after the tiers: 'Best 3 same game x of y' and 'Across games x of y' with %, and a Recent tickets fold. Everything is labelled 0u, tracked only, and styled quieter than the leans. A missing combos.json, or one for another date, shows nothing.",
+   "why": "NBA P4 brief 28 Nov, Mitch approved v3.44 directly. Backtest SGM 43.8% and across games 41.5% against tier-A singles 73.5%, hence the quiet styling. Display only."
+  },
+  {
+   "date": "2026-11-28",
+   "version": "v3.44",
+   "component": "nba-pipeline",
+   "title": "Best 3 combos: per-game SGM and across games, 0u tracked",
+   "change": "Each slate run builds a Best 3 from tier-A leans (three players per game, or the best leg from three untipped games), shortest price first with legs at $1.25 or less (else $1.35), freezes it at first tip, settles it from the leans tab (void legs drop out), logs it once to the combos Sheet tab, publishes combos.json and adds a Best 3 record line to the results message.",
+   "why": "Mitch asked for it on 28 Nov for attention and the record; the critic's backtest (6-28 Nov) shows no edge (SGM 43.8% ROI -18%, across games 41.5% ROI -25%, against A singles 73.5% ROI -7%), so it stays 0u."
+  },
+  {
+   "date": "2026-11-27",
+   "version": "dashboard",
+   "component": "dashboard",
+   "title": "Games tab",
+   "change": "A Games button sits second in the tab bar (bottom on phones, top on desktop). It opens a sheet listing tonight's games earliest tip first: tip time (once per time slot), matchup, key players out, a Started tag once a game tips, and the pick and lean counts. Choosing a game switches to Tonight, opens the Games list, that game's card and its leans (and the Started games fold if it has tipped), outlines the card, and puts a Back to games link above it that reopens the sheet. A game filter on a different game is cleared so the card can show. Escape or Done closes the sheet and returns focus to the Games button.",
+   "why": "Mitch 28 Nov asked for a Games button that lists every game by tip and jumps to its leans; he approved the mock. Display only."
+  },
+  {
+   "date": "2026-11-27",
+   "version": "dashboard",
+   "component": "dashboard",
+   "title": "Tonight hover menu",
+   "change": "A round button appears at the bottom right of Tonight once the tier buttons scroll out of view, or after a lean jumps into its game. It opens a small menu: tier A/B/C with how many leans are left in each, Filter (with the active-filter count), What the codes mean (the legend opens over the page instead of switching to Record), and Back to top with the next tip time. It shows 'Back to best leans' after a jump and returns to the lean you came from. It replaces the old floating Back to best leans button. Escape or a tap outside closes it, and focus returns to the button. Tonight only.",
+   "why": "Mitch 27 Nov asked what belongs on a hover menu and chose these four items. Halfway down a long list, the tier buttons, Filter and the legend were a scroll or a tab switch away. Display only."
+  },
+  {
+   "date": "2026-11-27",
+   "version": "dashboard",
+   "component": "dashboard",
+   "title": "Polish, clarify and layout passes",
+   "change": "Polish: the stylesheet's 34 font sizes snap to one scale (11, 12, 13, 14, 15, 17px plus display sizes), text selection, focus rings, scrollbars and table numerals use the page's colours, pointer hover states on rows and buttons, and the theme toggle uses drawn sun and moon icons. Clarify: the scoreboard stops calling leans bets ('All picks and leans', 'Flat 1u each', 'none settled'), '(0u)' moves from every tier row to the 'Leans by tier, all 0u' heading, the Record scorecard gap is in pp like the tables, and the no-bets line and the Only hot explanation are shorter. Layout: on desktop, jumps (scorecard rows, scoreboard rows, Back to best leans, deep links) land below the sticky tab bar; lean tiles sit next to their player instead of 440px away; scoreboard values sit beside their labels; header, tabs, content and footer share one column (Record wider). Filter moves onto the Leans heading row, so the first lean sits about 30px higher on a phone. Record groups are tight inside and spaced between, the game card's absences line aligns with the matchup line, empty stat strips no longer leave a gap on Results, and an empty Ahead tab shows its message as a card.",
+   "why": "Mitch 27 Nov asked for the polish, clarify and layout passes to be run properly after the noise clean-up. Display only: it changes no tier, stake, sort or verdict."
+  },
+  {
+   "date": "2026-11-27",
+   "version": "dashboard",
+   "component": "dashboard",
+   "title": "Noise clean-up: tier scorecard on Record, leaner lean rows",
+   "change": "Record now opens on one 'Tiers on test' list: each 0u tier with its hit %, the break-even it needs, the gap in points, and the verdict line its own section writes (Collecting, KILL, killed). Tap a tier to open its full breakdown under the list, one at a time. Below that, Picks (picks record, latest picks, recent 1.80+) and Diagnostics (autopsy, hit rate by code, windows, model totals, projected totals). Lean rows drop the 'Starting' pill (Bench and Usual starter still show), and the form line shows one window when 7 and 30 days hold the same rungs. The intro under Leans is just the tier definition, and the tonight tally lives only on the Started fold. Game cards name team absences once in the header instead of on every player, and the lean count shows once. The results banner no longer repeats the scoreboard's lean tally. The scoreboard uses W-L everywhere and shows one line when 3 and 7 days match. The header is the date and posting time; time zone and books moved to the footer. 'Mark my picks' shows only on Tonight. Theme and Filter buttons are 44px tap targets. Tier buttons keep raw hit % (Mitch's call).",
+   "why": "Mitch 27 Nov: the dashboard still felt noisy after the tabs build. The critique scored minimalism 1/4: 8-9 badges per lean row, one night tallied four ways, and 19 folds on Record. Display only: it changes no tier, stake, sort or verdict."
+  },
+  {
+   "date": "2026-11-26",
+   "version": "dashboard",
+   "component": "dashboard",
+   "title": "Tonight-first tabs, filters and recent form per lean type",
+   "change": "The page shows one section at a time: Tonight, Results, Ahead and Record, with a bar at the bottom on phones and at the top on wide screens. Tonight holds the leans (No bets box, tier buttons, top 5, Started fold, Next tip) plus a collapsed Games and picks fold, which opens itself on a night with picks. Results has the status line, today's W-L and the scoreboard. Ahead has the next-games line, Still to come and Matchups ahead. Record has projected totals, the full record, autopsy, hit rate by code, every tier and the guide. A Filter button opens a sheet with tier, game, stat, lean type and Only hot. Active filters show as removable chips, and the old game tabs are gone. Each lean shows its type's recent form, e.g. 'FO · 7 days 9 of 11 (82%) · 30 days 24 of 34 (71%)'. That is W/L from the leans tab, rolling to the latest settled slate. 🔥 shows only when 7 days has 8+ settled and beats 30 days by 10pp+. Deep links, scoreboard rows and code links switch to the right tab. The tab and filters are remembered on this device. The tier still starts on A every load.",
+   "why": "Mitch 26 Nov: most nights he only uses tonight's leans and tiers, the page had about 25 folds on one scroll, and a hot run like FO 4 for 4 was invisible. Display only: it changes no tier, stake or sort."
+  },
+  {
+   "date": "2026-11-26",
+   "version": "nba-session v3.43-p4",
+   "component": "engine",
+   "title": "RET1 block now covers bench players only",
+   "change": "When a rotation teammate returns, overs are blocked only for players with 1 or fewer starts in their last 10. Starters keep the RET1 tag but are logged normally. Also approved: REB L10 <= 70% and AST opponent key player out window blocks.",
+   "why": "Mitch 26 Nov: since 24 Nov starters went 65-7 on blocked RET1 overs and bench players 10-6 (-15pp under price). The kill switch keeps measuring tagged starters."
+  },
+  {
+   "date": "2026-11-26",
+   "version": "dashboard",
+   "component": "dashboard",
+   "title": "Started games move out of the way",
+   "change": "While a slate is part-way through, leans from games that have tipped leave the leans list and sit in a collapsed 'Started (n)' fold that shows the W-L so far. The top 5 refills from games still to tip, and the tier buttons count what's left. A 'Next tip' line shows the next game and how many have started. Leans whose game tips within 30 minutes get a 'tips soon' tag. In All games, started game cards (picks included) move into a collapsed 'Started games' fold, and their filter tabs go grey. Before the first tip and after the last, everything shows as one list as before. Started means the scheduled tip on the Melbourne clock, the same check that locks Took it / Pass. The page re-checks every minute.",
+   "why": "Mitch 26 Nov: once a game starts its leans can't be bet, so the list should show what's still bettable first."
+  },
+  {
+   "date": "2026-11-25",
+   "version": "dashboard",
+   "component": "dashboard",
+   "title": "Dashboard critique fixes",
+   "change": "Game filter sits above the leans list. On a 0-pick night a 'No bets tonight' box comes first. The leans list shows the top 5 with a Show all button. Tier buttons read A strong, B middling, C weak, and the line under Leans says what the tier means. The banner says 'All leans', and the list names its tier. Tiles show a tick or cross and his number instead of 'Won 10'. A 0-pick game's tab says Leans. Lean autopsy and Hit rate by code moved inside Full record (their links still open them) and say when tonight's isn't in yet. Mark my picks moved to the bottom. A failed load shows the last saved copy with a Retry button. Smaller fixes: heading sizes, shorter tier buttons, outlined under chips in the last 5, larger L10 text.",
+   "why": "Tell in seconds what to bet tonight, with numbers that match (Mitch approved the critique fixes 25 Nov)."
+  },
+  {
+   "date": "2026-11-25",
+   "version": "nba-session v3.42-p4",
+   "component": "windows",
+   "title": "Bench-points block on, starter window swapped",
+   "change": "Points overs on bench players (gs <= 1) are now blocked. The [late] confirmed-starting window is stopped and AST regular starter (gs >= 4) replaces it. The AST soft-matchup and REB L10 <= 70% blocks are recorded but not applied yet.",
+   "why": "Mitch 25 Nov: the bench block is 21-11 live against a 77.9% break-even. The [late] window could never fire because lineups are only known after the run. The two new blocks have no live record yet."
+  },
+  {
+   "date": "2026-11-24",
+   "version": "nba-session v3.42-p4",
+   "component": "engine",
+   "title": "Lean tier rules put hit % first",
+   "change": "A tier now allows a type up to 10pp under its price (was 5) at 70%+ hits, and C needs 10 settled leans (was 15); LSR moves from C to B.",
+   "why": "Mitch 24 Nov, critic recommendation: the v3.41 rules would have dropped FO and HR85 out of Core on 1 Dec despite 71-72% hits. The new rules reproduce the seed on the 30-day record."
+  },
+  {
+   "date": "2026-11-24",
+   "version": "dashboard",
+   "component": "dashboard",
+   "title": "Leans tier filter A / B / C",
+   "detail": "Replaces Core leans and the More leans fold. The leans box has three buttons, A, B and C, each with its count and 30-day hit %. A shows on every fresh load; tap B or C to see only that tier, shortest price first, with no cap. Days without tiers look as before."
+  },
+  {
+   "date": "2026-11-24",
+   "version": "dashboard",
+   "component": "dashboard",
+   "title": "Core leans and More leans (v3.41 tiers)",
+   "detail": "When leans carry a tier, the top box shows Core leans (tier A), shortest price first, top 20 with a Show all button. Tier B and C sit in a collapsed More leans fold with counts and 30-day hit %, from tiers.json or the leans tab until that file exists. The TIER flag is hidden from the pills. Days without tiers look as before."
+  },
+  {
+   "date": "2026-11-24",
+   "version": "nba-session v3.41-p4",
+   "component": "engine",
+   "title": "Leans sorted into Core, More and Noise tiers",
+   "change": "Every lean gets a tier: A Core (MM90, WIN, HR85, FO), C noise (CUSH, OUTLIFT, LSR, L5P, HR80, any Avoid), B the rest; tiers are recomputed weekly from each type's 30-day record and published as tiers.json, the Telegram run summary counts Core leans only, and the results message adds a tier hit % line.",
+   "why": "Mitch 24 Nov: 112 leans in a day is too many to read. Before 24 Nov the split was A 74.3% (35), B 60.1% (188), C 53.2% (158). Display only: every lean is still 0u and recorded."
+  },
+  {
+   "date": "2026-11-24",
+   "version": "dashboard",
+   "component": "dashboard",
+   "title": "Renamed to bigboomy's NBA piggy bank",
+   "detail": "New name in the page header, browser tab and home-screen app (icon label: piggy bank). Matchups ahead rows now show the same seed and win-chance line as Still to come."
+  },
+  {
+   "date": "2026-11-24",
+   "version": "nba-session v3.40-p4",
+   "component": "engine",
+   "title": "One player, one name across bookies",
+   "change": "When bookies spell a player differently (Diabate / Diabaté, Day'ron / Day'Ron), all spellings now become one player, so he gets one set of leans and results count once.",
+   "why": "Mitch's 24 Nov manual run showed the same player listed twice with duplicate leans."
+  },
+  {
+   "date": "2026-11-24",
+   "version": "dashboard",
+   "component": "dashboard",
+   "title": "Seed and win chance on games",
+   "detail": "Still to come rows and game cards show each team's conference seed and record, and the favourite's chance to win, marked market or est. Nothing shows when the slate files have no seed or win data."
+  },
+  {
+   "date": "2026-11-24",
+   "version": "nba-session v3.40-p4",
+   "component": "engine",
+   "title": "Conference seed and expected win % on every matchup",
+   "change": "Each game's matchup block now carries both teams' conference seed and record, plus an expected win %: from the market handicap once odds exist, otherwise from net ratings plus home court.",
+   "why": "Mitch 24 Nov: see the standings and who should win on the still-to-come list. Display only, nothing feeds a pick or lean."
+  },
+  {
+   "date": "2026-11-24",
+   "version": "dashboard",
+   "component": "dashboard",
+   "title": "Windows scorecard shows the alone record",
+   "detail": "Each window can now show its alone record (picks where only that window fired) under its name. When the engine gives a promotion verdict, the scorecard uses it: Ready to promote, Passed but waiting on alone sample, or Passed but the alone record does not beat the price."
+  },
+  {
+   "date": "2026-11-24",
+   "version": "nba-session v3.40-p4",
+   "component": "engine",
+   "title": "Windows must earn promotion on their own nights",
+   "change": "A condition window is flagged ready to promote only if its full record passes (30+, P(beats) > 0.8) and its record on nights no other window fired also beats the price (10+ results, P(beats) > 0.5); under 10 it shows waiting on alone sample.",
+   "why": "Mitch 24 Nov, critic proposal: a window that only wins when another window also fires is a duplicate, not a second edge. The kill switch is unchanged."
+  },
+  {
+   "date": "2026-11-24",
+   "version": "dashboard",
+   "component": "dashboard",
+   "title": "RET2-BLK and windows scorecard fix",
+   "detail": "Adds the RET2-BLK meaning, RET2 now reads Back for 1-3 games, and the windows scorecard reads hit, break-even and gap as percentages always, so a small gap like -0.4pp is no longer scaled up."
+  },
+  {
+   "date": "2026-11-23",
+   "version": "nba-session v3.39-p4",
+   "component": "engine",
+   "title": "Assists blocked for a few nights after a teammate returns",
+   "change": "When a rotation teammate came back 1-3 games ago and the player's assists ran 15%+ higher without him, assist overs can't be a staked pick or an MM90/HR80/L5P item: logged as a 0u lean tagged RET2:<name> AVOID. Points and rebounds stay display only. Switches itself off if it loses to doing nothing.",
+   "aim": "Mitch 23 Nov (critic: the Davion Mitchell case)."
+  },
+  {
+   "date": "2026-11-23",
+   "version": "nba-session v3.38-p4",
+   "component": "telegram",
+   "title": "Results message shows hit % only, leans first",
+   "change": "The nightly results message now opens with All (today's hits and %, plus the rolling 3-day %), then Leans, then Picks, then the best and worst lean type for the day. No break-even, pp, units or ROI.",
+   "aim": "Mitch 23 Nov: picks are rare, so leans get the attention."
+  },
+  {
+   "date": "2026-11-24",
+   "version": "dashboard",
+   "component": "dashboard",
+   "title": "Scoreboard All block, WIN tier, RU-BLK and WIN-BLK",
+   "detail": "Scoreboard opens with All bets (picks plus every lean: last slate day and last 3 slate days as hits of settled), then leans, then picks, then each lean tier; adds the WIN tier fold, code meanings for WIN, WIN:<id>, RU-BLK and WIN-BLK, pending windows in the scorecard, and fixes the Record window defaulting to season."
+  },
+  {
+   "date": "2026-11-23",
+   "version": "nba-session v3.38-p4",
+   "component": "engine",
+   "title": "Condition windows: PTS-TOUGH, REB-OPPOUT, sweep candidates",
+   "change": "Points overs v a tough matchup (env <= 0.97) and rebound overs when an opposing key player is out each log the highest short rung ($1.20-1.34) as a 0u WIN lean tagged WIN:<id>. Windows the daily critic sweep starts apply automatically when they add 0u leans; a sweep window that would block picks waits for Mitch's OK. All switch themselves off if they lose to doing nothing.",
+   "aim": "Mitch 23 Nov: act on what the board scan finds, with the kill switch as the guard."
+  },
+  {
+   "date": "2026-11-24",
+   "version": "dashboard",
+   "component": "dashboard",
+   "title": "v3.36 windows on the dashboard",
+   "detail": "Adds the FO tier (own fold and scoreboard row), a red Avoid pill on AVOID items, code meanings for FO, RET1, AVOID, RET2 and RU, the minutes-mixture figure beside PMM, and a Windows scorecard fold from windows.json that highlights switched-off, signal and ready-to-promote rows."
+  },
+  {
+   "date": "2026-11-23",
+   "version": "nba-session v3.37-p4",
+   "component": "engine",
+   "title": "RU block, RET1 on every pick stat",
+   "change": "When a player's last-3 minutes are 4+ above his L10 average (and no teammate is newly out), his overs can't be a staked pick or an MM90/HR80/L5P item: logged as a 0u lean tagged RU AVOID. RET1 now covers every pick stat, and a late-scratch re-run never surfaces an AVOID item. Both switch themselves off if they lose to doing nothing.",
+   "aim": "Mitch 23 Nov: act on the windows, not just log them (critic addendum)."
+  },
+  {
+   "date": "2026-11-23",
+   "version": "nba-session v3.36-p4",
+   "component": "engine",
+   "title": "Window layer: RET1 block and FO REB/AST leans",
+   "change": "RET1: when a rotation teammate is back tonight after missing the last game and the player's stat ran 15%+ higher without him, overs on that stat can't be a staked pick or an MM90/HR80/L5P item (logged as a 0u lean tagged RET1:<name> AVOID). FO: when a 20+ minute teammate is out for the first time, the highest REB/AST rung at $1.20-1.34 is logged as a 0u lean. Every window and display flag keeps its own record from 24 Nov; an action window that loses to its counterfactual (15+ items, 6+ team-games, P < 0.2) switches itself off with a Telegram note.",
+   "aim": "Mitch 23 Nov (critic WINDOW-2026-11-23): returning players' impact should have been caught; no silent display flags."
+  },
+  {
+   "date": "2026-11-23",
+   "version": "nba-session v3.35-p4",
+   "component": "engine",
+   "title": "p_mm_mix calibration column",
+   "change": "Board and data.json (pmx) log a minutes-mixture P(over): the minutes model averaged over how actual minutes have varied from projection, fitted on the engine's own projections. Display and logging only.",
+   "aim": "Critic MM-MIX-2026-11-23 (Mitch's go-ahead)."
+  },
+  {
+   "date": "2026-11-23",
+   "version": "dashboard",
+   "component": "dashboard",
+   "title": "Tile layout for picks and leans",
+   "detail": "Each player stat is one row of tiles in fixed Shortest/Longer/Longest columns (line, $price, hit score badge, grey-to-green shade, solid PICK tag); lines under 7 show as outlined ghost tiles; tapping a tile opens what each code means with Took it / Pass inside, and the toast offers Undo."
+  },
+  {
+   "date": "2026-11-23",
+   "version": "nba-session v3.35-p4",
+   "component": "dashboard",
+   "title": "Starter badge on picks and leans",
+   "detail": "Shows Starter (4+ of last 5 starts), Starting (confirmed lineup) or Bench (confirmed not starting) beside the player; reads optional gs and lu fields from data.json and shows nothing until the pipeline adds them."
+  },
+  {
+   "date": "2026-11-23",
+   "version": "nba-session v3.35-p4",
+   "component": "dashboard",
+   "title": "Tap the ring to mark a pick or lean taken or passed",
+   "detail": "Each tap on the ring cycles taken, passed, no call; the ring stays as it is, and a green or amber bar plus a Taken / Passed pill show the call. Saves to the choices tab like Took it / Pass, now on leans too (needs the updated Apps Script); a pass locks at tip."
+  },
+  {
+   "date": "2026-11-23",
+   "version": "nba-session v3.35-p4",
+   "component": "engine",
+   "title": "Late returns re-run the game",
+   "change": "When a player who was OUT at the run is no longer OUT 10+ minutes before tip, the game is re-run like a late scratch: anything new is logged as a 0u LSR lean. Original picks and leans stand.",
+   "aim": "Mitch 23 Nov (Norman Powell)."
+  },
+  {
+   "date": "2026-11-23",
+   "version": "nba-session v3.35-p4",
+   "component": "dashboard",
+   "title": "MM90 test extended to 120 when unclear",
+   "change": "If MM90 is neither confirmed nor rejected at 60 team-games, the same test runs again at 120 before Mitch decides.",
+   "aim": "Mitch 23 Nov."
+  },
+  {
+   "date": "2026-11-23",
+   "version": "nba-session v3.35-p4",
+   "component": "engine",
+   "title": "Calibrated minutes-model chance logged (p_mm_cal)",
+   "change": "The board file now also logs the minutes model's chance corrected per stat. At 90%+ the raw model claimed about 95% and landed about 89%; the corrected figure says about 90%. Logging only: MM90 still selects on the raw figure.",
+   "aim": "Mitch 23 Nov. Refit monthly."
+  },
+  {
+   "date": "2026-11-23",
+   "version": "nba-session v3.34-p4",
+   "component": "engine",
+   "title": "Rebound and assist picks logged at 0u",
+   "change": "A pick on rebounds or assists is now logged as a 0u lean flagged STAT0U, on the same rung. Points picks stake as before. Test tiers are unchanged.",
+   "aim": "Mitch 23 Nov (queued for 27 Nov, checked first). 13-22 Nov our REB/AST picks and leans: assists -23pp, rebounds -8pp v price; points -2pp. Re-stake when REB/AST get within 2pp of break-even over 30+ team-games."
+  },
+  {
+   "date": "2026-11-23",
+   "version": "nba-session v3.34-p4",
+   "component": "engine",
+   "title": "REB-ANC flag (display only)",
+   "change": "Rebound items against an opponent whose top rebounder takes 17.8+ boards per 48 get a REB-ANC flag. Nothing else changes.",
+   "aim": "Mitch 23 Nov (queued for 27 Nov). The proposed one-rung haircut was not shipped: against the price these rungs ran -5.4pp v -4.8pp otherwise, so the books already price it."
+  },
+  {
+   "date": "2026-11-23",
+   "version": "nba-session v3.33-p4",
+   "component": "engine",
+   "title": "L5P tier (0u test)",
+   "change": "New tracked tier shown as leans: for points, rebounds and assists, the highest best-held price at $1.50-1.99 that he went over in each of his last 5 games played. If another item already has that line, that item carries L5P-ALSO instead. Verdict at 60 team-games: confirm at break-even or better with the 80% range above -2pp; reject at 3pp or more under.",
+   "aim": "Mitch 23 Nov. Backtest 13-22 Nov: a perfect 10 of 10 ran about 10pp under its price (76 rungs); a perfect last 5 at $1.50-1.99 about level (107 rungs) against about -4pp for an average rung there. The perfect-10 pick rule is unchanged."
+  },
+  {
+   "date": "2026-11-23",
+   "version": "nba-session v3.32-p4",
+   "component": "dashboard",
+   "title": "Late returns flagged",
+   "change": "A player who was OUT at the run and is no longer OUT on ESPN before tip gets a Late return note on his game and a Telegram alert. The bets on that game were built with him out.",
+   "aim": "Mitch 23 Nov (Norman Powell). Alert and display only: no re-run, stake or rule change."
+  },
+  {
+   "date": "2026-11-23",
+   "version": "nba-session v3.32-p4",
+   "component": "dashboard",
+   "title": "Last 5 counts team games, missed games shown as a dash",
+   "change": "The last-5 boxes beside each bet are now his team's last 5 games; a game he did not play shows as a dash. The Last 5 games averages cover the games he played in that window and say how many he missed. A traded player's games before he joined are not counted as missed.",
+   "aim": "Mitch 23 Nov. Display only: the engine's hit-rate sample (last 10 games played) is unchanged."
+  },
+  {
+   "date": "2026-11-23",
+   "version": "nba-session v3.32-p4",
+   "component": "dashboard",
+   "title": "Late scratches struck through",
+   "change": "When a player with a pick or lean is ruled OUT between the run and tip, his name, line and odds are struck through with a Late scratch tag. Anyone with an item is now always on the late-scratch watch list.",
+   "aim": "Mitch 23 Nov. Display only: no stake, rule or record change (books normally void these)."
+  },
+  {
+   "date": "2026-11-22",
+   "version": "nba-session v3.32-p4",
+   "component": "dashboard",
+   "title": "MM90 fold: results by stat",
+   "detail": "The MM90 fold now splits hit, break-even, gap and units by stat, with MM90-ALSO rungs (held by HR80, PIN or leans) shown apart and never counted in MM90; display only, the verdict stays on the whole tier."
+  },
+  {
+   "date": "2026-11-22",
+   "version": "nba-session v3.32-p4",
+   "component": "dashboard",
+   "title": "MM90 tier shown on its own",
+   "detail": "MM90 leans are kept out of the regular lean counts and record and get their own fold and scoreboard row with the pre-registered verdict; legend rows added for MM90, MM90-ALSO, PMM, BIGEDGE?, RET-ADJ and BK-, and the header names the three-book best price from v3.32."
+  },
+  {
+   "date": "2026-11-22",
+   "version": "nba-session v3.32-p4",
+   "component": "engine",
+   "title": "Return discount for a key teammate back (switched on)",
+   "change": "When a key teammate (top-3 scorer, top rebounder or top passer, 24+ min) plays tonight, every recent game the player had without him is scaled down by 75% of the player's own with/without difference, shrunk to a league prior. Points, rebounds and assists only; nothing changes when that teammate is out. The RET-ADJ flag shows when 3 or more of the sample games are affected.",
+   "aim": "Mitch 22 Nov via the critic (2 seasons, 1,476 games: padded samples clear the 80% line 4-8pp less often). Replay 13-22 Nov: about break-even, too few bets to judge."
+  },
+  {
+   "date": "2026-11-22",
+   "version": "nba-session v3.32-p4",
+   "component": "engine",
+   "title": "Rebound and assist estimates with a key player out, refitted",
+   "change": "Starting estimates for a teammate's lift when the key rebounder or passer sits: rebounds x1.24 to x1.15 (starters) and x1.31 to x1.25 (bench); assists x1.36 to x1.28 (starters). Points unchanged. Used by the shadow model and the return discount.",
+   "aim": "Mitch 22 Nov via the critic (same 1,476 games)."
+  },
+  {
+   "date": "2026-11-22",
+   "version": "nba-session v3.32-p4",
+   "component": "engine",
+   "title": "Best price across the books Mitch holds",
+   "change": "Every pick, lean and tier item now takes, logs and settles at the best price for that line across Pointsbet, Ladbrokes and Sportsbet. A BK- flag names the book when it isn't Pointsbet.",
+   "aim": "Mitch 22 Nov via the critic: the best price is worth about 2pp on its own (179,122 settled rungs, 13-22 Nov)."
+  },
+  {
+   "date": "2026-11-22",
+   "version": "nba-session v3.32-p4",
+   "component": "engine",
+   "title": "Pinnacle as the starting probability",
+   "change": "Where Pinnacle has a two-way line for the prop, the engine's probability starts from Pinnacle's fair chance at that line instead of the local price less a margin. With no Pinnacle line nothing changes.",
+   "aim": "Mitch 22 Nov via the critic: Pinnacle is the only signal better calibrated than the local price."
+  },
+  {
+   "date": "2026-11-22",
+   "version": "nba-session v3.32-p4",
+   "component": "engine",
+   "title": "BIGEDGE? caution",
+   "change": "An item whose edge over the price is more than 10 points gets a BIGEDGE? flag, and that edge no longer pushes it up the order. Big disagreements with the market were the worst buckets (-7 to -20pp).",
+   "aim": "Mitch 22 Nov via the critic. Display and ordering only."
+  },
+  {
+   "date": "2026-11-22",
+   "version": "nba-session v3.32-p4",
+   "component": "engine",
+   "title": "MM90 tier (0u test)",
+   "change": "New tracked tier beside HR80: the highest-priced rung at $1.20-1.29 (best held price) where the minutes model gives 90%+. If another item already has that line, that item carries MM90-ALSO instead. Verdict at 60 team-games: confirm at break-even or better with the 80% range above -2pp; reject at 3pp or more under.",
+   "aim": "Mitch 22 Nov via the critic: the only positive pocket on the board (+3.4pp, 156 props), a candidate rather than proof."
+  },
+  {
+   "date": "2026-11-21",
+   "version": "nba-session v3.31-p4",
+   "component": "dashboard",
+   "title": "Robot mascot: new app icon and header",
+   "change": "An original 8-bit robot (blue, visor, waving, basketball at the hip) is the new home-screen and notification icon, and sits beside the dashboard title.",
+   "aim": "Mitch 21 Nov. Display only. On iPhone, delete and re-add the home-screen app to pick up the new icon."
+  },
+  {
+   "date": "2026-11-21",
+   "version": "nba-session v3.31-p4",
+   "component": "dashboard",
+   "title": "Losses in red",
+   "change": "A lost bet now shows red on its result chip and on its line (and the actual it settled on); they were amber or plain.",
+   "aim": "Mitch 21 Nov. Display only."
+  },
+  {
+   "date": "2026-11-21",
+   "version": "nba-session v3.31-p4",
+   "component": "dashboard",
+   "title": "Matchups ahead: tomorrow's games from the resolve run",
+   "change": "Below the games, a Matchups ahead section lists every scheduled game still to tip that the slate hasn't analysed yet. Tap one for its Matchup tab: records, season team stats with ranks and edge bars, what each defence allows, expected pace and the ESPN injury list. It appears after the 18:07 resolve, before any odds exist; once the slate run analyses a game, its full card takes over.",
+   "aim": "Mitch 21 Nov. Display only; data from schedule.json game.mx and game.inj (pipeline resolve, from 21 Nov)."
+  },
+  {
+   "date": "2026-11-21",
+   "version": "nba-session v3.31-p4",
+   "component": "dashboard",
+   "title": "Key teammate back pill",
+   "change": "Next to the key-teammate-out pill, a blue 'back' pill names a top-3 teammate who missed most of his recent games and plays tonight (the RET code), so his share of the usage may drop.",
+   "aim": "Mitch 21 Nov. Display only; names from data.json game.ret (pipeline, from 21 Nov runs)."
+  },
+  {
+   "date": "2026-11-21",
+   "version": "nba-session v3.31-p4",
+   "component": "dashboard",
+   "title": "Last 5: key teammate out (amber) and overtime (dot)",
+   "change": "A last-5 number has an amber outline when one of his team's top two in that stat sat out that game, and a dot when it went to overtime. The numbers are now the real box score (OT games were shown scaled to 48 minutes). The player fold names who was out and which games went to OT.",
+   "aim": "Mitch 21 Nov: see at a glance whether a clear came from extra minutes or opportunities. Display only; data from data.json l5x (pipeline l5tags)."
+  },
+  {
+   "date": "2026-11-21",
+   "version": "nba-session v3.31-p4",
+   "component": "dashboard",
+   "title": "Scoreboard shows last 3 and last 7 days only",
+   "change": "Each scoreboard row (picks and every 0u tier) shows two lines, last 3 days and last 7 days (W-L, hit %, units), counted back from the latest settled day. Season totals, direction tags and verdict progress bars moved off the scoreboard; they stay in each section's breakdown.",
+   "aim": "Mitch 21 Nov. Display only."
+  },
+  {
+   "date": "2026-11-21",
+   "version": "nba-session v3.31-p4",
+   "component": "dashboard",
+   "title": "Last 5 reads oldest to newest",
+   "change": "The last-5 number strip on each bet now reads oldest to newest, left to right, so the most recent game is on the right. Data unchanged.",
+   "aim": "Mitch 21 Nov. Display only."
+  },
+  {
+   "date": "2026-11-21",
+   "version": "nba-session v3.31-p4",
+   "component": "dashboard",
+   "title": "Light/dark toggle",
+   "change": "Button beside the title switches light and dark; the choice is saved on that device. With nothing saved the page still follows the phone or browser setting.",
+   "aim": "Mitch 21 Nov: phone and browser are dark, he wants the dashboard light. Display only."
+  },
+  {
+   "date": "2026-11-20",
+   "version": "nba-session v3.31-p4",
+   "component": "dashboard",
+   "title": "Rings keep their colour; hit count moves into the player fold",
+   "change": "Settled rings keep their chance colour (grey-out reverted, Mitch). The 'L10 x/10' count under each ring is gone; each player's fold now lists every line with 'cleared in x of his last 10 games', above the last-5 averages when those are in the data (box5 and l5 start with the next slate). The fold is titled 'Recent form' until last-5 data exists.",
+   "aim": "Display only (Mitch, 20 Nov)."
+  },
+  {
+   "date": "2026-11-20",
+   "version": "nba-session v3.31-p4",
+   "component": "dashboard",
+   "title": "Lost lines keep their normal colour",
+   "change": "A lost line no longer turns orange; it stays the normal ink colour with the actual number in brackets underneath. Only a win turns the line green. Push and void stay grey.",
+   "aim": "Display only (Mitch, 20 Nov)."
+  },
+  {
+   "date": "2026-11-20",
+   "version": "nba-session v3.31-p4",
+   "component": "dashboard",
+   "title": "Re-score fixes: honest lean tally, grey settled rings, killed rows dimmed, dark-mode contrast",
+   "change": "Killed OUTLIFT no longer counts in the status-line lean tally or the best-leans strip. Once a bet settles its ring turns grey, so on a settled row colour means only the result. The last-10 count reads 'L10 7/10' so it isn't mistaken for a rating. Killed OUTLIFT rows are dimmed with a 'killed' tag. Settled game cards show 'Final · leans W-L' instead of the tip time. Bets/Matchup toggle is compact. Dark mode: pressed tabs and stat chips now pass 4.5:1. Mark my picks button is 44px. Tier glosses no longer repeat the code beside them.",
+   "aim": "Display only, from the 20 Nov re-score (28/40). No gate, tier, stake or price change."
+  },
+  {
+   "date": "2026-11-20",
+   "version": "nba-session v3.31-p4",
+   "component": "dashboard",
+   "title": "Chance /10 key removed; minor fixes from the re-score",
+   "change": "The Chance /10 column label and ring colour key are gone (Mitch); the last-5 over/under key shows once per page when there is data. Each bet button reads as one clear sentence to screen readers. After jumping from the best leans, a Back to best leans button returns you to the row you tapped. Killed OUTLIFT no longer counts in a game's lean total: the header and fold show it separately as record only.",
+   "aim": "Display only. No gate, tier, stake or price change."
+  },
+  {
+   "date": "2026-11-20",
+   "version": "nba-session v3.31-p4",
+   "component": "dashboard",
+   "title": "Results on the line, bigger names, scoreboard direction, desktop columns",
+   "change": "Settled lines turn green (won) or orange (lost) with the actual number in brackets underneath; the W/L pill is gone. Player names 22px. Status line follows the night (set, coming in, results are in) and counts leans; settled best-leans strip shows its W-L. Header says when picks were posted; footer says when the record was read. Scoreboard rows show break-even and a direction tag (Too early under 15, above or below break-even; HR80 against its 80/76 target), bar coloured to match. Tier codes get a one-line meaning in the tap detail. Stats tiles hidden on 0-pick days, next-slate line moved below the games. Two columns at 1100px+ (slate left, scoreboard right).",
+   "aim": "Display only, from the 20 Nov re-score critique and Mitch's mock. No gate, tier, stake or price change."
+  },
   {
    "date": "2026-11-20",
    "version": "nba-session v3.31-p4",
