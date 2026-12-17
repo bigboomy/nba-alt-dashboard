@@ -20210,6 +20210,27 @@
           "wowy_keys": "",
           "wowy_mu": 19.247
         },
+        "Amen Thompson|PTS|13.5|LSR": {
+          "best_book": "tabtouch",
+          "best_price": 1.56,
+          "mm_min": 30.81,
+          "mm_mu": 19.247,
+          "n_books": 5,
+          "opp_lift": 0.074,
+          "opp_out": "SC3:Kyle Kuzma;SC2:Jaime Jaquez Jr.",
+          "p_mm": 0.8255,
+          "p_pin": 0.6882,
+          "p_wowy": 0.8255,
+          "pin_edge_pp": 3.5,
+          "pin_line": 16.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 19.247
+        },
         "Amen Thompson|PTS|16.5|lean": {
           "best_book": "sportsbet",
           "best_price": 1.92,
@@ -20231,6 +20252,27 @@
           "wowy_keys": "",
           "wowy_mu": 19.247
         },
+        "Amen Thompson|REB|4.5|LSR": {
+          "best_book": "ladbrokes",
+          "best_price": 1.22,
+          "mm_min": 30.81,
+          "mm_mu": 6.834,
+          "n_books": 8,
+          "opp_lift": 0.0,
+          "opp_out": "SC3:Kyle Kuzma;SC2:Jaime Jaquez Jr.",
+          "p_mm": 0.7648,
+          "p_pin": 0.7915,
+          "p_wowy": 0.7648,
+          "pin_edge_pp": -2.8,
+          "pin_line": 7.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 6.834
+        },
         "Brayden Burries|AST|1.5|FO": {
           "best_book": "tabtouch",
           "best_price": 1.27,
@@ -20251,6 +20293,27 @@
           "wowy_L": 1.29,
           "wowy_keys": "Jaime Jaquez Jr.",
           "wowy_mu": 3.522
+        },
+        "Fred VanVleet|PTS|7.5|LSR": {
+          "best_book": "",
+          "best_price": "",
+          "mm_min": 26.03,
+          "mm_mu": 8.722,
+          "n_books": 0,
+          "opp_lift": 0.074,
+          "opp_out": "SC3:Kyle Kuzma;SC2:Jaime Jaquez Jr.",
+          "p_mm": 0.5603,
+          "p_pin": 0.8001,
+          "p_wowy": 0.5603,
+          "pin_edge_pp": 5.9,
+          "pin_line": 11.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 8.722
         },
         "Jabari Smith Jr.|PTS|11.5|lean": {
           "best_book": "betright",
@@ -20314,6 +20377,27 @@
           "wowy_L": 1.183,
           "wowy_keys": "Jaime Jaquez Jr.",
           "wowy_mu": 10.087
+        },
+        "Kevin Durant|PTS|15.5|LSR": {
+          "best_book": "tabtouch",
+          "best_price": 1.23,
+          "mm_min": 31.49,
+          "mm_mu": 21.467,
+          "n_books": 5,
+          "opp_lift": 0.074,
+          "opp_out": "SC3:Kyle Kuzma;SC2:Jaime Jaquez Jr.",
+          "p_mm": 0.8121,
+          "p_pin": 0.8431,
+          "p_wowy": 0.8121,
+          "pin_edge_pp": 1.0,
+          "pin_line": 23.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 21.467
         },
         "Kyle Kuzma|PTS|8.5|MM90": {
           "best_book": "pointsbet",
@@ -21046,6 +21130,222 @@
           "std": 1.5,
           "t": "MIL",
           "tier": "C"
+        },
+        {
+          "alt": 13.5,
+          "e": 6.3,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-LEAN",
+            "MISS",
+            "MU+3%",
+            "MT+",
+            "C0.66",
+            "Z1.20",
+            "TMO-Q",
+            "PIN+3.5",
+            "OPP-OUT:SC2/SC3",
+            "BK-ladbrokes",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "80% (8/10)",
+          "l5": [
+            26,
+            31,
+            12,
+            11,
+            18
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-14",
+              "out": [
+                "Alperen Sengun"
+              ]
+            },
+            null,
+            null,
+            null,
+            null
+          ],
+          "o": 1.53,
+          "opp": "MIL 1st most PTS allowed · pace -0.7",
+          "p": "Amen Thompson",
+          "pmx": 0.7772,
+          "s": "PTS",
+          "st": "4",
+          "std": 16.5,
+          "t": "HOU",
+          "tier": "B"
+        },
+        {
+          "alt": 7.5,
+          "e": 5.4,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-PIN",
+            "BK-ladbrokes",
+            "[OUT]",
+            "MU+3%",
+            "DNP-LAST",
+            "C0.77",
+            "Z0.55",
+            "TMO-Q",
+            "PIN+5.9",
+            "OPP-OUT:SC2/SC3",
+            "TIER-A"
+          ],
+          "gs": 3,
+          "h": "78% (7/9)",
+          "l5": [
+            null,
+            3,
+            8,
+            9,
+            null
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-14",
+              "dnp": 1
+            },
+            null,
+            null,
+            null,
+            {
+              "d": "2026-12-01",
+              "dnp": 1
+            }
+          ],
+          "o": 1.35,
+          "opp": "MIL 1st most PTS allowed · pace -0.7",
+          "p": "Fred VanVleet",
+          "pmx": 0.5364,
+          "s": "PTS",
+          "st": "4",
+          "std": 11.5,
+          "t": "HOU",
+          "tier": "A"
+        },
+        {
+          "alt": 15.5,
+          "e": 2.4,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-WIN",
+            "WIN:PTS|L10 rate >= 90%|+",
+            "MU+3%",
+            "MT+",
+            "C0.68",
+            "Z1.06",
+            "TMO-Q",
+            "PIN+1.0",
+            "OPP-OUT:SC2/SC3",
+            "RET1:VanVleet",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "90% (9/10)",
+          "l5": [
+            27,
+            26,
+            33,
+            15,
+            23
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-14",
+              "out": [
+                "Alperen Sengun"
+              ]
+            },
+            null,
+            null,
+            null,
+            null
+          ],
+          "o": 1.2,
+          "opp": "MIL 1st most PTS allowed · pace -0.7",
+          "p": "Kevin Durant",
+          "pmx": 0.7619,
+          "s": "PTS",
+          "st": "5",
+          "std": 22.5,
+          "t": "HOU",
+          "tier": "A"
+        },
+        {
+          "alt": 4.5,
+          "e": -2.6,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-WIN",
+            "WIN:REB-OPPOUT",
+            "WIN:REB|flag RET1, starter (gs >= 4)|+",
+            "WIN:REB|FG% cold L5 (-4pp v L10)|+",
+            "[Std?]",
+            "MU+3%",
+            "MT+",
+            "C0.62",
+            "Z0.73",
+            "TMO-Q",
+            "PIN-2.8",
+            "OPP-OUT:SC2/SC3",
+            "RET1:VanVleet",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "80% (8/10)",
+          "l5": [
+            17,
+            7,
+            8,
+            7,
+            2
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-14",
+              "out": [
+                "Alperen Sengun"
+              ]
+            },
+            null,
+            null,
+            null,
+            null
+          ],
+          "o": 1.22,
+          "opp": "MIL 3rd most REB allowed · pace -0.7",
+          "p": "Amen Thompson",
+          "pmx": 0.7334,
+          "s": "REB",
+          "st": "4",
+          "std": 6.5,
+          "t": "HOU",
+          "tier": "A"
+        }
+      ],
+      "lsr": [
+        {
+          "n": 4,
+          "out": [
+            "Kyle Kuzma"
+          ],
+          "run": "20261217T004002Z_lsr_MIL-HOU",
+          "utc": "2026-12-17T00:40:02Z"
         }
       ],
       "mkt": 230.5,
