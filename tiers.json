@@ -9,7 +9,8 @@
   "OUTLIFT": "C",
   "PIN": "A",
   "QUIET": "C",
-  "WIN": "A"
+  "WIN": "A",
+  "CAP": "C"
  },
  "stats": {
   "CAP": {
@@ -143,6 +144,12 @@
    "moves": [
     "LSR B->A",
     "PIN B->A"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "moves": [
+    "CAP B->C (Mitch nba review: 26-27 49.1% v 50.7% needed, 30 days)"
    ]
   }
  ]
