@@ -2,6 +2,14 @@
  "note": "Newest first. One entry per change to a skill or scheduled task. Written by whoever ships the change (Analyst for strategy, Architect for plumbing). Keep each field to one sentence.",
  "changes": [
   {
+   "date": "2026-12-19",
+   "version": "window",
+   "component": "pipeline",
+   "title": "Rebound overs blocked when the player is shooting hot",
+   "change": "REB overs where the player's last-5 FG% is 4pp+ above his last 10 now become 0u AVOID leans. The window kill switch still applies.",
+   "why": "Mitch 19 Dec nba review: since 13 Dec these overs went 30-15 (66.7%) against 77.3% for other rebound overs at the same prices, about 10pp worse over 35 team-games. The market lifts the rebound line off hot shooting, which doesn't add rebounds."
+  },
+  {
    "date": "2026-12-17",
    "version": "v3.51",
    "component": "engine",
