@@ -3,6 +3,14 @@
  "changes": [
   {
    "date": "2026-12-19",
+   "version": "v3.52",
+   "component": "pipeline",
+   "title": "The Odds API backs up HaterPicks",
+   "change": "If HaterPicks fails 5 slate ticks in a row, the due games' ladders come from The Odds API instead (Pointsbet AU, plus Sportsbet for the board), with spreads and totals from Pointsbet. It stays on for the rest of the outage and switches back on the first HaterPicks success. Leans and picks from those games are flagged SRC-OA. With no Pinnacle or unders on those runs, PIN, MAIN-U and the Pinnacle windows are off for those games. It costs about 3 credits a game and never spends below 100 credits left.",
+   "why": "Mitch 19 Dec: HaterPicks props returned 503 from 09:30 to 09:55 and nearly cost the first games of a 12-game slate. \"Do it when it fails 5 ticks in a row.\""
+  },
+  {
+   "date": "2026-12-19",
    "version": "window",
    "component": "pipeline",
    "title": "Rebound overs blocked when the player is shooting hot",
