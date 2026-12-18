@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T23:40:02Z",
+ "generated": "2026-12-18T23:45:02Z",
  "date": "2026-12-18",
  "teams": {
   "CLE": {
@@ -80,15 +80,15 @@
    "at": "2026-12-18T23:40:02Z"
   },
   "OKC": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Jared McCain",
     "Ajay Mitchell",
     "Shai Gilgeous-Alexander",
-    "Aday Mara",
+    "Kenrich Williams",
     "Isaiah Hartenstein"
    ],
-   "at": "2026-12-18T23:00:02Z"
+   "at": "2026-12-18T23:45:02Z"
   },
   "BKN": {
    "confirmed": false,
@@ -293,6 +293,13 @@
   "Naz Reid|CHA": 1,
   "Moussa Diabate|CHA": 1,
   "Brandon Miller|CHA": 1,
-  "Christian Anderson|CHA": 0
+  "Christian Anderson|CHA": 0,
+  "Kenrich Williams|OKC": 1,
+  "Isaiah Hartenstein|OKC": 1,
+  "Shai Gilgeous-Alexander|OKC": 1,
+  "Jared McCain|OKC": 1,
+  "Ajay Mitchell|OKC": 1,
+  "Aday Mara|OKC": 0,
+  "Bennett Stirtz|OKC": 0
  }
 }
