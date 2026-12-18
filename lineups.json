@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T23:10:02Z",
+ "generated": "2026-12-18T23:35:02Z",
  "date": "2026-12-18",
  "teams": {
   "CLE": {
@@ -25,26 +25,26 @@
    "at": "2026-12-18T23:00:02Z"
   },
   "GSW": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Brandin Podziemski",
-    "Gui Santos",
     "Stephen Curry",
+    "Gui Santos",
+    "Brandin Podziemski",
     "Yaxel Lendeborg",
     "Charles Bassey"
    ],
-   "at": "2026-12-18T23:00:02Z"
+   "at": "2026-12-18T23:35:02Z"
   },
   "TOR": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Ja'Kobe Walter",
-    "RJ Barrett",
     "Immanuel Quickley",
+    "RJ Barrett",
+    "Jamal Shead",
     "Allen Graves",
     "Jakob Poeltl"
    ],
-   "at": "2026-12-18T23:00:02Z"
+   "at": "2026-12-18T23:35:02Z"
   },
   "NYK": {
    "confirmed": false,
@@ -135,5 +135,16 @@
    "at": "2026-12-18T23:00:02Z"
   }
  },
- "items": {}
+ "items": {
+  "Stephen Curry|GSW": 1,
+  "Charles Bassey|GSW": 1,
+  "Brandin Podziemski|GSW": 1,
+  "Gui Santos|GSW": 1,
+  "Yaxel Lendeborg|GSW": 1,
+  "Jakob Poeltl|TOR": 1,
+  "RJ Barrett|TOR": 1,
+  "Immanuel Quickley|TOR": 1,
+  "Collin Murray-Boyles|TOR": 0,
+  "Allen Graves|TOR": 1
+ }
 }
