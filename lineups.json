@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T23:35:02Z",
+ "generated": "2026-12-18T23:40:02Z",
  "date": "2026-12-18",
  "teams": {
   "CLE": {
@@ -47,29 +47,29 @@
    "at": "2026-12-18T23:35:02Z"
   },
   "NYK": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Josh Hart",
     "Mikal Bridges",
+    "Josh Hart",
     "Jalen Brunson",
     "OG Anunoby",
     "Karl-Anthony Towns"
    ],
-   "at": "2026-12-18T23:00:02Z"
+   "at": "2026-12-18T23:40:02Z"
   },
   "WAS": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Kyshawn George",
     "AJ Dybantsa",
-    "Trae Young",
     "Will Riley",
+    "Trae Young",
+    "Kyshawn George",
     "Alex Sarr"
    ],
-   "at": "2026-12-18T23:10:02Z"
+   "at": "2026-12-18T23:40:02Z"
   },
   "CHA": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Grayson Allen",
     "Brandon Miller",
@@ -77,7 +77,7 @@
     "Naz Reid",
     "Moussa Diabaté"
    ],
-   "at": "2026-12-18T23:00:02Z"
+   "at": "2026-12-18T23:40:02Z"
   },
   "OKC": {
    "confirmed": false,
@@ -133,6 +133,138 @@
     "Jusuf Nurkić"
    ],
    "at": "2026-12-18T23:00:02Z"
+  },
+  "CHI": {
+   "confirmed": false,
+   "starters": [
+    "Norman Powell",
+    "Isaac Okoro",
+    "Josh Giddey",
+    "Matas Buzelis",
+    "Jalen Smith"
+   ],
+   "at": "2026-12-18T23:40:02Z"
+  },
+  "SAS": {
+   "confirmed": false,
+   "starters": [
+    "Stephon Castle",
+    "Julian Champagnie",
+    "Dylan Harper",
+    "Devin Vassell",
+    "Victor Wembanyama"
+   ],
+   "at": "2026-12-18T23:40:02Z"
+  },
+  "HOU": {
+   "confirmed": false,
+   "starters": [
+    "Amen Thompson",
+    "Kevin Durant",
+    "Fred VanVleet",
+    "Jabari Smith Jr.",
+    "Alperen Sengun"
+   ],
+   "at": "2026-12-18T23:40:02Z"
+  },
+  "MEM": {
+   "confirmed": false,
+   "starters": [
+    "Cedric Coward",
+    "Jaylen Wells",
+    "Cam Spencer",
+    "Kris Murray",
+    "Zach Edey"
+   ],
+   "at": "2026-12-18T23:40:02Z"
+  },
+  "LAC": {
+   "confirmed": false,
+   "starters": [
+    "Keaton Wagler",
+    "Brandon Ingram",
+    "Darius Garland",
+    "Max Strus",
+    "Brook Lopez"
+   ],
+   "at": "2026-12-18T23:40:02Z"
+  },
+  "MIA": {
+   "confirmed": false,
+   "starters": [
+    "Klay Thompson",
+    "Pelle Larsson",
+    "Ryan Conwell",
+    "Giannis Antetokounmpo",
+    "Bam Adebayo"
+   ],
+   "at": "2026-12-18T23:40:02Z"
+  },
+  "LAL": {
+   "confirmed": false,
+   "starters": [
+    "Austin Reaves",
+    "Matisse Thybulle",
+    "Luka Dončić",
+    "Jake LaRavia",
+    "Walker Kessler"
+   ],
+   "at": "2026-12-18T23:40:02Z"
+  },
+  "MIN": {
+   "confirmed": false,
+   "starters": [
+    "Ayo Dosunmu",
+    "Jonathan Kuminga",
+    "LaMelo Ball",
+    "Jaden McDaniels",
+    "Rudy Gobert"
+   ],
+   "at": "2026-12-18T23:40:02Z"
+  },
+  "MIL": {
+   "confirmed": false,
+   "starters": [
+    "Tyler Herro",
+    "Caris LeVert",
+    "Ryan Rollins",
+    "Kyle Kuzma",
+    "Kel'el Ware"
+   ],
+   "at": "2026-12-18T23:40:02Z"
+  },
+  "PHX": {
+   "confirmed": false,
+   "starters": [
+    "Devin Booker",
+    "Dillon Brooks",
+    "Dejounte Murray",
+    "Miles Bridges",
+    "Khaman Maluach"
+   ],
+   "at": "2026-12-18T23:40:02Z"
+  },
+  "NOP": {
+   "confirmed": false,
+   "starters": [
+    "Jalen Green",
+    "Michael Porter Jr.",
+    "Jeremiah Fears",
+    "Zion Williamson",
+    "Yves Missi"
+   ],
+   "at": "2026-12-18T23:40:02Z"
+  },
+  "SAC": {
+   "confirmed": false,
+   "starters": [
+    "Zach LaVine",
+    "Leaky Black",
+    "Darius Acuff Jr.",
+    "De'Andre Hunter",
+    "Domantas Sabonis"
+   ],
+   "at": "2026-12-18T23:40:02Z"
   }
  },
  "items": {
@@ -145,6 +277,22 @@
   "RJ Barrett|TOR": 1,
   "Immanuel Quickley|TOR": 1,
   "Collin Murray-Boyles|TOR": 0,
-  "Allen Graves|TOR": 1
+  "Allen Graves|TOR": 1,
+  "Josh Hart|NYK": 1,
+  "Karl-Anthony Towns|NYK": 1,
+  "Mikal Bridges|NYK": 1,
+  "Jalen Brunson|NYK": 1,
+  "OG Anunoby|NYK": 1,
+  "Trae Young|WAS": 1,
+  "AJ Dybantsa|WAS": 1,
+  "Alex Sarr|WAS": 1,
+  "Kyshawn George|WAS": 1,
+  "Dennis Schroder|CHA": 1,
+  "Grayson Allen|CHA": 1,
+  "Grant Williams|CHA": 0,
+  "Naz Reid|CHA": 1,
+  "Moussa Diabate|CHA": 1,
+  "Brandon Miller|CHA": 1,
+  "Christian Anderson|CHA": 0
  }
 }
