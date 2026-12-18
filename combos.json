@@ -229,6 +229,234 @@
    "price": 1.77,
    "frozen": false,
    "result": ""
+  },
+  "CHI@SAS": {
+   "id": "2026-12-19|sgm|CHI@SAS",
+   "date": "2026-12-19",
+   "kind": "sgm",
+   "game": "CHI@SAS",
+   "legs": [
+    {
+     "p": "Victor Wembanyama",
+     "t": "SAS",
+     "s": "PTS",
+     "alt": 23.5,
+     "o": 1.22,
+     "game": "CHI@SAS",
+     "tip": "12:00"
+    },
+    {
+     "p": "Tre Jones",
+     "t": "CHI",
+     "s": "PTS",
+     "alt": 6.5,
+     "o": 1.24,
+     "game": "CHI@SAS",
+     "tip": "12:00"
+    },
+    {
+     "p": "Stephon Castle",
+     "t": "SAS",
+     "s": "REB",
+     "alt": 3.5,
+     "o": 1.25,
+     "game": "CHI@SAS",
+     "tip": "12:00"
+    }
+   ],
+   "price": 1.89,
+   "frozen": false,
+   "result": ""
+  },
+  "HOU@MEM": {
+   "id": "2026-12-19|sgm|HOU@MEM",
+   "date": "2026-12-19",
+   "kind": "sgm",
+   "game": "HOU@MEM",
+   "legs": [
+    {
+     "p": "Cam Spencer",
+     "t": "MEM",
+     "s": "AST",
+     "alt": 4.5,
+     "o": 1.2,
+     "game": "HOU@MEM",
+     "tip": "12:00"
+    },
+    {
+     "p": "Jabari Smith Jr.",
+     "t": "HOU",
+     "s": "PTS",
+     "alt": 8.5,
+     "o": 1.2,
+     "game": "HOU@MEM",
+     "tip": "12:00"
+    },
+    {
+     "p": "Jaylen Wells",
+     "t": "MEM",
+     "s": "PTS",
+     "alt": 4.5,
+     "o": 1.2,
+     "game": "HOU@MEM",
+     "tip": "12:00"
+    }
+   ],
+   "price": 1.73,
+   "frozen": false,
+   "result": ""
+  },
+  "LAC@MIA": {
+   "id": "2026-12-19|sgm|LAC@MIA",
+   "date": "2026-12-19",
+   "kind": "sgm",
+   "game": "LAC@MIA",
+   "legs": [
+    {
+     "p": "Bobby Portis",
+     "t": "MIA",
+     "s": "PTS",
+     "alt": 4.5,
+     "o": 1.21,
+     "game": "LAC@MIA",
+     "tip": "12:00"
+    },
+    {
+     "p": "Bam Adebayo",
+     "t": "MIA",
+     "s": "PTS",
+     "alt": 14.5,
+     "o": 1.24,
+     "game": "LAC@MIA",
+     "tip": "12:00"
+    },
+    {
+     "p": "Klay Thompson",
+     "t": "MIA",
+     "s": "PTS",
+     "alt": 9.5,
+     "o": 1.24,
+     "game": "LAC@MIA",
+     "tip": "12:00"
+    }
+   ],
+   "price": 1.86,
+   "frozen": false,
+   "result": ""
+  },
+  "LAL@MIN": {
+   "id": "2026-12-19|sgm|LAL@MIN",
+   "date": "2026-12-19",
+   "kind": "sgm",
+   "game": "LAL@MIN",
+   "legs": [
+    {
+     "p": "Austin Reaves",
+     "t": "LAL",
+     "s": "REB",
+     "alt": 2.5,
+     "o": 1.2,
+     "game": "LAL@MIN",
+     "tip": "12:00"
+    },
+    {
+     "p": "Jonathan Kuminga",
+     "t": "MIN",
+     "s": "REB",
+     "alt": 3.5,
+     "o": 1.24,
+     "game": "LAL@MIN",
+     "tip": "12:00"
+    },
+    {
+     "p": "Bones Hyland",
+     "t": "MIN",
+     "s": "PTS",
+     "alt": 9.5,
+     "o": 1.25,
+     "game": "LAL@MIN",
+     "tip": "12:00"
+    }
+   ],
+   "price": 1.86,
+   "frozen": false,
+   "result": ""
+  },
+  "PHX@MIL": {
+   "id": "2026-12-19|sgm|PHX@MIL",
+   "date": "2026-12-19",
+   "kind": "sgm",
+   "game": "PHX@MIL",
+   "legs": [
+    {
+     "p": "Dillon Brooks",
+     "t": "PHX",
+     "s": "PTS",
+     "alt": 14.5,
+     "o": 1.2,
+     "game": "PHX@MIL",
+     "tip": "12:00"
+    },
+    {
+     "p": "Khaman Maluach",
+     "t": "PHX",
+     "s": "PTS",
+     "alt": 4.5,
+     "o": 1.2,
+     "game": "PHX@MIL",
+     "tip": "12:00"
+    },
+    {
+     "p": "Kyle Kuzma",
+     "t": "MIL",
+     "s": "PTS",
+     "alt": 8.5,
+     "o": 1.21,
+     "game": "PHX@MIL",
+     "tip": "12:00"
+    }
+   ],
+   "price": 1.74,
+   "frozen": false,
+   "result": ""
+  },
+  "SAC@NOP": {
+   "id": "2026-12-19|sgm|SAC@NOP",
+   "date": "2026-12-19",
+   "kind": "sgm",
+   "game": "SAC@NOP",
+   "legs": [
+    {
+     "p": "Maxime Raynaud",
+     "t": "SAC",
+     "s": "PTS",
+     "alt": 4.5,
+     "o": 1.2,
+     "game": "SAC@NOP",
+     "tip": "12:00"
+    },
+    {
+     "p": "Michael Porter Jr.",
+     "t": "NOP",
+     "s": "PTS",
+     "alt": 13.5,
+     "o": 1.21,
+     "game": "SAC@NOP",
+     "tip": "12:00"
+    },
+    {
+     "p": "Zach LaVine",
+     "t": "SAC",
+     "s": "PTS",
+     "alt": 11.5,
+     "o": 1.21,
+     "game": "SAC@NOP",
+     "tip": "12:00"
+    }
+   ],
+   "price": 1.76,
+   "frozen": false,
+   "result": ""
   }
  },
  "xgame": {
@@ -247,6 +475,15 @@
     "tip": "11:30"
    },
    {
+    "p": "Austin Reaves",
+    "t": "LAL",
+    "s": "REB",
+    "alt": 2.5,
+    "o": 1.2,
+    "game": "LAL@MIN",
+    "tip": "12:00"
+   },
+   {
     "p": "Brandin Podziemski",
     "t": "GSW",
     "s": "PTS",
@@ -254,15 +491,6 @@
     "o": 1.2,
     "game": "GSW@TOR",
     "tip": "11:00"
-   },
-   {
-    "p": "Day'Ron Sharpe",
-    "t": "BKN",
-    "s": "REB",
-    "alt": 5.5,
-    "o": 1.2,
-    "game": "ORL@BKN",
-    "tip": "11:30"
    }
   ],
   "price": 1.73,
