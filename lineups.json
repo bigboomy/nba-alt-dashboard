@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T23:55:02Z",
+ "generated": "2026-12-19T00:05:02Z",
  "date": "2026-12-18",
  "teams": {
   "CLE": {
@@ -113,26 +113,26 @@
    "at": "2026-12-18T23:10:02Z"
   },
   "BOS": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Jordan Walsh",
-    "Jayson Tatum",
-    "Derrick White",
     "Paul George",
+    "Derrick White",
+    "Jayson Tatum",
     "Neemias Queta"
    ],
-   "at": "2026-12-18T23:00:02Z"
+   "at": "2026-12-19T00:05:02Z"
   },
   "UTA": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Svi Mykhailiuk",
+    "Isaiah Collier",
     "Ace Bailey",
     "Keyonte George",
     "Lauri Markkanen",
-    "Jusuf Nurkić"
+    "Jaxson Hayes"
    ],
-   "at": "2026-12-18T23:00:02Z"
+   "at": "2026-12-19T00:05:02Z"
   },
   "CHI": {
    "confirmed": false,
@@ -300,6 +300,15 @@
   "Jared McCain|OKC": 1,
   "Ajay Mitchell|OKC": 1,
   "Aday Mara|OKC": 0,
-  "Bennett Stirtz|OKC": 0
+  "Bennett Stirtz|OKC": 0,
+  "Derrick White|BOS": 1,
+  "Jayson Tatum|BOS": 1,
+  "Neemias Queta|BOS": 1,
+  "Svi Mykhailiuk|UTA": 0,
+  "Lauri Markkanen|UTA": 1,
+  "Jaren Jackson Jr.|UTA": 0,
+  "Keyonte George|UTA": 1,
+  "Ace Bailey|UTA": 1,
+  "Brice Sensabaugh|UTA": 0
  }
 }
