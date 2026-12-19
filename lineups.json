@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T00:10:02Z",
+ "generated": "2026-12-19T00:15:03Z",
  "date": "2026-12-18",
  "teams": {
   "CLE": {
@@ -91,26 +91,26 @@
    "at": "2026-12-18T23:45:02Z"
   },
   "BKN": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Trey Murphy III",
     "Danny Wolf",
+    "Trey Murphy III",
     "Mikel Brown Jr.",
     "Julius Randle",
     "Day'Ron Sharpe"
    ],
-   "at": "2026-12-18T23:00:02Z"
+   "at": "2026-12-19T00:15:03Z"
   },
   "ORL": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Anthony Black",
     "Desmond Bane",
-    "Jalen Suggs",
     "Tristan da Silva",
+    "Jalen Suggs",
+    "Nikola Vučević",
     "Goga Bitadze"
    ],
-   "at": "2026-12-18T23:10:02Z"
+   "at": "2026-12-19T00:15:03Z"
   },
   "BOS": {
    "confirmed": true,
@@ -313,6 +313,18 @@
   "Ajay Mitchell|OKC": 1,
   "Aday Mara|OKC": 0,
   "Bennett Stirtz|OKC": 0,
+  "Julius Randle|BKN": 1,
+  "Trey Murphy III|BKN": 1,
+  "Day'Ron Sharpe|BKN": 1,
+  "Noah Clowney|BKN": 0,
+  "Mikel Brown Jr.|BKN": 1,
+  "Desmond Bane|ORL": 1,
+  "Wendell Carter Jr.|ORL": 0,
+  "Goga Bitadze|ORL": 1,
+  "Kevin Porter Jr.|ORL": 0,
+  "Jalen Suggs|ORL": 1,
+  "Tristan da Silva|ORL": 1,
+  "Anthony Black|ORL": 0,
   "Derrick White|BOS": 1,
   "Jayson Tatum|BOS": 1,
   "Neemias Queta|BOS": 1,
