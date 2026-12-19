@@ -3,6 +3,22 @@
  "changes": [
   {
    "date": "2026-12-19",
+   "version": "window",
+   "component": "pipeline",
+   "title": "Points overs blocked from a star big's third game back",
+   "change": "PTS overs on a team whose star big man is on his third or later game back become 0u AVOID leans. Rebounds and assists are not blocked. The window kill switch still applies.",
+   "why": "Mitch 19 Dec nba review: since 1 Oct these points overs hit 68.8% (93 legs, 29 team-games) against 75.7% for other points overs at the same prices, and 57.9% in December. Once the big settles back in, he takes shots off the scorers. Rebounds were flat (76.6% v 76.1%), so they stay open."
+  },
+  {
+   "date": "2026-12-19",
+   "version": "window",
+   "component": "pipeline",
+   "title": "Rebound overs blocked when the opponent's key player is out",
+   "change": "REB overs against an opponent missing a key player become 0u AVOID leans. The window kill switch still applies.",
+   "why": "Mitch 19 Dec nba review: in December these overs hit 72.2% (144 legs, 39 team-games) against 77.2% for other rebound overs at the same prices. Over the full history since 1 Oct they were level (76.2% v 76.1%), so this block rests on the December run and the kill switch will lift it if that fades."
+  },
+  {
+   "date": "2026-12-19",
    "version": "v3.52",
    "component": "pipeline",
    "title": "The Odds API backs up HaterPicks",
