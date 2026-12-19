@@ -37,7 +37,7 @@
     }
    ],
    "price": 1.85,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "ORL@ATL": {
@@ -75,6 +75,44 @@
     }
    ],
    "price": 1.8,
+   "frozen": false,
+   "result": ""
+  },
+  "CHI@DAL": {
+   "id": "2026-12-20|sgm|CHI@DAL",
+   "date": "2026-12-20",
+   "kind": "sgm",
+   "game": "CHI@DAL",
+   "legs": [
+    {
+     "p": "Tre Jones",
+     "t": "CHI",
+     "s": "PTS",
+     "alt": 6.5,
+     "o": 1.22,
+     "game": "CHI@DAL",
+     "tip": "12:00"
+    },
+    {
+     "p": "Zaccharie Risacher",
+     "t": "DAL",
+     "s": "PTS",
+     "alt": 6.5,
+     "o": 1.24,
+     "game": "CHI@DAL",
+     "tip": "12:00"
+    },
+    {
+     "p": "Cooper Flagg",
+     "t": "DAL",
+     "s": "PTS",
+     "alt": 23.5,
+     "o": 1.25,
+     "game": "CHI@DAL",
+     "tip": "12:00"
+    }
+   ],
+   "price": 1.89,
    "frozen": false,
    "result": ""
   }
