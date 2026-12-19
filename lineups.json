@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T00:15:03Z",
+ "generated": "2026-12-19T00:40:02Z",
  "date": "2026-12-18",
  "teams": {
   "CLE": {
@@ -135,29 +135,29 @@
    "at": "2026-12-19T00:05:02Z"
   },
   "CHI": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Norman Powell",
-    "Isaac Okoro",
-    "Josh Giddey",
     "Matas Buzelis",
+    "Josh Giddey",
+    "Isaac Okoro",
     "Jalen Smith"
    ],
-   "at": "2026-12-18T23:40:02Z"
+   "at": "2026-12-19T00:40:02Z"
   },
   "SAS": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Stephon Castle",
-    "Julian Champagnie",
     "Dylan Harper",
+    "Julian Champagnie",
+    "Stephon Castle",
     "Devin Vassell",
     "Victor Wembanyama"
    ],
-   "at": "2026-12-18T23:40:02Z"
+   "at": "2026-12-19T00:40:02Z"
   },
   "HOU": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Amen Thompson",
     "Kevin Durant",
@@ -165,10 +165,10 @@
     "Jabari Smith Jr.",
     "Alperen Sengun"
    ],
-   "at": "2026-12-18T23:40:02Z"
+   "at": "2026-12-19T00:40:02Z"
   },
   "MEM": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Cedric Coward",
     "Jaylen Wells",
@@ -176,65 +176,65 @@
     "Kris Murray",
     "Zach Edey"
    ],
-   "at": "2026-12-18T23:40:02Z"
+   "at": "2026-12-19T00:40:02Z"
   },
   "LAC": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Brandon Ingram",
     "Kobe Sanders",
+    "Brandon Ingram",
     "Darius Garland",
     "Isaiah Jackson",
     "Brook Lopez"
    ],
-   "at": "2026-12-18T23:55:02Z"
+   "at": "2026-12-19T00:40:02Z"
   },
   "MIA": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Klay Thompson",
     "Pelle Larsson",
-    "Ryan Conwell",
+    "Dru Smith",
     "Giannis Antetokounmpo",
     "Bam Adebayo"
    ],
-   "at": "2026-12-18T23:40:02Z"
+   "at": "2026-12-19T00:40:02Z"
   },
   "LAL": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Austin Reaves",
     "Matisse Thybulle",
-    "Luka Dončić",
     "Jake LaRavia",
+    "Luka Dončić",
+    "Austin Reaves",
     "Walker Kessler"
    ],
-   "at": "2026-12-18T23:40:02Z"
+   "at": "2026-12-19T00:40:02Z"
   },
   "MIN": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Ayo Dosunmu",
-    "Jonathan Kuminga",
-    "LaMelo Ball",
     "Jaden McDaniels",
+    "LaMelo Ball",
+    "Jonathan Kuminga",
     "Rudy Gobert"
    ],
-   "at": "2026-12-18T23:40:02Z"
+   "at": "2026-12-19T00:40:02Z"
   },
   "MIL": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Brayden Burries",
-    "Ousmane Dieng",
     "Ryan Rollins",
+    "Ousmane Dieng",
+    "Brayden Burries",
     "Kyle Kuzma",
     "Kel'el Ware"
    ],
-   "at": "2026-12-19T00:10:02Z"
+   "at": "2026-12-19T00:40:02Z"
   },
   "PHX": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Devin Booker",
     "Dillon Brooks",
@@ -242,10 +242,10 @@
     "Miles Bridges",
     "Khaman Maluach"
    ],
-   "at": "2026-12-18T23:40:02Z"
+   "at": "2026-12-19T00:40:02Z"
   },
   "NOP": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Jalen Green",
     "Michael Porter Jr.",
@@ -253,21 +253,26 @@
     "Zion Williamson",
     "Yves Missi"
    ],
-   "at": "2026-12-18T23:40:02Z"
+   "at": "2026-12-19T00:40:02Z"
   },
   "SAC": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Zach LaVine",
-    "Leaky Black",
+    "Precious Achiuwa",
     "Darius Acuff Jr.",
     "De'Andre Hunter",
     "Domantas Sabonis"
    ],
-   "at": "2026-12-18T23:40:02Z"
+   "at": "2026-12-19T00:40:02Z"
   }
  },
  "items": {
+  "Tre Jones|CHI": 0,
+  "Matas Buzelis|CHI": 1,
+  "Julian Champagnie|SAS": 1,
+  "Stephon Castle|SAS": 1,
+  "Victor Wembanyama|SAS": 1,
   "Donovan Mitchell|CLE": 1,
   "James Harden|CLE": 1,
   "Jarrett Allen|CLE": 1,
@@ -290,6 +295,29 @@
   "Immanuel Quickley|TOR": 1,
   "Collin Murray-Boyles|TOR": 0,
   "Allen Graves|TOR": 1,
+  "Jabari Smith Jr.|HOU": 1,
+  "Tari Eason|HOU": 0,
+  "Amen Thompson|HOU": 1,
+  "Alperen Sengun|HOU": 1,
+  "Jerami Grant|MEM": 0,
+  "Isaiah Stewart|MEM": 0,
+  "Cam Spencer|MEM": 1,
+  "Cedric Coward|MEM": 1,
+  "Jaylen Wells|MEM": 1,
+  "Darius Garland|LAC": 1,
+  "Isaiah Jackson|LAC": 1,
+  "Giannis Antetokounmpo|MIA": 1,
+  "Bobby Portis|MIA": 0,
+  "Bam Adebayo|MIA": 1,
+  "Ryan Conwell|MIA": 0,
+  "Klay Thompson|MIA": 1,
+  "Austin Reaves|LAL": 1,
+  "Walker Kessler|LAL": 1,
+  "Rudy Gobert|MIN": 1,
+  "Trey Lyles|MIN": 0,
+  "Jaden McDaniels|MIN": 1,
+  "Jonathan Kuminga|MIN": 1,
+  "Bones Hyland|MIN": 0,
   "Josh Hart|NYK": 1,
   "Karl-Anthony Towns|NYK": 1,
   "Mikal Bridges|NYK": 1,
@@ -325,6 +353,23 @@
   "Jalen Suggs|ORL": 1,
   "Tristan da Silva|ORL": 1,
   "Anthony Black|ORL": 0,
+  "Kyle Kuzma|MIL": 1,
+  "Tyler Herro|MIL": 0,
+  "Ryan Rollins|MIL": 1,
+  "Kel'el Ware|MIL": 1,
+  "Devin Booker|PHX": 1,
+  "Dillon Brooks|PHX": 1,
+  "Miles Bridges|PHX": 1,
+  "Khaman Maluach|PHX": 1,
+  "Michael Porter Jr.|NOP": 1,
+  "Zion Williamson|NOP": 1,
+  "Saddiq Bey|NOP": 0,
+  "Jeremiah Fears|NOP": 1,
+  "Zach LaVine|SAC": 1,
+  "Domantas Sabonis|SAC": 1,
+  "Precious Achiuwa|SAC": 1,
+  "Maxime Raynaud|SAC": 0,
+  "Darius Acuff Jr.|SAC": 1,
   "Derrick White|BOS": 1,
   "Jayson Tatum|BOS": 1,
   "Neemias Queta|BOS": 1,
