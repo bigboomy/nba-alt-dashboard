@@ -451,6 +451,69 @@
           "wowy_keys": "",
           "wowy_mu": 13.379
         },
+        "Jrue Holiday|PTS|6.5|LSR": {
+          "best_book": "pointsbet",
+          "best_price": 1.25,
+          "mm_min": 30.96,
+          "mm_mu": 13.611,
+          "n_books": 3,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.9512,
+          "p_pin": 0.8221,
+          "p_wowy": 0.9512,
+          "pin_edge_pp": 2.2,
+          "pin_line": 10.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 13.611
+        },
+        "Jrue Holiday|PTS|8.5|LSR": {
+          "best_book": "pointsbet",
+          "best_price": 1.5,
+          "mm_min": 30.96,
+          "mm_mu": 13.611,
+          "n_books": 3,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.8661,
+          "p_pin": 0.6768,
+          "p_wowy": 0.8661,
+          "pin_edge_pp": 1.0,
+          "pin_line": 10.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 13.611
+        },
+        "Jrue Holiday|REB|1.5|LSR": {
+          "best_book": "ladbrokes",
+          "best_price": 1.24,
+          "mm_min": 30.96,
+          "mm_mu": 4.056,
+          "n_books": 6,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.8825,
+          "p_pin": "",
+          "p_wowy": 0.8825,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 4.056
+        },
         "Moussa Diabate|PTS|5.5|HR80": {
           "best_book": "ladbrokes",
           "best_price": 1.24,
@@ -1437,6 +1500,203 @@
           "std": 2.5,
           "t": "CHA",
           "tier": "A"
+        },
+        {
+          "alt": 8.5,
+          "e": 9.1,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-LEAN",
+            "PICK0U",
+            "[ROLE?]",
+            "OPP-B2B",
+            "DNP-LAST",
+            "RET-ADJ",
+            "C0.64",
+            "Z1.38",
+            "TMO",
+            "RET",
+            "PIN+1.0",
+            "TIER-B"
+          ],
+          "gs": 0,
+          "h": "100% (10/10)",
+          "l5": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-17",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-15",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-12",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-10",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-05",
+              "dnp": 1
+            }
+          ],
+          "o": 1.5,
+          "opp": "CHA 13th most PTS allowed · pace -2.4",
+          "p": "Jrue Holiday",
+          "pmx": 0.8187,
+          "s": "PTS",
+          "st": "4",
+          "std": 10.5,
+          "t": "POR",
+          "tier": "B"
+        },
+        {
+          "alt": 6.5,
+          "e": 6.7,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-HR80",
+            "[ROLE?]",
+            "OPP-B2B",
+            "DNP-LAST",
+            "RET-ADJ",
+            "C0.49",
+            "Z1.95",
+            "TMO",
+            "RET",
+            "PIN+2.2",
+            "MM90-ALSO",
+            "PMM0.95",
+            "TIER-A"
+          ],
+          "gs": 0,
+          "h": "100% (10/10)",
+          "l5": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-17",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-15",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-12",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-10",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-05",
+              "dnp": 1
+            }
+          ],
+          "o": 1.25,
+          "opp": "CHA 13th most PTS allowed · pace -2.4",
+          "p": "Jrue Holiday",
+          "pmx": 0.9212,
+          "s": "PTS",
+          "st": "5",
+          "std": 10.5,
+          "t": "POR",
+          "tier": "A"
+        },
+        {
+          "alt": 1.5,
+          "e": 4.8,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-WIN",
+            "WIN:REB|bench, close game (spread within 5)|+",
+            "WIN:REB|L10 rate >= 90%|+",
+            "[Std?]",
+            "[ROLE?]",
+            "OPP-B2B",
+            "MU-6%",
+            "DNP-LAST",
+            "RET-ADJ",
+            "C0.38",
+            "Z1.26",
+            "TMO",
+            "RET",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 0,
+          "h": "100% (10/10)",
+          "l5": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-17",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-15",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-12",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-10",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-05",
+              "dnp": 1
+            }
+          ],
+          "o": 1.24,
+          "opp": "CHA 3rd fewest REB allowed · pace -2.4",
+          "p": "Jrue Holiday",
+          "pmx": 0.8605,
+          "s": "REB",
+          "st": "5",
+          "std": 3.5,
+          "t": "POR",
+          "tier": "A"
+        }
+      ],
+      "lsr": [
+        {
+          "n": 3,
+          "out": [
+            "Jrue Holiday (back)"
+          ],
+          "run": "20261219T215002Z_lsr_POR-CHA",
+          "utc": "2026-12-19T21:50:02Z"
         }
       ],
       "mkt": 213.5,
