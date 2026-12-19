@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-19T00:05:02Z",
+ "generated": "2026-12-19T00:10:02Z",
  "date": "2026-12-18",
  "teams": {
   "CLE": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Donovan Mitchell",
     "Sam Merrill",
@@ -11,10 +11,10 @@
     "Evan Mobley",
     "Jarrett Allen"
    ],
-   "at": "2026-12-18T23:00:02Z"
+   "at": "2026-12-19T00:10:02Z"
   },
   "DET": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Duncan Robinson",
     "Ausar Thompson",
@@ -22,7 +22,7 @@
     "John Collins",
     "Jalen Duren"
    ],
-   "at": "2026-12-18T23:00:02Z"
+   "at": "2026-12-19T00:10:02Z"
   },
   "GSW": {
    "confirmed": true,
@@ -225,13 +225,13 @@
   "MIL": {
    "confirmed": false,
    "starters": [
-    "Tyler Herro",
-    "Caris LeVert",
+    "Brayden Burries",
+    "Ousmane Dieng",
     "Ryan Rollins",
     "Kyle Kuzma",
     "Kel'el Ware"
    ],
-   "at": "2026-12-18T23:40:02Z"
+   "at": "2026-12-19T00:10:02Z"
   },
   "PHX": {
    "confirmed": false,
@@ -268,6 +268,18 @@
   }
  },
  "items": {
+  "Donovan Mitchell|CLE": 1,
+  "James Harden|CLE": 1,
+  "Jarrett Allen|CLE": 1,
+  "Sam Merrill|CLE": 1,
+  "Evan Mobley|CLE": 1,
+  "Peyton Watson|CLE": 0,
+  "Meleek Thomas|CLE": 0,
+  "John Collins|DET": 1,
+  "Kevin Huerter|DET": 0,
+  "Isaiah Joe|DET": 0,
+  "Jalen Duren|DET": 1,
+  "Ausar Thompson|DET": 1,
   "Stephen Curry|GSW": 1,
   "Charles Bassey|GSW": 1,
   "Brandin Podziemski|GSW": 1,
