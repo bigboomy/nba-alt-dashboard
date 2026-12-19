@@ -1899,14 +1899,1485 @@
         "POR": []
       },
       "tip": "10:00"
+    },
+    {
+      "abs": {
+        "ATL": [
+          {
+            "min": 30.2,
+            "name": "Jalen Johnson",
+            "roles": [
+              "SC2",
+              "REB1",
+              "AST1"
+            ]
+          }
+        ],
+        "ORL": []
+      },
+      "b2b": [
+        "ORL"
+      ],
+      "box5": {
+        "Anthony Black": {
+          "gp": 22,
+          "l5": {
+            "ast": 5.2,
+            "blk": 0.4,
+            "fg3": 1.8,
+            "fg3a": 3.8,
+            "fg_pct": 43.8,
+            "fga": 9.6,
+            "fgm": 4.2,
+            "fta": 1.8,
+            "ftm": 1.2,
+            "min": 30.0,
+            "pts": 11.4,
+            "reb": 4.6,
+            "stl": 1.8,
+            "to": 1.0
+          },
+          "n": 5,
+          "season": {
+            "ast": 5.2,
+            "blk": 0.7,
+            "fg3": 1.6,
+            "fg3a": 4.2,
+            "fg_pct": 42.6,
+            "fga": 10.7,
+            "fgm": 4.5,
+            "fta": 3.8,
+            "ftm": 2.8,
+            "min": 31.4,
+            "pts": 13.5,
+            "reb": 5.0,
+            "stl": 1.7,
+            "to": 2.6
+          },
+          "tg": 5
+        },
+        "Corey Kispert": {
+          "gp": 19,
+          "l5": {
+            "ast": 1.0,
+            "blk": 0.2,
+            "fg3": 1.4,
+            "fg3a": 5.4,
+            "fg_pct": 37.8,
+            "fga": 9.0,
+            "fgm": 3.4,
+            "fta": 2.2,
+            "ftm": 2.0,
+            "min": 21.4,
+            "pts": 10.2,
+            "reb": 5.6,
+            "stl": 0.0,
+            "to": 0.6
+          },
+          "n": 5,
+          "season": {
+            "ast": 1.1,
+            "blk": 0.2,
+            "fg3": 1.8,
+            "fg3a": 4.6,
+            "fg_pct": 47.7,
+            "fga": 6.8,
+            "fgm": 3.3,
+            "fta": 1.2,
+            "ftm": 1.1,
+            "min": 15.4,
+            "pts": 9.4,
+            "reb": 2.9,
+            "stl": 0.2,
+            "to": 0.7
+          },
+          "tg": 5
+        },
+        "Desmond Bane": {
+          "gp": 25,
+          "l5": {
+            "ast": 3.4,
+            "blk": 0.6,
+            "fg3": 4.4,
+            "fg3a": 8.8,
+            "fg_pct": 44.4,
+            "fga": 12.6,
+            "fgm": 5.6,
+            "fta": 3.2,
+            "ftm": 2.6,
+            "min": 33.2,
+            "pts": 18.2,
+            "reb": 3.4,
+            "stl": 0.8,
+            "to": 1.6
+          },
+          "n": 5,
+          "season": {
+            "ast": 3.1,
+            "blk": 0.5,
+            "fg3": 4.2,
+            "fg3a": 9.6,
+            "fg_pct": 43.2,
+            "fga": 14.2,
+            "fgm": 6.1,
+            "fta": 2.6,
+            "ftm": 2.2,
+            "min": 34.2,
+            "pts": 18.6,
+            "reb": 3.6,
+            "stl": 1.0,
+            "to": 1.9
+          },
+          "tg": 5
+        },
+        "Kevin Porter Jr.": {
+          "gp": 7,
+          "l5": {
+            "ast": 2.4,
+            "blk": 0.0,
+            "fg3": 1.4,
+            "fg3a": 2.4,
+            "fg_pct": 54.1,
+            "fga": 7.4,
+            "fgm": 4.0,
+            "fta": 4.4,
+            "ftm": 4.0,
+            "min": 19.8,
+            "pts": 13.4,
+            "reb": 3.2,
+            "stl": 0.8,
+            "to": 2.2
+          },
+          "n": 5,
+          "season": {
+            "ast": 2.4,
+            "blk": 0.0,
+            "fg3": 1.0,
+            "fg3a": 2.1,
+            "fg_pct": 47.8,
+            "fga": 6.6,
+            "fgm": 3.1,
+            "fta": 3.4,
+            "ftm": 3.0,
+            "min": 18.0,
+            "pts": 10.3,
+            "reb": 3.6,
+            "stl": 0.6,
+            "to": 1.7
+          },
+          "tg": 5
+        },
+        "Kingston Flemings": {
+          "gp": 22,
+          "l5": {
+            "ast": 7.6,
+            "blk": 0.2,
+            "fg3": 0.6,
+            "fg3a": 2.6,
+            "fg_pct": 50.0,
+            "fga": 9.6,
+            "fgm": 4.8,
+            "fta": 2.2,
+            "ftm": 2.2,
+            "min": 32.8,
+            "pts": 12.4,
+            "reb": 3.6,
+            "stl": 1.0,
+            "to": 2.8
+          },
+          "n": 5,
+          "season": {
+            "ast": 5.0,
+            "blk": 0.2,
+            "fg3": 0.6,
+            "fg3a": 1.9,
+            "fg_pct": 45.9,
+            "fga": 7.1,
+            "fgm": 3.3,
+            "fta": 1.5,
+            "ftm": 1.2,
+            "min": 25.0,
+            "pts": 8.4,
+            "reb": 3.0,
+            "stl": 0.7,
+            "to": 2.2
+          },
+          "tg": 5
+        },
+        "Luguentz Dort": {
+          "gp": 24,
+          "l5": {
+            "ast": 1.7,
+            "blk": 0.3,
+            "fg3": 0.7,
+            "fg3a": 4.0,
+            "fg_pct": 26.3,
+            "fga": 6.3,
+            "fgm": 1.7,
+            "fta": 2.7,
+            "ftm": 2.3,
+            "min": 22.0,
+            "pts": 6.3,
+            "reb": 2.7,
+            "stl": 1.0,
+            "to": 1.0
+          },
+          "n": 3,
+          "season": {
+            "ast": 1.4,
+            "blk": 0.2,
+            "fg3": 1.5,
+            "fg3a": 4.8,
+            "fg_pct": 38.0,
+            "fga": 8.3,
+            "fgm": 3.2,
+            "fta": 2.2,
+            "ftm": 1.8,
+            "min": 25.0,
+            "pts": 9.7,
+            "reb": 3.1,
+            "stl": 1.2,
+            "to": 1.0
+          },
+          "tg": 5
+        },
+        "Nickeil Alexander-Walker": {
+          "gp": 26,
+          "l5": {
+            "ast": 3.0,
+            "blk": 1.0,
+            "fg3": 3.0,
+            "fg3a": 8.4,
+            "fg_pct": 42.5,
+            "fga": 16.0,
+            "fgm": 6.8,
+            "fta": 6.0,
+            "ftm": 5.8,
+            "min": 33.0,
+            "pts": 22.4,
+            "reb": 3.4,
+            "stl": 0.8,
+            "to": 2.0
+          },
+          "n": 5,
+          "season": {
+            "ast": 2.9,
+            "blk": 0.5,
+            "fg3": 3.2,
+            "fg3a": 9.5,
+            "fg_pct": 40.3,
+            "fga": 16.7,
+            "fgm": 6.7,
+            "fta": 4.5,
+            "ftm": 4.1,
+            "min": 31.7,
+            "pts": 20.7,
+            "reb": 3.3,
+            "stl": 1.1,
+            "to": 1.8
+          },
+          "tg": 5
+        },
+        "Onyeka Okongwu": {
+          "gp": 26,
+          "l5": {
+            "ast": 3.4,
+            "blk": 1.4,
+            "fg3": 2.8,
+            "fg3a": 7.6,
+            "fg_pct": 48.5,
+            "fga": 13.6,
+            "fgm": 6.6,
+            "fta": 1.4,
+            "ftm": 1.2,
+            "min": 29.4,
+            "pts": 17.2,
+            "reb": 7.2,
+            "stl": 0.6,
+            "to": 1.4
+          },
+          "n": 5,
+          "season": {
+            "ast": 2.6,
+            "blk": 1.0,
+            "fg3": 1.9,
+            "fg3a": 5.8,
+            "fg_pct": 48.5,
+            "fga": 11.3,
+            "fgm": 5.5,
+            "fta": 2.1,
+            "ftm": 1.5,
+            "min": 30.7,
+            "pts": 14.4,
+            "reb": 7.9,
+            "stl": 0.9,
+            "to": 1.4
+          },
+          "tg": 5
+        },
+        "Wendell Carter Jr.": {
+          "gp": 25,
+          "l5": {
+            "ast": 0.2,
+            "blk": 0.5,
+            "fg3": 1.0,
+            "fg3a": 2.8,
+            "fg_pct": 55.2,
+            "fga": 7.2,
+            "fgm": 4.0,
+            "fta": 2.0,
+            "ftm": 1.5,
+            "min": 27.2,
+            "pts": 10.5,
+            "reb": 9.0,
+            "stl": 0.2,
+            "to": 1.2
+          },
+          "n": 4,
+          "season": {
+            "ast": 1.4,
+            "blk": 0.8,
+            "fg3": 1.0,
+            "fg3a": 2.6,
+            "fg_pct": 55.9,
+            "fga": 7.8,
+            "fgm": 4.4,
+            "fta": 3.3,
+            "ftm": 2.4,
+            "min": 31.5,
+            "pts": 12.1,
+            "reb": 8.8,
+            "stl": 0.9,
+            "to": 1.4
+          },
+          "tg": 5
+        }
+      },
+      "cov": {
+        "players": [
+          13,
+          13
+        ],
+        "skipped": [
+          "Tristan da Silva REB (no rung priced 1.40+ at or below std)"
+        ],
+        "stats": [
+          30,
+          31
+        ]
+      },
+      "ctx": "Out TOP3: Franz Wagner (ORL), Jalen Johnson (ATL), CJ McCollum (ATL); Returning: none; Depleted: ATL (3 rotation out); missed last game: Wendell Carter Jr.. Coverage: evaluated 13 of 13 players (30 of 31 player-stats); skipped: Tristan da Silva REB (no rung priced 1.40+ at or below std)",
+      "cx": {
+        "Anthony Black|PTS|9.5|WIN": {
+          "best_book": "tab",
+          "best_price": 1.28,
+          "mm_min": 28.87,
+          "mm_mu": 8.273,
+          "n_books": 14,
+          "opp_lift": 0.074,
+          "opp_out": "SC2/REB1/AST1:Jalen Johnson",
+          "p_mm": 0.3352,
+          "p_pin": 0.8131,
+          "p_wowy": 0.3352,
+          "pin_edge_pp": -0.7,
+          "pin_line": 14.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 8.273
+        },
+        "Corey Kispert|PTS|7.5|MM90": {
+          "best_book": "pointsbet",
+          "best_price": 1.21,
+          "mm_min": 26.16,
+          "mm_mu": 15.964,
+          "n_books": 8,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.9106,
+          "p_pin": 0.8504,
+          "p_wowy": 0.8478,
+          "pin_edge_pp": 2.4,
+          "pin_line": 12.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.239,
+          "wowy_keys": "Jalen Johnson",
+          "wowy_mu": 13.939
+        },
+        "Corey Kispert|PTS|8.5|WIN": {
+          "best_book": "pointsbet",
+          "best_price": 1.29,
+          "mm_min": 26.16,
+          "mm_mu": 15.964,
+          "n_books": 3,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.872,
+          "p_pin": 0.7921,
+          "p_wowy": 0.7938,
+          "pin_edge_pp": 1.7,
+          "pin_line": 12.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.239,
+          "wowy_keys": "Jalen Johnson",
+          "wowy_mu": 13.939
+        },
+        "Desmond Bane|PTS|17.5|lean": {
+          "best_book": "tabtouch",
+          "best_price": 1.58,
+          "mm_min": 32.28,
+          "mm_mu": 18.169,
+          "n_books": 8,
+          "opp_lift": 0.074,
+          "opp_out": "SC2/REB1/AST1:Jalen Johnson",
+          "p_mm": 0.5084,
+          "p_pin": 0.6292,
+          "p_wowy": 0.5084,
+          "pin_edge_pp": -1.2,
+          "pin_line": 19.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 18.169
+        },
+        "Kevin Porter Jr.|PTS|7.5|WIN": {
+          "best_book": "",
+          "best_price": "",
+          "mm_min": 18.51,
+          "mm_mu": 10.394,
+          "n_books": 0,
+          "opp_lift": 0.074,
+          "opp_out": "SC2/REB1/AST1:Jalen Johnson",
+          "p_mm": 0.6397,
+          "p_pin": 0.7722,
+          "p_wowy": 0.6397,
+          "pin_edge_pp": 1.5,
+          "pin_line": 10.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 10.394
+        },
+        "Kingston Flemings|AST|4.5|FO": {
+          "best_book": "ladbrokes",
+          "best_price": 1.28,
+          "mm_min": 37.36,
+          "mm_mu": 8.589,
+          "n_books": 8,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.8397,
+          "p_pin": 0.7103,
+          "p_wowy": 0.758,
+          "pin_edge_pp": -7.1,
+          "pin_line": 6.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.133,
+          "wowy_keys": "Jalen Johnson",
+          "wowy_mu": 7.426
+        },
+        "Kingston Flemings|PTS|8.5|WIN": {
+          "best_book": "ladbrokes",
+          "best_price": 1.25,
+          "mm_min": 37.36,
+          "mm_mu": 12.579,
+          "n_books": 3,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.7104,
+          "p_pin": 0.8022,
+          "p_wowy": 0.8363,
+          "pin_edge_pp": 0.2,
+          "pin_line": 12.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.594,
+          "wowy_keys": "Jalen Johnson",
+          "wowy_mu": 15.301
+        },
+        "Luguentz Dort|PTS|8.5|WIN": {
+          "best_book": "ladbrokes",
+          "best_price": 1.28,
+          "mm_min": 31.2,
+          "mm_mu": 13.788,
+          "n_books": 3,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.8014,
+          "p_pin": 0.7914,
+          "p_wowy": 0.7847,
+          "pin_edge_pp": 1.0,
+          "pin_line": 12.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.328,
+          "wowy_keys": "Jalen Johnson",
+          "wowy_mu": 13.445
+        },
+        "Nickeil Alexander-Walker|PTS|17.5|WIN": {
+          "best_book": "tabtouch",
+          "best_price": 1.25,
+          "mm_min": 38.4,
+          "mm_mu": 27.14,
+          "n_books": 8,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.8875,
+          "p_pin": 0.785,
+          "p_wowy": 0.8415,
+          "pin_edge_pp": -3.5,
+          "pin_line": 23.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.222,
+          "wowy_keys": "Jalen Johnson",
+          "wowy_mu": 25.439
+        },
+        "Onyeka Okongwu|PTS|11.5|WIN": {
+          "best_book": "tabtouch",
+          "best_price": 1.41,
+          "mm_min": 35.68,
+          "mm_mu": 17.111,
+          "n_books": 8,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.7694,
+          "p_pin": 0.7176,
+          "p_wowy": 0.6413,
+          "pin_edge_pp": -3.4,
+          "pin_line": 14.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.128,
+          "wowy_keys": "Jalen Johnson",
+          "wowy_mu": 14.596
+        },
+        "Wendell Carter Jr.|REB|6.5|lean": {
+          "best_book": "bet365",
+          "best_price": 1.6,
+          "mm_min": 27.47,
+          "mm_mu": 8.018,
+          "n_books": 8,
+          "opp_lift": 0.067,
+          "opp_out": "SC2/REB1/AST1:Jalen Johnson",
+          "p_mm": 0.6888,
+          "p_pin": 0.6019,
+          "p_wowy": 0.6888,
+          "pin_edge_pp": -3.5,
+          "pin_line": 7.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 8.018
+        }
+      },
+      "engine": "nba-session v3.52-p4",
+      "id": "ORL@ATL",
+      "leans": [
+        {
+          "alt": 6.5,
+          "e": 3.9,
+          "f": [
+            "LEAN",
+            "U0",
+            "CUSH",
+            "[ROLE?]",
+            "B2B",
+            "DNP-LAST",
+            "MT-",
+            "C0.74",
+            "Z1.03",
+            "TMO",
+            "PIN-3.5",
+            "OPP-OUT:SC2/AST1/REB1",
+            "REB-OPP",
+            "WIN:REB|opponent key player out|-",
+            "AVOID",
+            "BK-ladbrokes",
+            "TIER-C"
+          ],
+          "gs": 4,
+          "h": "90% (9/10)",
+          "kout": {
+            "l5": 2,
+            "names": [
+              "Franz Wagner"
+            ]
+          },
+          "l5": [
+            null,
+            8,
+            7,
+            10,
+            11
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-18",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-16",
+              "out": [
+                "Franz Wagner"
+              ]
+            },
+            {
+              "d": "2026-12-14",
+              "out": [
+                "Franz Wagner"
+              ]
+            },
+            null,
+            null
+          ],
+          "o": 1.57,
+          "opp": "ATL 14th fewest REB allowed · pace +0.3",
+          "p": "Wendell Carter Jr.",
+          "pmx": 0.6389,
+          "s": "REB",
+          "st": "3.5",
+          "std": 7.5,
+          "t": "ORL",
+          "tier": "C"
+        },
+        {
+          "alt": 17.5,
+          "e": 3.1,
+          "f": [
+            "LEAN",
+            "U0",
+            "CUSH",
+            "[ROLE?]",
+            "B2B",
+            "C0.93",
+            "Z0.22",
+            "TMO",
+            "PIN-1.2",
+            "OPP-OUT:SC2/AST1/REB1",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "80% (8/10)",
+          "l5": [
+            12,
+            22,
+            18,
+            20,
+            19
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-18",
+              "out": [
+                "Franz Wagner"
+              ]
+            },
+            {
+              "d": "2026-12-16",
+              "out": [
+                "Franz Wagner"
+              ]
+            },
+            {
+              "d": "2026-12-14",
+              "out": [
+                "Franz Wagner"
+              ]
+            },
+            null,
+            null
+          ],
+          "o": 1.56,
+          "opp": "ATL 5th fewest PTS allowed · pace +0.3",
+          "p": "Desmond Bane",
+          "pmx": 0.4721,
+          "s": "PTS",
+          "st": "3.5",
+          "std": 19.5,
+          "t": "ORL",
+          "tier": "B"
+        },
+        {
+          "alt": 7.5,
+          "e": -3.9,
+          "f": [
+            "LEAN",
+            "U0",
+            "MM90",
+            "PMM0.91",
+            "[ROLE?]",
+            "OPP-B2B",
+            "MT+",
+            "C0.73",
+            "Z0.55",
+            "TMO",
+            "PIN+2.4",
+            "FO:Wiggins",
+            "TIER-A"
+          ],
+          "gs": 0,
+          "h": "60% (6/10)",
+          "l5": [
+            16,
+            7,
+            10,
+            11,
+            7
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-17",
+              "out": [
+                "Jalen Johnson"
+              ]
+            },
+            {
+              "d": "2026-12-14",
+              "out": [
+                "Jalen Johnson"
+              ]
+            },
+            null,
+            null,
+            null
+          ],
+          "o": 1.21,
+          "opp": "ORL 11th fewest PTS allowed · pace +0.3",
+          "p": "Corey Kispert",
+          "pmx": 0.8612,
+          "s": "PTS",
+          "st": "3",
+          "std": 12.5,
+          "t": "ATL",
+          "tier": "A"
+        },
+        {
+          "alt": 17.5,
+          "e": -5.6,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:PTS|WOWY lift >= 1.10|+",
+            "[ROLE?]",
+            "OPP-B2B",
+            "MT+",
+            "C0.86",
+            "Z0.44",
+            "TMO",
+            "PIN-3.5",
+            "FO:Wiggins",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "70% (7/10)",
+          "l5": [
+            32,
+            15,
+            24,
+            20,
+            21
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-17",
+              "out": [
+                "Jalen Johnson"
+              ]
+            },
+            {
+              "d": "2026-12-14",
+              "out": [
+                "Jalen Johnson"
+              ]
+            },
+            null,
+            null,
+            {
+              "d": "2026-12-04",
+              "out": [
+                "CJ McCollum"
+              ]
+            }
+          ],
+          "o": 1.22,
+          "opp": "ORL 11th fewest PTS allowed · pace +0.3",
+          "p": "Nickeil Alexander-Walker",
+          "pmx": 0.8324,
+          "s": "PTS",
+          "st": "3",
+          "std": 23.5,
+          "t": "ATL",
+          "tier": "A"
+        },
+        {
+          "alt": 11.5,
+          "e": -8.9,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:PTS|WOWY lift >= 1.10|+",
+            "[ROLE?]",
+            "OPP-B2B",
+            "C0.88",
+            "Z0.28",
+            "TMO",
+            "PIN-3.4",
+            "RET2:Dort",
+            "FO:Wiggins",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "50% (5/10)",
+          "l5": [
+            17,
+            18,
+            22,
+            19,
+            10
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-17",
+              "out": [
+                "Jalen Johnson"
+              ]
+            },
+            {
+              "d": "2026-12-14",
+              "out": [
+                "Jalen Johnson"
+              ]
+            },
+            null,
+            null,
+            null
+          ],
+          "o": 1.33,
+          "opp": "ORL 11th fewest PTS allowed · pace +0.3",
+          "p": "Onyeka Okongwu",
+          "pmx": 0.7258,
+          "s": "PTS",
+          "st": "3",
+          "std": 15.5,
+          "t": "ATL",
+          "tier": "A"
+        },
+        {
+          "alt": 9.5,
+          "e": -11.7,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:PTS|bench, close game (spread within 5)|+",
+            "[OUT]",
+            "[ROLE?]",
+            "B2B",
+            "C1.13",
+            "Z-0.39",
+            "TMO",
+            "PIN-0.7",
+            "OPP-OUT:SC2/AST1/REB1",
+            "BK-sportsbet",
+            "TIER-A"
+          ],
+          "gs": 0,
+          "h": "33% (3/9)",
+          "l5": [
+            9,
+            7,
+            26,
+            10,
+            5
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-18",
+              "out": [
+                "Franz Wagner"
+              ]
+            },
+            {
+              "d": "2026-12-16",
+              "out": [
+                "Franz Wagner"
+              ]
+            },
+            {
+              "d": "2026-12-14",
+              "out": [
+                "Franz Wagner"
+              ]
+            },
+            null,
+            null
+          ],
+          "o": 1.22,
+          "opp": "ATL 5th fewest PTS allowed · pace +0.3",
+          "p": "Anthony Black",
+          "pmx": 0.3168,
+          "s": "PTS",
+          "st": "3.5",
+          "std": 14.5,
+          "t": "ORL",
+          "tier": "A"
+        },
+        {
+          "alt": 8.5,
+          "e": -3.1,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:PTS|bench, close game (spread within 5)|+",
+            "WIN:PTS|WOWY lift >= 1.10|+",
+            "[ROLE?]",
+            "OPP-B2B",
+            "MT+",
+            "C0.82",
+            "Z0.35",
+            "TMO",
+            "PIN+1.7",
+            "FO:Wiggins",
+            "TIER-A"
+          ],
+          "gs": 0,
+          "h": "60% (6/10)",
+          "l5": [
+            16,
+            7,
+            10,
+            11,
+            7
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-17",
+              "out": [
+                "Jalen Johnson"
+              ]
+            },
+            {
+              "d": "2026-12-14",
+              "out": [
+                "Jalen Johnson"
+              ]
+            },
+            null,
+            null,
+            null
+          ],
+          "o": 1.29,
+          "opp": "ORL 11th fewest PTS allowed · pace +0.3",
+          "p": "Corey Kispert",
+          "pmx": 0.8179,
+          "s": "PTS",
+          "st": "3",
+          "std": 12.5,
+          "t": "ATL",
+          "tier": "A"
+        },
+        {
+          "alt": 8.5,
+          "e": -3.8,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:PTS|WOWY lift >= 1.10|+",
+            "[ROLE?]",
+            "OPP-B2B",
+            "MT-",
+            "C0.80",
+            "Z0.35",
+            "TMO",
+            "PIN+1.0",
+            "FO:Wiggins",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 2,
+          "h": "60% (6/10)",
+          "l5": [
+            11,
+            5,
+            null,
+            null,
+            3
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-17",
+              "out": [
+                "Jalen Johnson"
+              ]
+            },
+            {
+              "d": "2026-12-14",
+              "out": [
+                "Jalen Johnson"
+              ]
+            },
+            {
+              "d": "2026-12-12",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-08",
+              "dnp": 1
+            },
+            null
+          ],
+          "o": 1.28,
+          "opp": "ORL 11th fewest PTS allowed · pace +0.3",
+          "p": "Luguentz Dort",
+          "pmx": 0.7467,
+          "s": "PTS",
+          "st": "3",
+          "std": 12.5,
+          "t": "ATL",
+          "tier": "A"
+        },
+        {
+          "alt": 8.5,
+          "e": -7.3,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:PTS|WOWY lift >= 1.10|+",
+            "[ROLE?]",
+            "OPP-B2B",
+            "MT+",
+            "C0.95",
+            "Z0.07",
+            "TMO",
+            "PIN+0.2",
+            "RET2:Dort",
+            "FO:Wiggins",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "50% (5/10)",
+          "l5": [
+            19,
+            18,
+            16,
+            5,
+            4
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-17",
+              "out": [
+                "Jalen Johnson"
+              ]
+            },
+            {
+              "d": "2026-12-14",
+              "out": [
+                "Jalen Johnson"
+              ]
+            },
+            null,
+            null,
+            null
+          ],
+          "o": 1.25,
+          "opp": "ORL 11th fewest PTS allowed · pace +0.3",
+          "p": "Kingston Flemings",
+          "pmx": 0.6742,
+          "s": "PTS",
+          "st": "3",
+          "std": 12.5,
+          "t": "ATL",
+          "tier": "A"
+        },
+        {
+          "alt": 7.5,
+          "e": -2.3,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:PTS|bench, close game (spread within 5)|+",
+            "[ROLE?]",
+            "B2B",
+            "MT+",
+            "C0.74",
+            "Z0.33",
+            "TMO",
+            "PIN+1.5",
+            "OPP-OUT:SC2/AST1/REB1",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 0,
+          "h": "57% (4/7)",
+          "l5": [
+            4,
+            15,
+            10,
+            14,
+            24
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-18",
+              "out": [
+                "Franz Wagner"
+              ]
+            },
+            {
+              "d": "2026-12-16",
+              "out": [
+                "Franz Wagner"
+              ]
+            },
+            {
+              "d": "2026-12-14",
+              "out": [
+                "Franz Wagner"
+              ]
+            },
+            null,
+            null
+          ],
+          "o": 1.32,
+          "opp": "ATL 5th fewest PTS allowed · pace +0.3",
+          "p": "Kevin Porter Jr.",
+          "pmx": 0.6279,
+          "s": "PTS",
+          "st": "3.5",
+          "std": 10.5,
+          "t": "ORL",
+          "tier": "A"
+        },
+        {
+          "alt": 4.5,
+          "e": -12.3,
+          "f": [
+            "LEAN",
+            "U0",
+            "FO",
+            "[ROLE?]",
+            "OPP-B2B",
+            "MT+",
+            "C0.74",
+            "Z0.34",
+            "TMO",
+            "PIN-7.1",
+            "RET2:Dort",
+            "FO:Wiggins",
+            "WIN:AST|Pinnacle disagrees (5pp+)|-",
+            "AVOID",
+            "BK-ladbrokes",
+            "TIER-C"
+          ],
+          "gs": 5,
+          "h": "50% (5/10)",
+          "kout": {
+            "l5": 2,
+            "names": [
+              "Jalen Johnson"
+            ]
+          },
+          "l5": [
+            3,
+            6,
+            17,
+            3,
+            9
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-17",
+              "out": [
+                "Jalen Johnson"
+              ]
+            },
+            {
+              "d": "2026-12-14",
+              "out": [
+                "Jalen Johnson"
+              ]
+            },
+            null,
+            null,
+            null
+          ],
+          "o": 1.28,
+          "opp": "ORL 15th fewest AST allowed · pace +0.3",
+          "p": "Kingston Flemings",
+          "pmx": 0.8068,
+          "s": "AST",
+          "st": "3",
+          "std": 6.5,
+          "t": "ATL",
+          "tier": "C"
+        }
+      ],
+      "mkt": 216.5,
+      "mkt_o": 1.9,
+      "mkt_u": 1.9,
+      "mx": {
+        "exp_pace": 101.6,
+        "home_spread": -4.5,
+        "lg": {
+          "3PM": 13.2,
+          "AST": 26.0,
+          "PTS": 111.3,
+          "REB": 42.9,
+          "pace": 101.3
+        },
+        "seed": {
+          "ATL": {
+            "conf": "E",
+            "rec": "16-10",
+            "seed": 4
+          },
+          "ORL": {
+            "conf": "E",
+            "rec": "14-12",
+            "seed": 6
+          }
+        },
+        "teams": {
+          "ATL": {
+            "allow100": {
+              "3PM": 12.5,
+              "AST": 26.1,
+              "PTS": 109.3,
+              "REB": 42.7
+            },
+            "allow_rk": {
+              "3PM": 26,
+              "AST": 13,
+              "PTS": 26,
+              "REB": 17
+            },
+            "out": [
+              {
+                "min": 30.2,
+                "name": "Jalen Johnson",
+                "roles": [
+                  "SC2",
+                  "REB1",
+                  "AST1"
+                ]
+              }
+            ],
+            "pace": 103.3,
+            "rk": {
+              "ast": 2,
+              "blk": 28,
+              "dreb": 11,
+              "fg3_pct": 30,
+              "fg3a": 4,
+              "fg3m": 12,
+              "fg_pct": 26,
+              "ft_pct": 11,
+              "fta": 27,
+              "net": 12,
+              "opp_fg3_pct": 5,
+              "opp_fg_pct": 16,
+              "oppg": 16,
+              "oreb": 2,
+              "pace": 3,
+              "pf": 10,
+              "ppg": 10,
+              "reb": 5,
+              "stl": 3,
+              "tov": 17,
+              "ts_pct": 28
+            },
+            "v": {
+              "ast": 29.1,
+              "ats": "12-14-0",
+              "ats_away": "8-7-0",
+              "ats_home": "4-7-0",
+              "ats_l10": "6-4-0",
+              "away": "10-5",
+              "blk": 3.8,
+              "dreb": 32.0,
+              "fg3_pct": 33.3,
+              "fg3a": 42.4,
+              "fg3m": 14.1,
+              "fg_pct": 44.8,
+              "ft_pct": 78.8,
+              "fta": 21.2,
+              "gp": 26,
+              "home": "6-5",
+              "l10": "6-4",
+              "net": 2.2,
+              "opp_fg3_pct": 34.0,
+              "opp_fg_pct": 46.8,
+              "oppg": 112.3,
+              "oreb": 13.6,
+              "ou": "13-13-0",
+              "ou_l10": "5-5-0",
+              "pace": 104.1,
+              "pf": 20.7,
+              "ppg": 114.4,
+              "reb": 45.5,
+              "rec": "16-10",
+              "stl": 9.7,
+              "tov": 15.2,
+              "ts_pct": 55.7
+            }
+          },
+          "ORL": {
+            "allow100": {
+              "3PM": 13.6,
+              "AST": 26.1,
+              "PTS": 110.5,
+              "REB": 41.3
+            },
+            "allow_rk": {
+              "3PM": 7,
+              "AST": 16,
+              "PTS": 20,
+              "REB": 29
+            },
+            "out": [],
+            "pace": 99.6,
+            "rk": {
+              "ast": 16,
+              "blk": 25,
+              "dreb": 8,
+              "fg3_pct": 8,
+              "fg3a": 12,
+              "fg3m": 9,
+              "fg_pct": 18,
+              "ft_pct": 16,
+              "fta": 24,
+              "net": 15,
+              "opp_fg3_pct": 28,
+              "opp_fg_pct": 9,
+              "oppg": 7,
+              "oreb": 16,
+              "pace": 28,
+              "pf": 23,
+              "ppg": 26,
+              "reb": 11,
+              "stl": 24,
+              "tov": 19,
+              "ts_pct": 15
+            },
+            "v": {
+              "ast": 26.4,
+              "ats": "13-13-0",
+              "ats_away": "12-4-0",
+              "ats_home": "1-9-0",
+              "ats_l10": "7-3-0",
+              "away": "12-4",
+              "blk": 4.3,
+              "dreb": 32.3,
+              "fg3_pct": 36.7,
+              "fg3a": 38.9,
+              "fg3m": 14.3,
+              "fg_pct": 45.7,
+              "ft_pct": 78.2,
+              "fta": 21.8,
+              "gp": 26,
+              "home": "2-8",
+              "l10": "7-3",
+              "net": 0.0,
+              "opp_fg3_pct": 37.2,
+              "opp_fg_pct": 45.5,
+              "oppg": 109.1,
+              "oreb": 11.8,
+              "ou": "12-14-0",
+              "ou_l10": "5-5-0",
+              "pace": 99.0,
+              "pf": 22.3,
+              "ppg": 109.1,
+              "reb": 44.2,
+              "rec": "14-12",
+              "stl": 7.5,
+              "tov": 15.8,
+              "ts_pct": 57.6
+            }
+          }
+        },
+        "win": {
+          "away": 35.9,
+          "home": 64.1,
+          "src": "market"
+        }
+      },
+      "out": {
+        "ATL": [
+          "Aaron Wiggins (Wiggins has been diagnosed with left Achilles tendinitis and will be re-evaluated in 10-14 days, Brad Rowland of the Locked On Podcast Network reports.)",
+          "Asa Newell (Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he will be re-evaluated in approximately four months, Brad Rowland of the Locked On Podcast Network reports.)",
+          "CJ McCollum (The Hawks announced Tuesday that McCollum (calf) has progressed to basketball activities and will be re-evaluated in approximately 10-to-14 days.)",
+          "Henri Veesaar (Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.)",
+          "Jalen Johnson (Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kevin Chouinard of the Hawks' official site reports.)",
+          "Mouhamed Gueye (Atlanta recalled Gueye (foot) from the G League's College Park Skyhawks on Tuesday.)"
+        ],
+        "ORL": [
+          "Franz Wagner (Wagner (ankle) will be re-evaluated in seven to 10 days after an MRI revealed no major injury, Shams Charania of ESPN reports.)",
+          "Izaiyah Nelson (Nelson recently underwent a second surgery on his left ankle and is without a timetable for a return, Jason Beede of the Orlando Sentinel reports.)",
+          "Jonathan Isaac (Isaac (knee) won't play Wednesday versus the Cavs.)",
+          "Noah Penda (Penda (hamstring) has been ruled out for Wednesday's game against Cleveland.)",
+          "Paolo Banchero (Banchero (right high ankle sprain) is out for Wednesday's game against the Cavaliers.)"
+        ]
+      },
+      "picks": [],
+      "proj": null,
+      "q": {
+        "ATL": [],
+        "ORL": [
+          "Wendell Carter Jr. (Carter (ankle) is listed as questionable for Saturday's game in Atlanta.)"
+        ]
+      },
+      "tip": "11:00"
     }
   ],
-  "generated": "2026-12-19T21:30:02Z",
+  "generated": "2026-12-19T22:30:02Z",
   "totals": [
     [
       "POR@CHA",
       null,
       213.5
+    ],
+    [
+      "ORL@ATL",
+      null,
+      216.5
     ]
   ],
   "tz": "Melbourne time (AEDT)"
