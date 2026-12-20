@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T19:30:01Z",
+ "generated": "2026-12-20T19:39:56Z",
  "date": "2026-12-20",
  "teams": {
   "HOU": {
@@ -25,26 +25,26 @@
    "at": "2026-12-20T19:05:01Z"
   },
   "BKN": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Trey Murphy III",
     "Danny Wolf",
+    "Trey Murphy III",
     "Mikel Brown Jr.",
     "Julius Randle",
     "Day'Ron Sharpe"
    ],
-   "at": "2026-12-20T19:05:01Z"
+   "at": "2026-12-20T19:39:56Z"
   },
   "WAS": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Kyshawn George",
     "AJ Dybantsa",
+    "Kyshawn George",
     "Trae Young",
     "Anthony Davis",
     "Alex Sarr"
    ],
-   "at": "2026-12-20T19:05:01Z"
+   "at": "2026-12-20T19:39:56Z"
   },
   "MEM": {
    "confirmed": false,
@@ -69,5 +69,15 @@
    "at": "2026-12-20T19:30:01Z"
   }
  },
- "items": {}
+ "items": {
+  "Julius Randle|BKN": 1,
+  "Trey Murphy III|BKN": 1,
+  "Day'Ron Sharpe|BKN": 1,
+  "Noah Clowney|BKN": 0,
+  "Mikel Brown Jr.|BKN": 1,
+  "Egor Demin|BKN": 0,
+  "Trae Young|WAS": 1,
+  "AJ Dybantsa|WAS": 1,
+  "Anthony Davis|WAS": 1
+ }
 }
