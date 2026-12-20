@@ -75,7 +75,7 @@
     }
    ],
    "price": 1.8,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "CHI@DAL": {
@@ -85,6 +85,24 @@
    "game": "CHI@DAL",
    "legs": [
     {
+     "p": "Norman Powell",
+     "t": "CHI",
+     "s": "PTS",
+     "alt": 14.5,
+     "o": 1.21,
+     "game": "CHI@DAL",
+     "tip": "12:00"
+    },
+    {
+     "p": "Matas Buzelis",
+     "t": "CHI",
+     "s": "PTS",
+     "alt": 11.5,
+     "o": 1.22,
+     "game": "CHI@DAL",
+     "tip": "12:00"
+    },
+    {
      "p": "Tre Jones",
      "t": "CHI",
      "s": "PTS",
@@ -92,27 +110,47 @@
      "o": 1.22,
      "game": "CHI@DAL",
      "tip": "12:00"
-    },
-    {
-     "p": "Zaccharie Risacher",
-     "t": "DAL",
-     "s": "PTS",
-     "alt": 6.5,
-     "o": 1.24,
-     "game": "CHI@DAL",
-     "tip": "12:00"
-    },
-    {
-     "p": "Cooper Flagg",
-     "t": "DAL",
-     "s": "PTS",
-     "alt": 23.5,
-     "o": 1.25,
-     "game": "CHI@DAL",
-     "tip": "12:00"
     }
    ],
-   "price": 1.89,
+   "price": 1.8,
+   "frozen": false,
+   "result": ""
+  },
+  "LAL@DEN": {
+   "id": "2026-12-20|sgm|LAL@DEN",
+   "date": "2026-12-20",
+   "kind": "sgm",
+   "game": "LAL@DEN",
+   "legs": [
+    {
+     "p": "Jamal Murray",
+     "t": "DEN",
+     "s": "PTS",
+     "alt": 17.5,
+     "o": 1.21,
+     "game": "LAL@DEN",
+     "tip": "13:00"
+    },
+    {
+     "p": "Austin Reaves",
+     "t": "LAL",
+     "s": "PTS",
+     "alt": 21.5,
+     "o": 1.22,
+     "game": "LAL@DEN",
+     "tip": "13:00"
+    },
+    {
+     "p": "Collin Sexton",
+     "t": "LAL",
+     "s": "PTS",
+     "alt": 9.5,
+     "o": 1.25,
+     "game": "LAL@DEN",
+     "tip": "13:00"
+    }
+   ],
+   "price": 1.85,
    "frozen": false,
    "result": ""
   }
