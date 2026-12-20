@@ -85,6 +85,15 @@
    "game": "SAC@MIA",
    "legs": [
     {
+     "p": "Darius Acuff Jr.",
+     "t": "SAC",
+     "s": "AST",
+     "alt": 4.5,
+     "o": 1.2,
+     "game": "SAC@MIA",
+     "tip": "10:00"
+    },
+    {
      "p": "Domantas Sabonis",
      "t": "SAC",
      "s": "PTS",
@@ -101,18 +110,9 @@
      "o": 1.21,
      "game": "SAC@MIA",
      "tip": "10:00"
-    },
-    {
-     "p": "Pelle Larsson",
-     "t": "MIA",
-     "s": "AST",
-     "alt": 1.5,
-     "o": 1.25,
-     "game": "SAC@MIA",
-     "tip": "10:00"
     }
    ],
-   "price": 1.81,
+   "price": 1.74,
    "frozen": false,
    "result": ""
   },
@@ -148,6 +148,82 @@
      "o": 1.24,
      "game": "UTA@CLE",
      "tip": "10:00"
+    }
+   ],
+   "price": 1.85,
+   "frozen": false,
+   "result": ""
+  },
+  "OKC@ATL": {
+   "id": "2026-12-21|sgm|OKC@ATL",
+   "date": "2026-12-21",
+   "kind": "sgm",
+   "game": "OKC@ATL",
+   "legs": [
+    {
+     "p": "Aday Mara",
+     "t": "OKC",
+     "s": "PTS",
+     "alt": 7.5,
+     "o": 1.2,
+     "game": "OKC@ATL",
+     "tip": "11:00"
+    },
+    {
+     "p": "Jared McCain",
+     "t": "OKC",
+     "s": "PTS",
+     "alt": 11.5,
+     "o": 1.22,
+     "game": "OKC@ATL",
+     "tip": "11:00"
+    },
+    {
+     "p": "Kenrich Williams",
+     "t": "OKC",
+     "s": "PTS",
+     "alt": 6.5,
+     "o": 1.24,
+     "game": "OKC@ATL",
+     "tip": "11:00"
+    }
+   ],
+   "price": 1.82,
+   "frozen": false,
+   "result": ""
+  },
+  "SAS@NOP": {
+   "id": "2026-12-21|sgm|SAS@NOP",
+   "date": "2026-12-21",
+   "kind": "sgm",
+   "game": "SAS@NOP",
+   "legs": [
+    {
+     "p": "Zion Williamson",
+     "t": "NOP",
+     "s": "PTS",
+     "alt": 14.5,
+     "o": 1.2,
+     "game": "SAS@NOP",
+     "tip": "11:00"
+    },
+    {
+     "p": "Stephon Castle",
+     "t": "SAS",
+     "s": "REB",
+     "alt": 3.5,
+     "o": 1.24,
+     "game": "SAS@NOP",
+     "tip": "11:00"
+    },
+    {
+     "p": "Victor Wembanyama",
+     "t": "SAS",
+     "s": "REB",
+     "alt": 9.5,
+     "o": 1.24,
+     "game": "SAS@NOP",
+     "tip": "11:00"
     }
    ],
    "price": 1.85,
