@@ -1,182 +1,82 @@
 {
  "note": "Best 3 combos: 0u, tracked only. Product-of-odds price. Frozen at first tip.",
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "sgm": {
-  "POR@CHA": {
-   "id": "2026-12-20|sgm|POR@CHA",
-   "date": "2026-12-20",
+  "WAS@BKN": {
+   "id": "2026-12-21|sgm|WAS@BKN",
+   "date": "2026-12-21",
    "kind": "sgm",
-   "game": "POR@CHA",
+   "game": "WAS@BKN",
    "legs": [
     {
-     "p": "Grayson Allen",
-     "t": "CHA",
-     "s": "AST",
-     "alt": 1.5,
-     "o": 1.22,
-     "game": "POR@CHA",
-     "tip": "10:00"
-    },
-    {
-     "p": "Moussa Diabate",
-     "t": "CHA",
+     "p": "AJ Dybantsa",
+     "t": "WAS",
      "s": "REB",
-     "alt": 6.5,
-     "o": 1.22,
-     "game": "POR@CHA",
-     "tip": "10:00"
+     "alt": 4.5,
+     "o": 1.2,
+     "game": "WAS@BKN",
+     "tip": "07:00"
     },
     {
-     "p": "Jrue Holiday",
-     "t": "POR",
-     "s": "REB",
-     "alt": 1.5,
-     "o": 1.24,
-     "game": "POR@CHA",
-     "tip": "10:00"
-    }
-   ],
-   "price": 1.85,
-   "frozen": true,
-   "result": "W",
-   "settled_price": 1.85,
-   "legs_result": [
-    "W",
-    "W",
-    "W"
-   ]
-  },
-  "ORL@ATL": {
-   "id": "2026-12-20|sgm|ORL@ATL",
-   "date": "2026-12-20",
-   "kind": "sgm",
-   "game": "ORL@ATL",
-   "legs": [
-    {
-     "p": "Corey Kispert",
-     "t": "ATL",
-     "s": "PTS",
-     "alt": 7.5,
-     "o": 1.21,
-     "game": "ORL@ATL",
-     "tip": "11:00"
-    },
-    {
-     "p": "Anthony Black",
-     "t": "ORL",
-     "s": "PTS",
-     "alt": 9.5,
-     "o": 1.22,
-     "game": "ORL@ATL",
-     "tip": "11:00"
-    },
-    {
-     "p": "Nickeil Alexander-Walker",
-     "t": "ATL",
-     "s": "PTS",
-     "alt": 17.5,
-     "o": 1.22,
-     "game": "ORL@ATL",
-     "tip": "11:00"
-    }
-   ],
-   "price": 1.8,
-   "frozen": true,
-   "result": "L",
-   "settled_price": 1.8,
-   "legs_result": [
-    "W",
-    "L",
-    "W"
-   ]
-  },
-  "CHI@DAL": {
-   "id": "2026-12-20|sgm|CHI@DAL",
-   "date": "2026-12-20",
-   "kind": "sgm",
-   "game": "CHI@DAL",
-   "legs": [
-    {
-     "p": "Norman Powell",
-     "t": "CHI",
-     "s": "PTS",
-     "alt": 14.5,
-     "o": 1.21,
-     "game": "CHI@DAL",
-     "tip": "12:00"
-    },
-    {
-     "p": "Matas Buzelis",
-     "t": "CHI",
+     "p": "Trae Young",
+     "t": "WAS",
      "s": "PTS",
      "alt": 11.5,
      "o": 1.22,
-     "game": "CHI@DAL",
-     "tip": "12:00"
+     "game": "WAS@BKN",
+     "tip": "07:00"
     },
     {
-     "p": "Tre Jones",
-     "t": "CHI",
+     "p": "Trey Murphy III",
+     "t": "BKN",
      "s": "PTS",
-     "alt": 6.5,
+     "alt": 11.5,
      "o": 1.22,
-     "game": "CHI@DAL",
-     "tip": "12:00"
+     "game": "WAS@BKN",
+     "tip": "07:00"
     }
    ],
-   "price": 1.8,
-   "frozen": true,
-   "result": "W",
-   "settled_price": 1.8,
-   "legs_result": [
-    "W",
-    "W",
-    "W"
-   ]
+   "price": 1.79,
+   "frozen": false,
+   "result": ""
   },
-  "LAL@DEN": {
-   "id": "2026-12-20|sgm|LAL@DEN",
-   "date": "2026-12-20",
+  "HOU@TOR": {
+   "id": "2026-12-21|sgm|HOU@TOR",
+   "date": "2026-12-21",
    "kind": "sgm",
-   "game": "LAL@DEN",
+   "game": "HOU@TOR",
    "legs": [
     {
-     "p": "Jamal Murray",
-     "t": "DEN",
+     "p": "Jabari Smith Jr.",
+     "t": "HOU",
      "s": "PTS",
-     "alt": 17.5,
-     "o": 1.21,
-     "game": "LAL@DEN",
-     "tip": "13:00"
-    },
-    {
-     "p": "Austin Reaves",
-     "t": "LAL",
-     "s": "PTS",
-     "alt": 21.5,
+     "alt": 8.5,
      "o": 1.22,
-     "game": "LAL@DEN",
-     "tip": "13:00"
+     "game": "HOU@TOR",
+     "tip": "07:30"
     },
     {
-     "p": "Collin Sexton",
-     "t": "LAL",
+     "p": "RJ Barrett",
+     "t": "TOR",
      "s": "PTS",
-     "alt": 9.5,
-     "o": 1.25,
-     "game": "LAL@DEN",
-     "tip": "13:00"
+     "alt": 15.5,
+     "o": 1.22,
+     "game": "HOU@TOR",
+     "tip": "07:30"
+    },
+    {
+     "p": "Jakob Poeltl",
+     "t": "TOR",
+     "s": "PTS",
+     "alt": 7.5,
+     "o": 1.24,
+     "game": "HOU@TOR",
+     "tip": "07:30"
     }
    ],
    "price": 1.85,
-   "frozen": true,
-   "result": "W",
-   "settled_price": 1.85,
-   "legs_result": [
-    "W",
-    "W",
-    "W"
-   ]
+   "frozen": false,
+   "result": ""
   }
  },
  "xgame": null,
