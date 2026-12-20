@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T20:04:56Z",
+ "generated": "2026-12-20T20:39:56Z",
  "date": "2026-12-20",
  "teams": {
   "HOU": {
@@ -47,7 +47,7 @@
    "at": "2026-12-20T19:39:56Z"
   },
   "MEM": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Cedric Coward",
     "Jaylen Wells",
@@ -55,18 +55,18 @@
     "Kris Murray",
     "Zach Edey"
    ],
-   "at": "2026-12-20T19:30:01Z"
+   "at": "2026-12-20T20:39:56Z"
   },
   "PHX": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Devin Booker",
-    "Jordan Goodwin",
+    "Ryan Dunn",
     "Dejounte Murray",
     "Miles Bridges",
     "Khaman Maluach"
    ],
-   "at": "2026-12-20T19:30:01Z"
+   "at": "2026-12-20T20:39:56Z"
   }
  },
  "items": {
@@ -80,6 +80,9 @@
   "Immanuel Quickley|TOR": 1,
   "Jamal Shead|TOR": 1,
   "Allen Graves|TOR": 1,
+  "Isaiah Stewart|MEM": 0,
+  "Jaylen Wells|MEM": 1,
+  "Miles Bridges|PHX": 1,
   "Julius Randle|BKN": 1,
   "Trey Murphy III|BKN": 1,
   "Day'Ron Sharpe|BKN": 1,
