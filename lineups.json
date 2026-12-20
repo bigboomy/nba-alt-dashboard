@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-20T19:39:56Z",
+ "generated": "2026-12-20T20:04:56Z",
  "date": "2026-12-20",
  "teams": {
   "HOU": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Amen Thompson",
     "Kevin Durant",
@@ -11,18 +11,18 @@
     "Jabari Smith Jr.",
     "Alperen Sengun"
    ],
-   "at": "2026-12-20T19:05:01Z"
+   "at": "2026-12-20T20:04:56Z"
   },
   "TOR": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Jamal Shead",
-    "RJ Barrett",
     "Immanuel Quickley",
+    "RJ Barrett",
+    "Jamal Shead",
     "Allen Graves",
     "Collin Murray-Boyles"
    ],
-   "at": "2026-12-20T19:05:01Z"
+   "at": "2026-12-20T20:04:56Z"
   },
   "BKN": {
    "confirmed": true,
@@ -70,6 +70,16 @@
   }
  },
  "items": {
+  "Fred VanVleet|HOU": 1,
+  "Jabari Smith Jr.|HOU": 1,
+  "Tari Eason|HOU": 0,
+  "Reed Sheppard|HOU": 0,
+  "Alperen Sengun|HOU": 1,
+  "Jakob Poeltl|TOR": 0,
+  "RJ Barrett|TOR": 1,
+  "Immanuel Quickley|TOR": 1,
+  "Jamal Shead|TOR": 1,
+  "Allen Graves|TOR": 1,
   "Julius Randle|BKN": 1,
   "Trey Murphy III|BKN": 1,
   "Day'Ron Sharpe|BKN": 1,
