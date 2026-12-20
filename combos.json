@@ -37,7 +37,7 @@
     }
    ],
    "price": 1.79,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "HOU@TOR": {
@@ -72,6 +72,82 @@
      "o": 1.24,
      "game": "HOU@TOR",
      "tip": "07:30"
+    }
+   ],
+   "price": 1.85,
+   "frozen": true,
+   "result": ""
+  },
+  "SAC@MIA": {
+   "id": "2026-12-21|sgm|SAC@MIA",
+   "date": "2026-12-21",
+   "kind": "sgm",
+   "game": "SAC@MIA",
+   "legs": [
+    {
+     "p": "Domantas Sabonis",
+     "t": "SAC",
+     "s": "PTS",
+     "alt": 7.5,
+     "o": 1.2,
+     "game": "SAC@MIA",
+     "tip": "10:00"
+    },
+    {
+     "p": "Zach LaVine",
+     "t": "SAC",
+     "s": "PTS",
+     "alt": 11.5,
+     "o": 1.21,
+     "game": "SAC@MIA",
+     "tip": "10:00"
+    },
+    {
+     "p": "Pelle Larsson",
+     "t": "MIA",
+     "s": "AST",
+     "alt": 1.5,
+     "o": 1.25,
+     "game": "SAC@MIA",
+     "tip": "10:00"
+    }
+   ],
+   "price": 1.81,
+   "frozen": false,
+   "result": ""
+  },
+  "UTA@CLE": {
+   "id": "2026-12-21|sgm|UTA@CLE",
+   "date": "2026-12-21",
+   "kind": "sgm",
+   "game": "UTA@CLE",
+   "legs": [
+    {
+     "p": "Keyonte George",
+     "t": "UTA",
+     "s": "PTS",
+     "alt": 13.5,
+     "o": 1.22,
+     "game": "UTA@CLE",
+     "tip": "10:00"
+    },
+    {
+     "p": "Lauri Markkanen",
+     "t": "UTA",
+     "s": "REB",
+     "alt": 3.5,
+     "o": 1.22,
+     "game": "UTA@CLE",
+     "tip": "10:00"
+    },
+    {
+     "p": "Donovan Mitchell",
+     "t": "CLE",
+     "s": "PTS",
+     "alt": 19.5,
+     "o": 1.24,
+     "game": "UTA@CLE",
+     "tip": "10:00"
     }
    ],
    "price": 1.85,
@@ -114,7 +190,7 @@
    }
   ],
   "price": 1.82,
-  "frozen": false,
+  "frozen": true,
   "result": ""
  },
  "record": {
