@@ -5703,6 +5703,27 @@
           "wowy_keys": "",
           "wowy_mu": 4.404
         },
+        "Jake LaRavia|PTS|4.5|LSR": {
+          "best_book": "next2go",
+          "best_price": 1.26,
+          "mm_min": 32.4,
+          "mm_mu": 10.403,
+          "n_books": 4,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.8932,
+          "p_pin": 0.7963,
+          "p_wowy": 0.7282,
+          "pin_edge_pp": 1.5,
+          "pin_line": 7.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 0.966,
+          "wowy_keys": "Luka Doncic",
+          "wowy_mu": 7.495
+        },
         "Jamal Murray|AST|4.5|FO": {
           "best_book": "bet365",
           "best_price": 1.38,
@@ -6581,6 +6602,74 @@
           "std": 2.5,
           "t": "LAL",
           "tier": "A"
+        },
+        {
+          "alt": 4.5,
+          "e": 1.6,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-WIN",
+            "WIN:PTS|minutes model 10pp+ over price|+",
+            "[Std?]",
+            "[ROLE?]",
+            "B2B",
+            "DOG7",
+            "C0.56",
+            "Z0.79",
+            "TMO",
+            "PIN+1.5",
+            "FO:Thybulle",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "80% (8/10)",
+          "l5": [
+            11,
+            6,
+            15,
+            2,
+            11
+          ],
+          "l5x": [
+            null,
+            null,
+            {
+              "d": "2026-12-14",
+              "out": [
+                "Luka Doncic"
+              ]
+            },
+            {
+              "d": "2026-12-10",
+              "out": [
+                "Luka Doncic"
+              ]
+            },
+            null
+          ],
+          "o": 1.28,
+          "opp": "DEN 7th most PTS allowed · pace +0.9",
+          "p": "Jake LaRavia",
+          "pmx": 0.8685,
+          "s": "PTS",
+          "st": "3.5",
+          "std": 5.5,
+          "t": "LAL",
+          "tier": "A"
+        }
+      ],
+      "lsr": [
+        {
+          "n": 1,
+          "out": [
+            "Matisse Thybulle",
+            "Adou Thiero"
+          ],
+          "run": "20261220T005002Z_lsr_LAL-DEN",
+          "utc": "2026-12-20T00:50:02Z"
         }
       ],
       "mkt": 232.5,
