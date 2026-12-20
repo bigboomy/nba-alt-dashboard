@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T23:34:56Z",
+ "generated": "2026-12-20T23:39:56Z",
  "date": "2026-12-20",
  "teams": {
   "HOU": {
@@ -113,7 +113,7 @@
    "at": "2026-12-20T22:39:56Z"
   },
   "ATL": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Nickeil Alexander-Walker",
     "Dyson Daniels",
@@ -121,21 +121,21 @@
     "Luguentz Dort",
     "Onyeka Okongwu"
    ],
-   "at": "2026-12-20T22:34:56Z"
+   "at": "2026-12-20T23:39:56Z"
   },
   "OKC": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
+    "Bennett Stirtz",
     "Jared McCain",
-    "Kenrich Williams",
     "Shai Gilgeous-Alexander",
-    "Aday Mara",
+    "Kenrich Williams",
     "Isaiah Hartenstein"
    ],
-   "at": "2026-12-20T22:34:56Z"
+   "at": "2026-12-20T23:39:56Z"
   },
   "NOP": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Jalen Green",
     "Michael Porter Jr.",
@@ -143,7 +143,7 @@
     "Zion Williamson",
     "Yves Missi"
    ],
-   "at": "2026-12-20T22:34:56Z"
+   "at": "2026-12-20T23:39:56Z"
   },
   "SAS": {
    "confirmed": true,
@@ -212,6 +212,15 @@
   "Immanuel Quickley|TOR": 1,
   "Jamal Shead|TOR": 1,
   "Allen Graves|TOR": 1,
+  "Corey Kispert|ATL": 0,
+  "Onyeka Okongwu|ATL": 1,
+  "Zuby Ejiofor|ATL": 0,
+  "Kenrich Williams|OKC": 1,
+  "Isaiah Hartenstein|OKC": 1,
+  "Shai Gilgeous-Alexander|OKC": 1,
+  "Jared McCain|OKC": 1,
+  "Aday Mara|OKC": 0,
+  "Bennett Stirtz|OKC": 1,
   "Isaiah Stewart|MEM": 0,
   "Jaylen Wells|MEM": 1,
   "Miles Bridges|PHX": 1,
@@ -221,6 +230,9 @@
   "Ryan Conwell|MIA": 0,
   "Zach LaVine|SAC": 1,
   "Domantas Sabonis|SAC": 1,
+  "Michael Porter Jr.|NOP": 1,
+  "Zion Williamson|NOP": 1,
+  "Derik Queen|NOP": 0,
   "Devin Vassell|SAS": 1,
   "Julian Champagnie|SAS": 1,
   "Stephon Castle|SAS": 1,
