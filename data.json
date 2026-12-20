@@ -359,6 +359,27 @@
       },
       "ctx": "Out TOP3: none; Returning: Trey Murphy III; Depleted: none; missed last game: Anthony Davis, Egor Demin. Coverage: evaluated 12 of 12 players (29 of 30 player-stats); skipped: AJ Dybantsa PTS (no rung priced 1.40+ at or below std)",
       "cx": {
+        "AJ Dybantsa|PTS|13.5|LSR": {
+          "best_book": "",
+          "best_price": "",
+          "mm_min": 37.5,
+          "mm_mu": 20.809,
+          "n_books": 0,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.9031,
+          "p_pin": 0.7866,
+          "p_wowy": 0.8232,
+          "pin_edge_pp": -2.0,
+          "pin_line": 18.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 18.67
+        },
         "AJ Dybantsa|PTS|14.5|WIN": {
           "best_book": "playup",
           "best_price": 1.28,
@@ -400,6 +421,27 @@
           "wowy_L": 1.0,
           "wowy_keys": "",
           "wowy_mu": 7.669
+        },
+        "Anthony Davis|PTS|17.5|LSR": {
+          "best_book": "ladbrokes",
+          "best_price": 1.26,
+          "mm_min": 38.15,
+          "mm_mu": 28.992,
+          "n_books": 3,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.9159,
+          "p_pin": 0.7711,
+          "p_wowy": 0.8474,
+          "pin_edge_pp": -2.3,
+          "pin_line": 22.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 26.012
         },
         "Anthony Davis|REB|7.5|MM90": {
           "best_book": "goldbet",
@@ -1300,6 +1342,108 @@
           "std": 3.5,
           "t": "BKN",
           "tier": "A"
+        },
+        {
+          "alt": 17.5,
+          "e": -1.5,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-MM90",
+            "PMM0.92",
+            "DNP-LAST",
+            "C0.67",
+            "Z0.92",
+            "PIN-2.3",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 4,
+          "h": "80% (8/10)",
+          "l5": [
+            null,
+            31,
+            25,
+            12,
+            15
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-18",
+              "dnp": 1
+            },
+            null,
+            null,
+            null,
+            null
+          ],
+          "o": 1.26,
+          "opp": "BKN 3rd most PTS allowed · pace -0.8",
+          "p": "Anthony Davis",
+          "pmx": 0.8635,
+          "s": "PTS",
+          "st": "4",
+          "std": 22.5,
+          "t": "WAS",
+          "tier": "A"
+        },
+        {
+          "alt": 13.5,
+          "e": 0.8,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-MM90",
+            "PMM0.90",
+            "[Std?]",
+            "C0.71",
+            "Z1.45",
+            "PIN-2.0",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "90% (9/10)",
+          "l5": [
+            18,
+            19,
+            15,
+            12,
+            16
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-18",
+              "out": [
+                "Anthony Davis"
+              ]
+            },
+            null,
+            null,
+            null,
+            null
+          ],
+          "o": 1.24,
+          "opp": "BKN 3rd most PTS allowed · pace -0.8",
+          "p": "AJ Dybantsa",
+          "pmx": 0.8429,
+          "s": "PTS",
+          "st": "5",
+          "std": 11.5,
+          "t": "WAS",
+          "tier": "A"
+        }
+      ],
+      "lsr": [
+        {
+          "n": 2,
+          "out": [
+            "Tre Johnson"
+          ],
+          "run": "20261220T192456Z_lsr_WAS-BKN",
+          "utc": "2026-12-20T19:24:56Z"
         }
       ],
       "mkt": 223.5,
