@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T00:30:02Z",
+ "generated": "2026-12-20T00:40:02Z",
  "date": "2026-12-19",
  "teams": {
   "CHA": {
@@ -47,26 +47,26 @@
    "at": "2026-12-19T23:40:02Z"
   },
   "CHI": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Norman Powell",
-    "Isaac Okoro",
-    "Josh Giddey",
     "Matas Buzelis",
+    "Josh Giddey",
+    "Isaac Okoro",
     "Nic Claxton"
    ],
-   "at": "2026-12-19T23:30:02Z"
+   "at": "2026-12-20T00:40:02Z"
   },
   "DAL": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Caleb Martin",
     "Zaccharie Risacher",
     "Cooper Flagg",
-    "Santi Aldama",
+    "Morez Johnson Jr.",
     "Daniel Gafford"
    ],
-   "at": "2026-12-19T23:30:02Z"
+   "at": "2026-12-20T00:40:02Z"
   },
   "DEN": {
    "confirmed": false,
@@ -74,10 +74,10 @@
     "Christian Braun",
     "Cameron Johnson",
     "Jamal Murray",
-    "Derrick Jones Jr.",
+    "Rui Hachimura",
     "Nikola Jokić"
    ],
-   "at": "2026-12-20T00:30:02Z"
+   "at": "2026-12-20T00:40:02Z"
   },
   "LAL": {
    "confirmed": false,
@@ -92,6 +92,14 @@
   }
  },
  "items": {
+  "Tre Jones|CHI": 0,
+  "Josh Giddey|CHI": 1,
+  "Caleb Martin|DAL": 1,
+  "Daniel Gafford|DAL": 1,
+  "Naji Marshall|DAL": 0,
+  "Santi Aldama|DAL": 0,
+  "Cooper Flagg|DAL": 1,
+  "Zaccharie Risacher|DAL": 1,
   "Nickeil Alexander-Walker|ATL": 1,
   "Corey Kispert|ATL": 0,
   "Luguentz Dort|ATL": 1,
