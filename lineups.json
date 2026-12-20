@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T22:34:56Z",
+ "generated": "2026-12-20T22:39:56Z",
  "date": "2026-12-20",
  "teams": {
   "HOU": {
@@ -69,7 +69,7 @@
    "at": "2026-12-20T20:39:56Z"
   },
   "MIA": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Klay Thompson",
     "Pelle Larsson",
@@ -77,18 +77,18 @@
     "Giannis Antetokounmpo",
     "Bam Adebayo"
    ],
-   "at": "2026-12-20T21:30:01Z"
+   "at": "2026-12-20T22:39:56Z"
   },
   "SAC": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Zach LaVine",
-    "De'Andre Hunter",
-    "Darius Acuff Jr.",
     "Precious Achiuwa",
+    "Darius Acuff Jr.",
+    "De'Andre Hunter",
     "Domantas Sabonis"
    ],
-   "at": "2026-12-20T21:30:01Z"
+   "at": "2026-12-20T22:39:56Z"
   },
   "CLE": {
    "confirmed": true,
@@ -102,15 +102,15 @@
    "at": "2026-12-20T22:24:56Z"
   },
   "UTA": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Svi Mykhailiuk",
     "Ace Bailey",
-    "Keyonte George",
     "Lauri Markkanen",
+    "Keyonte George",
+    "Jaren Jackson Jr.",
     "Jusuf Nurkić"
    ],
-   "at": "2026-12-20T21:30:01Z"
+   "at": "2026-12-20T22:39:56Z"
   },
   "ATL": {
    "confirmed": false,
@@ -171,10 +171,22 @@
   "Isaiah Stewart|MEM": 0,
   "Jaylen Wells|MEM": 1,
   "Miles Bridges|PHX": 1,
+  "Bobby Portis|MIA": 0,
+  "Davion Mitchell|MIA": 1,
+  "Pelle Larsson|MIA": 1,
+  "Ryan Conwell|MIA": 0,
+  "Zach LaVine|SAC": 1,
+  "Domantas Sabonis|SAC": 1,
   "Donovan Mitchell|CLE": 1,
   "James Harden|CLE": 1,
   "Evan Mobley|CLE": 1,
   "Peyton Watson|CLE": 0,
+  "Jusuf Nurkic|UTA": 1,
+  "Lauri Markkanen|UTA": 1,
+  "Jaren Jackson Jr.|UTA": 1,
+  "Keyonte George|UTA": 1,
+  "Ace Bailey|UTA": 1,
+  "Brice Sensabaugh|UTA": 0,
   "Julius Randle|BKN": 1,
   "Trey Murphy III|BKN": 1,
   "Day'Ron Sharpe|BKN": 1,
