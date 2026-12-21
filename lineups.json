@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T00:19:56Z",
+ "generated": "2026-12-21T00:39:56Z",
  "date": "2026-12-20",
  "teams": {
   "HOU": {
@@ -157,29 +157,29 @@
    "at": "2026-12-20T23:34:56Z"
   },
   "BOS": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Jordan Walsh",
-    "Jayson Tatum",
-    "Derrick White",
     "Paul George",
-    "Mitchell Robinson"
+    "Derrick White",
+    "Jayson Tatum",
+    "Luka Garza"
    ],
-   "at": "2026-12-20T23:30:01Z"
+   "at": "2026-12-21T00:39:56Z"
   },
   "DET": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Isaiah Joe",
-    "Duncan Robinson",
-    "Daniss Jenkins",
     "Ausar Thompson",
+    "Daniss Jenkins",
+    "Duncan Robinson",
     "John Collins"
    ],
-   "at": "2026-12-20T23:30:01Z"
+   "at": "2026-12-21T00:39:56Z"
   },
   "GSW": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Brandin Podziemski",
     "Gui Santos",
@@ -187,21 +187,38 @@
     "Yaxel Lendeborg",
     "Charles Bassey"
    ],
-   "at": "2026-12-20T23:30:01Z"
+   "at": "2026-12-21T00:39:56Z"
   },
   "MIL": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Brayden Burries",
-    "Ousmane Dieng",
     "Ryan Rollins",
+    "AJ Green",
+    "Brayden Burries",
     "Kyle Kuzma",
     "Kel'el Ware"
    ],
-   "at": "2026-12-21T00:19:56Z"
+   "at": "2026-12-21T00:39:56Z"
   }
  },
  "items": {
+  "Derrick White|BOS": 1,
+  "Jayson Tatum|BOS": 1,
+  "Payton Pritchard|BOS": 0,
+  "Paul George|BOS": 1,
+  "Luka Garza|BOS": 1,
+  "Mitchell Robinson|BOS": 0,
+  "Baylor Scheierman|BOS": 0,
+  "Duncan Robinson|DET": 1,
+  "John Collins|DET": 1,
+  "Isaiah Joe|DET": 1,
+  "Ausar Thompson|DET": 1,
+  "Daniss Jenkins|DET": 1,
+  "Stephen Curry|GSW": 1,
+  "Brandin Podziemski|GSW": 1,
+  "Kyle Kuzma|MIL": 1,
+  "Tyler Herro|MIL": 0,
+  "Ryan Rollins|MIL": 1,
   "Fred VanVleet|HOU": 1,
   "Jabari Smith Jr.|HOU": 1,
   "Tari Eason|HOU": 0,
