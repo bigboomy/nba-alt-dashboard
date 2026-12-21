@@ -191,6 +191,120 @@
    "price": 2.1,
    "frozen": false,
    "result": ""
+  },
+  "MEM@NOP": {
+   "id": "2026-12-22|sgm|MEM@NOP",
+   "date": "2026-12-22",
+   "kind": "sgm",
+   "game": "MEM@NOP",
+   "legs": [
+    {
+     "p": "Derik Queen",
+     "t": "NOP",
+     "s": "REB",
+     "alt": 4.5,
+     "o": 1.24,
+     "game": "MEM@NOP",
+     "tip": "12:00"
+    },
+    {
+     "p": "Zion Williamson",
+     "t": "NOP",
+     "s": "AST",
+     "alt": 1.5,
+     "o": 1.24,
+     "game": "MEM@NOP",
+     "tip": "12:00"
+    },
+    {
+     "p": "Saddiq Bey",
+     "t": "NOP",
+     "s": "PTS",
+     "alt": 8.5,
+     "o": 1.26,
+     "game": "MEM@NOP",
+     "tip": "12:00"
+    }
+   ],
+   "price": 1.94,
+   "frozen": false,
+   "result": ""
+  },
+  "MIL@SAS": {
+   "id": "2026-12-22|sgm|MIL@SAS",
+   "date": "2026-12-22",
+   "kind": "sgm",
+   "game": "MIL@SAS",
+   "legs": [
+    {
+     "p": "Ryan Rollins",
+     "t": "MIL",
+     "s": "PTS",
+     "alt": 9.5,
+     "o": 1.2,
+     "game": "MIL@SAS",
+     "tip": "12:00"
+    },
+    {
+     "p": "AJ Green",
+     "t": "MIL",
+     "s": "PTS",
+     "alt": 4.5,
+     "o": 1.25,
+     "game": "MIL@SAS",
+     "tip": "12:00"
+    },
+    {
+     "p": "Ousmane Dieng",
+     "t": "MIL",
+     "s": "PTS",
+     "alt": 4.5,
+     "o": 1.27,
+     "game": "MIL@SAS",
+     "tip": "12:00"
+    }
+   ],
+   "price": 1.91,
+   "frozen": false,
+   "result": ""
+  },
+  "PHX@MIN": {
+   "id": "2026-12-22|sgm|PHX@MIN",
+   "date": "2026-12-22",
+   "kind": "sgm",
+   "game": "PHX@MIN",
+   "legs": [
+    {
+     "p": "Dejounte Murray",
+     "t": "PHX",
+     "s": "PTS",
+     "alt": 9.5,
+     "o": 1.26,
+     "game": "PHX@MIN",
+     "tip": "12:00"
+    },
+    {
+     "p": "Rudy Gobert",
+     "t": "MIN",
+     "s": "PTS",
+     "alt": 6.5,
+     "o": 1.26,
+     "game": "PHX@MIN",
+     "tip": "12:00"
+    },
+    {
+     "p": "Ayo Dosunmu",
+     "t": "MIN",
+     "s": "AST",
+     "alt": 2.5,
+     "o": 1.28,
+     "game": "PHX@MIN",
+     "tip": "12:00"
+    }
+   ],
+   "price": 2.03,
+   "frozen": false,
+   "result": ""
   }
  },
  "xgame": {
