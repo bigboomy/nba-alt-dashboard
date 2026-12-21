@@ -189,7 +189,7 @@
     }
    ],
    "price": 1.82,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "SAS@NOP": {
@@ -227,7 +227,7 @@
     }
    ],
    "price": 1.85,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "DET@BOS": {
@@ -265,7 +265,7 @@
     }
    ],
    "price": 1.79,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "GSW@MIL": {
@@ -303,6 +303,44 @@
     }
    ],
    "price": 1.76,
+   "frozen": true,
+   "result": ""
+  },
+  "IND@LAC": {
+   "id": "2026-12-21|sgm|IND@LAC",
+   "date": "2026-12-21",
+   "kind": "sgm",
+   "game": "IND@LAC",
+   "legs": [
+    {
+     "p": "Kelly Oubre Jr.",
+     "t": "IND",
+     "s": "PTS",
+     "alt": 8.5,
+     "o": 1.22,
+     "game": "IND@LAC",
+     "tip": "14:00"
+    },
+    {
+     "p": "Max Strus",
+     "t": "LAC",
+     "s": "PTS",
+     "alt": 5.5,
+     "o": 1.24,
+     "game": "IND@LAC",
+     "tip": "14:00"
+    },
+    {
+     "p": "Andrew Nembhard",
+     "t": "IND",
+     "s": "AST",
+     "alt": 5.5,
+     "o": 1.25,
+     "game": "IND@LAC",
+     "tip": "14:00"
+    }
+   ],
+   "price": 1.89,
    "frozen": false,
    "result": ""
   }
