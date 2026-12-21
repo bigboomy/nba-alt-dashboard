@@ -9946,6 +9946,69 @@
           "wowy_L": 1.0,
           "wowy_keys": "",
           "wowy_mu": 9.429
+        },
+        "Terrence Shannon Jr.|AST|1.5|LSR": {
+          "best_book": "tabtouch",
+          "best_price": 1.48,
+          "mm_min": 31.63,
+          "mm_mu": 3.609,
+          "n_books": 10,
+          "opp_lift": 0.0,
+          "opp_out": "SC2:Dillon Brooks",
+          "p_mm": 0.8534,
+          "p_pin": "",
+          "p_wowy": 0.7807,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 3.032
+        },
+        "Terrence Shannon Jr.|PTS|7.5|LSR": {
+          "best_book": "tabtouch",
+          "best_price": 1.28,
+          "mm_min": 31.63,
+          "mm_mu": 16.009,
+          "n_books": 5,
+          "opp_lift": 0.074,
+          "opp_out": "SC2:Dillon Brooks",
+          "p_mm": 0.9706,
+          "p_pin": "",
+          "p_wowy": 0.915,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 13.45
+        },
+        "Terrence Shannon Jr.|PTS|9.5|LSR": {
+          "best_book": "tab",
+          "best_price": 1.6,
+          "mm_min": 31.63,
+          "mm_mu": 16.009,
+          "n_books": 10,
+          "opp_lift": 0.074,
+          "opp_out": "SC2:Dillon Brooks",
+          "p_mm": 0.9142,
+          "p_pin": "",
+          "p_wowy": 0.8002,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 13.45
         }
       },
       "engine": "nba-session v3.52-p4",
@@ -10506,6 +10569,215 @@
           "std": 3.5,
           "t": "MIN",
           "tier": "C"
+        },
+        {
+          "alt": 9.5,
+          "e": 5.4,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-LEAN",
+            "CUSH",
+            "[ROLE?]",
+            "OPP-B2B",
+            "DNP-LAST",
+            "RET-ADJ",
+            "MT+",
+            "C0.73",
+            "Z1.21",
+            "TMO",
+            "OPP-OUT:SC2",
+            "RET2:Ball",
+            "FO:Hyland",
+            "BK-sportsbet",
+            "TIER-B"
+          ],
+          "gs": 1,
+          "h": "90% (9/10)",
+          "l5": [
+            null,
+            null,
+            null,
+            null,
+            13
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-18",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-16",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-14",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-12",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-10",
+              "out": [
+                "LaMelo Ball"
+              ]
+            }
+          ],
+          "o": 1.53,
+          "opp": "PHX 11th most PTS allowed · pace +0.4",
+          "p": "Terrence Shannon Jr.",
+          "pmx": 0.8632,
+          "s": "PTS",
+          "st": "3",
+          "std": 11.5,
+          "t": "MIN",
+          "tier": "B"
+        },
+        {
+          "alt": 1.5,
+          "e": 4.6,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-LEAN",
+            "MISS",
+            "[Std?]",
+            "[ROLE?]",
+            "OPP-B2B",
+            "DNP-LAST",
+            "RET-ADJ",
+            "MT+",
+            "C0.51",
+            "Z1.09",
+            "TMO",
+            "OPP-OUT:SC2",
+            "FO:Hyland",
+            "BK-sportsbet",
+            "TIER-B"
+          ],
+          "gs": 1,
+          "h": "90% (9/10)",
+          "l5": [
+            null,
+            null,
+            null,
+            null,
+            2
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-18",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-16",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-14",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-12",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-10",
+              "out": [
+                "LaMelo Ball"
+              ]
+            }
+          ],
+          "o": 1.4,
+          "opp": "PHX 12th fewest AST allowed · pace +0.4",
+          "p": "Terrence Shannon Jr.",
+          "pmx": 0.8268,
+          "s": "AST",
+          "st": "3",
+          "std": 2.5,
+          "t": "MIN",
+          "tier": "B"
+        },
+        {
+          "alt": 7.5,
+          "e": 5.2,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-HR80",
+            "[ROLE?]",
+            "OPP-B2B",
+            "DNP-LAST",
+            "RET-ADJ",
+            "MT+",
+            "C0.58",
+            "Z1.91",
+            "TMO",
+            "OPP-OUT:SC2",
+            "RET2:Ball",
+            "FO:Hyland",
+            "BK-ladbrokes",
+            "MM90-ALSO",
+            "PMM0.97",
+            "TIER-A"
+          ],
+          "gs": 1,
+          "h": "100% (10/10)",
+          "l5": [
+            null,
+            null,
+            null,
+            null,
+            13
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-18",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-16",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-14",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-12",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-10",
+              "out": [
+                "LaMelo Ball"
+              ]
+            }
+          ],
+          "o": 1.26,
+          "opp": "PHX 11th most PTS allowed · pace +0.4",
+          "p": "Terrence Shannon Jr.",
+          "pmx": 0.9404,
+          "s": "PTS",
+          "st": "4",
+          "std": 11.5,
+          "t": "MIN",
+          "tier": "A"
+        }
+      ],
+      "lsr": [
+        {
+          "n": 3,
+          "out": [
+            "Terrence Shannon Jr. (back)"
+          ],
+          "run": "20261221T234002Z_lsr_PHX-MIN",
+          "utc": "2026-12-21T23:40:02Z"
         }
       ],
       "mkt": 219.5,
