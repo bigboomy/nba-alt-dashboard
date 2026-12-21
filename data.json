@@ -6557,9 +6557,4097 @@
         "POR": []
       },
       "tip": "11:30"
+    },
+    {
+      "abs": {
+        "MEM": [],
+        "NOP": []
+      },
+      "b2b": [
+        "MEM",
+        "NOP"
+      ],
+      "box5": {
+        "Derik Queen": {
+          "gp": 30,
+          "l5": {
+            "ast": 2.4,
+            "blk": 1.2,
+            "fg3": 0.0,
+            "fg3a": 1.0,
+            "fg_pct": 46.2,
+            "fga": 7.8,
+            "fgm": 3.6,
+            "fta": 3.2,
+            "ftm": 2.0,
+            "min": 22.0,
+            "pts": 9.2,
+            "reb": 7.4,
+            "stl": 0.8,
+            "to": 1.6
+          },
+          "n": 5,
+          "season": {
+            "ast": 2.0,
+            "blk": 1.0,
+            "fg3": 0.4,
+            "fg3a": 1.3,
+            "fg_pct": 49.6,
+            "fga": 8.3,
+            "fgm": 4.1,
+            "fta": 3.8,
+            "ftm": 2.9,
+            "min": 21.9,
+            "pts": 11.6,
+            "reb": 7.1,
+            "stl": 0.9,
+            "to": 2.3
+          },
+          "tg": 5
+        },
+        "Michael Porter Jr.": {
+          "gp": 27,
+          "l5": {
+            "ast": 1.8,
+            "blk": 0.6,
+            "fg3": 2.6,
+            "fg3a": 8.2,
+            "fg_pct": 45.7,
+            "fga": 14.0,
+            "fgm": 6.4,
+            "fta": 3.6,
+            "ftm": 3.0,
+            "min": 31.8,
+            "pts": 18.4,
+            "reb": 6.2,
+            "stl": 0.6,
+            "to": 1.0
+          },
+          "n": 5,
+          "season": {
+            "ast": 1.9,
+            "blk": 0.4,
+            "fg3": 3.2,
+            "fg3a": 8.3,
+            "fg_pct": 46.9,
+            "fga": 14.4,
+            "fgm": 6.7,
+            "fta": 4.2,
+            "ftm": 3.3,
+            "min": 33.5,
+            "pts": 20.0,
+            "reb": 6.9,
+            "stl": 1.0,
+            "to": 2.0
+          },
+          "tg": 5
+        },
+        "Saddiq Bey": {
+          "gp": 30,
+          "l5": {
+            "ast": 1.2,
+            "blk": 0.2,
+            "fg3": 1.4,
+            "fg3a": 3.8,
+            "fg_pct": 46.2,
+            "fga": 7.8,
+            "fgm": 3.6,
+            "fta": 1.8,
+            "ftm": 1.6,
+            "min": 20.6,
+            "pts": 10.2,
+            "reb": 3.2,
+            "stl": 0.8,
+            "to": 0.2
+          },
+          "n": 5,
+          "season": {
+            "ast": 2.4,
+            "blk": 0.3,
+            "fg3": 2.0,
+            "fg3a": 5.9,
+            "fg_pct": 41.0,
+            "fga": 11.6,
+            "fgm": 4.8,
+            "fta": 3.0,
+            "ftm": 2.6,
+            "min": 28.7,
+            "pts": 14.1,
+            "reb": 4.3,
+            "stl": 0.9,
+            "to": 0.8
+          },
+          "tg": 5
+        },
+        "Zion Williamson": {
+          "gp": 27,
+          "l5": {
+            "ast": 2.8,
+            "blk": 1.6,
+            "fg3": 0.6,
+            "fg3a": 1.4,
+            "fg_pct": 48.8,
+            "fga": 16.0,
+            "fgm": 7.8,
+            "fta": 8.0,
+            "ftm": 6.2,
+            "min": 36.2,
+            "pts": 22.4,
+            "reb": 4.6,
+            "stl": 0.2,
+            "to": 2.6
+          },
+          "n": 5,
+          "season": {
+            "ast": 3.1,
+            "blk": 0.9,
+            "fg3": 0.5,
+            "fg3a": 1.2,
+            "fg_pct": 57.8,
+            "fga": 14.5,
+            "fgm": 8.4,
+            "fta": 7.7,
+            "ftm": 5.7,
+            "min": 33.9,
+            "pts": 23.0,
+            "reb": 5.6,
+            "stl": 1.4,
+            "to": 2.3
+          },
+          "tg": 5
+        }
+      },
+      "cov": {
+        "players": [
+          12,
+          13
+        ],
+        "skipped": [
+          "Cameron Boozer PTS (ruled OUT)",
+          "Cameron Boozer REB (ruled OUT)",
+          "Cameron Boozer AST (ruled OUT)"
+        ],
+        "stats": [
+          28,
+          31
+        ]
+      },
+      "ctx": "Out TOP3: Ty Jerome (MEM), Cameron Boozer (MEM); Returning: none; Depleted: none; missed last game: none. Coverage: evaluated 12 of 13 players (28 of 31 player-stats); skipped: Cameron Boozer PTS (ruled OUT), Cameron Boozer REB (ruled OUT), Cameron Boozer AST (ruled OUT)",
+      "cx": {
+        "Derik Queen|PTS|7.5|WIN": {
+          "best_book": "ladbrokes",
+          "best_price": 1.33,
+          "mm_min": 21.21,
+          "mm_mu": 8.521,
+          "n_books": 8,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.5749,
+          "p_pin": "",
+          "p_wowy": 0.5749,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 8.521
+        },
+        "Derik Queen|REB|4.5|WIN": {
+          "best_book": "tabtouch",
+          "best_price": 1.27,
+          "mm_min": 21.21,
+          "mm_mu": 6.516,
+          "n_books": 6,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.7734,
+          "p_pin": "",
+          "p_wowy": 0.7734,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 6.516
+        },
+        "Michael Porter Jr.|PTS|17.5|lean": {
+          "best_book": "betright",
+          "best_price": 1.98,
+          "mm_min": 31.9,
+          "mm_mu": 19.715,
+          "n_books": 10,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.6141,
+          "p_pin": 0.4809,
+          "p_wowy": 0.6141,
+          "pin_edge_pp": -2.9,
+          "pin_line": 17.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 19.715
+        },
+        "Michael Porter Jr.|REB|4.5|WIN": {
+          "best_book": "tabtouch",
+          "best_price": 1.35,
+          "mm_min": 31.9,
+          "mm_mu": 6.272,
+          "n_books": 7,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.7115,
+          "p_pin": 0.7033,
+          "p_wowy": 0.7115,
+          "pin_edge_pp": -5.4,
+          "pin_line": 6.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 6.272
+        },
+        "Michael Porter Jr.|REB|5.5|lean": {
+          "best_book": "tabtouch",
+          "best_price": 1.66,
+          "mm_min": 31.9,
+          "mm_mu": 6.272,
+          "n_books": 11,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.5707,
+          "p_pin": 0.5741,
+          "p_wowy": 0.5707,
+          "pin_edge_pp": -3.9,
+          "pin_line": 6.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 6.272
+        },
+        "Saddiq Bey|PTS|8.5|WIN": {
+          "best_book": "ladbrokes",
+          "best_price": 1.26,
+          "mm_min": 21.73,
+          "mm_mu": 7.461,
+          "n_books": 3,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.3494,
+          "p_pin": "",
+          "p_wowy": 0.3494,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 7.461
+        },
+        "Zion Williamson|AST|1.5|HR80": {
+          "best_book": "ladbrokes",
+          "best_price": 1.24,
+          "mm_min": 34.74,
+          "mm_mu": 3.409,
+          "n_books": 11,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.8542,
+          "p_pin": 0.7571,
+          "p_wowy": 0.8542,
+          "pin_edge_pp": -4.9,
+          "pin_line": 3.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 3.409
+        },
+        "Zion Williamson|AST|2.5|lean": {
+          "best_book": "ladbrokes",
+          "best_price": 1.77,
+          "mm_min": 34.74,
+          "mm_mu": 3.409,
+          "n_books": 9,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.662,
+          "p_pin": 0.564,
+          "p_wowy": 0.662,
+          "pin_edge_pp": -0.1,
+          "pin_line": 3.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 3.409
+        },
+        "Zion Williamson|PTS|17.5|WIN": {
+          "best_book": "ladbrokes",
+          "best_price": 1.33,
+          "mm_min": 34.74,
+          "mm_mu": 23.797,
+          "n_books": 8,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.8287,
+          "p_pin": 0.7206,
+          "p_wowy": 0.8287,
+          "pin_edge_pp": -3.1,
+          "pin_line": 21.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 23.797
+        },
+        "Zion Williamson|REB|3.5|WIN": {
+          "best_book": "ladbrokes",
+          "best_price": 1.25,
+          "mm_min": 34.74,
+          "mm_mu": 5.156,
+          "n_books": 11,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.7355,
+          "p_pin": 0.7466,
+          "p_wowy": 0.7355,
+          "pin_edge_pp": -5.3,
+          "pin_line": 5.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 5.156
+        }
+      },
+      "engine": "nba-session v3.52-p4",
+      "id": "MEM@NOP",
+      "leans": [
+        {
+          "alt": 2.5,
+          "e": 8.3,
+          "f": [
+            "LEAN",
+            "U0",
+            "CUSH",
+            "[Std?]",
+            "B2B",
+            "OPP-B2B",
+            "OT-ADJ",
+            "RET-ADJ",
+            "C0.72",
+            "Z0.90",
+            "TMO-Q",
+            "PIN-0.1",
+            "RET2:McGowens",
+            "BK-ladbrokes",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "90% (9/10)",
+          "l5": [
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "o": 1.77,
+          "opp": "MEM 4th fewest AST allowed · pace +1.7",
+          "p": "Zion Williamson",
+          "pmx": 0.6303,
+          "s": "AST",
+          "st": "2.5",
+          "std": 2.5,
+          "t": "NOP",
+          "tier": "B"
+        },
+        {
+          "alt": 17.5,
+          "e": 4.4,
+          "f": [
+            "LEAN",
+            "U0",
+            "B2B",
+            "OPP-B2B",
+            "OT-ADJ",
+            "MT-",
+            "C0.82",
+            "Z0.54",
+            "PIN-2.9",
+            "BK-sportsbet",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "70% (7/10)",
+          "l5": [
+            12,
+            24,
+            15,
+            13,
+            28
+          ],
+          "o": 1.96,
+          "opp": "MEM 10th fewest PTS allowed · pace +1.7",
+          "p": "Michael Porter Jr.",
+          "pmx": 0.5647,
+          "s": "PTS",
+          "st": "2.5",
+          "std": 17.5,
+          "t": "NOP",
+          "tier": "B"
+        },
+        {
+          "alt": 5.5,
+          "e": 3.6,
+          "f": [
+            "LEAN",
+            "U0",
+            "[Std?]",
+            "B2B",
+            "OPP-B2B",
+            "OT-ADJ",
+            "MT-",
+            "C0.81",
+            "Z0.48",
+            "PIN-3.9",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "80% (8/10)",
+          "l5": [
+            11,
+            6,
+            5,
+            2,
+            7
+          ],
+          "o": 1.63,
+          "opp": "MEM 6th fewest REB allowed · pace +1.7",
+          "p": "Michael Porter Jr.",
+          "pmx": 0.5363,
+          "s": "REB",
+          "st": "2.5",
+          "std": 5.5,
+          "t": "NOP",
+          "tier": "B"
+        },
+        {
+          "alt": 1.5,
+          "e": 1.1,
+          "f": [
+            "LEAN",
+            "U0",
+            "HR80",
+            "[Std?]",
+            "B2B",
+            "OPP-B2B",
+            "OT-ADJ",
+            "RET-ADJ",
+            "C0.43",
+            "Z1.84",
+            "TMO-Q",
+            "PIN-4.9",
+            "RET2:McGowens",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "100% (10/10)",
+          "l5": [
+            3,
+            3,
+            2,
+            3,
+            3
+          ],
+          "o": 1.24,
+          "opp": "MEM 4th fewest AST allowed · pace +1.7",
+          "p": "Zion Williamson",
+          "pmx": 0.8285,
+          "s": "AST",
+          "st": "4.5",
+          "std": 2.5,
+          "t": "NOP",
+          "tier": "A"
+        },
+        {
+          "alt": 17.5,
+          "e": 1.4,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:PTS|L10 rate >= 90%|+",
+            "B2B",
+            "OPP-B2B",
+            "OT-ADJ",
+            "RET-ADJ",
+            "C0.73",
+            "Z1.31",
+            "TMO-Q",
+            "PIN-3.1",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "90% (9/10)",
+          "l5": [
+            17,
+            20,
+            28,
+            24,
+            23
+          ],
+          "o": 1.33,
+          "opp": "MEM 10th fewest PTS allowed · pace +1.7",
+          "p": "Zion Williamson",
+          "pmx": 0.7603,
+          "s": "PTS",
+          "st": "3.5",
+          "std": 21.5,
+          "t": "NOP",
+          "tier": "A"
+        },
+        {
+          "alt": 8.5,
+          "e": -12.3,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:PTS|bench, close game (spread within 5)|+",
+            "B2B",
+            "OPP-B2B",
+            "OT-ADJ",
+            "RET-ADJ",
+            "MT-",
+            "C0.99",
+            "Z0.03",
+            "TMO-Q",
+            "RET2:McGowens",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 0,
+          "h": "30% (3/10)",
+          "l5": [
+            8,
+            16,
+            15,
+            5,
+            7
+          ],
+          "o": 1.26,
+          "opp": "MEM 10th fewest PTS allowed · pace +1.7",
+          "p": "Saddiq Bey",
+          "pmx": 0.3661,
+          "s": "PTS",
+          "st": "3.5",
+          "std": 12.5,
+          "t": "NOP",
+          "tier": "A"
+        },
+        {
+          "alt": 7.5,
+          "e": -3.8,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:PTS|bench, close game (spread within 5)|+",
+            "B2B",
+            "OPP-B2B",
+            "OT-ADJ",
+            "RET-ADJ",
+            "C0.86",
+            "Z0.31",
+            "TMO-Q",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 0,
+          "h": "60% (6/10)",
+          "l5": [
+            8,
+            4,
+            6,
+            14,
+            14
+          ],
+          "o": 1.33,
+          "opp": "MEM 10th fewest PTS allowed · pace +1.7",
+          "p": "Derik Queen",
+          "pmx": 0.571,
+          "s": "PTS",
+          "st": "3.5",
+          "std": 10.5,
+          "t": "NOP",
+          "tier": "A"
+        },
+        {
+          "alt": 4.5,
+          "e": -0.5,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:REB|L10 rate >= 90%|+",
+            "[Std?]",
+            "B2B",
+            "OPP-B2B",
+            "OT-ADJ",
+            "MT-",
+            "C0.66",
+            "Z0.85",
+            "PIN-5.4",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "90% (9/10)",
+          "l5": [
+            11,
+            6,
+            5,
+            2,
+            7
+          ],
+          "o": 1.32,
+          "opp": "MEM 6th fewest REB allowed · pace +1.7",
+          "p": "Michael Porter Jr.",
+          "pmx": 0.6729,
+          "s": "REB",
+          "st": "3.5",
+          "std": 5.5,
+          "t": "NOP",
+          "tier": "A"
+        },
+        {
+          "alt": 4.5,
+          "e": -0.2,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:REB|bench, close game (spread within 5)|+",
+            "B2B",
+            "OPP-B2B",
+            "OT-ADJ",
+            "RET-ADJ",
+            "C0.68",
+            "Z0.85",
+            "TMO-Q",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 0,
+          "h": "80% (8/10)",
+          "l5": [
+            10,
+            5,
+            5,
+            7,
+            10
+          ],
+          "o": 1.24,
+          "opp": "MEM 6th fewest REB allowed · pace +1.7",
+          "p": "Derik Queen",
+          "pmx": 0.7444,
+          "s": "REB",
+          "st": "4.5",
+          "std": 6.5,
+          "t": "NOP",
+          "tier": "A"
+        },
+        {
+          "alt": 3.5,
+          "e": -1.5,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:REB|L10 rate >= 90%|+",
+            "B2B",
+            "OPP-B2B",
+            "OT-ADJ",
+            "RET-ADJ",
+            "C0.67",
+            "Z0.90",
+            "TMO-Q",
+            "PIN-5.3",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "90% (9/10)",
+          "l5": [
+            4,
+            6,
+            5,
+            5,
+            3
+          ],
+          "o": 1.25,
+          "opp": "MEM 6th fewest REB allowed · pace +1.7",
+          "p": "Zion Williamson",
+          "pmx": 0.6985,
+          "s": "REB",
+          "st": "3.5",
+          "std": 5.5,
+          "t": "NOP",
+          "tier": "A"
+        }
+      ],
+      "mkt": 228.5,
+      "mkt_o": 1.87,
+      "mkt_u": 1.8,
+      "mx": {
+        "exp_pace": 103.0,
+        "home_spread": 4.5,
+        "lg": {
+          "3PM": 13.2,
+          "AST": 26.0,
+          "PTS": 111.3,
+          "REB": 42.9,
+          "pace": 101.2
+        },
+        "seed": {
+          "MEM": {
+            "conf": "W",
+            "rec": "19-11",
+            "seed": 5
+          },
+          "NOP": {
+            "conf": "W",
+            "rec": "8-22",
+            "seed": 12
+          }
+        },
+        "teams": {
+          "MEM": {
+            "allow100": {
+              "3PM": 12.7,
+              "AST": 25.0,
+              "PTS": 110.2,
+              "REB": 41.7
+            },
+            "allow_rk": {
+              "3PM": 22,
+              "AST": 27,
+              "PTS": 21,
+              "REB": 25
+            },
+            "out": [],
+            "pace": 100.7,
+            "rk": {
+              "ast": 16,
+              "blk": 15,
+              "dreb": 5,
+              "fg3_pct": 6,
+              "fg3a": 13,
+              "fg3m": 9,
+              "fg_pct": 10,
+              "ft_pct": 1,
+              "fta": 21,
+              "net": 6,
+              "opp_fg3_pct": 3,
+              "opp_fg_pct": 8,
+              "oppg": 9,
+              "oreb": 9,
+              "pace": 19,
+              "pf": 25,
+              "ppg": 7,
+              "reb": 5,
+              "stl": 24,
+              "tov": 21,
+              "ts_pct": 5
+            },
+            "v": {
+              "ast": 26.2,
+              "ats": "19-11-0",
+              "ats_away": "11-3-0",
+              "ats_home": "8-8-0",
+              "ats_l10": "4-6-0",
+              "away": "11-3",
+              "blk": 4.9,
+              "dreb": 32.8,
+              "fg3_pct": 36.9,
+              "fg3a": 38.6,
+              "fg3m": 14.2,
+              "fg_pct": 46.7,
+              "ft_pct": 83.7,
+              "fta": 22.3,
+              "gp": 30,
+              "home": "8-8",
+              "l10": "4-6",
+              "net": 5.6,
+              "opp_fg3_pct": 33.8,
+              "opp_fg_pct": 45.1,
+              "oppg": 109.5,
+              "oreb": 12.6,
+              "ou": "14-16-0",
+              "ou_l10": "3-7-0",
+              "pace": 100.6,
+              "pf": 22.5,
+              "ppg": 115.1,
+              "reb": 45.4,
+              "rec": "19-11",
+              "stl": 7.4,
+              "tov": 16.0,
+              "ts_pct": 58.8
+            }
+          },
+          "NOP": {
+            "allow100": {
+              "3PM": 13.1,
+              "AST": 26.1,
+              "PTS": 113.6,
+              "REB": 43.8
+            },
+            "allow_rk": {
+              "3PM": 17,
+              "AST": 14,
+              "PTS": 5,
+              "REB": 7
+            },
+            "out": [],
+            "pace": 103.5,
+            "rk": {
+              "ast": 29,
+              "blk": 12,
+              "dreb": 19,
+              "fg3_pct": 25,
+              "fg3a": 30,
+              "fg3m": 30,
+              "fg_pct": 24,
+              "ft_pct": 6,
+              "fta": 1,
+              "net": 25,
+              "opp_fg3_pct": 8,
+              "opp_fg_pct": 26,
+              "oppg": 29,
+              "oreb": 14,
+              "pace": 1,
+              "pf": 28,
+              "ppg": 14,
+              "reb": 18,
+              "stl": 5,
+              "tov": 16,
+              "ts_pct": 25
+            },
+            "v": {
+              "ast": 23.1,
+              "ats": "16-14-0",
+              "ats_away": "8-5-0",
+              "ats_home": "8-9-0",
+              "ats_l10": "6-4-0",
+              "away": "4-9",
+              "blk": 5.1,
+              "dreb": 31.0,
+              "fg3_pct": 33.8,
+              "fg3a": 30.6,
+              "fg3m": 10.3,
+              "fg_pct": 44.9,
+              "ft_pct": 80.0,
+              "fta": 30.5,
+              "gp": 30,
+              "home": "4-13",
+              "l10": "2-8",
+              "net": -6.0,
+              "opp_fg3_pct": 34.7,
+              "opp_fg_pct": 47.4,
+              "oppg": 119.5,
+              "oreb": 12.0,
+              "ou": "18-12-0",
+              "ou_l10": "6-4-0",
+              "pace": 104.2,
+              "pf": 23.3,
+              "ppg": 113.6,
+              "reb": 43.0,
+              "rec": "8-22",
+              "stl": 9.4,
+              "tov": 15.1,
+              "ts_pct": 56.1
+            }
+          }
+        },
+        "win": {
+          "away": 64.1,
+          "home": 35.9,
+          "src": "market"
+        }
+      },
+      "out": {
+        "MEM": [
+          "Cameron Boozer (Boozer (ankle) is listed as questionable for Monday's game against New Orleans.)",
+          "GG Jackson (Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re-evaluated in approximately three months.)",
+          "Karim Lopez (Lopez (hamstring) has been ruled out for Monday's game at New Orleans.)",
+          "Quinten Post (Post (ankle) has been ruled out for Monday's game against New Orleans.)",
+          "Richie Saunders (Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.)",
+          "Ty Jerome (Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports.)"
+        ],
+        "NOP": [
+          "Bennedict Mathurin (Mathurin (foot) won't play in Sunday's game versus San Antonio.)",
+          "Karlo Matkovic (Matkovic (Achilles) has been ruled out for Sunday's game versus the Spurs.)"
+        ]
+      },
+      "picks": [],
+      "proj": null,
+      "q": {
+        "MEM": [
+          "Isaiah Stewart (Stewart (knee) is questionable for Monday's game against the Pelicans.)",
+          "Lawson Lovering (Lovering will come off the bench in Tuesday's tilt with the 76ers.)"
+        ],
+        "NOP": [
+          "Michael Porter Jr. (Porter (illness) is questionable for Monday's game against the Grizzlies.)",
+          "Trendon Watford (Watford (ankle) is listed as questionable for Monday's game against Memphis.)"
+        ]
+      },
+      "tip": "12:00"
+    },
+    {
+      "abs": {
+        "MIL": [
+          {
+            "min": 26.4,
+            "name": "Kyle Kuzma",
+            "roles": [
+              "SC3"
+            ]
+          },
+          {
+            "min": 31.0,
+            "name": "Tyler Herro",
+            "roles": [
+              "SC1",
+              "AST1"
+            ]
+          }
+        ],
+        "SAS": [
+          {
+            "min": 32.5,
+            "name": "Victor Wembanyama",
+            "roles": [
+              "SC1",
+              "REB1"
+            ]
+          }
+        ]
+      },
+      "b2b": [
+        "MIL",
+        "SAS"
+      ],
+      "box5": {
+        "AJ Green": {
+          "gp": 28,
+          "l5": {
+            "ast": 1.6,
+            "blk": 0.2,
+            "fg3": 1.6,
+            "fg3a": 5.0,
+            "fg_pct": 34.5,
+            "fga": 5.8,
+            "fgm": 2.0,
+            "fta": 0.6,
+            "ftm": 0.6,
+            "min": 18.6,
+            "pts": 6.2,
+            "reb": 2.6,
+            "stl": 0.4,
+            "to": 0.8
+          },
+          "n": 5,
+          "season": {
+            "ast": 1.3,
+            "blk": 0.1,
+            "fg3": 1.9,
+            "fg3a": 4.4,
+            "fg_pct": 42.8,
+            "fga": 4.9,
+            "fgm": 2.1,
+            "fta": 0.4,
+            "ftm": 0.4,
+            "min": 16.4,
+            "pts": 6.5,
+            "reb": 1.6,
+            "stl": 0.1,
+            "to": 0.6
+          },
+          "tg": 5
+        },
+        "Brayden Burries": {
+          "gp": 30,
+          "l5": {
+            "ast": 4.4,
+            "blk": 0.0,
+            "fg3": 1.4,
+            "fg3a": 4.6,
+            "fg_pct": 43.1,
+            "fga": 13.0,
+            "fgm": 5.6,
+            "fta": 2.6,
+            "ftm": 2.0,
+            "min": 29.6,
+            "pts": 14.6,
+            "reb": 4.8,
+            "stl": 2.6,
+            "to": 1.2
+          },
+          "n": 5,
+          "season": {
+            "ast": 2.9,
+            "blk": 0.1,
+            "fg3": 1.1,
+            "fg3a": 3.7,
+            "fg_pct": 44.6,
+            "fga": 9.6,
+            "fgm": 4.3,
+            "fta": 3.1,
+            "ftm": 2.3,
+            "min": 24.4,
+            "pts": 12.1,
+            "reb": 5.6,
+            "stl": 1.1,
+            "to": 1.4
+          },
+          "tg": 5
+        },
+        "Dylan Harper": {
+          "gp": 24,
+          "l5": {
+            "ast": 6.0,
+            "blk": 0.0,
+            "fg3": 0.7,
+            "fg3a": 5.0,
+            "fg_pct": 42.6,
+            "fga": 18.0,
+            "fgm": 7.7,
+            "fta": 2.7,
+            "ftm": 2.3,
+            "min": 32.7,
+            "pts": 18.3,
+            "reb": 4.7,
+            "stl": 1.0,
+            "to": 2.3
+          },
+          "n": 3,
+          "season": {
+            "ast": 4.6,
+            "blk": 0.1,
+            "fg3": 1.0,
+            "fg3a": 3.7,
+            "fg_pct": 50.9,
+            "fga": 14.6,
+            "fgm": 7.4,
+            "fta": 3.1,
+            "ftm": 2.7,
+            "min": 30.4,
+            "pts": 18.5,
+            "reb": 4.8,
+            "stl": 0.8,
+            "to": 1.8
+          },
+          "tg": 5
+        },
+        "Kel'el Ware": {
+          "gp": 30,
+          "l5": {
+            "ast": 1.8,
+            "blk": 0.8,
+            "fg3": 1.2,
+            "fg3a": 4.2,
+            "fg_pct": 48.5,
+            "fga": 13.6,
+            "fgm": 6.6,
+            "fta": 1.4,
+            "ftm": 1.4,
+            "min": 31.0,
+            "pts": 15.8,
+            "reb": 8.0,
+            "stl": 0.6,
+            "to": 1.6
+          },
+          "n": 5,
+          "season": {
+            "ast": 1.3,
+            "blk": 1.2,
+            "fg3": 0.9,
+            "fg3a": 3.0,
+            "fg_pct": 47.9,
+            "fga": 9.4,
+            "fgm": 4.5,
+            "fta": 1.8,
+            "ftm": 1.4,
+            "min": 23.0,
+            "pts": 11.4,
+            "reb": 7.7,
+            "stl": 0.7,
+            "to": 1.2
+          },
+          "tg": 5
+        },
+        "Nate Ament": {
+          "gp": 25,
+          "l5": {
+            "ast": 0.0,
+            "blk": 0.0,
+            "fg3": 1.5,
+            "fg3a": 3.5,
+            "fg_pct": 41.2,
+            "fga": 8.5,
+            "fgm": 3.5,
+            "fta": 3.0,
+            "ftm": 3.0,
+            "min": 27.5,
+            "pts": 11.5,
+            "reb": 4.0,
+            "stl": 0.5,
+            "to": 1.0
+          },
+          "n": 2,
+          "season": {
+            "ast": 0.6,
+            "blk": 0.2,
+            "fg3": 0.8,
+            "fg3a": 2.6,
+            "fg_pct": 42.4,
+            "fga": 5.6,
+            "fgm": 2.4,
+            "fta": 1.9,
+            "ftm": 1.5,
+            "min": 19.1,
+            "pts": 7.0,
+            "reb": 3.2,
+            "stl": 0.4,
+            "to": 1.0
+          },
+          "tg": 5
+        },
+        "Ousmane Dieng": {
+          "gp": 20,
+          "l5": {
+            "ast": 4.4,
+            "blk": 1.0,
+            "fg3": 0.6,
+            "fg3a": 2.4,
+            "fg_pct": 39.3,
+            "fga": 5.6,
+            "fgm": 2.2,
+            "fta": 0.8,
+            "ftm": 0.8,
+            "min": 20.4,
+            "pts": 5.8,
+            "reb": 3.2,
+            "stl": 1.0,
+            "to": 2.0
+          },
+          "n": 5,
+          "season": {
+            "ast": 3.0,
+            "blk": 0.3,
+            "fg3": 0.9,
+            "fg3a": 2.6,
+            "fg_pct": 43.9,
+            "fga": 4.9,
+            "fgm": 2.1,
+            "fta": 1.1,
+            "ftm": 0.7,
+            "min": 17.2,
+            "pts": 5.9,
+            "reb": 2.7,
+            "stl": 0.5,
+            "to": 0.8
+          },
+          "tg": 5
+        },
+        "Ryan Rollins": {
+          "gp": 28,
+          "l5": {
+            "ast": 4.6,
+            "blk": 0.4,
+            "fg3": 2.0,
+            "fg3a": 4.0,
+            "fg_pct": 56.2,
+            "fga": 12.8,
+            "fgm": 7.2,
+            "fta": 1.2,
+            "ftm": 1.2,
+            "min": 27.4,
+            "pts": 17.6,
+            "reb": 4.0,
+            "stl": 1.6,
+            "to": 3.2
+          },
+          "n": 5,
+          "season": {
+            "ast": 4.3,
+            "blk": 0.3,
+            "fg3": 1.8,
+            "fg3a": 4.9,
+            "fg_pct": 42.2,
+            "fga": 11.2,
+            "fgm": 4.7,
+            "fta": 1.4,
+            "ftm": 1.1,
+            "min": 25.6,
+            "pts": 12.4,
+            "reb": 4.2,
+            "stl": 1.2,
+            "to": 2.4
+          },
+          "tg": 5
+        },
+        "Stephon Castle": {
+          "gp": 30,
+          "l5": {
+            "ast": 9.4,
+            "blk": 0.8,
+            "fg3": 1.6,
+            "fg3a": 4.8,
+            "fg_pct": 43.2,
+            "fga": 14.8,
+            "fgm": 6.4,
+            "fta": 6.0,
+            "ftm": 4.0,
+            "min": 34.4,
+            "pts": 18.4,
+            "reb": 4.4,
+            "stl": 2.0,
+            "to": 3.8
+          },
+          "n": 5,
+          "season": {
+            "ast": 6.9,
+            "blk": 0.5,
+            "fg3": 2.4,
+            "fg3a": 6.1,
+            "fg_pct": 43.4,
+            "fga": 14.3,
+            "fgm": 6.2,
+            "fta": 3.8,
+            "ftm": 2.9,
+            "min": 31.6,
+            "pts": 17.6,
+            "reb": 5.3,
+            "stl": 1.2,
+            "to": 2.6
+          },
+          "tg": 5
+        }
+      },
+      "cov": {
+        "players": [
+          11,
+          12
+        ],
+        "skipped": [
+          "Tobias Harris PTS (Role Unclear)",
+          "Tobias Harris REB (Role Unclear)",
+          "Tobias Harris AST (Role Unclear)"
+        ],
+        "stats": [
+          29,
+          32
+        ]
+      },
+      "ctx": "Out TOP3: Tyler Herro (MIL), Jaime Jaquez Jr. (MIL), Kyle Kuzma (MIL), Victor Wembanyama (SAS); Returning: none; Depleted: MIL (4 rotation out), SAS (4 rotation out); missed last game: Nate Ament. Coverage: evaluated 11 of 12 players (29 of 32 player-stats); skipped: Tobias Harris PTS (Role Unclear), Tobias Harris REB (Role Unclear), Tobias Harris AST (Role Unclear)",
+      "cx": {
+        "AJ Green|PTS|4.5|MM90": {
+          "best_book": "",
+          "best_price": "",
+          "mm_min": 23.52,
+          "mm_mu": 10.9,
+          "n_books": 0,
+          "opp_lift": 0.074,
+          "opp_out": "SC1/REB1:Victor Wembanyama",
+          "p_mm": 0.9084,
+          "p_pin": "",
+          "p_wowy": 0.8057,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.122,
+          "wowy_keys": "Kyle Kuzma;Tyler Herro",
+          "wowy_mu": 8.639
+        },
+        "AJ Green|PTS|5.5|WIN": {
+          "best_book": "",
+          "best_price": "",
+          "mm_min": 23.52,
+          "mm_mu": 10.9,
+          "n_books": 0,
+          "opp_lift": 0.074,
+          "opp_out": "SC1/REB1:Victor Wembanyama",
+          "p_mm": 0.8537,
+          "p_pin": "",
+          "p_wowy": 0.7204,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.122,
+          "wowy_keys": "Kyle Kuzma;Tyler Herro",
+          "wowy_mu": 8.639
+        },
+        "Brayden Burries|AST|2.5|WIN": {
+          "best_book": "ladbrokes",
+          "best_price": 1.3,
+          "mm_min": 31.57,
+          "mm_mu": 4.893,
+          "n_books": 8,
+          "opp_lift": 0.0,
+          "opp_out": "SC1/REB1:Victor Wembanyama",
+          "p_mm": 0.8424,
+          "p_pin": 0.7202,
+          "p_wowy": 0.9146,
+          "pin_edge_pp": -4.9,
+          "pin_line": 3.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.6,
+          "wowy_keys": "Kyle Kuzma;Tyler Herro",
+          "wowy_mu": 5.877
+        },
+        "Brayden Burries|AST|3.5|lean": {
+          "best_book": "ladbrokes",
+          "best_price": 1.75,
+          "mm_min": 31.57,
+          "mm_mu": 4.893,
+          "n_books": 12,
+          "opp_lift": 0.0,
+          "opp_out": "SC1/REB1:Victor Wembanyama",
+          "p_mm": 0.6953,
+          "p_pin": 0.5556,
+          "p_wowy": 0.813,
+          "pin_edge_pp": -1.6,
+          "pin_line": 3.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.6,
+          "wowy_keys": "Kyle Kuzma;Tyler Herro",
+          "wowy_mu": 5.877
+        },
+        "Brayden Burries|PTS|11.5|WIN": {
+          "best_book": "ladbrokes",
+          "best_price": 1.3,
+          "mm_min": 31.57,
+          "mm_mu": 16.431,
+          "n_books": 8,
+          "opp_lift": 0.074,
+          "opp_out": "SC1/REB1:Victor Wembanyama",
+          "p_mm": 0.7734,
+          "p_pin": 0.775,
+          "p_wowy": 0.7324,
+          "pin_edge_pp": 0.6,
+          "pin_line": 15.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.268,
+          "wowy_keys": "Kyle Kuzma;Tyler Herro",
+          "wowy_mu": 15.64
+        },
+        "Dylan Harper|AST|3.5|FO": {
+          "best_book": "tab",
+          "best_price": 1.25,
+          "mm_min": 31.31,
+          "mm_mu": 5.524,
+          "n_books": 10,
+          "opp_lift": 0.0,
+          "opp_out": "SC3:Kyle Kuzma;SC1/AST1:Tyler Herro",
+          "p_mm": 0.7422,
+          "p_pin": 0.7434,
+          "p_wowy": 0.5644,
+          "pin_edge_pp": -6.3,
+          "pin_line": 5.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.02,
+          "wowy_keys": "Victor Wembanyama",
+          "wowy_mu": 4.223
+        },
+        "Kel'el Ware|PTS|11.5|WIN": {
+          "best_book": "tabtouch",
+          "best_price": 1.37,
+          "mm_min": 33.73,
+          "mm_mu": 19.401,
+          "n_books": 8,
+          "opp_lift": 0.074,
+          "opp_out": "SC1/REB1:Victor Wembanyama",
+          "p_mm": 0.8573,
+          "p_pin": 0.727,
+          "p_wowy": 0.9468,
+          "pin_edge_pp": -4.2,
+          "pin_line": 14.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.6,
+          "wowy_keys": "Kyle Kuzma;Tyler Herro",
+          "wowy_mu": 23.619
+        },
+        "Nate Ament|PTS|6.5|WIN": {
+          "best_book": "ladbrokes",
+          "best_price": 1.3,
+          "mm_min": 25.92,
+          "mm_mu": 6.808,
+          "n_books": 3,
+          "opp_lift": 0.074,
+          "opp_out": "SC1/REB1:Victor Wembanyama",
+          "p_mm": 0.4191,
+          "p_pin": "",
+          "p_wowy": 0.4839,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.6,
+          "wowy_keys": "Kyle Kuzma;Tyler Herro",
+          "wowy_mu": 7.695
+        },
+        "Ousmane Dieng|AST|3.5|lean": {
+          "best_book": "palmerbet",
+          "best_price": 1.96,
+          "mm_min": 26.27,
+          "mm_mu": 6.32,
+          "n_books": 8,
+          "opp_lift": 0.0,
+          "opp_out": "SC1/REB1:Victor Wembanyama",
+          "p_mm": 0.8548,
+          "p_pin": "",
+          "p_wowy": 0.9095,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.6,
+          "wowy_keys": "Kyle Kuzma;Tyler Herro",
+          "wowy_mu": 7.156
+        },
+        "Ousmane Dieng|PTS|4.5|MM90": {
+          "best_book": "pointsbet",
+          "best_price": 1.27,
+          "mm_min": 26.27,
+          "mm_mu": 10.07,
+          "n_books": 6,
+          "opp_lift": 0.074,
+          "opp_out": "SC1/REB1:Victor Wembanyama",
+          "p_mm": 0.9092,
+          "p_pin": "",
+          "p_wowy": 0.9475,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.6,
+          "wowy_keys": "Kyle Kuzma;Tyler Herro",
+          "wowy_mu": 11.402
+        },
+        "Ryan Rollins|PTS|11.5|WIN": {
+          "best_book": "tabtouch",
+          "best_price": 1.32,
+          "mm_min": 31.13,
+          "mm_mu": 19.175,
+          "n_books": 8,
+          "opp_lift": 0.074,
+          "opp_out": "SC1/REB1:Victor Wembanyama",
+          "p_mm": 0.8761,
+          "p_pin": 0.7509,
+          "p_wowy": 0.9545,
+          "pin_edge_pp": -1.8,
+          "pin_line": 14.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.6,
+          "wowy_keys": "Kyle Kuzma;Tyler Herro",
+          "wowy_mu": 22.963
+        },
+        "Ryan Rollins|PTS|9.5|MM90": {
+          "best_book": "bet365",
+          "best_price": 1.2,
+          "mm_min": 31.13,
+          "mm_mu": 19.175,
+          "n_books": 14,
+          "opp_lift": 0.074,
+          "opp_out": "SC1/REB1:Victor Wembanyama",
+          "p_mm": 0.9392,
+          "p_pin": 0.8577,
+          "p_wowy": 0.9813,
+          "pin_edge_pp": 2.4,
+          "pin_line": 14.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.6,
+          "wowy_keys": "Kyle Kuzma;Tyler Herro",
+          "wowy_mu": 22.963
+        },
+        "Stephon Castle|AST|5.5|FO": {
+          "best_book": "ladbrokes",
+          "best_price": 1.28,
+          "mm_min": 36.37,
+          "mm_mu": 8.92,
+          "n_books": 10,
+          "opp_lift": 0.0,
+          "opp_out": "SC3:Kyle Kuzma;SC1/AST1:Tyler Herro",
+          "p_mm": 0.8344,
+          "p_pin": 0.7156,
+          "p_wowy": 0.7432,
+          "pin_edge_pp": -6.6,
+          "pin_line": 7.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.135,
+          "wowy_keys": "Victor Wembanyama",
+          "wowy_mu": 7.812
+        }
+      },
+      "engine": "nba-session v3.52-p4",
+      "id": "MIL@SAS",
+      "leans": [
+        {
+          "alt": 3.5,
+          "e": 3.3,
+          "f": [
+            "LEAN",
+            "U0",
+            "[ROLE?]",
+            "B2B",
+            "OPP-B2B",
+            "DOG7",
+            "MT-",
+            "C0.72",
+            "Z0.57",
+            "TMO",
+            "OPP-OUT:SC1/REB1",
+            "BK-sportsbet",
+            "TIER-B"
+          ],
+          "gs": 1,
+          "h": "80% (8/10)",
+          "l5": [
+            7,
+            2,
+            4,
+            4,
+            5
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-20",
+              "out": [
+                "Tyler Herro"
+              ]
+            },
+            {
+              "d": "2026-12-18",
+              "out": [
+                "Tyler Herro"
+              ]
+            },
+            null,
+            null,
+            null
+          ],
+          "o": 1.96,
+          "opp": "SAS 8th fewest AST allowed · pace +0.5",
+          "p": "Ousmane Dieng",
+          "pmx": 0.8085,
+          "s": "AST",
+          "st": "0.5",
+          "std": 3.5,
+          "t": "MIL",
+          "tier": "B"
+        },
+        {
+          "alt": 3.5,
+          "e": 3.2,
+          "f": [
+            "LEAN",
+            "U0",
+            "[Std?]",
+            "[ROLE?]",
+            "B2B",
+            "OPP-B2B",
+            "DOG7",
+            "MT+",
+            "C0.93",
+            "Z0.18",
+            "TMO",
+            "PIN-1.6",
+            "OPP-OUT:SC1/REB1",
+            "RET1:Ament",
+            "RU",
+            "BK-ladbrokes",
+            "TIER-B"
+          ],
+          "gs": 2,
+          "h": "70% (7/10)",
+          "l5": [
+            4,
+            4,
+            6,
+            4,
+            4
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-20",
+              "out": [
+                "Tyler Herro"
+              ]
+            },
+            {
+              "d": "2026-12-18",
+              "out": [
+                "Tyler Herro"
+              ]
+            },
+            null,
+            null,
+            null
+          ],
+          "o": 1.75,
+          "opp": "SAS 8th fewest AST allowed · pace +0.5",
+          "p": "Brayden Burries",
+          "pmx": 0.6577,
+          "s": "AST",
+          "st": "1.5",
+          "std": 3.5,
+          "t": "MIL",
+          "tier": "B"
+        },
+        {
+          "alt": 4.5,
+          "e": -4.7,
+          "f": [
+            "LEAN",
+            "U0",
+            "MM90",
+            "PMM0.91",
+            "[ROLE?]",
+            "B2B",
+            "OPP-B2B",
+            "MU-3%",
+            "DOG7",
+            "MT-",
+            "C0.58",
+            "Z0.64",
+            "TMO",
+            "OPP-OUT:SC1/REB1",
+            "TIER-A"
+          ],
+          "gs": 1,
+          "h": "60% (6/10)",
+          "l5": [
+            9,
+            2,
+            12,
+            4,
+            2
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-20",
+              "out": [
+                "Tyler Herro",
+                "Jaime Jaquez Jr."
+              ]
+            },
+            {
+              "d": "2026-12-18",
+              "out": [
+                "Tyler Herro",
+                "Jaime Jaquez Jr."
+              ]
+            },
+            {
+              "d": "2026-12-16",
+              "out": [
+                "Jaime Jaquez Jr."
+              ]
+            },
+            {
+              "d": "2026-12-14",
+              "out": [
+                "Jaime Jaquez Jr."
+              ]
+            },
+            null
+          ],
+          "o": 1.27,
+          "opp": "SAS 1st fewest PTS allowed · pace +0.5",
+          "p": "Ousmane Dieng",
+          "pmx": 0.8686,
+          "s": "PTS",
+          "st": "2.5",
+          "std": 7.5,
+          "t": "MIL",
+          "tier": "A"
+        },
+        {
+          "alt": 4.5,
+          "e": 2.5,
+          "f": [
+            "LEAN",
+            "U0",
+            "MM90",
+            "PMM0.91",
+            "[Std?]",
+            "[ROLE?]",
+            "B2B",
+            "OPP-B2B",
+            "MU-3%",
+            "DOG7",
+            "C0.56",
+            "Z0.77",
+            "TMO",
+            "OPP-OUT:SC1/REB1",
+            "RET2:Trent",
+            "TIER-A"
+          ],
+          "gs": 1,
+          "h": "90% (9/10)",
+          "l5": [
+            1,
+            6,
+            8,
+            10,
+            6
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-20",
+              "out": [
+                "Tyler Herro",
+                "Jaime Jaquez Jr."
+              ]
+            },
+            {
+              "d": "2026-12-18",
+              "out": [
+                "Tyler Herro",
+                "Jaime Jaquez Jr."
+              ]
+            },
+            {
+              "d": "2026-12-16",
+              "out": [
+                "Jaime Jaquez Jr."
+              ]
+            },
+            {
+              "d": "2026-12-14",
+              "out": [
+                "Jaime Jaquez Jr."
+              ]
+            },
+            null
+          ],
+          "o": 1.25,
+          "opp": "SAS 1st fewest PTS allowed · pace +0.5",
+          "p": "AJ Green",
+          "pmx": 0.8651,
+          "s": "PTS",
+          "st": "3.5",
+          "std": 9.5,
+          "t": "MIL",
+          "tier": "A"
+        },
+        {
+          "alt": 9.5,
+          "e": 1.0,
+          "f": [
+            "LEAN",
+            "U0",
+            "MM90",
+            "PMM0.94",
+            "[ROLE?]",
+            "B2B",
+            "OPP-B2B",
+            "MU-3%",
+            "DOG7",
+            "C0.59",
+            "Z0.84",
+            "TMO",
+            "PIN+2.4",
+            "OPP-OUT:SC1/REB1",
+            "RET1:Ament",
+            "BK-sportsbet",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "80% (8/10)",
+          "l5": [
+            24,
+            19,
+            16,
+            24,
+            5
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-20",
+              "out": [
+                "Tyler Herro",
+                "Jaime Jaquez Jr."
+              ]
+            },
+            {
+              "d": "2026-12-18",
+              "out": [
+                "Tyler Herro",
+                "Jaime Jaquez Jr."
+              ]
+            },
+            {
+              "d": "2026-12-16",
+              "out": [
+                "Jaime Jaquez Jr."
+              ]
+            },
+            {
+              "d": "2026-12-14",
+              "out": [
+                "Jaime Jaquez Jr."
+              ]
+            },
+            null
+          ],
+          "o": 1.2,
+          "opp": "SAS 1st fewest PTS allowed · pace +0.5",
+          "p": "Ryan Rollins",
+          "pmx": 0.888,
+          "s": "PTS",
+          "st": "3.5",
+          "std": 15.5,
+          "t": "MIL",
+          "tier": "A"
+        },
+        {
+          "alt": 11.5,
+          "e": -3.8,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:PTS-TOUGH",
+            "[ROLE?]",
+            "B2B",
+            "OPP-B2B",
+            "MU-3%",
+            "DOG7",
+            "MT+",
+            "C0.91",
+            "Z0.20",
+            "TMO",
+            "PIN+0.6",
+            "OPP-OUT:SC1/REB1",
+            "RU",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 2,
+          "h": "60% (6/10)",
+          "l5": [
+            4,
+            16,
+            18,
+            21,
+            14
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-20",
+              "out": [
+                "Tyler Herro",
+                "Jaime Jaquez Jr."
+              ]
+            },
+            {
+              "d": "2026-12-18",
+              "out": [
+                "Tyler Herro",
+                "Jaime Jaquez Jr."
+              ]
+            },
+            {
+              "d": "2026-12-16",
+              "out": [
+                "Jaime Jaquez Jr."
+              ]
+            },
+            {
+              "d": "2026-12-14",
+              "out": [
+                "Jaime Jaquez Jr."
+              ]
+            },
+            null
+          ],
+          "o": 1.3,
+          "opp": "SAS 1st fewest PTS allowed · pace +0.5",
+          "p": "Brayden Burries",
+          "pmx": 0.723,
+          "s": "PTS",
+          "st": "2.5",
+          "std": 16.5,
+          "t": "MIL",
+          "tier": "A"
+        },
+        {
+          "alt": 11.5,
+          "e": -4.9,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:PTS-TOUGH",
+            "[ROLE?]",
+            "B2B",
+            "OPP-B2B",
+            "MU-3%",
+            "DOG7",
+            "C0.72",
+            "Z0.57",
+            "TMO",
+            "PIN-4.2",
+            "OPP-OUT:SC1/REB1",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "70% (7/10)",
+          "l5": [
+            20,
+            27,
+            7,
+            12,
+            13
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-20",
+              "out": [
+                "Tyler Herro",
+                "Jaime Jaquez Jr."
+              ]
+            },
+            {
+              "d": "2026-12-18",
+              "out": [
+                "Tyler Herro",
+                "Jaime Jaquez Jr."
+              ]
+            },
+            {
+              "d": "2026-12-16",
+              "out": [
+                "Jaime Jaquez Jr."
+              ]
+            },
+            {
+              "d": "2026-12-14",
+              "out": [
+                "Jaime Jaquez Jr."
+              ]
+            },
+            null
+          ],
+          "o": 1.3,
+          "opp": "SAS 1st fewest PTS allowed · pace +0.5",
+          "p": "Kel'el Ware",
+          "pmx": 0.8116,
+          "s": "PTS",
+          "st": "2.5",
+          "std": 15.5,
+          "t": "MIL",
+          "tier": "A"
+        },
+        {
+          "alt": 11.5,
+          "e": -3.1,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:PTS-TOUGH",
+            "WIN:PTS|minutes model 10pp+ over price|+",
+            "[ROLE?]",
+            "B2B",
+            "OPP-B2B",
+            "MU-3%",
+            "DOG7",
+            "C0.71",
+            "Z0.59",
+            "TMO",
+            "PIN-1.8",
+            "OPP-OUT:SC1/REB1",
+            "RET1:Ament",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "70% (7/10)",
+          "l5": [
+            24,
+            19,
+            16,
+            24,
+            5
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-20",
+              "out": [
+                "Tyler Herro",
+                "Jaime Jaquez Jr."
+              ]
+            },
+            {
+              "d": "2026-12-18",
+              "out": [
+                "Tyler Herro",
+                "Jaime Jaquez Jr."
+              ]
+            },
+            {
+              "d": "2026-12-16",
+              "out": [
+                "Jaime Jaquez Jr."
+              ]
+            },
+            {
+              "d": "2026-12-14",
+              "out": [
+                "Jaime Jaquez Jr."
+              ]
+            },
+            null
+          ],
+          "o": 1.3,
+          "opp": "SAS 1st fewest PTS allowed · pace +0.5",
+          "p": "Ryan Rollins",
+          "pmx": 0.8144,
+          "s": "PTS",
+          "st": "2.5",
+          "std": 15.5,
+          "t": "MIL",
+          "tier": "A"
+        },
+        {
+          "alt": 6.5,
+          "e": -10.1,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:PTS-TOUGH",
+            "[OUT]",
+            "[ROLE?]",
+            "B2B",
+            "OPP-B2B",
+            "MU-3%",
+            "DOG7",
+            "DNP-LAST",
+            "C1.45",
+            "Z-0.34",
+            "TMO",
+            "OPP-OUT:SC1/REB1",
+            "RET2:Trent",
+            "RU",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 1,
+          "h": "33% (3/9)",
+          "l5": [
+            null,
+            null,
+            null,
+            19,
+            4
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-20",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-18",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-16",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-14",
+              "out": [
+                "Jaime Jaquez Jr."
+              ]
+            },
+            null
+          ],
+          "o": 1.3,
+          "opp": "SAS 1st fewest PTS allowed · pace +0.5",
+          "p": "Nate Ament",
+          "pmx": 0.4061,
+          "s": "PTS",
+          "st": "2.5",
+          "std": 9.5,
+          "t": "MIL",
+          "tier": "A"
+        },
+        {
+          "alt": 5.5,
+          "e": -1.3,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:PTS-TOUGH",
+            "WIN:PTS|minutes model 10pp+ over price|+",
+            "[Std?]",
+            "[ROLE?]",
+            "B2B",
+            "OPP-B2B",
+            "MU-3%",
+            "DOG7",
+            "C0.68",
+            "Z0.55",
+            "TMO",
+            "OPP-OUT:SC1/REB1",
+            "RET2:Trent",
+            "TIER-A"
+          ],
+          "gs": 1,
+          "h": "70% (7/10)",
+          "l5": [
+            1,
+            6,
+            8,
+            10,
+            6
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-20",
+              "out": [
+                "Tyler Herro",
+                "Jaime Jaquez Jr."
+              ]
+            },
+            {
+              "d": "2026-12-18",
+              "out": [
+                "Tyler Herro",
+                "Jaime Jaquez Jr."
+              ]
+            },
+            {
+              "d": "2026-12-16",
+              "out": [
+                "Jaime Jaquez Jr."
+              ]
+            },
+            {
+              "d": "2026-12-14",
+              "out": [
+                "Jaime Jaquez Jr."
+              ]
+            },
+            null
+          ],
+          "o": 1.33,
+          "opp": "SAS 1st fewest PTS allowed · pace +0.5",
+          "p": "AJ Green",
+          "pmx": 0.8103,
+          "s": "PTS",
+          "st": "2.5",
+          "std": 9.5,
+          "t": "MIL",
+          "tier": "A"
+        },
+        {
+          "alt": 5.5,
+          "e": -9.5,
+          "f": [
+            "LEAN",
+            "U0",
+            "FO",
+            "[ROLE?]",
+            "B2B",
+            "OPP-B2B",
+            "MU+5%",
+            "OT-ADJ",
+            "RET-ADJ",
+            "C0.73",
+            "Z0.73",
+            "TMO",
+            "PIN-6.6",
+            "OPP-OUT:SC1/SC3/AST1",
+            "RET2:Harper",
+            "FO:Vassell/Wembanyama",
+            "WIN:AST|Pinnacle disagrees (5pp+)|-",
+            "AVOID",
+            "BK-ladbrokes",
+            "TIER-C"
+          ],
+          "gs": 5,
+          "h": "60% (6/10)",
+          "kout": {
+            "l5": 5,
+            "names": [
+              "De'Aaron Fox"
+            ]
+          },
+          "l5": [
+            9,
+            10,
+            8,
+            14,
+            6
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-20",
+              "out": [
+                "De'Aaron Fox"
+              ]
+            },
+            {
+              "d": "2026-12-18",
+              "out": [
+                "De'Aaron Fox"
+              ]
+            },
+            {
+              "d": "2026-12-16",
+              "out": [
+                "De'Aaron Fox"
+              ]
+            },
+            {
+              "d": "2026-12-15",
+              "out": [
+                "De'Aaron Fox",
+                "Dylan Harper"
+              ]
+            },
+            {
+              "d": "2026-12-13",
+              "ot": 1,
+              "out": [
+                "De'Aaron Fox",
+                "Dylan Harper"
+              ]
+            }
+          ],
+          "o": 1.28,
+          "opp": "MIL 5th most AST allowed · pace +0.5",
+          "p": "Stephon Castle",
+          "pmx": 0.7898,
+          "s": "AST",
+          "st": "2.5",
+          "std": 7.5,
+          "t": "SAS",
+          "tier": "C"
+        },
+        {
+          "alt": 3.5,
+          "e": -7.4,
+          "f": [
+            "LEAN",
+            "U0",
+            "FO",
+            "[Std?]",
+            "[ROLE?]",
+            "B2B",
+            "OPP-B2B",
+            "MU+5%",
+            "C0.75",
+            "Z0.45",
+            "TMO",
+            "PIN-6.3",
+            "OPP-OUT:SC1/SC3/AST1",
+            "FO:Vassell/Wembanyama",
+            "WIN:AST|Pinnacle disagrees (5pp+)|-",
+            "AVOID",
+            "TIER-C"
+          ],
+          "gs": 3,
+          "h": "70% (7/10)",
+          "kout": {
+            "l5": 3,
+            "names": [
+              "De'Aaron Fox"
+            ]
+          },
+          "l5": [
+            7,
+            4,
+            7,
+            null,
+            null
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-20",
+              "out": [
+                "De'Aaron Fox"
+              ]
+            },
+            {
+              "d": "2026-12-18",
+              "out": [
+                "De'Aaron Fox"
+              ]
+            },
+            {
+              "d": "2026-12-16",
+              "out": [
+                "De'Aaron Fox"
+              ]
+            },
+            {
+              "d": "2026-12-15",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-13",
+              "dnp": 1
+            }
+          ],
+          "o": 1.24,
+          "opp": "MIL 5th most AST allowed · pace +0.5",
+          "p": "Dylan Harper",
+          "pmx": 0.7067,
+          "s": "AST",
+          "st": "2.5",
+          "std": 5.5,
+          "t": "SAS",
+          "tier": "C"
+        },
+        {
+          "alt": 2.5,
+          "e": -2.9,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:AST|WOWY lift >= 1.10|+",
+            "[Std?]",
+            "[ROLE?]",
+            "B2B",
+            "OPP-B2B",
+            "DOG7",
+            "MT+",
+            "C0.66",
+            "Z0.86",
+            "TMO",
+            "PIN-4.9",
+            "OPP-OUT:SC1/REB1",
+            "RET1:Ament",
+            "RU",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 2,
+          "h": "80% (8/10)",
+          "l5": [
+            4,
+            4,
+            6,
+            4,
+            4
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-20",
+              "out": [
+                "Tyler Herro"
+              ]
+            },
+            {
+              "d": "2026-12-18",
+              "out": [
+                "Tyler Herro"
+              ]
+            },
+            null,
+            null,
+            null
+          ],
+          "o": 1.3,
+          "opp": "SAS 8th fewest AST allowed · pace +0.5",
+          "p": "Brayden Burries",
+          "pmx": 0.8102,
+          "s": "AST",
+          "st": "2.5",
+          "std": 3.5,
+          "t": "MIL",
+          "tier": "A"
+        }
+      ],
+      "mkt": 223.5,
+      "mkt_o": 1.9,
+      "mkt_u": 1.9,
+      "mx": {
+        "exp_pace": 101.8,
+        "home_spread": -11.5,
+        "lg": {
+          "3PM": 13.2,
+          "AST": 26.0,
+          "PTS": 111.3,
+          "REB": 42.9,
+          "pace": 101.2
+        },
+        "seed": {
+          "MIL": {
+            "conf": "E",
+            "rec": "5-25",
+            "seed": 15
+          },
+          "SAS": {
+            "conf": "W",
+            "rec": "24-7",
+            "seed": 2
+          }
+        },
+        "teams": {
+          "MIL": {
+            "allow100": {
+              "3PM": 14.2,
+              "AST": 27.2,
+              "PTS": 115.5,
+              "REB": 44.7
+            },
+            "allow_rk": {
+              "3PM": 2,
+              "AST": 5,
+              "PTS": 1,
+              "REB": 2
+            },
+            "out": [
+              {
+                "min": 26.4,
+                "name": "Kyle Kuzma",
+                "roles": [
+                  "SC3"
+                ]
+              },
+              {
+                "min": 31.0,
+                "name": "Tyler Herro",
+                "roles": [
+                  "SC1",
+                  "AST1"
+                ]
+              }
+            ],
+            "pace": 101.8,
+            "rk": {
+              "ast": 22,
+              "blk": 19,
+              "dreb": 16,
+              "fg3_pct": 14,
+              "fg3a": 5,
+              "fg3m": 4,
+              "fg_pct": 29,
+              "ft_pct": 25,
+              "fta": 27,
+              "net": 29,
+              "opp_fg3_pct": 23,
+              "opp_fg_pct": 23,
+              "oppg": 30,
+              "oreb": 11,
+              "pace": 8,
+              "pf": 23,
+              "ppg": 24,
+              "reb": 12,
+              "stl": 27,
+              "tov": 20,
+              "ts_pct": 26
+            },
+            "v": {
+              "ast": 25.5,
+              "ats": "14-16-0",
+              "ats_away": "7-7-0",
+              "ats_home": "7-9-0",
+              "ats_l10": "5-5-0",
+              "away": "1-13",
+              "blk": 4.5,
+              "dreb": 31.4,
+              "fg3_pct": 35.8,
+              "fg3a": 42.2,
+              "fg3m": 15.1,
+              "fg_pct": 44.3,
+              "ft_pct": 76.0,
+              "fta": 21.0,
+              "gp": 30,
+              "home": "4-12",
+              "l10": "3-7",
+              "net": -10.6,
+              "opp_fg3_pct": 36.6,
+              "opp_fg_pct": 47.2,
+              "oppg": 120.5,
+              "oreb": 12.5,
+              "ou": "17-13-0",
+              "ou_l10": "7-3-0",
+              "pace": 102.0,
+              "pf": 22.3,
+              "ppg": 109.8,
+              "reb": 43.9,
+              "rec": "5-25",
+              "stl": 7.2,
+              "tov": 15.9,
+              "ts_pct": 55.9
+            }
+          },
+          "SAS": {
+            "allow100": {
+              "3PM": 12.6,
+              "AST": 25.4,
+              "PTS": 107.0,
+              "REB": 43.2
+            },
+            "allow_rk": {
+              "3PM": 24,
+              "AST": 23,
+              "PTS": 30,
+              "REB": 11
+            },
+            "out": [
+              {
+                "min": 32.5,
+                "name": "Victor Wembanyama",
+                "roles": [
+                  "SC1",
+                  "REB1"
+                ]
+              }
+            ],
+            "pace": 101.2,
+            "rk": {
+              "ast": 9,
+              "blk": 1,
+              "dreb": 1,
+              "fg3_pct": 26,
+              "fg3a": 15,
+              "fg3m": 19,
+              "fg_pct": 15,
+              "ft_pct": 7,
+              "fta": 8,
+              "net": 1,
+              "opp_fg3_pct": 16,
+              "opp_fg_pct": 2,
+              "oppg": 2,
+              "oreb": 14,
+              "pace": 16,
+              "pf": 1,
+              "ppg": 6,
+              "reb": 1,
+              "stl": 9,
+              "tov": 3,
+              "ts_pct": 19
+            },
+            "v": {
+              "ast": 27.6,
+              "ats": "13-18-0",
+              "ats_away": "8-8-0",
+              "ats_home": "5-10-0",
+              "ats_l10": "4-6-0",
+              "away": "13-3",
+              "blk": 6.5,
+              "dreb": 35.1,
+              "fg3_pct": 33.7,
+              "fg3a": 37.4,
+              "fg3m": 12.6,
+              "fg_pct": 46.1,
+              "ft_pct": 79.8,
+              "fta": 25.0,
+              "gp": 31,
+              "home": "11-4",
+              "l10": "7-3",
+              "net": 9.3,
+              "opp_fg3_pct": 35.9,
+              "opp_fg_pct": 43.9,
+              "oppg": 105.9,
+              "oreb": 12.0,
+              "ou": "12-19-0",
+              "ou_l10": "4-6-0",
+              "pace": 101.2,
+              "pf": 18.5,
+              "ppg": 115.2,
+              "reb": 47.1,
+              "rec": "24-7",
+              "stl": 8.4,
+              "tov": 12.9,
+              "ts_pct": 57.2
+            }
+          }
+        },
+        "win": {
+          "away": 17.9,
+          "home": 82.1,
+          "src": "market"
+        }
+      },
+      "out": {
+        "MIL": [
+          "Caris LeVert (LeVert (knee) has been ruled out for Monday's game against San Antonio due to left patellar tendinopathy.)",
+          "Jaime Jaquez Jr. (Jaquez (ankle) has been ruled out for Monday's game against the Spurs.)",
+          "Kyle Kuzma (Kuzma (adductor injury management) has been ruled out for Monday's game at San Antonio.)",
+          "Myles Turner (The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.)",
+          "Tyler Herro (Herro (back) has been ruled out for Monday's game against the Spurs.)"
+        ],
+        "SAS": [
+          "De'Aaron Fox (Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports.)",
+          "Devin Vassell (Vassell (hip) will not play in Monday's game against Milwaukee due to right hip tightness, Don Harris of News 4 San Antonio reports.)",
+          "Jayden Quaintance (Quaintance (knee) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.)",
+          "Keldon Johnson (Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.)",
+          "Victor Wembanyama (Wembanyama (rest) has been ruled out for Monday's game against the Bucks, Don Harris of News 4 San Antonio reports.)"
+        ]
+      },
+      "picks": [],
+      "proj": null,
+      "q": {
+        "MIL": [],
+        "SAS": []
+      },
+      "tip": "12:00"
+    },
+    {
+      "abs": {
+        "MIN": [],
+        "PHX": [
+          {
+            "min": 27.8,
+            "name": "Dillon Brooks",
+            "roles": [
+              "SC2"
+            ]
+          }
+        ]
+      },
+      "b2b": [
+        "PHX"
+      ],
+      "box5": {
+        "Ayo Dosunmu": {
+          "gp": 29,
+          "l5": {
+            "ast": 3.8,
+            "blk": 1.0,
+            "fg3": 2.0,
+            "fg3a": 5.6,
+            "fg_pct": 52.5,
+            "fga": 16.0,
+            "fgm": 8.4,
+            "fta": 2.8,
+            "ftm": 2.4,
+            "min": 37.6,
+            "pts": 21.2,
+            "reb": 5.0,
+            "stl": 1.0,
+            "to": 1.4
+          },
+          "n": 5,
+          "season": {
+            "ast": 3.6,
+            "blk": 0.4,
+            "fg3": 2.2,
+            "fg3a": 5.1,
+            "fg_pct": 51.0,
+            "fga": 14.1,
+            "fgm": 7.2,
+            "fta": 2.2,
+            "ftm": 1.9,
+            "min": 33.4,
+            "pts": 18.5,
+            "reb": 4.3,
+            "stl": 1.3,
+            "to": 2.1
+          },
+          "tg": 5
+        },
+        "Dejounte Murray": {
+          "gp": 15,
+          "l5": {
+            "ast": 2.8,
+            "blk": 0.0,
+            "fg3": 0.8,
+            "fg3a": 2.8,
+            "fg_pct": 40.0,
+            "fga": 10.0,
+            "fgm": 4.0,
+            "fta": 1.8,
+            "ftm": 1.2,
+            "min": 24.4,
+            "pts": 10.0,
+            "reb": 3.8,
+            "stl": 0.4,
+            "to": 2.2
+          },
+          "n": 5,
+          "season": {
+            "ast": 3.7,
+            "blk": 0.3,
+            "fg3": 0.9,
+            "fg3a": 2.9,
+            "fg_pct": 42.5,
+            "fga": 10.7,
+            "fgm": 4.5,
+            "fta": 2.6,
+            "ftm": 2.3,
+            "min": 28.2,
+            "pts": 12.2,
+            "reb": 4.1,
+            "stl": 1.2,
+            "to": 2.2
+          },
+          "tg": 5
+        },
+        "Devin Booker": {
+          "gp": 28,
+          "l5": {
+            "ast": 4.0,
+            "blk": 0.0,
+            "fg3": 2.8,
+            "fg3a": 7.0,
+            "fg_pct": 46.2,
+            "fga": 23.4,
+            "fgm": 10.8,
+            "fta": 10.6,
+            "ftm": 8.4,
+            "min": 36.0,
+            "pts": 32.8,
+            "reb": 4.2,
+            "stl": 1.0,
+            "to": 2.0
+          },
+          "n": 5,
+          "season": {
+            "ast": 5.0,
+            "blk": 0.2,
+            "fg3": 2.1,
+            "fg3a": 6.2,
+            "fg_pct": 45.9,
+            "fga": 18.8,
+            "fgm": 8.6,
+            "fta": 7.5,
+            "ftm": 6.6,
+            "min": 35.2,
+            "pts": 26.0,
+            "reb": 3.0,
+            "stl": 1.0,
+            "to": 2.5
+          },
+          "tg": 5
+        },
+        "Jaden McDaniels": {
+          "gp": 28,
+          "l5": {
+            "ast": 5.2,
+            "blk": 1.0,
+            "fg3": 1.2,
+            "fg3a": 3.6,
+            "fg_pct": 50.7,
+            "fga": 13.4,
+            "fgm": 6.8,
+            "fta": 1.2,
+            "ftm": 0.8,
+            "min": 37.2,
+            "pts": 15.6,
+            "reb": 7.0,
+            "stl": 2.0,
+            "to": 2.8
+          },
+          "n": 5,
+          "season": {
+            "ast": 4.0,
+            "blk": 0.9,
+            "fg3": 1.6,
+            "fg3a": 4.2,
+            "fg_pct": 53.1,
+            "fga": 13.5,
+            "fgm": 7.1,
+            "fta": 1.9,
+            "ftm": 1.6,
+            "min": 34.3,
+            "pts": 17.5,
+            "reb": 6.6,
+            "stl": 1.5,
+            "to": 2.4
+          },
+          "tg": 5
+        },
+        "Jordan Goodwin": {
+          "gp": 24,
+          "l5": {
+            "ast": 3.0,
+            "blk": 0.8,
+            "fg3": 1.6,
+            "fg3a": 3.2,
+            "fg_pct": 50.0,
+            "fga": 5.2,
+            "fgm": 2.6,
+            "fta": 0.0,
+            "ftm": 0.0,
+            "min": 22.6,
+            "pts": 6.8,
+            "reb": 3.6,
+            "stl": 1.2,
+            "to": 0.4
+          },
+          "n": 5,
+          "season": {
+            "ast": 2.7,
+            "blk": 0.2,
+            "fg3": 1.7,
+            "fg3a": 4.4,
+            "fg_pct": 40.7,
+            "fga": 7.0,
+            "fgm": 2.8,
+            "fta": 0.5,
+            "ftm": 0.4,
+            "min": 21.1,
+            "pts": 7.8,
+            "reb": 4.4,
+            "stl": 1.2,
+            "to": 0.7
+          },
+          "tg": 5
+        },
+        "Khaman Maluach": {
+          "gp": 28,
+          "l5": {
+            "ast": 1.0,
+            "blk": 0.8,
+            "fg3": 0.0,
+            "fg3a": 0.4,
+            "fg_pct": 67.9,
+            "fga": 5.6,
+            "fgm": 3.8,
+            "fta": 1.6,
+            "ftm": 1.4,
+            "min": 23.4,
+            "pts": 9.0,
+            "reb": 8.0,
+            "stl": 0.6,
+            "to": 1.6
+          },
+          "n": 5,
+          "season": {
+            "ast": 0.9,
+            "blk": 0.9,
+            "fg3": 0.1,
+            "fg3a": 0.4,
+            "fg_pct": 62.0,
+            "fga": 5.1,
+            "fgm": 3.1,
+            "fta": 2.1,
+            "ftm": 1.6,
+            "min": 20.1,
+            "pts": 8.0,
+            "reb": 6.5,
+            "stl": 0.4,
+            "to": 1.2
+          },
+          "tg": 5
+        },
+        "LaMelo Ball": {
+          "gp": 22,
+          "l5": {
+            "ast": 10.7,
+            "blk": 0.0,
+            "fg3": 4.7,
+            "fg3a": 12.0,
+            "fg_pct": 43.3,
+            "fga": 22.3,
+            "fgm": 9.7,
+            "fta": 2.3,
+            "ftm": 2.3,
+            "min": 33.7,
+            "pts": 26.3,
+            "reb": 4.0,
+            "stl": 0.3,
+            "to": 2.3
+          },
+          "n": 3,
+          "season": {
+            "ast": 6.4,
+            "blk": 0.1,
+            "fg3": 3.5,
+            "fg3a": 9.6,
+            "fg_pct": 41.2,
+            "fga": 16.2,
+            "fgm": 6.7,
+            "fta": 2.1,
+            "ftm": 1.7,
+            "min": 29.2,
+            "pts": 18.5,
+            "reb": 4.3,
+            "stl": 1.5,
+            "to": 3.2
+          },
+          "tg": 5
+        },
+        "Miles Bridges": {
+          "gp": 28,
+          "l5": {
+            "ast": 2.0,
+            "blk": 0.2,
+            "fg3": 2.4,
+            "fg3a": 5.2,
+            "fg_pct": 56.5,
+            "fga": 12.4,
+            "fgm": 7.0,
+            "fta": 4.8,
+            "ftm": 4.0,
+            "min": 31.8,
+            "pts": 20.4,
+            "reb": 6.0,
+            "stl": 1.0,
+            "to": 1.8
+          },
+          "n": 5,
+          "season": {
+            "ast": 2.9,
+            "blk": 0.5,
+            "fg3": 1.8,
+            "fg3a": 5.0,
+            "fg_pct": 49.1,
+            "fga": 11.5,
+            "fgm": 5.6,
+            "fta": 2.5,
+            "ftm": 2.0,
+            "min": 29.5,
+            "pts": 15.1,
+            "reb": 6.7,
+            "stl": 1.0,
+            "to": 1.1
+          },
+          "tg": 5
+        },
+        "Rudy Gobert": {
+          "gp": 27,
+          "l5": {
+            "ast": 2.6,
+            "blk": 1.6,
+            "fg3": 0.0,
+            "fg3a": 0.0,
+            "fg_pct": 51.4,
+            "fga": 7.0,
+            "fgm": 3.6,
+            "fta": 5.6,
+            "ftm": 2.8,
+            "min": 33.0,
+            "pts": 10.0,
+            "reb": 9.8,
+            "stl": 0.6,
+            "to": 0.8
+          },
+          "n": 5,
+          "season": {
+            "ast": 2.0,
+            "blk": 1.1,
+            "fg3": 0.0,
+            "fg3a": 0.1,
+            "fg_pct": 51.8,
+            "fga": 6.3,
+            "fgm": 3.3,
+            "fta": 5.1,
+            "ftm": 2.3,
+            "min": 30.3,
+            "pts": 8.8,
+            "reb": 10.0,
+            "stl": 0.6,
+            "to": 1.1
+          },
+          "tg": 5
+        }
+      },
+      "cov": {
+        "players": [
+          11,
+          13
+        ],
+        "skipped": [
+          "Shannon Jr. PTS (no ESPN match)",
+          "Terrence Shannon Jr. PTS (ruled OUT)",
+          "Terrence Shannon Jr. REB (ruled OUT)",
+          "Terrence Shannon Jr. AST (ruled OUT)"
+        ],
+        "stats": [
+          28,
+          32
+        ]
+      },
+      "ctx": "Out TOP3: Dillon Brooks (PHX), Anthony Edwards (MIN); Returning: LaMelo Ball; Depleted: MIN (4 rotation out); missed last game: none. Coverage: evaluated 11 of 13 players (28 of 32 player-stats); skipped: Shannon Jr. PTS (no ESPN match), Terrence Shannon Jr. PTS (ruled OUT), Terrence Shannon Jr. REB (ruled OUT), Terrence Shannon Jr. AST (ruled OUT)",
+      "cx": {
+        "Ayo Dosunmu|AST|2.5|FO": {
+          "best_book": "ladbrokes",
+          "best_price": 1.28,
+          "mm_min": 40.89,
+          "mm_mu": 3.976,
+          "n_books": 8,
+          "opp_lift": 0.0,
+          "opp_out": "SC2:Dillon Brooks",
+          "p_mm": 0.6821,
+          "p_pin": 0.7397,
+          "p_wowy": 0.582,
+          "pin_edge_pp": -4.2,
+          "pin_line": 3.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 3.34
+        },
+        "Dejounte Murray|PTS|9.5|WIN": {
+          "best_book": "tab",
+          "best_price": 1.3,
+          "mm_min": 26.5,
+          "mm_mu": 10.034,
+          "n_books": 14,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.4905,
+          "p_pin": 0.7941,
+          "p_wowy": 0.5882,
+          "pin_edge_pp": 0.0,
+          "pin_line": 14.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.349,
+          "wowy_keys": "Dillon Brooks",
+          "wowy_mu": 11.258
+        },
+        "Devin Booker|PTS|23.5|WIN": {
+          "best_book": "ladbrokes",
+          "best_price": 1.3,
+          "mm_min": 38.78,
+          "mm_mu": 31.183,
+          "n_books": 5,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.7929,
+          "p_pin": 0.7456,
+          "p_wowy": 0.6907,
+          "pin_edge_pp": -2.4,
+          "pin_line": 27.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.094,
+          "wowy_keys": "Dillon Brooks",
+          "wowy_mu": 28.373
+        },
+        "Jaden McDaniels|AST|2.5|FO": {
+          "best_book": "bet365",
+          "best_price": 1.28,
+          "mm_min": 39.96,
+          "mm_mu": 4.942,
+          "n_books": 8,
+          "opp_lift": 0.0,
+          "opp_out": "SC2:Dillon Brooks",
+          "p_mm": 0.8549,
+          "p_pin": 0.7282,
+          "p_wowy": 0.7661,
+          "pin_edge_pp": -5.3,
+          "pin_line": 3.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 4.152
+        },
+        "Jordan Goodwin|PTS|4.5|WIN": {
+          "best_book": "tab",
+          "best_price": 1.32,
+          "mm_min": 24.66,
+          "mm_mu": 7.652,
+          "n_books": 9,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.6711,
+          "p_pin": "",
+          "p_wowy": 0.7337,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.348,
+          "wowy_keys": "Dillon Brooks",
+          "wowy_mu": 8.58
+        },
+        "Khaman Maluach|PTS|5.5|WIN": {
+          "best_book": "ladbrokes",
+          "best_price": 1.3,
+          "mm_min": 25.68,
+          "mm_mu": 9.385,
+          "n_books": 5,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.7634,
+          "p_pin": 0.7646,
+          "p_wowy": 0.7448,
+          "pin_edge_pp": -0.5,
+          "pin_line": 8.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.166,
+          "wowy_keys": "Dillon Brooks",
+          "wowy_mu": 9.101
+        },
+        "Khaman Maluach|REB|6.5|lean": {
+          "best_book": "bet365",
+          "best_price": 1.83,
+          "mm_min": 25.68,
+          "mm_mu": 8.986,
+          "n_books": 9,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.7584,
+          "p_pin": 0.5606,
+          "p_wowy": 0.7184,
+          "pin_edge_pp": -2.4,
+          "pin_line": 7.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.086,
+          "wowy_keys": "Dillon Brooks",
+          "wowy_mu": 8.567
+        },
+        "LaMelo Ball|AST|5.5|FO": {
+          "best_book": "",
+          "best_price": "",
+          "mm_min": 34.93,
+          "mm_mu": 7.714,
+          "n_books": 0,
+          "opp_lift": 0.0,
+          "opp_out": "SC2:Dillon Brooks",
+          "p_mm": 0.6811,
+          "p_pin": 0.6685,
+          "p_wowy": 0.5542,
+          "pin_edge_pp": -9.5,
+          "pin_line": 7.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 6.481
+        },
+        "Miles Bridges|PTS|11.5|WIN": {
+          "best_book": "tabtouch",
+          "best_price": 1.34,
+          "mm_min": 33.57,
+          "mm_mu": 19.523,
+          "n_books": 8,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.9178,
+          "p_pin": 0.7505,
+          "p_wowy": 0.8541,
+          "pin_edge_pp": -1.3,
+          "pin_line": 15.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.079,
+          "wowy_keys": "Dillon Brooks",
+          "wowy_mu": 17.52
+        },
+        "Miles Bridges|REB|4.5|WIN": {
+          "best_book": "tabtouch",
+          "best_price": 1.33,
+          "mm_min": 33.57,
+          "mm_mu": 6.314,
+          "n_books": 8,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.7427,
+          "p_pin": 0.7127,
+          "p_wowy": 0.6373,
+          "pin_edge_pp": -5.7,
+          "pin_line": 6.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 0.998,
+          "wowy_keys": "Dillon Brooks",
+          "wowy_mu": 5.533
+        },
+        "Rudy Gobert|PTS|6.5|WIN": {
+          "best_book": "ladbrokes",
+          "best_price": 1.26,
+          "mm_min": 35.9,
+          "mm_mu": 11.223,
+          "n_books": 3,
+          "opp_lift": 0.074,
+          "opp_out": "SC2:Dillon Brooks",
+          "p_mm": 0.8818,
+          "p_pin": 0.7892,
+          "p_wowy": 0.7698,
+          "pin_edge_pp": -0.4,
+          "pin_line": 10.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 9.429
+        }
+      },
+      "engine": "nba-session v3.52-p4",
+      "id": "PHX@MIN",
+      "leans": [
+        {
+          "alt": 6.5,
+          "e": 3.6,
+          "f": [
+            "LEAN",
+            "U0",
+            "CUSH",
+            "[Std?]",
+            "[ROLE?]",
+            "B2B",
+            "DOG7",
+            "C0.81",
+            "Z0.77",
+            "TMO",
+            "PIN-2.4",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "80% (8/10)",
+          "l5": [
+            6,
+            12,
+            7,
+            10,
+            5
+          ],
+          "o": 1.71,
+          "opp": "MIN 4th fewest REB allowed · pace +0.4",
+          "p": "Khaman Maluach",
+          "pmx": 0.7279,
+          "s": "REB",
+          "st": "2.5",
+          "std": 6.5,
+          "t": "PHX",
+          "tier": "B"
+        },
+        {
+          "alt": 23.5,
+          "e": -6.0,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:PTS-TOUGH",
+            "[ROLE?]",
+            "B2B",
+            "MU-3%",
+            "DOG7",
+            "C0.86",
+            "Z0.47",
+            "TMO",
+            "PIN-2.4",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "60% (6/10)",
+          "l5": [
+            35,
+            34,
+            40,
+            33,
+            22
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-20",
+              "out": [
+                "Dillon Brooks"
+              ]
+            },
+            null,
+            null,
+            null,
+            null
+          ],
+          "o": 1.3,
+          "opp": "MIN 3rd fewest PTS allowed · pace +0.4",
+          "p": "Devin Booker",
+          "pmx": 0.7284,
+          "s": "PTS",
+          "st": "3.5",
+          "std": 28.5,
+          "t": "PHX",
+          "tier": "A"
+        },
+        {
+          "alt": 11.5,
+          "e": 2.4,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:PTS-TOUGH",
+            "WIN:PTS|L10 rate >= 90%|+",
+            "WIN:PTS|minutes model 10pp+ over price|+",
+            "[ROLE?]",
+            "B2B",
+            "MU-3%",
+            "DOG7",
+            "MT+",
+            "C0.69",
+            "Z0.97",
+            "TMO",
+            "PIN-1.3",
+            "RET2:Kennard",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "90% (9/10)",
+          "l5": [
+            19,
+            26,
+            12,
+            19,
+            26
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-20",
+              "out": [
+                "Dillon Brooks"
+              ]
+            },
+            null,
+            null,
+            null,
+            null
+          ],
+          "o": 1.31,
+          "opp": "MIN 3rd fewest PTS allowed · pace +0.4",
+          "p": "Miles Bridges",
+          "pmx": 0.8672,
+          "s": "PTS",
+          "st": "3.5",
+          "std": 15.5,
+          "t": "PHX",
+          "tier": "A"
+        },
+        {
+          "alt": 9.5,
+          "e": -9.8,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:PTS-TOUGH",
+            "[ROLE?]",
+            "B2B",
+            "MU-3%",
+            "DOG7",
+            "C1.06",
+            "Z-0.18",
+            "TMO",
+            "PIN±0.0",
+            "RU",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 3,
+          "h": "40% (4/10)",
+          "l5": [
+            15,
+            9,
+            7,
+            11,
+            8
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-20",
+              "out": [
+                "Dillon Brooks"
+              ]
+            },
+            null,
+            null,
+            null,
+            null
+          ],
+          "o": 1.26,
+          "opp": "MIN 3rd fewest PTS allowed · pace +0.4",
+          "p": "Dejounte Murray",
+          "pmx": 0.4974,
+          "s": "PTS",
+          "st": "3.5",
+          "std": 14.5,
+          "t": "PHX",
+          "tier": "A"
+        },
+        {
+          "alt": 6.5,
+          "e": 2.3,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:PTS|L10 rate >= 90%|+",
+            "[ROLE?]",
+            "OPP-B2B",
+            "RET-ADJ",
+            "C0.69",
+            "Z1.29",
+            "TMO",
+            "PIN-0.4",
+            "OPP-OUT:SC2",
+            "RET2:Ball",
+            "FO:Hyland",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "90% (9/10)",
+          "l5": [
+            13,
+            5,
+            9,
+            12,
+            11
+          ],
+          "l5x": [
+            null,
+            null,
+            null,
+            {
+              "d": "2026-12-12",
+              "out": [
+                "LaMelo Ball"
+              ]
+            },
+            {
+              "d": "2026-12-10",
+              "out": [
+                "LaMelo Ball"
+              ]
+            }
+          ],
+          "o": 1.26,
+          "opp": "PHX 11th most PTS allowed · pace +0.4",
+          "p": "Rudy Gobert",
+          "pmx": 0.836,
+          "s": "PTS",
+          "st": "4",
+          "std": 10.5,
+          "t": "MIN",
+          "tier": "A"
+        },
+        {
+          "alt": 5.5,
+          "e": -8.7,
+          "f": [
+            "LEAN",
+            "U0",
+            "FO",
+            "[Std?]",
+            "[ROLE?]",
+            "OPP-B2B",
+            "C0.84",
+            "Z0.23",
+            "TMO",
+            "PIN-9.5",
+            "OPP-OUT:SC2",
+            "FO:Hyland",
+            "WIN:AST|Pinnacle disagrees (5pp+)|-",
+            "AVOID",
+            "TIER-C"
+          ],
+          "gs": 3,
+          "h": "70% (7/10)",
+          "l5": [
+            8,
+            17,
+            7,
+            null,
+            null
+          ],
+          "l5x": [
+            null,
+            null,
+            null,
+            {
+              "d": "2026-12-12",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-10",
+              "dnp": 1
+            }
+          ],
+          "o": 1.31,
+          "opp": "PHX 12th fewest AST allowed · pace +0.4",
+          "p": "LaMelo Ball",
+          "pmx": 0.6413,
+          "s": "AST",
+          "st": "3",
+          "std": 7.5,
+          "t": "MIN",
+          "tier": "C"
+        },
+        {
+          "alt": 5.5,
+          "e": -4.6,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:PTS-TOUGH",
+            "[ROLE?]",
+            "B2B",
+            "MU-3%",
+            "DOG7",
+            "C0.69",
+            "Z0.51",
+            "TMO",
+            "PIN-0.5",
+            "RET2:Kennard",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "60% (6/10)",
+          "l5": [
+            4,
+            14,
+            15,
+            12,
+            0
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-20",
+              "out": [
+                "Dillon Brooks"
+              ]
+            },
+            null,
+            null,
+            null,
+            null
+          ],
+          "o": 1.3,
+          "opp": "MIN 3rd fewest PTS allowed · pace +0.4",
+          "p": "Khaman Maluach",
+          "pmx": 0.746,
+          "s": "PTS",
+          "st": "3.5",
+          "std": 8.5,
+          "t": "PHX",
+          "tier": "A"
+        },
+        {
+          "alt": 4.5,
+          "e": -3.5,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:REB|underdog by 7+|+",
+            "[Std?]",
+            "[ROLE?]",
+            "B2B",
+            "DOG7",
+            "MT+",
+            "C0.79",
+            "Z0.70",
+            "TMO",
+            "PIN-5.7",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "80% (8/10)",
+          "l5": [
+            6,
+            5,
+            5,
+            8,
+            6
+          ],
+          "o": 1.3,
+          "opp": "MIN 4th fewest REB allowed · pace +0.4",
+          "p": "Miles Bridges",
+          "pmx": 0.6999,
+          "s": "REB",
+          "st": "3.5",
+          "std": 5.5,
+          "t": "PHX",
+          "tier": "A"
+        },
+        {
+          "alt": 4.5,
+          "e": -2.0,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:PTS-TOUGH",
+            "[ROLE?]",
+            "B2B",
+            "MU-3%",
+            "DOG7",
+            "C0.70",
+            "Z0.36",
+            "TMO",
+            "RET2:Kennard",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 0,
+          "h": "70% (7/10)",
+          "l5": [
+            12,
+            6,
+            6,
+            0,
+            10
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-20",
+              "out": [
+                "Dillon Brooks"
+              ]
+            },
+            null,
+            null,
+            null,
+            null
+          ],
+          "o": 1.28,
+          "opp": "MIN 3rd fewest PTS allowed · pace +0.4",
+          "p": "Jordan Goodwin",
+          "pmx": 0.6645,
+          "s": "PTS",
+          "st": "3.5",
+          "std": 8.5,
+          "t": "PHX",
+          "tier": "A"
+        },
+        {
+          "alt": 2.5,
+          "e": -10.1,
+          "f": [
+            "LEAN",
+            "U0",
+            "FO",
+            "[Std?]",
+            "[ROLE?]",
+            "OPP-B2B",
+            "RET-ADJ",
+            "C0.75",
+            "Z0.37",
+            "TMO",
+            "RET",
+            "PIN-4.2",
+            "OPP-OUT:SC2",
+            "RET2:Ball",
+            "FO:Hyland",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "50% (5/10)",
+          "l5": [
+            4,
+            3,
+            2,
+            8,
+            2
+          ],
+          "l5x": [
+            null,
+            null,
+            null,
+            {
+              "d": "2026-12-12",
+              "out": [
+                "LaMelo Ball"
+              ]
+            },
+            {
+              "d": "2026-12-10",
+              "out": [
+                "LaMelo Ball"
+              ]
+            }
+          ],
+          "o": 1.28,
+          "opp": "PHX 12th fewest AST allowed · pace +0.4",
+          "p": "Ayo Dosunmu",
+          "pmx": 0.6507,
+          "s": "AST",
+          "st": "3",
+          "std": 3.5,
+          "t": "MIN",
+          "tier": "A"
+        },
+        {
+          "alt": 2.5,
+          "e": -6.0,
+          "f": [
+            "LEAN",
+            "U0",
+            "FO",
+            "[Std?]",
+            "[ROLE?]",
+            "OPP-B2B",
+            "RET-ADJ",
+            "MT+",
+            "C0.61",
+            "Z0.85",
+            "TMO",
+            "PIN-5.3",
+            "OPP-OUT:SC2",
+            "FO:Hyland",
+            "WIN:AST|Pinnacle disagrees (5pp+)|-",
+            "AVOID",
+            "BK-ladbrokes",
+            "TIER-C"
+          ],
+          "gs": 5,
+          "h": "70% (7/10)",
+          "l5": [
+            4,
+            4,
+            7,
+            4,
+            7
+          ],
+          "l5x": [
+            null,
+            null,
+            null,
+            {
+              "d": "2026-12-12",
+              "out": [
+                "LaMelo Ball"
+              ]
+            },
+            {
+              "d": "2026-12-10",
+              "out": [
+                "LaMelo Ball"
+              ]
+            }
+          ],
+          "o": 1.28,
+          "opp": "PHX 12th fewest AST allowed · pace +0.4",
+          "p": "Jaden McDaniels",
+          "pmx": 0.8213,
+          "s": "AST",
+          "st": "3",
+          "std": 3.5,
+          "t": "MIN",
+          "tier": "C"
+        }
+      ],
+      "mkt": 219.5,
+      "mkt_o": 1.9,
+      "mkt_u": 1.9,
+      "mx": {
+        "exp_pace": 101.7,
+        "home_spread": -8.5,
+        "lg": {
+          "3PM": 13.2,
+          "AST": 26.0,
+          "PTS": 111.3,
+          "REB": 42.9,
+          "pace": 101.2
+        },
+        "seed": {
+          "MIN": {
+            "conf": "W",
+            "rec": "20-9",
+            "seed": 4
+          },
+          "PHX": {
+            "conf": "W",
+            "rec": "14-14",
+            "seed": 11
+          }
+        },
+        "teams": {
+          "MIN": {
+            "allow100": {
+              "3PM": 12.3,
+              "AST": 24.3,
+              "PTS": 107.5,
+              "REB": 41.6
+            },
+            "allow_rk": {
+              "3PM": 29,
+              "AST": 29,
+              "PTS": 28,
+              "REB": 27
+            },
+            "out": [],
+            "pace": 102.2,
+            "rk": {
+              "ast": 18,
+              "blk": 10,
+              "dreb": 2,
+              "fg3_pct": 1,
+              "fg3a": 18,
+              "fg3m": 14,
+              "fg_pct": 4,
+              "ft_pct": 30,
+              "fta": 11,
+              "net": 4,
+              "opp_fg3_pct": 9,
+              "opp_fg_pct": 6,
+              "oppg": 5,
+              "oreb": 7,
+              "pace": 6,
+              "pf": 15,
+              "ppg": 4,
+              "reb": 3,
+              "stl": 9,
+              "tov": 18,
+              "ts_pct": 7
+            },
+            "v": {
+              "ast": 25.8,
+              "ats": "18-11-0",
+              "ats_away": "10-3-0",
+              "ats_home": "8-8-0",
+              "ats_l10": "3-7-0",
+              "away": "10-3",
+              "blk": 5.2,
+              "dreb": 33.4,
+              "fg3_pct": 38.7,
+              "fg3a": 36.3,
+              "fg3m": 14.0,
+              "fg_pct": 48.0,
+              "ft_pct": 68.5,
+              "fta": 24.8,
+              "gp": 29,
+              "home": "10-6",
+              "l10": "6-4",
+              "net": 7.5,
+              "opp_fg3_pct": 34.9,
+              "opp_fg_pct": 44.4,
+              "oppg": 108.5,
+              "oreb": 12.8,
+              "ou": "13-16-0",
+              "ou_l10": "6-4-0",
+              "pace": 102.6,
+              "pf": 21.4,
+              "ppg": 116.0,
+              "reb": 46.2,
+              "rec": "20-9",
+              "stl": 8.4,
+              "tov": 15.7,
+              "ts_pct": 58.3
+            }
+          },
+          "PHX": {
+            "allow100": {
+              "3PM": 13.3,
+              "AST": 25.9,
+              "PTS": 112.4,
+              "REB": 43.5
+            },
+            "allow_rk": {
+              "3PM": 15,
+              "AST": 19,
+              "PTS": 11,
+              "REB": 9
+            },
+            "out": [
+              {
+                "min": 27.8,
+                "name": "Dillon Brooks",
+                "roles": [
+                  "SC2"
+                ]
+              }
+            ],
+            "pace": 100.7,
+            "rk": {
+              "ast": 21,
+              "blk": 30,
+              "dreb": 29,
+              "fg3_pct": 8,
+              "fg3a": 22,
+              "fg3m": 19,
+              "fg_pct": 6,
+              "ft_pct": 21,
+              "fta": 22,
+              "net": 18,
+              "opp_fg3_pct": 27,
+              "opp_fg_pct": 16,
+              "oppg": 18,
+              "oreb": 16,
+              "pace": 22,
+              "pf": 11,
+              "ppg": 18,
+              "reb": 25,
+              "stl": 18,
+              "tov": 10,
+              "ts_pct": 12
+            },
+            "v": {
+              "ast": 25.6,
+              "ats": "11-17-0",
+              "ats_away": "6-7-0",
+              "ats_home": "5-10-0",
+              "ats_l10": "4-6-0",
+              "away": "7-6",
+              "blk": 3.5,
+              "dreb": 29.6,
+              "fg3_pct": 36.5,
+              "fg3a": 34.6,
+              "fg3m": 12.6,
+              "fg_pct": 47.3,
+              "ft_pct": 77.1,
+              "fta": 22.0,
+              "gp": 28,
+              "home": "7-8",
+              "l10": "5-5",
+              "net": -0.9,
+              "opp_fg3_pct": 37.1,
+              "opp_fg_pct": 46.7,
+              "oppg": 113.7,
+              "oreb": 11.7,
+              "ou": "15-13-0",
+              "ou_l10": "6-4-0",
+              "pace": 100.5,
+              "pf": 20.8,
+              "ppg": 112.9,
+              "reb": 41.3,
+              "rec": "14-14",
+              "stl": 7.8,
+              "tov": 14.3,
+              "ts_pct": 57.8
+            }
+          }
+        },
+        "win": {
+          "away": 24.8,
+          "home": 75.2,
+          "src": "market"
+        }
+      },
+      "out": {
+        "MIN": [
+          "Anthony Edwards (Edwards (knee) has been ruled out for Monday's game against the Suns.)",
+          "Bones Hyland (Hyland (ankle) has been ruled out for Monday's game against the Suns.)",
+          "Donte DiVincenzo (Head coach Chris Finch said DiVincenzo (Achilles) was a full participant in Sunday's practice, Jack Azoulay-Haron of ClutchPoints.com reports.)",
+          "Joan Beringer (Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days.)",
+          "Terrence Shannon Jr. (Shannon (wrist) is questionable for Monday's game against Phoenix.)"
+        ],
+        "PHX": [
+          "Collin Gillespie (Gillespie (ankle) is listed as doubtful for Monday's game at Minnesota.)",
+          "Dillon Brooks (Brooks (knee) has been ruled out for Monday's game at Minnesota.)",
+          "Koa Peat (Peat (ankle) has been ruled out for Monday's game against Minnesota due to left ankle bone edema.)",
+          "Mark Williams (Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.)"
+        ]
+      },
+      "picks": [],
+      "proj": null,
+      "q": {
+        "MIN": [],
+        "PHX": []
+      },
+      "ret": {
+        "MIN": [
+          "LaMelo Ball"
+        ]
+      },
+      "tip": "12:00"
     }
   ],
-  "generated": "2026-12-21T23:05:02Z",
+  "generated": "2026-12-21T23:30:02Z",
   "totals": [
     [
       "NYK@CLE",
@@ -6585,6 +10673,21 @@
       "POR@BKN",
       null,
       220.5
+    ],
+    [
+      "MEM@NOP",
+      null,
+      228.5
+    ],
+    [
+      "MIL@SAS",
+      null,
+      223.5
+    ],
+    [
+      "PHX@MIN",
+      null,
+      219.5
     ]
   ],
   "tz": "Melbourne time (AEDT)"
