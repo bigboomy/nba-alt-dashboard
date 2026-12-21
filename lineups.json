@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-21T23:25:02Z",
+ "generated": "2026-12-21T23:30:02Z",
  "date": "2026-12-21",
  "teams": {
   "CLE": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Donovan Mitchell",
     "Sam Merrill",
@@ -11,7 +11,7 @@
     "Evan Mobley",
     "Jarrett Allen"
    ],
-   "at": "2026-12-21T22:30:02Z"
+   "at": "2026-12-21T23:30:02Z"
   },
   "NYK": {
    "confirmed": false,
@@ -111,7 +111,80 @@
     "Donovan Clingan"
    ],
    "at": "2026-12-21T23:05:02Z"
+  },
+  "MEM": {
+   "confirmed": false,
+   "starters": [
+    "Cedric Coward",
+    "Jaylen Wells",
+    "Cam Spencer",
+    "Cameron Boozer",
+    "Zach Edey"
+   ],
+   "at": "2026-12-21T23:30:02Z"
+  },
+  "NOP": {
+   "confirmed": false,
+   "starters": [
+    "Jalen Green",
+    "Michael Porter Jr.",
+    "Jeremiah Fears",
+    "Zion Williamson",
+    "Yves Missi"
+   ],
+   "at": "2026-12-21T23:30:02Z"
+  },
+  "MIL": {
+   "confirmed": false,
+   "starters": [
+    "Brayden Burries",
+    "AJ Green",
+    "Ryan Rollins",
+    "Pete Nance",
+    "Kel'el Ware"
+   ],
+   "at": "2026-12-21T23:30:02Z"
+  },
+  "SAS": {
+   "confirmed": false,
+   "starters": [
+    "Stephon Castle",
+    "Julian Champagnie",
+    "Dylan Harper",
+    "Carter Bryant",
+    "Luke Kornet"
+   ],
+   "at": "2026-12-21T23:30:02Z"
+  },
+  "MIN": {
+   "confirmed": false,
+   "starters": [
+    "Ayo Dosunmu",
+    "Jonathan Kuminga",
+    "LaMelo Ball",
+    "Jaden McDaniels",
+    "Rudy Gobert"
+   ],
+   "at": "2026-12-21T23:30:02Z"
+  },
+  "PHX": {
+   "confirmed": false,
+   "starters": [
+    "Devin Booker",
+    "Ryan Dunn",
+    "Dejounte Murray",
+    "Miles Bridges",
+    "Khaman Maluach"
+   ],
+   "at": "2026-12-21T23:30:02Z"
   }
  },
- "items": {}
+ "items": {
+  "Donovan Mitchell|CLE": 1,
+  "James Harden|CLE": 1,
+  "Jarrett Allen|CLE": 1,
+  "Sam Merrill|CLE": 1,
+  "Evan Mobley|CLE": 1,
+  "Meleek Thomas|CLE": 0
+ }
 }
