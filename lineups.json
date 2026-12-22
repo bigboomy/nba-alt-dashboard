@@ -1,28 +1,28 @@
 {
- "generated": "2026-12-22T23:30:02Z",
+ "generated": "2026-12-22T23:40:02Z",
  "date": "2026-12-22",
  "teams": {
   "TOR": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Jamal Shead",
-    "RJ Barrett",
     "Immanuel Quickley",
+    "RJ Barrett",
+    "Jamal Shead",
     "Allen Graves",
     "Collin Murray-Boyles"
    ],
-   "at": "2026-12-22T22:50:02Z"
+   "at": "2026-12-22T23:40:02Z"
   },
   "WAS": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Kyshawn George",
     "AJ Dybantsa",
+    "Kyshawn George",
     "Trae Young",
     "Anthony Davis",
     "Alex Sarr"
    ],
-   "at": "2026-12-22T22:30:02Z"
+   "at": "2026-12-22T23:40:02Z"
   },
   "DET": {
    "confirmed": false,
@@ -47,5 +47,15 @@
    "at": "2026-12-22T23:30:02Z"
   }
  },
- "items": {}
+ "items": {
+  "Jakob Poeltl|TOR": 0,
+  "Immanuel Quickley|TOR": 1,
+  "Jamison Battle|TOR": 0,
+  "Collin Murray-Boyles|TOR": 1,
+  "Trae Young|WAS": 1,
+  "AJ Dybantsa|WAS": 1,
+  "Will Riley|WAS": 0,
+  "Alexandre Sarr|WAS": 1,
+  "Anthony Davis|WAS": 1
+ }
 }
