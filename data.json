@@ -13162,9 +13162,1258 @@
         ]
       },
       "tip": "14:00"
+    },
+    {
+      "abs": {
+        "DEN": [],
+        "LAC": [
+          {
+            "min": 31.1,
+            "name": "Darius Garland",
+            "roles": [
+              "SC1",
+              "AST1"
+            ]
+          }
+        ]
+      },
+      "b2b": [
+        "LAC"
+      ],
+      "box5": {
+        "Aaron Gordon": {
+          "gp": 23,
+          "l5": {
+            "ast": 3.2,
+            "blk": 0.8,
+            "fg3": 0.6,
+            "fg3a": 1.6,
+            "fg_pct": 41.7,
+            "fga": 4.8,
+            "fgm": 2.0,
+            "fta": 0.8,
+            "ftm": 0.8,
+            "min": 24.6,
+            "pts": 5.4,
+            "reb": 4.8,
+            "stl": 0.8,
+            "to": 0.4
+          },
+          "n": 5,
+          "season": {
+            "ast": 2.4,
+            "blk": 0.5,
+            "fg3": 0.9,
+            "fg3a": 3.3,
+            "fg_pct": 42.8,
+            "fga": 8.1,
+            "fgm": 3.5,
+            "fta": 2.8,
+            "ftm": 2.2,
+            "min": 28.2,
+            "pts": 10.0,
+            "reb": 4.9,
+            "stl": 0.8,
+            "to": 1.0
+          }
+        },
+        "Brandon Ingram": {
+          "gp": 11,
+          "l5": {
+            "ast": 4.0,
+            "blk": 0.4,
+            "fg3": 1.4,
+            "fg3a": 3.2,
+            "fg_pct": 49.1,
+            "fga": 11.0,
+            "fgm": 5.4,
+            "fta": 4.0,
+            "ftm": 3.6,
+            "min": 28.2,
+            "pts": 15.8,
+            "reb": 4.2,
+            "stl": 0.4,
+            "to": 3.2
+          },
+          "n": 5,
+          "season": {
+            "ast": 4.4,
+            "blk": 0.6,
+            "fg3": 1.4,
+            "fg3a": 4.3,
+            "fg_pct": 42.7,
+            "fga": 14.3,
+            "fgm": 6.1,
+            "fta": 4.2,
+            "ftm": 3.6,
+            "min": 29.7,
+            "pts": 17.2,
+            "reb": 5.0,
+            "stl": 0.9,
+            "to": 3.1
+          },
+          "tg": 5
+        },
+        "Cameron Johnson": {
+          "gp": 23,
+          "l5": {
+            "ast": 2.2,
+            "blk": 0.4,
+            "fg3": 2.0,
+            "fg3a": 5.6,
+            "fg_pct": 42.2,
+            "fga": 9.0,
+            "fgm": 3.8,
+            "fta": 2.0,
+            "ftm": 1.8,
+            "min": 25.2,
+            "pts": 11.4,
+            "reb": 3.4,
+            "stl": 1.6,
+            "to": 0.6
+          },
+          "n": 5,
+          "season": {
+            "ast": 2.3,
+            "blk": 0.2,
+            "fg3": 2.0,
+            "fg3a": 5.7,
+            "fg_pct": 43.4,
+            "fga": 9.9,
+            "fgm": 4.3,
+            "fta": 1.9,
+            "ftm": 1.5,
+            "min": 28.2,
+            "pts": 12.1,
+            "reb": 3.4,
+            "stl": 1.3,
+            "to": 1.2
+          },
+          "tg": 5
+        },
+        "Christian Braun": {
+          "gp": 25,
+          "l5": {
+            "ast": 2.8,
+            "blk": 0.0,
+            "fg3": 1.4,
+            "fg3a": 3.8,
+            "fg_pct": 50.0,
+            "fga": 7.6,
+            "fgm": 3.8,
+            "fta": 2.4,
+            "ftm": 1.6,
+            "min": 31.4,
+            "pts": 10.6,
+            "reb": 4.2,
+            "stl": 1.0,
+            "to": 2.0
+          },
+          "n": 5,
+          "season": {
+            "ast": 2.6,
+            "blk": 0.3,
+            "fg3": 1.6,
+            "fg3a": 4.4,
+            "fg_pct": 50.2,
+            "fga": 9.6,
+            "fgm": 4.8,
+            "fta": 1.8,
+            "ftm": 1.5,
+            "min": 33.0,
+            "pts": 12.8,
+            "reb": 4.5,
+            "stl": 1.6,
+            "to": 1.2
+          },
+          "tg": 5
+        },
+        "Derrick Jones Jr.": {
+          "gp": 25,
+          "l5": {
+            "ast": 1.0,
+            "blk": 0.2,
+            "fg3": 1.2,
+            "fg3a": 2.6,
+            "fg_pct": 57.1,
+            "fga": 7.0,
+            "fgm": 4.0,
+            "fta": 2.0,
+            "ftm": 1.0,
+            "min": 25.6,
+            "pts": 10.2,
+            "reb": 4.0,
+            "stl": 1.4,
+            "to": 1.2
+          },
+          "n": 5,
+          "season": {
+            "ast": 1.1,
+            "blk": 0.8,
+            "fg3": 1.5,
+            "fg3a": 3.5,
+            "fg_pct": 53.8,
+            "fga": 7.4,
+            "fgm": 4.0,
+            "fta": 2.2,
+            "ftm": 1.4,
+            "min": 27.6,
+            "pts": 10.9,
+            "reb": 4.4,
+            "stl": 1.1,
+            "to": 1.1
+          },
+          "tg": 5
+        },
+        "Keaton Wagler": {
+          "gp": 27,
+          "l5": {
+            "ast": 1.8,
+            "blk": 0.0,
+            "fg3": 1.4,
+            "fg3a": 4.6,
+            "fg_pct": 35.8,
+            "fga": 10.6,
+            "fgm": 3.8,
+            "fta": 3.8,
+            "ftm": 3.0,
+            "min": 22.2,
+            "pts": 12.0,
+            "reb": 4.0,
+            "stl": 1.2,
+            "to": 0.8
+          },
+          "n": 5,
+          "season": {
+            "ast": 2.4,
+            "blk": 0.1,
+            "fg3": 1.3,
+            "fg3a": 4.1,
+            "fg_pct": 34.6,
+            "fga": 8.6,
+            "fgm": 3.0,
+            "fta": 4.7,
+            "ftm": 4.1,
+            "min": 21.3,
+            "pts": 11.4,
+            "reb": 3.3,
+            "stl": 0.7,
+            "to": 1.6
+          },
+          "tg": 5
+        },
+        "Max Strus": {
+          "gp": 21,
+          "l5": {
+            "ast": 1.2,
+            "blk": 0.0,
+            "fg3": 2.4,
+            "fg3a": 6.4,
+            "fg_pct": 38.1,
+            "fga": 8.4,
+            "fgm": 3.2,
+            "fta": 0.2,
+            "ftm": 0.0,
+            "min": 25.4,
+            "pts": 8.8,
+            "reb": 4.6,
+            "stl": 0.2,
+            "to": 1.0
+          },
+          "n": 5,
+          "season": {
+            "ast": 2.8,
+            "blk": 0.0,
+            "fg3": 2.0,
+            "fg3a": 5.6,
+            "fg_pct": 35.6,
+            "fga": 7.6,
+            "fgm": 2.7,
+            "fta": 0.8,
+            "ftm": 0.7,
+            "min": 24.8,
+            "pts": 8.1,
+            "reb": 4.1,
+            "stl": 0.7,
+            "to": 1.1
+          },
+          "tg": 5
+        },
+        "Rui Hachimura": {
+          "gp": 23,
+          "l5": {
+            "ast": 0.2,
+            "blk": 0.2,
+            "fg3": 1.8,
+            "fg3a": 4.8,
+            "fg_pct": 42.6,
+            "fga": 9.4,
+            "fgm": 4.0,
+            "fta": 0.8,
+            "ftm": 0.6,
+            "min": 27.8,
+            "pts": 10.4,
+            "reb": 6.4,
+            "stl": 0.8,
+            "to": 0.4
+          },
+          "n": 5,
+          "season": {
+            "ast": 1.6,
+            "blk": 0.3,
+            "fg3": 2.2,
+            "fg3a": 5.4,
+            "fg_pct": 44.3,
+            "fga": 11.5,
+            "fgm": 5.1,
+            "fta": 2.0,
+            "ftm": 1.4,
+            "min": 29.8,
+            "pts": 13.8,
+            "reb": 6.2,
+            "stl": 0.8,
+            "to": 1.2
+          },
+          "tg": 5
+        }
+      },
+      "cov": {
+        "players": [
+          13,
+          13
+        ],
+        "skipped": [
+          "Kris Dunn AST (no rung priced 1.40+ at or below std)"
+        ],
+        "stats": [
+          37,
+          38
+        ]
+      },
+      "ctx": "Out TOP3: Darius Garland (LAC); Returning: Rui Hachimura; Depleted: none; missed last game: Aaron Gordon. Coverage: evaluated 13 of 13 players (37 of 38 player-stats); skipped: Kris Dunn AST (no rung priced 1.40+ at or below std)",
+      "cx": {
+        "Aaron Gordon|AST|1.5|WIN": {
+          "best_book": "tab",
+          "best_price": 1.3,
+          "mm_min": 27.22,
+          "mm_mu": 3.369,
+          "n_books": 9,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.8035,
+          "p_pin": "",
+          "p_wowy": 0.8448,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.36,
+          "wowy_keys": "Darius Garland",
+          "wowy_mu": 3.733
+        },
+        "Brandon Ingram|AST|2.5|FO": {
+          "best_book": "next2go",
+          "best_price": 1.25,
+          "mm_min": 30.29,
+          "mm_mu": 5.064,
+          "n_books": 6,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.8113,
+          "p_pin": 0.7508,
+          "p_wowy": 0.8308,
+          "pin_edge_pp": -6.9,
+          "pin_line": 4.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.28,
+          "wowy_keys": "Darius Garland",
+          "wowy_mu": 5.282
+        },
+        "Cameron Johnson|PTS|7.5|WIN": {
+          "best_book": "betr",
+          "best_price": 1.2,
+          "mm_min": 27.31,
+          "mm_mu": 11.643,
+          "n_books": 7,
+          "opp_lift": 0.074,
+          "opp_out": "SC1/AST1:Darius Garland",
+          "p_mm": 0.8109,
+          "p_pin": 0.8229,
+          "p_wowy": 0.6991,
+          "pin_edge_pp": -1.0,
+          "pin_line": 12.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 10.047
+        },
+        "Cameron Johnson|REB|2.5|lean": {
+          "best_book": "tabtouch",
+          "best_price": 1.47,
+          "mm_min": 27.31,
+          "mm_mu": 3.23,
+          "n_books": 5,
+          "opp_lift": 0.0,
+          "opp_out": "SC1/AST1:Darius Garland",
+          "p_mm": 0.6112,
+          "p_pin": "",
+          "p_wowy": 0.5438,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 2.91
+        },
+        "Christian Braun|AST|1.5|WIN": {
+          "best_book": "tab",
+          "best_price": 1.3,
+          "mm_min": 33.41,
+          "mm_mu": 3.234,
+          "n_books": 9,
+          "opp_lift": 0.0,
+          "opp_out": "SC1/AST1:Darius Garland",
+          "p_mm": 0.8274,
+          "p_pin": "",
+          "p_wowy": 0.7612,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 2.791
+        },
+        "Derrick Jones Jr.|PTS|4.5|MM90": {
+          "best_book": "tab",
+          "best_price": 1.3,
+          "mm_min": 27.09,
+          "mm_mu": 13.172,
+          "n_books": 8,
+          "opp_lift": 0.074,
+          "opp_out": "SC1/AST1:Darius Garland",
+          "p_mm": 0.9657,
+          "p_pin": 0.7869,
+          "p_wowy": 0.9307,
+          "pin_edge_pp": -0.7,
+          "pin_line": 7.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 11.367
+        },
+        "Derrick Jones Jr.|REB|2.5|lean": {
+          "best_book": "tabtouch",
+          "best_price": 1.52,
+          "mm_min": 27.09,
+          "mm_mu": 4.515,
+          "n_books": 7,
+          "opp_lift": 0.0,
+          "opp_out": "SC1/AST1:Darius Garland",
+          "p_mm": 0.8013,
+          "p_pin": "",
+          "p_wowy": 0.7439,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 4.067
+        },
+        "Keaton Wagler|AST|2.5|FO": {
+          "best_book": "bet365",
+          "best_price": 1.37,
+          "mm_min": 23.83,
+          "mm_mu": 2.294,
+          "n_books": 8,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.39,
+          "p_pin": "",
+          "p_wowy": 0.4464,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.36,
+          "wowy_keys": "Darius Garland",
+          "wowy_mu": 2.542
+        },
+        "Max Strus|AST|1.5|FO": {
+          "best_book": "playup",
+          "best_price": 1.26,
+          "mm_min": 26.93,
+          "mm_mu": 2.898,
+          "n_books": 9,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.7283,
+          "p_pin": "",
+          "p_wowy": 0.7755,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.36,
+          "wowy_keys": "Darius Garland",
+          "wowy_mu": 3.211
+        },
+        "Rui Hachimura|PTS|12.5|lean": {
+          "best_book": "betr",
+          "best_price": 1.83,
+          "mm_min": 30.21,
+          "mm_mu": 14.194,
+          "n_books": 5,
+          "opp_lift": 0.074,
+          "opp_out": "SC1/AST1:Darius Garland",
+          "p_mm": 0.5978,
+          "p_pin": 0.5279,
+          "p_wowy": 0.441,
+          "pin_edge_pp": -1.9,
+          "pin_line": 13.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 12.249
+        }
+      },
+      "engine": "nba-session v3.52-p4",
+      "id": "DEN@LAC",
+      "leans": [
+        {
+          "alt": 2.5,
+          "e": 5.1,
+          "f": [
+            "LEAN",
+            "U0",
+            "MISS",
+            "[Std?]",
+            "OPP-B2B",
+            "MU+3%",
+            "OT-ADJ",
+            "C0.57",
+            "Z0.93",
+            "OPP-OUT:SC1/AST1",
+            "BK-ladbrokes",
+            "PBX",
+            "TIER-B"
+          ],
+          "gs": 4,
+          "h": "90% (9/10)",
+          "l5": [
+            3,
+            3,
+            3,
+            6,
+            5
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-19",
+              "out": [
+                "Trevon Brazile"
+              ]
+            },
+            null,
+            {
+              "d": "2026-12-13",
+              "ot": 1
+            },
+            null,
+            null
+          ],
+          "o": 1.44,
+          "opp": "LAC 5th most REB allowed · pace +0.6",
+          "p": "Derrick Jones Jr.",
+          "pmx": 0.7712,
+          "s": "REB",
+          "st": "4",
+          "std": 3.5,
+          "t": "DEN",
+          "tier": "B"
+        },
+        {
+          "alt": 12.5,
+          "e": 3.9,
+          "f": [
+            "LEAN",
+            "U0",
+            "[Std?]",
+            "OPP-B2B",
+            "OT-ADJ",
+            "MT-",
+            "C0.91",
+            "Z0.25",
+            "PIN-1.9",
+            "OPP-OUT:SC1/AST1",
+            "BK-ladbrokes",
+            "PBX",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "70% (7/10)",
+          "l5": [
+            9,
+            6,
+            14,
+            16,
+            7
+          ],
+          "l5x": [
+            null,
+            null,
+            {
+              "d": "2026-12-13",
+              "ot": 1
+            },
+            null,
+            null
+          ],
+          "o": 1.83,
+          "opp": "LAC 10th most PTS allowed · pace +0.6",
+          "p": "Rui Hachimura",
+          "pmx": 0.5899,
+          "s": "PTS",
+          "st": "3",
+          "std": 13.5,
+          "t": "DEN",
+          "tier": "B"
+        },
+        {
+          "alt": 2.5,
+          "e": 3.5,
+          "f": [
+            "LEAN",
+            "U0",
+            "[Std?]",
+            "OPP-B2B",
+            "MU+3%",
+            "C0.79",
+            "Z0.52",
+            "RET",
+            "OPP-OUT:SC1/AST1",
+            "RET1:Jones",
+            "BK-ladbrokes",
+            "PBX",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "80% (8/10)",
+          "l5": [
+            5,
+            3,
+            3,
+            5,
+            1
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-19",
+              "out": [
+                "Trevon Brazile"
+              ]
+            },
+            null,
+            null,
+            null,
+            null
+          ],
+          "o": 1.44,
+          "opp": "LAC 5th most REB allowed · pace +0.6",
+          "p": "Cameron Johnson",
+          "pmx": 0.5905,
+          "s": "REB",
+          "st": "4",
+          "std": 3.5,
+          "t": "DEN",
+          "tier": "B"
+        },
+        {
+          "alt": 4.5,
+          "e": 2.2,
+          "f": [
+            "LEAN",
+            "U0",
+            "MM90",
+            "PMM0.97",
+            "OPP-B2B",
+            "OT-ADJ",
+            "C0.37",
+            "Z1.16",
+            "PIN-0.7",
+            "OPP-OUT:SC1/AST1",
+            "BK-ladbrokes",
+            "PBX",
+            "TIER-A"
+          ],
+          "gs": 4,
+          "h": "90% (9/10)",
+          "l5": [
+            12,
+            8,
+            16,
+            6,
+            9
+          ],
+          "l5x": [
+            null,
+            null,
+            {
+              "d": "2026-12-13",
+              "ot": 1
+            },
+            null,
+            null
+          ],
+          "o": 1.26,
+          "opp": "LAC 10th most PTS allowed · pace +0.6",
+          "p": "Derrick Jones Jr.",
+          "pmx": 0.9402,
+          "s": "PTS",
+          "st": "5",
+          "std": 7.5,
+          "t": "DEN",
+          "tier": "A"
+        },
+        {
+          "alt": 7.5,
+          "e": 0.9,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:PTS|L10 rate >= 90%|+",
+            "[Std?]",
+            "OPP-B2B",
+            "C0.69",
+            "Z0.98",
+            "RET",
+            "PIN-1.0",
+            "OPP-OUT:SC1/AST1",
+            "BK-ladbrokes",
+            "PBX",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "90% (9/10)",
+          "l5": [
+            14,
+            8,
+            9,
+            13,
+            13
+          ],
+          "o": 1.2,
+          "opp": "LAC 10th most PTS allowed · pace +0.6",
+          "p": "Cameron Johnson",
+          "pmx": 0.7659,
+          "s": "PTS",
+          "st": "5",
+          "std": 24.5,
+          "t": "DEN",
+          "tier": "A"
+        },
+        {
+          "alt": 2.5,
+          "e": -12.0,
+          "f": [
+            "LEAN",
+            "U0",
+            "FO",
+            "[Std?]",
+            "[ROLE?]",
+            "B2B",
+            "MU+6%",
+            "DOG7",
+            "OT-ADJ",
+            "MT+",
+            "C1.36",
+            "Z-0.55",
+            "TMO",
+            "FO:Garland",
+            "WIN:AST|bench player (gs <= 1)|-",
+            "AVOID",
+            "BK-ladbrokes",
+            "PBX",
+            "TIER-C"
+          ],
+          "gs": 0,
+          "h": "30% (3/10)",
+          "kout": {
+            "l5": 0,
+            "names": [
+              "Darius Garland"
+            ]
+          },
+          "l5": [
+            2,
+            1,
+            2,
+            3,
+            1
+          ],
+          "l5x": [
+            null,
+            null,
+            null,
+            {
+              "d": "2026-12-13",
+              "ot": 1
+            },
+            null
+          ],
+          "o": 1.28,
+          "opp": "DEN 2nd most AST allowed · pace +0.6",
+          "p": "Keaton Wagler",
+          "pmx": 0.3766,
+          "s": "AST",
+          "st": "3.5",
+          "std": 3.5,
+          "t": "LAC",
+          "tier": "C"
+        },
+        {
+          "alt": 2.5,
+          "e": -5.7,
+          "f": [
+            "LEAN",
+            "U0",
+            "FO",
+            "[Std?]",
+            "[ROLE?]",
+            "B2B",
+            "MU+6%",
+            "DOG7",
+            "OT-ADJ",
+            "MT-",
+            "C0.54",
+            "Z0.79",
+            "TMO",
+            "PIN-6.9",
+            "FO:Garland",
+            "WIN:AST|Pinnacle disagrees (5pp+)|-",
+            "AVOID",
+            "BK-ladbrokes",
+            "PBX",
+            "TIER-C"
+          ],
+          "gs": 5,
+          "h": "80% (8/10)",
+          "kout": {
+            "l5": 0,
+            "names": [
+              "Darius Garland"
+            ]
+          },
+          "l5": [
+            2,
+            3,
+            1,
+            6,
+            8
+          ],
+          "l5x": [
+            null,
+            null,
+            null,
+            {
+              "d": "2026-12-13",
+              "ot": 1
+            },
+            null
+          ],
+          "o": 1.22,
+          "opp": "DEN 2nd most AST allowed · pace +0.6",
+          "p": "Brandon Ingram",
+          "pmx": 0.7813,
+          "s": "AST",
+          "st": "3.5",
+          "std": 4.5,
+          "t": "LAC",
+          "tier": "C"
+        },
+        {
+          "alt": 1.5,
+          "e": 3.0,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:AST|WOWY lift >= 1.10|+",
+            "[ROLE?]",
+            "B2B",
+            "MU+6%",
+            "DOG7",
+            "DNP-LAST",
+            "OT-ADJ",
+            "MT-",
+            "C0.48",
+            "Z1.06",
+            "TMO",
+            "BK-ladbrokes",
+            "PBX",
+            "TIER-A"
+          ],
+          "h": "90% (9/10)",
+          "kout": {
+            "l5": 0,
+            "names": [
+              "Darius Garland"
+            ]
+          },
+          "l5": [
+            2,
+            3,
+            5,
+            4,
+            2
+          ],
+          "o": 1.28,
+          "opp": "DEN 2nd most AST allowed · pace +0.6",
+          "p": "Aaron Gordon",
+          "pmx": 0.7745,
+          "s": "AST",
+          "st": "4.5",
+          "std": 2.5,
+          "t": "LAC",
+          "tier": "A"
+        },
+        {
+          "alt": 1.5,
+          "e": 3.0,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:AST|regular starter (gs >= 4)|+",
+            "WIN:AST|flag RET1, starter (gs >= 4)|+",
+            "OPP-B2B",
+            "C0.51",
+            "Z1.33",
+            "RET",
+            "OPP-OUT:SC1/AST1",
+            "RET1:Nembhard",
+            "BK-sportsbet",
+            "PBX",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "90% (9/10)",
+          "l5": [
+            4,
+            3,
+            1,
+            2,
+            4
+          ],
+          "o": 1.28,
+          "opp": "LAC 10th most AST allowed · pace +0.6",
+          "p": "Christian Braun",
+          "pmx": 0.8162,
+          "s": "AST",
+          "st": "5",
+          "std": 2.5,
+          "t": "DEN",
+          "tier": "A"
+        },
+        {
+          "alt": 1.5,
+          "e": -2.5,
+          "f": [
+            "LEAN",
+            "U0",
+            "FO",
+            "[ROLE?]",
+            "B2B",
+            "MU+6%",
+            "DOG7",
+            "OT-ADJ",
+            "C0.58",
+            "Z0.63",
+            "TMO",
+            "FO:Garland",
+            "WIN:AST|bench player (gs <= 1)|-",
+            "AVOID",
+            "BK-sportsbet",
+            "PBX",
+            "TIER-C"
+          ],
+          "gs": 0,
+          "h": "70% (7/10)",
+          "kout": {
+            "l5": 0,
+            "names": [
+              "Darius Garland"
+            ]
+          },
+          "l5": [
+            2,
+            2,
+            0,
+            1,
+            1
+          ],
+          "l5x": [
+            null,
+            null,
+            null,
+            {
+              "d": "2026-12-13",
+              "ot": 1
+            },
+            null
+          ],
+          "o": 1.25,
+          "opp": "DEN 2nd most AST allowed · pace +0.6",
+          "p": "Max Strus",
+          "pmx": 0.7016,
+          "s": "AST",
+          "st": "3.5",
+          "std": 2.5,
+          "t": "LAC",
+          "tier": "C"
+        }
+      ],
+      "mkt": 231.5,
+      "mkt_o": 1.87,
+      "mkt_u": 1.8,
+      "mx": {
+        "exp_pace": 101.9,
+        "home_spread": 10.5,
+        "lg": {
+          "3PM": 13.2,
+          "AST": 26.0,
+          "PTS": 111.3,
+          "REB": 42.9,
+          "pace": 101.2
+        },
+        "seed": {
+          "DEN": {
+            "conf": "W",
+            "rec": "14-12",
+            "seed": 8
+          },
+          "LAC": {
+            "conf": "W",
+            "rec": "5-22",
+            "seed": 14
+          }
+        },
+        "teams": {
+          "DEN": {
+            "allow100": {
+              "3PM": 13.6,
+              "AST": 27.4,
+              "PTS": 112.8,
+              "REB": 43.1
+            },
+            "allow_rk": {
+              "3PM": 8,
+              "AST": 2,
+              "PTS": 9,
+              "REB": 13
+            },
+            "out": [],
+            "pace": 101.7,
+            "rk": {
+              "ast": 9,
+              "blk": 25,
+              "dreb": 17,
+              "fg3_pct": 20,
+              "fg3a": 29,
+              "fg3m": 29,
+              "fg_pct": 2,
+              "ft_pct": 3,
+              "fta": 6,
+              "net": 20,
+              "opp_fg3_pct": 18,
+              "opp_fg_pct": 23,
+              "oppg": 24,
+              "oreb": 30,
+              "pace": 12,
+              "pf": 7,
+              "ppg": 7,
+              "reb": 29,
+              "stl": 7,
+              "tov": 5,
+              "ts_pct": 3
+            },
+            "v": {
+              "ast": 27.6,
+              "ats": "10-16-0",
+              "ats_away": "7-8-0",
+              "ats_home": "3-8-0",
+              "ats_l10": "3-7-0",
+              "away": "9-6",
+              "blk": 4.3,
+              "dreb": 31.3,
+              "fg3_pct": 34.7,
+              "fg3a": 31.8,
+              "fg3m": 11.0,
+              "fg_pct": 48.3,
+              "ft_pct": 82.2,
+              "fta": 25.5,
+              "gp": 26,
+              "home": "5-6",
+              "l10": "4-6",
+              "net": -1.0,
+              "opp_fg3_pct": 36.0,
+              "opp_fg_pct": 47.2,
+              "oppg": 116.1,
+              "oreb": 9.5,
+              "ou": "10-16-0",
+              "ou_l10": "3-7-0",
+              "pace": 101.8,
+              "pf": 20.1,
+              "ppg": 115.1,
+              "reb": 40.8,
+              "rec": "14-12",
+              "stl": 8.9,
+              "tov": 13.8,
+              "ts_pct": 59.2
+            }
+          },
+          "LAC": {
+            "allow100": {
+              "3PM": 13.1,
+              "AST": 26.4,
+              "PTS": 112.8,
+              "REB": 44.1
+            },
+            "allow_rk": {
+              "3PM": 19,
+              "AST": 10,
+              "PTS": 10,
+              "REB": 5
+            },
+            "out": [
+              {
+                "min": 31.1,
+                "name": "Darius Garland",
+                "roles": [
+                  "SC1",
+                  "AST1"
+                ]
+              }
+            ],
+            "pace": 101.5,
+            "rk": {
+              "ast": 18,
+              "blk": 22,
+              "dreb": 25,
+              "fg3_pct": 3,
+              "fg3a": 17,
+              "fg3m": 16,
+              "fg_pct": 19,
+              "ft_pct": 8,
+              "fta": 20,
+              "net": 28,
+              "opp_fg3_pct": 24,
+              "opp_fg_pct": 30,
+              "oppg": 23,
+              "oreb": 28,
+              "pace": 14,
+              "pf": 15,
+              "ppg": 26,
+              "reb": 30,
+              "stl": 8,
+              "tov": 24,
+              "ts_pct": 19
+            },
+            "v": {
+              "ast": 25.8,
+              "ats": "14-13-0",
+              "ats_away": "8-7-0",
+              "ats_home": "6-6-0",
+              "ats_l10": "5-5-0",
+              "away": "1-14",
+              "blk": 4.4,
+              "dreb": 30.3,
+              "fg3_pct": 37.3,
+              "fg3a": 36.5,
+              "fg3m": 13.6,
+              "fg_pct": 45.4,
+              "ft_pct": 79.4,
+              "fta": 22.6,
+              "gp": 27,
+              "home": "4-8",
+              "l10": "1-9",
+              "net": -6.8,
+              "opp_fg3_pct": 36.8,
+              "opp_fg_pct": 48.1,
+              "oppg": 115.7,
+              "oreb": 10.2,
+              "ou": "13-14-0",
+              "ou_l10": "3-7-0",
+              "pace": 101.5,
+              "pf": 21.4,
+              "ppg": 108.9,
+              "reb": 40.5,
+              "rec": "5-22",
+              "stl": 8.6,
+              "tov": 16.3,
+              "ts_pct": 57.2
+            }
+          }
+        },
+        "win": {
+          "away": 80.0,
+          "home": 20.0,
+          "src": "market"
+        }
+      },
+      "out": {
+        "DEN": [
+          "Trevon Brazile (Brazile (thumb) is out for Monday's game against the Clippers.)"
+        ],
+        "LAC": [
+          "Bradley Beal (Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports.)",
+          "Darius Garland (Garland (rest) has been ruled out for Monday's game against the Nuggets.)",
+          "Isaiah Jackson (Jackson (illness) has been ruled out for Monday's game against Denver.)",
+          "Jordan Miller (Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.)"
+        ]
+      },
+      "picks": [],
+      "proj": null,
+      "q": {
+        "DEN": [],
+        "LAC": []
+      },
+      "ret": {
+        "DEN": [
+          "Rui Hachimura"
+        ]
+      },
+      "tip": "14:30"
     }
   ],
-  "generated": "2026-12-22T01:30:02Z",
+  "generated": "2026-12-22T02:05:02Z",
   "totals": [
     [
       "PHI@CHA",
@@ -13208,6 +14457,11 @@
     ],
     [
       "IND@LAL",
+      null,
+      231.5
+    ],
+    [
+      "DEN@LAC",
       null,
       231.5
     ]
