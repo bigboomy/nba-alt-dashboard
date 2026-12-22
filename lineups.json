@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T00:10:02Z",
+ "generated": "2026-12-22T00:15:03Z",
  "date": "2026-12-21",
  "teams": {
   "CLE": {
@@ -157,18 +157,18 @@
    "at": "2026-12-22T00:00:03Z"
   },
   "MIN": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Ayo Dosunmu",
-    "Jonathan Kuminga",
-    "LaMelo Ball",
     "Jaden McDaniels",
+    "LaMelo Ball",
+    "Jonathan Kuminga",
     "Rudy Gobert"
    ],
-   "at": "2026-12-21T23:30:02Z"
+   "at": "2026-12-22T00:15:03Z"
   },
   "PHX": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Devin Booker",
     "Ryan Dunn",
@@ -176,7 +176,7 @@
     "Miles Bridges",
     "Khaman Maluach"
    ],
-   "at": "2026-12-21T23:30:02Z"
+   "at": "2026-12-22T00:15:03Z"
   }
  },
  "items": {
@@ -207,6 +207,15 @@
   "LeBron James|PHI": 1,
   "Jaylen Brown|PHI": 1,
   "VJ Edgecombe|PHI": 1,
+  "Rudy Gobert|MIN": 1,
+  "Ayo Dosunmu|MIN": 1,
+  "Jaden McDaniels|MIN": 1,
+  "LaMelo Ball|MIN": 1,
+  "Devin Booker|PHX": 1,
+  "Dejounte Murray|PHX": 1,
+  "Miles Bridges|PHX": 1,
+  "Jordan Goodwin|PHX": 0,
+  "Khaman Maluach|PHX": 1,
   "Julius Randle|BKN": 1,
   "Danny Wolf|BKN": 1,
   "Egor Demin|BKN": 1,
