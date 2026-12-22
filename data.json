@@ -557,6 +557,27 @@
           "wowy_keys": "",
           "wowy_mu": 8.988
         },
+        "Trae Young|AST|6.5|LSR": {
+          "best_book": "ladbrokes",
+          "best_price": 1.45,
+          "mm_min": 33.76,
+          "mm_mu": 8.988,
+          "n_books": 8,
+          "opp_lift": 0.0,
+          "opp_out": "REB1:Jakob Poeltl;SC1:Scottie Barnes",
+          "p_mm": 0.7694,
+          "p_pin": 0.6715,
+          "p_wowy": 0.7694,
+          "pin_edge_pp": -1.8,
+          "pin_line": 8.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 8.988
+        },
         "Trae Young|PTS|11.5|HR80": {
           "best_book": "tabtouch",
           "best_price": 1.24,
@@ -1239,6 +1260,53 @@
           "std": 1.5,
           "t": "WAS",
           "tier": "A"
+        },
+        {
+          "alt": 6.5,
+          "e": 3.3,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-LEAN",
+            "QUIET",
+            "[Std?]",
+            "MU-4%",
+            "C0.74",
+            "Z0.84",
+            "PIN-1.8",
+            "OPP-OUT:SC1/REB1",
+            "BK-ladbrokes",
+            "TIER-C"
+          ],
+          "gs": 5,
+          "h": "80% (8/10)",
+          "l5": [
+            9,
+            10,
+            12,
+            6,
+            4
+          ],
+          "o": 1.45,
+          "opp": "TOR 8th fewest AST allowed · pace -1.4",
+          "p": "Trae Young",
+          "pmx": 0.716,
+          "s": "AST",
+          "st": "4",
+          "std": 7.5,
+          "t": "WAS",
+          "tier": "C"
+        }
+      ],
+      "lsr": [
+        {
+          "n": 1,
+          "out": [
+            "Jakob Poeltl"
+          ],
+          "run": "20261222T225002Z_lsr_TOR-WAS",
+          "utc": "2026-12-22T22:50:02Z"
         }
       ],
       "mkt": 221.5,
