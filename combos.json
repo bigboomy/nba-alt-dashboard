@@ -39,6 +39,44 @@
    "price": 1.77,
    "frozen": false,
    "result": ""
+  },
+  "DET@OKC": {
+   "id": "2026-12-23|sgm|DET@OKC",
+   "date": "2026-12-23",
+   "kind": "sgm",
+   "game": "DET@OKC",
+   "legs": [
+    {
+     "p": "Shai Gilgeous-Alexander",
+     "t": "OKC",
+     "s": "PTS",
+     "alt": 24.5,
+     "o": 1.2,
+     "game": "DET@OKC",
+     "tip": "12:00"
+    },
+    {
+     "p": "Aday Mara",
+     "t": "OKC",
+     "s": "REB",
+     "alt": 5.5,
+     "o": 1.21,
+     "game": "DET@OKC",
+     "tip": "12:00"
+    },
+    {
+     "p": "John Collins",
+     "t": "DET",
+     "s": "PTS",
+     "alt": 7.5,
+     "o": 1.22,
+     "game": "DET@OKC",
+     "tip": "12:00"
+    }
+   ],
+   "price": 1.77,
+   "frozen": false,
+   "result": ""
   }
  },
  "xgame": null,
