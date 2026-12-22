@@ -37,7 +37,7 @@
     }
    ],
    "price": 1.9,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "PHI@CHA": {
@@ -75,7 +75,7 @@
     }
    ],
    "price": 2.08,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "SAC@ORL": {
@@ -113,7 +113,7 @@
     }
    ],
    "price": 1.86,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "CHI@MIA": {
@@ -151,7 +151,7 @@
     }
    ],
    "price": 1.76,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "POR@BKN": {
@@ -189,7 +189,7 @@
     }
    ],
    "price": 2.1,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "MEM@NOP": {
@@ -227,7 +227,7 @@
     }
    ],
    "price": 1.94,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "MIL@SAS": {
@@ -265,7 +265,7 @@
     }
    ],
    "price": 1.91,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "PHX@MIN": {
@@ -303,6 +303,44 @@
     }
    ],
    "price": 2.03,
+   "frozen": true,
+   "result": ""
+  },
+  "IND@LAL": {
+   "id": "2026-12-22|sgm|IND@LAL",
+   "date": "2026-12-22",
+   "kind": "sgm",
+   "game": "IND@LAL",
+   "legs": [
+    {
+     "p": "Kelly Oubre Jr.",
+     "t": "IND",
+     "s": "REB",
+     "alt": 2.5,
+     "o": 1.2,
+     "game": "IND@LAL",
+     "tip": "14:00"
+    },
+    {
+     "p": "Austin Reaves",
+     "t": "LAL",
+     "s": "PTS",
+     "alt": 17.5,
+     "o": 1.22,
+     "game": "IND@LAL",
+     "tip": "14:00"
+    },
+    {
+     "p": "Ivica Zubac",
+     "t": "IND",
+     "s": "REB",
+     "alt": 7.5,
+     "o": 1.22,
+     "game": "IND@LAL",
+     "tip": "14:00"
+    }
+   ],
+   "price": 1.79,
    "frozen": false,
    "result": ""
   }
@@ -342,7 +380,7 @@
    }
   ],
   "price": 1.73,
-  "frozen": false,
+  "frozen": true,
   "result": ""
  },
  "record": {
