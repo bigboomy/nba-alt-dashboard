@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T00:00:03Z",
+ "generated": "2026-12-22T00:10:02Z",
  "date": "2026-12-21",
  "teams": {
   "CLE": {
@@ -69,18 +69,18 @@
    "at": "2026-12-21T23:40:02Z"
   },
   "CHI": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Norman Powell",
-    "Isaac Okoro",
-    "Josh Giddey",
     "Matas Buzelis",
+    "Josh Giddey",
+    "Isaac Okoro",
     "Nic Claxton"
    ],
-   "at": "2026-12-21T23:05:02Z"
+   "at": "2026-12-22T00:10:02Z"
   },
   "MIA": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Klay Thompson",
     "Pelle Larsson",
@@ -88,29 +88,29 @@
     "Giannis Antetokounmpo",
     "Bam Adebayo"
    ],
-   "at": "2026-12-21T23:05:02Z"
+   "at": "2026-12-22T00:10:02Z"
   },
   "BKN": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
+    "Keon Ellis",
     "Danny Wolf",
-    "Noah Clowney",
     "Egor Dëmin",
     "Julius Randle",
     "Grant Nelson"
    ],
-   "at": "2026-12-21T23:05:02Z"
+   "at": "2026-12-22T00:10:02Z"
   },
   "POR": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Jayson Kent",
+    "Deni Avdija",
     "Toumani Camara",
     "Ja Morant",
-    "Deni Avdija",
+    "Jayson Kent",
     "Donovan Clingan"
    ],
-   "at": "2026-12-21T23:05:02Z"
+   "at": "2026-12-22T00:10:02Z"
   },
   "MEM": {
    "confirmed": false,
@@ -180,6 +180,12 @@
   }
  },
  "items": {
+  "Norman Powell|CHI": 1,
+  "Tre Jones|CHI": 0,
+  "Matas Buzelis|CHI": 1,
+  "Bobby Portis|MIA": 0,
+  "Davion Mitchell|MIA": 1,
+  "Pelle Larsson|MIA": 1,
   "Stephon Castle|SAS": 1,
   "Dylan Harper|SAS": 1,
   "Donovan Mitchell|CLE": 1,
@@ -201,6 +207,12 @@
   "LeBron James|PHI": 1,
   "Jaylen Brown|PHI": 1,
   "VJ Edgecombe|PHI": 1,
+  "Julius Randle|BKN": 1,
+  "Danny Wolf|BKN": 1,
+  "Egor Demin|BKN": 1,
+  "Jrue Holiday|POR": 0,
+  "Deni Avdija|POR": 1,
+  "Scoot Henderson|POR": 0,
   "Desmond Bane|ORL": 1,
   "Wendell Carter Jr.|ORL": 1,
   "Kevin Porter Jr.|ORL": 0,
