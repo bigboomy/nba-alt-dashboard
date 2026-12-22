@@ -1,158 +1,6 @@
 {
- "generated": "2026-12-22T02:25:02Z",
+ "generated": "2026-12-22T22:50:02Z",
  "out": [
-  {
-   "kind": "in",
-   "date": "2026-12-20",
-   "game": "DET@BOS",
-   "id": "2596112",
-   "player": "Javonte Green",
-   "team": "DET",
-   "status": "",
-   "utc": "2026-12-21T00:14:56Z",
-   "mins_to_tip": 45
-  },
-  {
-   "kind": "in",
-   "date": "2026-12-20",
-   "game": "DET@BOS",
-   "id": "4278562",
-   "player": "Paul Reed",
-   "team": "DET",
-   "status": "",
-   "utc": "2026-12-21T00:14:56Z",
-   "mins_to_tip": 45
-  },
-  {
-   "kind": "out",
-   "date": "2026-12-20",
-   "game": "GSW@MIL",
-   "id": "4066436",
-   "player": "De'Anthony Melton",
-   "espn_name": "De'Anthony Melton",
-   "team": "GSW",
-   "status": "Out",
-   "utc": "2026-12-21T00:29:56Z",
-   "mins_to_tip": 30
-  },
-  {
-   "kind": "out",
-   "date": "2026-12-20",
-   "game": "GSW@MIL",
-   "id": "4395725",
-   "player": "Tyler Herro",
-   "espn_name": "Tyler Herro",
-   "team": "MIL",
-   "status": "Out",
-   "utc": "2026-12-21T00:19:56Z",
-   "mins_to_tip": 40
-  },
-  {
-   "kind": "out",
-   "date": "2026-12-20",
-   "game": "HOU@TOR",
-   "id": "3134908",
-   "player": "Jakob Poeltl",
-   "espn_name": "Jakob Poeltl",
-   "team": "TOR",
-   "status": "Out",
-   "utc": "2026-12-20T19:24:56Z",
-   "mins_to_tip": 65
-  },
-  {
-   "kind": "in",
-   "date": "2026-12-20",
-   "game": "IND@LAC",
-   "id": "5157066",
-   "player": "Johnny Furphy",
-   "team": "IND",
-   "status": "",
-   "utc": "2026-12-21T01:59:56Z",
-   "mins_to_tip": 60
-  },
-  {
-   "kind": "out",
-   "date": "2026-12-20",
-   "game": "IND@LAC",
-   "id": "5105854",
-   "player": "Braden Smith",
-   "espn_name": "Braden Smith",
-   "team": "IND",
-   "status": "Out",
-   "utc": "2026-12-21T02:59:56Z",
-   "mins_to_tip": 0
-  },
-  {
-   "kind": "out",
-   "date": "2026-12-20",
-   "game": "OKC@ATL",
-   "id": "4432823",
-   "player": "Jaylin Williams",
-   "espn_name": "Jaylin Williams",
-   "team": "OKC",
-   "status": "Out",
-   "utc": "2026-12-20T22:49:56Z",
-   "mins_to_tip": 70
-  },
-  {
-   "kind": "in",
-   "date": "2026-12-20",
-   "game": "PHX@MEM",
-   "id": "3913174",
-   "player": "Luke Kennard",
-   "team": "PHX",
-   "status": "",
-   "utc": "2026-12-20T20:14:56Z",
-   "mins_to_tip": 45
-  },
-  {
-   "kind": "out",
-   "date": "2026-12-20",
-   "game": "PHX@MEM",
-   "id": "3155526",
-   "player": "Dillon Brooks",
-   "espn_name": "Dillon Brooks",
-   "team": "PHX",
-   "status": "Out",
-   "utc": "2026-12-20T19:59:56Z",
-   "mins_to_tip": 60
-  },
-  {
-   "kind": "out",
-   "date": "2026-12-20",
-   "game": "SAC@MIA",
-   "id": "3059319",
-   "player": "Andrew Wiggins",
-   "espn_name": "Andrew Wiggins",
-   "team": "MIA",
-   "status": "Out",
-   "utc": "2026-12-20T22:29:56Z",
-   "mins_to_tip": 30
-  },
-  {
-   "kind": "out",
-   "date": "2026-12-20",
-   "game": "SAS@NOP",
-   "id": "4431675",
-   "player": "Trendon Watford",
-   "espn_name": "Trendon Watford",
-   "team": "NOP",
-   "status": "Out",
-   "utc": "2026-12-20T22:44:56Z",
-   "mins_to_tip": 75
-  },
-  {
-   "kind": "out",
-   "date": "2026-12-20",
-   "game": "WAS@BKN",
-   "id": "5238230",
-   "player": "Tre Johnson",
-   "espn_name": "Tre Johnson",
-   "team": "WAS",
-   "status": "Out",
-   "utc": "2026-12-20T19:24:56Z",
-   "mins_to_tip": 35
-  },
   {
    "kind": "out",
    "date": "2026-12-21",
@@ -198,6 +46,18 @@
    "status": "",
    "utc": "2026-12-21T23:40:02Z",
    "mins_to_tip": 79
+  },
+  {
+   "kind": "out",
+   "date": "2026-12-22",
+   "game": "TOR@WAS",
+   "id": "3134908",
+   "player": "Jakob Poeltl",
+   "espn_name": "Jakob Poeltl",
+   "team": "TOR",
+   "status": "Out",
+   "utc": "2026-12-22T22:50:02Z",
+   "mins_to_tip": 69
   }
  ]
 }
