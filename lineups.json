@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T23:40:02Z",
+ "generated": "2026-12-23T00:40:02Z",
  "date": "2026-12-22",
  "teams": {
   "TOR": {
@@ -25,7 +25,7 @@
    "at": "2026-12-22T23:40:02Z"
   },
   "DET": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Isaiah Joe",
     "Duncan Robinson",
@@ -33,21 +33,33 @@
     "Ausar Thompson",
     "John Collins"
    ],
-   "at": "2026-12-22T23:30:02Z"
+   "at": "2026-12-23T00:40:02Z"
   },
   "OKC": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Jared McCain",
     "Bennett Stirtz",
+    "Jared McCain",
     "Shai Gilgeous-Alexander",
     "Kenrich Williams",
     "Isaiah Hartenstein"
    ],
-   "at": "2026-12-22T23:30:02Z"
+   "at": "2026-12-23T00:40:02Z"
   }
  },
  "items": {
+  "Duncan Robinson|DET": 1,
+  "John Collins|DET": 1,
+  "Kevin Huerter|DET": 0,
+  "Paul Reed|DET": 0,
+  "Isaiah Joe|DET": 1,
+  "Ausar Thompson|DET": 1,
+  "Kenrich Williams|OKC": 1,
+  "Isaiah Hartenstein|OKC": 1,
+  "Shai Gilgeous-Alexander|OKC": 1,
+  "Jared McCain|OKC": 1,
+  "Aday Mara|OKC": 0,
+  "Bennett Stirtz|OKC": 1,
   "Jakob Poeltl|TOR": 0,
   "Immanuel Quickley|TOR": 1,
   "Jamison Battle|TOR": 0,
