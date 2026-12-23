@@ -13099,6 +13099,27 @@
           "wowy_keys": "",
           "wowy_mu": 7.504
         },
+        "Collin Murray-Boyles|AST|1.5|LSR": {
+          "best_book": "tab",
+          "best_price": 1.33,
+          "mm_min": 27.97,
+          "mm_mu": 2.621,
+          "n_books": 12,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.6601,
+          "p_pin": "",
+          "p_wowy": 0.6909,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.267,
+          "wowy_keys": "Jakob Poeltl",
+          "wowy_mu": 2.794
+        },
         "Isaiah Stewart|REB|3.5|lean": {
           "best_book": "betdeluxe",
           "best_price": 1.51,
@@ -13698,6 +13719,68 @@
           "std": 3.5,
           "t": "TOR",
           "tier": "A"
+        },
+        {
+          "alt": 1.5,
+          "e": -9.4,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-WIN",
+            "WIN:AST|WOWY lift >= 1.10|+",
+            "[ROLE?]",
+            "B2B",
+            "MU-6%",
+            "RET-ADJ",
+            "MT+",
+            "C0.70",
+            "Z0.30",
+            "TMO",
+            "RU",
+            "TIER-A"
+          ],
+          "gs": 2,
+          "h": "40% (4/10)",
+          "l5": [
+            4,
+            6,
+            6,
+            null,
+            null
+          ],
+          "l5x": [
+            null,
+            null,
+            null,
+            {
+              "d": "2026-12-16",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-14",
+              "dnp": 1
+            }
+          ],
+          "o": 1.29,
+          "opp": "MEM 4th fewest AST allowed · pace -1.4",
+          "p": "Collin Murray-Boyles",
+          "pmx": 0.6549,
+          "s": "AST",
+          "st": "3.5",
+          "std": 2.5,
+          "t": "TOR",
+          "tier": "A"
+        }
+      ],
+      "lsr": [
+        {
+          "n": 1,
+          "out": [
+            "Jakob Poeltl"
+          ],
+          "run": "20261223T234503Z_lsr_TOR-MEM",
+          "utc": "2026-12-23T23:45:03Z"
         }
       ],
       "mkt": 218.5,
