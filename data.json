@@ -3695,9 +3695,1414 @@
         ]
       },
       "tip": "12:00"
+    },
+    {
+      "abs": {
+        "DAL": [
+          {
+            "min": 30.2,
+            "name": "Kyrie Irving",
+            "roles": [
+              "SC2"
+            ]
+          }
+        ],
+        "GSW": [
+          {
+            "min": 31.0,
+            "name": "Stephen Curry",
+            "roles": [
+              "SC1"
+            ]
+          },
+          {
+            "min": 26.6,
+            "name": "Draymond Green",
+            "roles": [
+              "AST1"
+            ]
+          }
+        ]
+      },
+      "b2b": [],
+      "box5": {
+        "Brandin Podziemski": {
+          "gp": 26,
+          "l5": {
+            "ast": 4.4,
+            "blk": 0.0,
+            "fg3": 2.4,
+            "fg3a": 6.0,
+            "fg_pct": 50.9,
+            "fga": 11.0,
+            "fgm": 5.6,
+            "fta": 3.4,
+            "ftm": 3.0,
+            "min": 33.8,
+            "pts": 16.6,
+            "reb": 5.4,
+            "stl": 1.2,
+            "to": 3.4
+          },
+          "n": 5,
+          "season": {
+            "ast": 3.8,
+            "blk": 0.3,
+            "fg3": 2.7,
+            "fg3a": 6.8,
+            "fg_pct": 48.1,
+            "fga": 11.9,
+            "fgm": 5.7,
+            "fta": 3.5,
+            "ftm": 2.4,
+            "min": 33.2,
+            "pts": 16.6,
+            "reb": 4.9,
+            "stl": 1.0,
+            "to": 2.0
+          },
+          "tg": 5
+        },
+        "Brandon Williams": {
+          "gp": 21,
+          "l5": {
+            "ast": 1.0,
+            "blk": 0.4,
+            "fg3": 0.8,
+            "fg3a": 3.0,
+            "fg_pct": 48.6,
+            "fga": 7.0,
+            "fgm": 3.4,
+            "fta": 4.6,
+            "ftm": 4.0,
+            "min": 16.4,
+            "pts": 11.6,
+            "reb": 1.4,
+            "stl": 0.4,
+            "to": 1.2
+          },
+          "n": 5,
+          "season": {
+            "ast": 2.0,
+            "blk": 0.4,
+            "fg3": 0.7,
+            "fg3a": 2.6,
+            "fg_pct": 43.1,
+            "fga": 8.3,
+            "fgm": 3.6,
+            "fta": 3.8,
+            "ftm": 3.1,
+            "min": 16.0,
+            "pts": 11.0,
+            "reb": 2.0,
+            "stl": 0.6,
+            "to": 1.3
+          },
+          "tg": 5
+        },
+        "Caleb Martin": {
+          "gp": 20,
+          "l5": {
+            "ast": 3.4,
+            "blk": 0.4,
+            "fg3": 0.8,
+            "fg3a": 3.8,
+            "fg_pct": 34.3,
+            "fga": 7.0,
+            "fgm": 2.4,
+            "fta": 0.8,
+            "ftm": 0.6,
+            "min": 26.4,
+            "pts": 6.2,
+            "reb": 3.0,
+            "stl": 1.0,
+            "to": 0.6
+          },
+          "n": 5,
+          "season": {
+            "ast": 2.9,
+            "blk": 0.2,
+            "fg3": 1.2,
+            "fg3a": 3.0,
+            "fg_pct": 45.4,
+            "fga": 5.4,
+            "fgm": 2.5,
+            "fta": 0.4,
+            "ftm": 0.3,
+            "min": 23.1,
+            "pts": 6.5,
+            "reb": 3.4,
+            "stl": 1.2,
+            "to": 0.7
+          },
+          "tg": 5
+        },
+        "Charles Bassey": {
+          "gp": 26,
+          "l5": {
+            "ast": 2.6,
+            "blk": 0.6,
+            "fg3": 0.0,
+            "fg3a": 0.0,
+            "fg_pct": 62.1,
+            "fga": 5.8,
+            "fgm": 3.6,
+            "fta": 2.0,
+            "ftm": 1.2,
+            "min": 22.2,
+            "pts": 8.4,
+            "reb": 6.6,
+            "stl": 0.6,
+            "to": 1.0
+          },
+          "n": 5,
+          "season": {
+            "ast": 1.2,
+            "blk": 0.8,
+            "fg3": 0.0,
+            "fg3a": 0.1,
+            "fg_pct": 64.8,
+            "fga": 6.2,
+            "fgm": 4.0,
+            "fta": 1.9,
+            "ftm": 1.4,
+            "min": 18.2,
+            "pts": 9.5,
+            "reb": 6.7,
+            "stl": 0.5,
+            "to": 1.3
+          },
+          "tg": 5
+        },
+        "Cooper Flagg": {
+          "gp": 26,
+          "l5": {
+            "ast": 11.0,
+            "blk": 1.2,
+            "fg3": 1.2,
+            "fg3a": 5.0,
+            "fg_pct": 54.1,
+            "fga": 19.6,
+            "fgm": 10.6,
+            "fta": 11.0,
+            "ftm": 10.0,
+            "min": 37.6,
+            "pts": 32.4,
+            "reb": 8.4,
+            "stl": 2.6,
+            "to": 5.2
+          },
+          "n": 5,
+          "season": {
+            "ast": 7.7,
+            "blk": 1.0,
+            "fg3": 1.5,
+            "fg3a": 5.0,
+            "fg_pct": 48.7,
+            "fga": 18.4,
+            "fgm": 9.0,
+            "fta": 8.2,
+            "ftm": 7.2,
+            "min": 34.9,
+            "pts": 26.6,
+            "reb": 6.8,
+            "stl": 2.2,
+            "to": 3.5
+          },
+          "tg": 5
+        },
+        "Naji Marshall": {
+          "gp": 24,
+          "l5": {
+            "ast": 1.4,
+            "blk": 0.0,
+            "fg3": 1.0,
+            "fg3a": 3.2,
+            "fg_pct": 52.5,
+            "fga": 8.0,
+            "fgm": 4.2,
+            "fta": 3.2,
+            "ftm": 2.8,
+            "min": 23.0,
+            "pts": 12.2,
+            "reb": 2.6,
+            "stl": 1.6,
+            "to": 1.4
+          },
+          "n": 5,
+          "season": {
+            "ast": 2.9,
+            "blk": 0.1,
+            "fg3": 0.9,
+            "fg3a": 3.2,
+            "fg_pct": 44.9,
+            "fga": 8.6,
+            "fgm": 3.9,
+            "fta": 2.3,
+            "ftm": 1.8,
+            "min": 23.0,
+            "pts": 10.5,
+            "reb": 2.5,
+            "stl": 1.6,
+            "to": 1.5
+          },
+          "tg": 5
+        },
+        "Santi Aldama": {
+          "gp": 18,
+          "l5": {
+            "ast": 2.6,
+            "blk": 0.4,
+            "fg3": 1.4,
+            "fg3a": 2.8,
+            "fg_pct": 56.4,
+            "fga": 7.8,
+            "fgm": 4.4,
+            "fta": 0.8,
+            "ftm": 0.4,
+            "min": 23.0,
+            "pts": 10.6,
+            "reb": 4.4,
+            "stl": 0.8,
+            "to": 1.2
+          },
+          "n": 5,
+          "season": {
+            "ast": 1.3,
+            "blk": 0.2,
+            "fg3": 0.9,
+            "fg3a": 2.6,
+            "fg_pct": 50.5,
+            "fga": 5.5,
+            "fgm": 2.8,
+            "fta": 1.1,
+            "ftm": 0.9,
+            "min": 16.5,
+            "pts": 7.4,
+            "reb": 3.6,
+            "stl": 0.5,
+            "to": 1.0
+          },
+          "tg": 5
+        }
+      },
+      "cov": {
+        "players": [
+          12,
+          13
+        ],
+        "skipped": [
+          "De'Anthony Melton PTS (ruled OUT)",
+          "De'Anthony Melton REB (ruled OUT)",
+          "De'Anthony Melton AST (ruled OUT)"
+        ],
+        "stats": [
+          31,
+          34
+        ]
+      },
+      "ctx": "Out TOP3: Kyrie Irving (DAL), P.J. Washington (DAL), Stephen Curry (GSW); Returning: none; Depleted: GSW (4 rotation out); missed last game: none. Coverage: evaluated 12 of 13 players (31 of 34 player-stats); skipped: De'Anthony Melton PTS (ruled OUT), De'Anthony Melton REB (ruled OUT), De'Anthony Melton AST (ruled OUT)",
+      "cx": {
+        "Brandin Podziemski|PTS|11.5|MM90": {
+          "best_book": "tabtouch",
+          "best_price": 1.24,
+          "mm_min": 40.04,
+          "mm_mu": 22.402,
+          "n_books": 8,
+          "opp_lift": 0.074,
+          "opp_out": "SC2:Kyrie Irving",
+          "p_mm": 0.9302,
+          "p_pin": 0.8375,
+          "p_wowy": 0.843,
+          "pin_edge_pp": 1.8,
+          "pin_line": 16.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.09,
+          "wowy_keys": "Stephen Curry;Draymond Green",
+          "wowy_mu": 18.872
+        },
+        "Brandon Williams|PTS|9.5|WIN": {
+          "best_book": "bet365",
+          "best_price": 1.41,
+          "mm_min": 22.23,
+          "mm_mu": 16.965,
+          "n_books": 10,
+          "opp_lift": 0.074,
+          "opp_out": "SC2:Kyrie Irving",
+          "p_mm": 0.8569,
+          "p_pin": "",
+          "p_wowy": 0.8658,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.531,
+          "wowy_keys": "Stephen Curry;Draymond Green",
+          "wowy_mu": 17.247
+        },
+        "Caleb Martin|AST|1.5|HR80": {
+          "best_book": "pointsbet",
+          "best_price": 1.21,
+          "mm_min": 29.51,
+          "mm_mu": 4.623,
+          "n_books": 10,
+          "opp_lift": 0.0,
+          "opp_out": "SC1:Stephen Curry;AST1:Draymond Green",
+          "p_mm": 0.9321,
+          "p_pin": "",
+          "p_wowy": 0.9474,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.309,
+          "wowy_keys": "Kyrie Irving",
+          "wowy_mu": 4.958
+        },
+        "Caleb Martin|AST|2.5|lean": {
+          "best_book": "ladbrokes",
+          "best_price": 1.65,
+          "mm_min": 29.51,
+          "mm_mu": 4.623,
+          "n_books": 11,
+          "opp_lift": 0.0,
+          "opp_out": "SC1:Stephen Curry;AST1:Draymond Green",
+          "p_mm": 0.8195,
+          "p_pin": "",
+          "p_wowy": 0.8528,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.309,
+          "wowy_keys": "Kyrie Irving",
+          "wowy_mu": 4.958
+        },
+        "Charles Bassey|PTS|6.5|MM90": {
+          "best_book": "ladbrokes",
+          "best_price": 1.22,
+          "mm_min": 28.04,
+          "mm_mu": 14.637,
+          "n_books": 3,
+          "opp_lift": 0.074,
+          "opp_out": "SC2:Kyrie Irving",
+          "p_mm": 0.9441,
+          "p_pin": "",
+          "p_wowy": 0.9507,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.433,
+          "wowy_keys": "Stephen Curry;Draymond Green",
+          "wowy_mu": 14.988
+        },
+        "Charles Bassey|PTS|7.5|WIN": {
+          "best_book": "ladbrokes",
+          "best_price": 1.32,
+          "mm_min": 28.04,
+          "mm_mu": 14.637,
+          "n_books": 8,
+          "opp_lift": 0.074,
+          "opp_out": "SC2:Kyrie Irving",
+          "p_mm": 0.91,
+          "p_pin": "",
+          "p_wowy": 0.9196,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.433,
+          "wowy_keys": "Stephen Curry;Draymond Green",
+          "wowy_mu": 14.988
+        },
+        "Cooper Flagg|AST|8.5|lean": {
+          "best_book": "palmerbet",
+          "best_price": 1.91,
+          "mm_min": 42.0,
+          "mm_mu": 12.276,
+          "n_books": 9,
+          "opp_lift": 0.0,
+          "opp_out": "SC1:Stephen Curry;AST1:Draymond Green",
+          "p_mm": 0.843,
+          "p_pin": 0.504,
+          "p_wowy": 0.753,
+          "pin_edge_pp": -2.0,
+          "pin_line": 8.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.07,
+          "wowy_keys": "Kyrie Irving",
+          "wowy_mu": 11.054
+        },
+        "Cooper Flagg|PTS|23.5|WIN": {
+          "best_book": "ladbrokes",
+          "best_price": 1.3,
+          "mm_min": 42.0,
+          "mm_mu": 36.241,
+          "n_books": 5,
+          "opp_lift": 0.074,
+          "opp_out": "SC1:Stephen Curry;AST1:Draymond Green",
+          "p_mm": 0.9061,
+          "p_pin": 0.6957,
+          "p_wowy": 0.8235,
+          "pin_edge_pp": -7.4,
+          "pin_line": 27.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.065,
+          "wowy_keys": "Kyrie Irving",
+          "wowy_mu": 32.481
+        },
+        "Cooper Flagg|REB|6.5|lean": {
+          "best_book": "bet365",
+          "best_price": 1.62,
+          "mm_min": 42.0,
+          "mm_mu": 8.464,
+          "n_books": 8,
+          "opp_lift": 0.0,
+          "opp_out": "SC1:Stephen Curry;AST1:Draymond Green",
+          "p_mm": 0.7386,
+          "p_pin": 0.5551,
+          "p_wowy": 0.6362,
+          "pin_edge_pp": -7.0,
+          "pin_line": 7.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.008,
+          "wowy_keys": "Kyrie Irving",
+          "wowy_mu": 7.614
+        },
+        "Naji Marshall|PTS|7.5|WIN": {
+          "best_book": "tabtouch",
+          "best_price": 1.33,
+          "mm_min": 25.64,
+          "mm_mu": 13.094,
+          "n_books": 8,
+          "opp_lift": 0.074,
+          "opp_out": "SC1:Stephen Curry;AST1:Draymond Green",
+          "p_mm": 0.811,
+          "p_pin": 0.775,
+          "p_wowy": 0.7394,
+          "pin_edge_pp": -0.6,
+          "pin_line": 11.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.09,
+          "wowy_keys": "Kyrie Irving",
+          "wowy_mu": 11.694
+        },
+        "Santi Aldama|PTS|7.5|WIN": {
+          "best_book": "tabtouch",
+          "best_price": 1.33,
+          "mm_min": 24.77,
+          "mm_mu": 10.547,
+          "n_books": 8,
+          "opp_lift": 0.074,
+          "opp_out": "SC1:Stephen Curry;AST1:Draymond Green",
+          "p_mm": 0.6512,
+          "p_pin": 0.7878,
+          "p_wowy": 0.7282,
+          "pin_edge_pp": 1.3,
+          "pin_line": 10.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.368,
+          "wowy_keys": "Kyrie Irving",
+          "wowy_mu": 11.822
+        }
+      },
+      "engine": "nba-session v3.52-p4",
+      "id": "DAL@GSW",
+      "leans": [
+        {
+          "alt": 6.5,
+          "e": 6.8,
+          "f": [
+            "LEAN",
+            "U0",
+            "QUIET",
+            "[Std?]",
+            "[ROLE?]",
+            "C0.86",
+            "Z0.56",
+            "TMO",
+            "PIN-7.0",
+            "OPP-OUT:SC1/AST1",
+            "BK-ladbrokes",
+            "TIER-C"
+          ],
+          "gs": 5,
+          "h": "90% (9/10)",
+          "kout": {
+            "l5": 3,
+            "names": [
+              "P.J. Washington"
+            ]
+          },
+          "l5": [
+            7,
+            13,
+            7,
+            7,
+            8
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-19",
+              "out": [
+                "P.J. Washington"
+              ]
+            },
+            {
+              "d": "2026-12-17",
+              "out": [
+                "P.J. Washington"
+              ]
+            },
+            {
+              "d": "2026-12-16",
+              "out": [
+                "P.J. Washington"
+              ]
+            },
+            null,
+            null
+          ],
+          "o": 1.6,
+          "opp": "GSW 8th fewest REB allowed · pace -0.1",
+          "p": "Cooper Flagg",
+          "pmx": 0.6818,
+          "s": "REB",
+          "st": "4",
+          "std": 7.5,
+          "t": "DAL",
+          "tier": "C"
+        },
+        {
+          "alt": 8.5,
+          "e": 5.4,
+          "f": [
+            "LEAN",
+            "U0",
+            "QUIET",
+            "CUSH",
+            "CAP",
+            "[ROLE?]",
+            "MU+5%",
+            "C0.83",
+            "Z0.69",
+            "TMO",
+            "PIN-2.0",
+            "OPP-OUT:SC1/AST1",
+            "WIN:AST|Pinnacle disagrees (5pp+)|-",
+            "AVOID",
+            "BK-sportsbet",
+            "TIER-C"
+          ],
+          "gs": 5,
+          "h": "80% (8/10)",
+          "l5": [
+            8,
+            13,
+            13,
+            11,
+            10
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-19",
+              "out": [
+                "Kyrie Irving"
+              ]
+            },
+            {
+              "d": "2026-12-17",
+              "out": [
+                "Kyrie Irving"
+              ]
+            },
+            null,
+            {
+              "d": "2026-12-14",
+              "out": [
+                "Kyrie Irving"
+              ]
+            },
+            null
+          ],
+          "o": 1.91,
+          "opp": "GSW 2nd most AST allowed · pace -0.1",
+          "p": "Cooper Flagg",
+          "pmx": 0.7825,
+          "s": "AST",
+          "st": "3",
+          "std": 8.5,
+          "t": "DAL",
+          "tier": "C"
+        },
+        {
+          "alt": 2.5,
+          "e": 5.2,
+          "f": [
+            "LEAN",
+            "U0",
+            "QUIET",
+            "[Std?]",
+            "[ROLE?]",
+            "MU+5%",
+            "MT+",
+            "C0.69",
+            "Z1.05",
+            "TMO",
+            "OPP-OUT:SC1/AST1",
+            "RU",
+            "BK-ladbrokes",
+            "TIER-C"
+          ],
+          "gs": 5,
+          "h": "80% (8/10)",
+          "l5": [
+            5,
+            3,
+            2,
+            5,
+            2
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-19",
+              "out": [
+                "Kyrie Irving"
+              ]
+            },
+            {
+              "d": "2026-12-17",
+              "out": [
+                "Kyrie Irving"
+              ]
+            },
+            null,
+            {
+              "d": "2026-12-14",
+              "out": [
+                "Kyrie Irving"
+              ]
+            },
+            null
+          ],
+          "o": 1.65,
+          "opp": "GSW 2nd most AST allowed · pace -0.1",
+          "p": "Caleb Martin",
+          "pmx": 0.7761,
+          "s": "AST",
+          "st": "4",
+          "std": 2.5,
+          "t": "DAL",
+          "tier": "C"
+        },
+        {
+          "alt": 1.5,
+          "e": 4.3,
+          "f": [
+            "LEAN",
+            "U0",
+            "HR80",
+            "QUIET",
+            "[Std?]",
+            "[ROLE?]",
+            "MU+5%",
+            "MT+",
+            "C0.41",
+            "Z1.99",
+            "TMO",
+            "OPP-OUT:SC1/AST1",
+            "RU",
+            "MM90-ALSO",
+            "PMM0.93",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "100% (10/10)",
+          "l5": [
+            5,
+            3,
+            2,
+            5,
+            2
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-19",
+              "out": [
+                "Kyrie Irving"
+              ]
+            },
+            {
+              "d": "2026-12-17",
+              "out": [
+                "Kyrie Irving"
+              ]
+            },
+            null,
+            {
+              "d": "2026-12-14",
+              "out": [
+                "Kyrie Irving"
+              ]
+            },
+            null
+          ],
+          "o": 1.21,
+          "opp": "GSW 2nd most AST allowed · pace -0.1",
+          "p": "Caleb Martin",
+          "pmx": 0.9026,
+          "s": "AST",
+          "st": "5",
+          "std": 2.5,
+          "t": "DAL",
+          "tier": "A"
+        },
+        {
+          "alt": 11.5,
+          "e": 0.8,
+          "f": [
+            "LEAN",
+            "U0",
+            "MM90",
+            "PMM0.93",
+            "QUIET",
+            "[ROLE?]",
+            "C0.66",
+            "Z0.89",
+            "TMO",
+            "PIN+1.8",
+            "OPP-OUT:SC2",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "80% (8/10)",
+          "l5": [
+            15,
+            14,
+            26,
+            4,
+            24
+          ],
+          "l5x": [
+            null,
+            null,
+            {
+              "d": "2026-12-16",
+              "out": [
+                "Stephen Curry"
+              ]
+            },
+            null,
+            null
+          ],
+          "o": 1.22,
+          "opp": "DAL 13th fewest PTS allowed · pace -0.1",
+          "p": "Brandin Podziemski",
+          "pmx": 0.8915,
+          "s": "PTS",
+          "st": "4",
+          "std": 16.5,
+          "t": "GSW",
+          "tier": "A"
+        },
+        {
+          "alt": 6.5,
+          "e": -0.5,
+          "f": [
+            "LEAN",
+            "U0",
+            "MM90",
+            "PMM0.94",
+            "QUIET",
+            "[ROLE?]",
+            "C0.63",
+            "Z0.93",
+            "TMO",
+            "OPP-OUT:SC2",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 4,
+          "h": "80% (8/10)",
+          "l5": [
+            13,
+            8,
+            4,
+            5,
+            12
+          ],
+          "l5x": [
+            null,
+            null,
+            {
+              "d": "2026-12-16",
+              "out": [
+                "Stephen Curry"
+              ]
+            },
+            null,
+            null
+          ],
+          "o": 1.22,
+          "opp": "DAL 13th fewest PTS allowed · pace -0.1",
+          "p": "Charles Bassey",
+          "pmx": 0.8975,
+          "s": "PTS",
+          "st": "4",
+          "std": 10.5,
+          "t": "GSW",
+          "tier": "A"
+        },
+        {
+          "alt": 23.5,
+          "e": -4.7,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:PTS|minutes model 10pp+ over price|+",
+            "QUIET",
+            "[ROLE?]",
+            "C0.77",
+            "Z0.76",
+            "TMO",
+            "PIN-7.4",
+            "OPP-OUT:SC1/AST1",
+            "MAIN-U+3.1",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "80% (8/10)",
+          "l5": [
+            48,
+            19,
+            35,
+            35,
+            25
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-19",
+              "out": [
+                "Kyrie Irving",
+                "P.J. Washington"
+              ]
+            },
+            {
+              "d": "2026-12-17",
+              "out": [
+                "Kyrie Irving",
+                "P.J. Washington"
+              ]
+            },
+            {
+              "d": "2026-12-16",
+              "out": [
+                "P.J. Washington"
+              ]
+            },
+            {
+              "d": "2026-12-14",
+              "out": [
+                "Kyrie Irving"
+              ]
+            },
+            null
+          ],
+          "o": 1.3,
+          "opp": "GSW 15th most PTS allowed · pace -0.1",
+          "p": "Cooper Flagg",
+          "pmx": 0.8442,
+          "s": "PTS",
+          "st": "4",
+          "std": 28.5,
+          "t": "DAL",
+          "tier": "A"
+        },
+        {
+          "alt": 9.5,
+          "e": -1.3,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:PTS|bench, close game (spread within 5)|+",
+            "WIN:PTS|minutes model 10pp+ over price|+",
+            "QUIET",
+            "[ROLE?]",
+            "C0.86",
+            "Z0.30",
+            "TMO",
+            "OPP-OUT:SC2",
+            "BK-sportsbet",
+            "TIER-A"
+          ],
+          "gs": 0,
+          "h": "70% (7/10)",
+          "l5": [
+            11,
+            12,
+            11,
+            22,
+            2
+          ],
+          "l5x": [
+            null,
+            null,
+            {
+              "d": "2026-12-16",
+              "out": [
+                "Stephen Curry"
+              ]
+            },
+            null,
+            null
+          ],
+          "o": 1.33,
+          "opp": "DAL 13th fewest PTS allowed · pace -0.1",
+          "p": "Brandon Williams",
+          "pmx": 0.812,
+          "s": "PTS",
+          "st": "3",
+          "std": 12.5,
+          "t": "GSW",
+          "tier": "A"
+        },
+        {
+          "alt": 7.5,
+          "e": -1.4,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:PTS|minutes model 10pp+ over price|+",
+            "QUIET",
+            "[ROLE?]",
+            "C0.72",
+            "Z0.69",
+            "TMO",
+            "OPP-OUT:SC2",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 4,
+          "h": "70% (7/10)",
+          "l5": [
+            13,
+            8,
+            4,
+            5,
+            12
+          ],
+          "l5x": [
+            null,
+            null,
+            {
+              "d": "2026-12-16",
+              "out": [
+                "Stephen Curry"
+              ]
+            },
+            null,
+            null
+          ],
+          "o": 1.32,
+          "opp": "DAL 13th fewest PTS allowed · pace -0.1",
+          "p": "Charles Bassey",
+          "pmx": 0.8549,
+          "s": "PTS",
+          "st": "3",
+          "std": 10.5,
+          "t": "GSW",
+          "tier": "A"
+        },
+        {
+          "alt": 7.5,
+          "e": -9.2,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:PTS|bench, close game (spread within 5)|+",
+            "QUIET",
+            "[OUT]",
+            "[ROLE?]",
+            "MT+",
+            "C1.09",
+            "Z-0.12",
+            "TMO",
+            "PIN+1.3",
+            "OPP-OUT:SC1/AST1",
+            "RU",
+            "TIER-A"
+          ],
+          "gs": 1,
+          "h": "33% (3/9)",
+          "l5": [
+            7,
+            23,
+            10,
+            3,
+            10
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-19",
+              "out": [
+                "Kyrie Irving"
+              ]
+            },
+            {
+              "d": "2026-12-17",
+              "out": [
+                "Kyrie Irving"
+              ]
+            },
+            null,
+            {
+              "d": "2026-12-14",
+              "out": [
+                "Kyrie Irving"
+              ]
+            },
+            null
+          ],
+          "o": 1.29,
+          "opp": "GSW 15th most PTS allowed · pace -0.1",
+          "p": "Santi Aldama",
+          "pmx": 0.6136,
+          "s": "PTS",
+          "st": "4",
+          "std": 10.5,
+          "t": "DAL",
+          "tier": "A"
+        },
+        {
+          "alt": 7.5,
+          "e": -2.5,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:PTS|bench, close game (spread within 5)|+",
+            "QUIET",
+            "[ROLE?]",
+            "MT+",
+            "C0.73",
+            "Z0.39",
+            "TMO",
+            "PIN-0.6",
+            "OPP-OUT:SC1/AST1",
+            "RU",
+            "BK-ladbrokes",
+            "TIER-A"
+          ],
+          "gs": 0,
+          "h": "70% (7/10)",
+          "l5": [
+            10,
+            15,
+            24,
+            3,
+            9
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-19",
+              "out": [
+                "Kyrie Irving"
+              ]
+            },
+            {
+              "d": "2026-12-17",
+              "out": [
+                "Kyrie Irving"
+              ]
+            },
+            null,
+            {
+              "d": "2026-12-14",
+              "out": [
+                "Kyrie Irving"
+              ]
+            },
+            null
+          ],
+          "o": 1.28,
+          "opp": "GSW 15th most PTS allowed · pace -0.1",
+          "p": "Naji Marshall",
+          "pmx": 0.7613,
+          "s": "PTS",
+          "st": "4",
+          "std": 10.5,
+          "t": "DAL",
+          "tier": "A"
+        }
+      ],
+      "mkt": 221.5,
+      "mkt_o": 1.9,
+      "mkt_u": 1.9,
+      "mx": {
+        "exp_pace": 101.1,
+        "home_spread": 3.5,
+        "lg": {
+          "3PM": 13.2,
+          "AST": 26.0,
+          "PTS": 111.2,
+          "REB": 42.9,
+          "pace": 101.2
+        },
+        "seed": {
+          "DAL": {
+            "conf": "W",
+            "rec": "16-11",
+            "seed": 6
+          },
+          "GSW": {
+            "conf": "W",
+            "rec": "15-13",
+            "seed": 10
+          }
+        },
+        "teams": {
+          "DAL": {
+            "allow100": {
+              "3PM": 13.4,
+              "AST": 26.2,
+              "PTS": 110.7,
+              "REB": 42.6
+            },
+            "allow_rk": {
+              "3PM": 13,
+              "AST": 13,
+              "PTS": 18,
+              "REB": 19
+            },
+            "out": [
+              {
+                "min": 30.2,
+                "name": "Kyrie Irving",
+                "roles": [
+                  "SC2"
+                ]
+              }
+            ],
+            "pace": 101.1,
+            "rk": {
+              "ast": 13,
+              "blk": 4,
+              "dreb": 24,
+              "fg3_pct": 29,
+              "fg3a": 19,
+              "fg3m": 23,
+              "fg_pct": 8,
+              "ft_pct": 5,
+              "fta": 16,
+              "net": 12,
+              "opp_fg3_pct": 10,
+              "opp_fg_pct": 14,
+              "oppg": 13,
+              "oreb": 9,
+              "pace": 17,
+              "pf": 12,
+              "ppg": 11,
+              "reb": 15,
+              "stl": 2,
+              "tov": 16,
+              "ts_pct": 12
+            },
+            "v": {
+              "ast": 26.7,
+              "ats": "17-10-0",
+              "ats_away": "7-5-0",
+              "ats_home": "10-5-0",
+              "ats_l10": "8-2-0",
+              "away": "6-6",
+              "blk": 5.6,
+              "dreb": 30.7,
+              "fg3_pct": 33.5,
+              "fg3a": 36.0,
+              "fg3m": 12.1,
+              "fg_pct": 47.0,
+              "ft_pct": 80.1,
+              "fta": 23.8,
+              "gp": 27,
+              "home": "10-5",
+              "l10": "6-4",
+              "net": 2.1,
+              "opp_fg3_pct": 34.9,
+              "opp_fg_pct": 46.2,
+              "oppg": 111.7,
+              "oreb": 12.6,
+              "ou": "11-16-0",
+              "ou_l10": "4-6-0",
+              "pace": 101.0,
+              "pf": 21.0,
+              "ppg": 113.7,
+              "reb": 43.3,
+              "rec": "16-11",
+              "stl": 9.9,
+              "tov": 15.1,
+              "ts_pct": 57.8
+            }
+          },
+          "GSW": {
+            "allow100": {
+              "3PM": 13.3,
+              "AST": 27.3,
+              "PTS": 111.5,
+              "REB": 41.9
+            },
+            "allow_rk": {
+              "3PM": 14,
+              "AST": 2,
+              "PTS": 15,
+              "REB": 23
+            },
+            "out": [
+              {
+                "min": 31.0,
+                "name": "Stephen Curry",
+                "roles": [
+                  "SC1"
+                ]
+              },
+              {
+                "min": 26.6,
+                "name": "Draymond Green",
+                "roles": [
+                  "AST1"
+                ]
+              }
+            ],
+            "pace": 101.3,
+            "rk": {
+              "ast": 4,
+              "blk": 9,
+              "dreb": 19,
+              "fg3_pct": 11,
+              "fg3a": 6,
+              "fg3m": 3,
+              "fg_pct": 18,
+              "ft_pct": 9,
+              "fta": 16,
+              "net": 18,
+              "opp_fg3_pct": 11,
+              "opp_fg_pct": 16,
+              "oppg": 17,
+              "oreb": 8,
+              "pace": 15,
+              "pf": 11,
+              "ppg": 14,
+              "reb": 13,
+              "stl": 14,
+              "tov": 27,
+              "ts_pct": 7
+            },
+            "v": {
+              "ast": 28.2,
+              "ats": "13-15-0",
+              "ats_away": "5-11-0",
+              "ats_home": "8-4-0",
+              "ats_l10": "3-7-0",
+              "away": "5-11",
+              "blk": 5.2,
+              "dreb": 31.0,
+              "fg3_pct": 36.3,
+              "fg3a": 41.5,
+              "fg3m": 15.1,
+              "fg_pct": 45.8,
+              "ft_pct": 79.0,
+              "fta": 23.8,
+              "gp": 28,
+              "home": "10-2",
+              "l10": "5-5",
+              "net": 0.0,
+              "opp_fg3_pct": 35.2,
+              "opp_fg_pct": 46.7,
+              "oppg": 113.2,
+              "oreb": 12.7,
+              "ou": "13-15-0",
+              "ou_l10": "5-5-0",
+              "pace": 101.3,
+              "pf": 20.9,
+              "ppg": 113.2,
+              "reb": 43.7,
+              "rec": "15-13",
+              "stl": 8.0,
+              "tov": 17.0,
+              "ts_pct": 58.3
+            }
+          }
+        },
+        "win": {
+          "away": 61.0,
+          "home": 39.0,
+          "src": "market"
+        }
+      },
+      "out": {
+        "DAL": [
+          "Dereck Lively II (Lively (foot) has been cleared for full-contact practices and scrimmages.)",
+          "Jett Howard (Howard (knee) will remain on the inactive list for Tuesday's game against the Warriors.)",
+          "Kyrie Irving (Head coach Dusty May said Monday that Irving (knee) won't play in either leg of Dallas' upcoming back-to-back set Tuesday and Wednesday, Christian Clark of The Athletic reports.)",
+          "P.J. Washington (Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports.)",
+          "Sergio de Larrea (De Larrea (knee) is probable for Tuesday's game against the Warriors.)",
+          "Tarik Biberovic (Biberovic (heel) is listed as out for Tuesday's game against the Warriors.)"
+        ],
+        "GSW": [
+          "Al Horford (Horford (back) is out for Tuesday's game against the Mavericks.)",
+          "De'Anthony Melton (Melton (knee) is questionable for Tuesday's game against the Mavericks, Anthony Slater of ESPN.com reports.)",
+          "Draymond Green (Green (left abdominal injury management) is out for Tuesday's game against the Mavericks.)",
+          "Jimmy Butler III (Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks.)",
+          "Kristaps Porzingis (Porzingis announced on his social media that he's stepping away from basketball.)",
+          "Moses Moody (Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks.)",
+          "Stephen Curry (Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com.)"
+        ]
+      },
+      "picks": [],
+      "proj": null,
+      "q": {
+        "DAL": [
+          "Naji Marshall (Marshall (shoulder) is listed as questionable for Tuesday's game against the Warriors, Mike Curtis of The Dallas Morning News reports.)"
+        ],
+        "GSW": []
+      },
+      "tip": "14:30"
     }
   ],
-  "generated": "2026-12-22T23:30:02Z",
+  "generated": "2026-12-23T02:00:03Z",
   "totals": [
     [
       "TOR@WAS",
@@ -3708,6 +5113,11 @@
       "DET@OKC",
       null,
       217.5
+    ],
+    [
+      "DAL@GSW",
+      null,
+      221.5
     ]
   ],
   "tz": "Melbourne time (AEDT)"
