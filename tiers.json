@@ -8,20 +8,22 @@
   "PIN": "A",
   "QUIET": "C",
   "STAT0U": "C",
-  "WIN": "A"
+  "WIN": "A",
+  "CAP": "C",
+  "CUSH": "C"
  },
  "stats": {
   "CAP": {
    "n": 72,
    "hit": 45.8,
    "gap": -4.8,
-   "tier": "B"
+   "tier": "C"
   },
   "CUSH": {
    "n": 130,
    "hit": 56.9,
    "gap": -4.4,
-   "tier": "B"
+   "tier": "C"
   },
   "FO": {
    "n": 155,
@@ -146,6 +148,17 @@
     "OUTLIFT C->B",
     "STAT0U B->C"
    ]
+  },
+  {
+   "date": "2026-12-23",
+   "moves": [
+    "CAP B->C locked (Mitch nba review)",
+    "CUSH B->C locked (Mitch nba review)"
+   ]
   }
- ]
+ ],
+ "pins": {
+  "CAP": "C",
+  "CUSH": "C"
+ }
 }

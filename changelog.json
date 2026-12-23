@@ -2,6 +2,30 @@
  "note": "Newest first. One entry per change to a skill or scheduled task. Written by whoever ships the change (Analyst for strategy, Architect for plumbing). Keep each field to one sentence.",
  "changes": [
   {
+   "date": "2026-12-23",
+   "version": "v3.53",
+   "component": "pipeline",
+   "title": "CAP and CUSH leans locked at tier C",
+   "change": "CAP and CUSH leans stay in tier C whatever the weekly tier recompute says. A lean that also carries a better type still takes the better tier. Only Mitch removes the lock.",
+   "why": "Mitch 23 Dec nba review: \"Both to C, locked\". Over 30 days CAP hit 45.2% (33-40) and CUSH 56.9% (70-53), against 63.8% for normal leans. CAP was moved to C on 17 Dec, but the 22 Dec recompute put it back to B."
+  },
+  {
+   "date": "2026-12-23",
+   "version": "v3.53",
+   "component": "pipeline",
+   "title": "Teammate-return windows now work on live leans",
+   "change": "The live run now works out who is back tonight and who is out, the same way the daily scan does. Windows built on those facts now flag real leans: the points block for a star big's third game back, and the two add windows the sweep started on 23 Dec (rebounds when a same-position teammate's minutes are up, points when a key teammate is out with no shot bump before).",
+   "why": "Bug found in the 23 Dec nba review. The star-big points block approved on 19 Dec was scored on the board but never flagged a live lean, because the live run didn't pass those facts to the window check."
+  },
+  {
+   "date": "2026-12-23",
+   "version": "window",
+   "component": "pipeline",
+   "title": "Points overs blocked when the opponent's key player is out",
+   "change": "PTS overs against an opponent missing a key player become 0u AVOID leans. The window kill switch still applies.",
+   "why": "Mitch 23 Dec nba review, reversing his 2 Dec reject: in December these overs hit 72.5% (313 legs, 60 team-games) against 77.6% for other points overs at the same prices that no other block catches. Since 13 Nov it is 73.6% v 76.3%."
+  },
+  {
    "date": "2026-12-19",
    "version": "window",
    "component": "pipeline",
