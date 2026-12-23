@@ -1,31 +1,64 @@
 {
- "generated": "2026-12-23T03:20:02Z",
- "date": "2026-12-22",
+ "generated": "2026-12-23T22:30:03Z",
+ "date": "2026-12-23",
  "teams": {
-  "TOR": {
-   "confirmed": true,
+  "CHA": {
+   "confirmed": false,
    "starters": [
-    "Immanuel Quickley",
-    "RJ Barrett",
-    "Jamal Shead",
-    "Allen Graves",
-    "Collin Murray-Boyles"
+    "Grayson Allen",
+    "Brandon Miller",
+    "Coby White",
+    "Naz Reid",
+    "Ryan Kalkbrenner"
    ],
-   "at": "2026-12-22T23:40:02Z"
+   "at": "2026-12-23T22:30:03Z"
+  },
+  "ORL": {
+   "confirmed": false,
+   "starters": [
+    "Desmond Bane",
+    "Tristan da Silva",
+    "Jalen Suggs",
+    "Wendell Carter Jr.",
+    "Nikola Vučević"
+   ],
+   "at": "2026-12-23T22:30:03Z"
+  },
+  "CLE": {
+   "confirmed": false,
+   "starters": [
+    "Donovan Mitchell",
+    "Sam Merrill",
+    "James Harden",
+    "Evan Mobley",
+    "Jarrett Allen"
+   ],
+   "at": "2026-12-23T22:30:03Z"
   },
   "WAS": {
-   "confirmed": true,
+   "confirmed": false,
    "starters": [
-    "AJ Dybantsa",
     "Kyshawn George",
+    "AJ Dybantsa",
     "Trae Young",
     "Anthony Davis",
     "Alex Sarr"
    ],
-   "at": "2026-12-22T23:40:02Z"
+   "at": "2026-12-23T22:30:03Z"
+  },
+  "ATL": {
+   "confirmed": false,
+   "starters": [
+    "Nickeil Alexander-Walker",
+    "Dyson Daniels",
+    "Kingston Flemings",
+    "Luguentz Dort",
+    "Onyeka Okongwu"
+   ],
+   "at": "2026-12-23T22:30:03Z"
   },
   "DET": {
-   "confirmed": true,
+   "confirmed": false,
    "starters": [
     "Isaiah Joe",
     "Duncan Robinson",
@@ -33,70 +66,8 @@
     "Ausar Thompson",
     "John Collins"
    ],
-   "at": "2026-12-23T00:40:02Z"
-  },
-  "OKC": {
-   "confirmed": true,
-   "starters": [
-    "Bennett Stirtz",
-    "Jared McCain",
-    "Shai Gilgeous-Alexander",
-    "Kenrich Williams",
-    "Isaiah Hartenstein"
-   ],
-   "at": "2026-12-23T00:40:02Z"
-  },
-  "DAL": {
-   "confirmed": true,
-   "starters": [
-    "Caleb Martin",
-    "Zaccharie Risacher",
-    "Cooper Flagg",
-    "Morez Johnson Jr.",
-    "Daniel Gafford"
-   ],
-   "at": "2026-12-23T03:20:02Z"
-  },
-  "GSW": {
-   "confirmed": true,
-   "starters": [
-    "Malevy Leons",
-    "Gui Santos",
-    "Brandin Podziemski",
-    "Yaxel Lendeborg",
-    "Charles Bassey"
-   ],
-   "at": "2026-12-23T03:20:02Z"
+   "at": "2026-12-23T22:30:03Z"
   }
  },
- "items": {
-  "Caleb Martin|DAL": 1,
-  "Naji Marshall|DAL": 0,
-  "Santi Aldama|DAL": 0,
-  "Cooper Flagg|DAL": 1,
-  "Brandon Williams|GSW": 0,
-  "Charles Bassey|GSW": 1,
-  "Brandin Podziemski|GSW": 1,
-  "Duncan Robinson|DET": 1,
-  "John Collins|DET": 1,
-  "Kevin Huerter|DET": 0,
-  "Paul Reed|DET": 0,
-  "Isaiah Joe|DET": 1,
-  "Ausar Thompson|DET": 1,
-  "Kenrich Williams|OKC": 1,
-  "Isaiah Hartenstein|OKC": 1,
-  "Shai Gilgeous-Alexander|OKC": 1,
-  "Jared McCain|OKC": 1,
-  "Aday Mara|OKC": 0,
-  "Bennett Stirtz|OKC": 1,
-  "Jakob Poeltl|TOR": 0,
-  "Immanuel Quickley|TOR": 1,
-  "Jamison Battle|TOR": 0,
-  "Collin Murray-Boyles|TOR": 1,
-  "Trae Young|WAS": 1,
-  "AJ Dybantsa|WAS": 1,
-  "Will Riley|WAS": 0,
-  "Alexandre Sarr|WAS": 1,
-  "Anthony Davis|WAS": 1
- }
+ "items": {}
 }
