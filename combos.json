@@ -37,7 +37,7 @@
     }
    ],
    "price": 1.77,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "DET@OKC": {
@@ -75,6 +75,44 @@
     }
    ],
    "price": 1.77,
+   "frozen": true,
+   "result": ""
+  },
+  "DAL@GSW": {
+   "id": "2026-12-23|sgm|DAL@GSW",
+   "date": "2026-12-23",
+   "kind": "sgm",
+   "game": "DAL@GSW",
+   "legs": [
+    {
+     "p": "Caleb Martin",
+     "t": "DAL",
+     "s": "AST",
+     "alt": 1.5,
+     "o": 1.21,
+     "game": "DAL@GSW",
+     "tip": "14:30"
+    },
+    {
+     "p": "Brandin Podziemski",
+     "t": "GSW",
+     "s": "PTS",
+     "alt": 11.5,
+     "o": 1.22,
+     "game": "DAL@GSW",
+     "tip": "14:30"
+    },
+    {
+     "p": "Charles Bassey",
+     "t": "GSW",
+     "s": "PTS",
+     "alt": 6.5,
+     "o": 1.22,
+     "game": "DAL@GSW",
+     "tip": "14:30"
+    }
+   ],
+   "price": 1.8,
    "frozen": false,
    "result": ""
   }
