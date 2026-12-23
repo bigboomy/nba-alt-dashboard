@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T23:10:02Z",
+ "generated": "2026-12-23T23:30:03Z",
  "date": "2026-12-23",
  "teams": {
   "CHA": {
@@ -25,7 +25,7 @@
    "at": "2026-12-23T22:30:03Z"
   },
   "CLE": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Donovan Mitchell",
     "Sam Merrill",
@@ -33,7 +33,7 @@
     "Evan Mobley",
     "Jarrett Allen"
    ],
-   "at": "2026-12-23T22:30:03Z"
+   "at": "2026-12-23T23:30:03Z"
   },
   "WAS": {
    "confirmed": false,
@@ -177,7 +177,76 @@
     "Jusuf Nurkić"
    ],
    "at": "2026-12-23T23:00:03Z"
+  },
+  "MIL": {
+   "confirmed": false,
+   "starters": [
+    "Brayden Burries",
+    "AJ Green",
+    "Ryan Rollins",
+    "Kyle Kuzma",
+    "Kel'el Ware"
+   ],
+   "at": "2026-12-23T23:30:03Z"
+  },
+  "MIN": {
+   "confirmed": false,
+   "starters": [
+    "Ayo Dosunmu",
+    "Jonathan Kuminga",
+    "LaMelo Ball",
+    "Jaden McDaniels",
+    "Rudy Gobert"
+   ],
+   "at": "2026-12-23T23:30:03Z"
+  },
+  "NOP": {
+   "confirmed": false,
+   "starters": [
+    "Jalen Green",
+    "Michael Porter Jr.",
+    "Jeremiah Fears",
+    "Herbert Jones",
+    "Yves Missi"
+   ],
+   "at": "2026-12-23T23:30:03Z"
+  },
+  "OKC": {
+   "confirmed": false,
+   "starters": [
+    "Jared McCain",
+    "Bennett Stirtz",
+    "Shai Gilgeous-Alexander",
+    "Kenrich Williams",
+    "Isaiah Hartenstein"
+   ],
+   "at": "2026-12-23T23:30:03Z"
+  },
+  "MEM": {
+   "confirmed": false,
+   "starters": [
+    "Cedric Coward",
+    "Jaylen Wells",
+    "Cam Spencer",
+    "Cameron Boozer",
+    "Zach Edey"
+   ],
+   "at": "2026-12-23T23:30:03Z"
+  },
+  "TOR": {
+   "confirmed": false,
+   "starters": [
+    "Jamal Shead",
+    "RJ Barrett",
+    "Immanuel Quickley",
+    "Allen Graves",
+    "Jakob Poeltl"
+   ],
+   "at": "2026-12-23T23:30:03Z"
   }
  },
- "items": {}
+ "items": {
+  "Donovan Mitchell|CLE": 1,
+  "James Harden|CLE": 1
+ }
 }
