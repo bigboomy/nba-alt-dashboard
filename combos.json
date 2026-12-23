@@ -115,6 +115,196 @@
    "price": 1.85,
    "frozen": false,
    "result": ""
+  },
+  "CHI@MIA": {
+   "id": "2026-12-24|sgm|CHI@MIA",
+   "date": "2026-12-24",
+   "kind": "sgm",
+   "game": "CHI@MIA",
+   "legs": [
+    {
+     "p": "Tre Jones",
+     "t": "CHI",
+     "s": "PTS",
+     "alt": 7.5,
+     "o": 1.2,
+     "game": "CHI@MIA",
+     "tip": "11:30"
+    },
+    {
+     "p": "Pelle Larsson",
+     "t": "MIA",
+     "s": "AST",
+     "alt": 1.5,
+     "o": 1.22,
+     "game": "CHI@MIA",
+     "tip": "11:30"
+    },
+    {
+     "p": "Norman Powell",
+     "t": "CHI",
+     "s": "REB",
+     "alt": 1.5,
+     "o": 1.25,
+     "game": "CHI@MIA",
+     "tip": "11:30"
+    }
+   ],
+   "price": 1.83,
+   "frozen": false,
+   "result": ""
+  },
+  "HOU@PHI": {
+   "id": "2026-12-24|sgm|HOU@PHI",
+   "date": "2026-12-24",
+   "kind": "sgm",
+   "game": "HOU@PHI",
+   "legs": [
+    {
+     "p": "Jaylen Brown",
+     "t": "PHI",
+     "s": "PTS",
+     "alt": 17.5,
+     "o": 1.22,
+     "game": "HOU@PHI",
+     "tip": "11:30"
+    },
+    {
+     "p": "Fred VanVleet",
+     "t": "HOU",
+     "s": "AST",
+     "alt": 3.5,
+     "o": 1.26,
+     "game": "HOU@PHI",
+     "tip": "11:30"
+    },
+    {
+     "p": "Dominick Barlow",
+     "t": "PHI",
+     "s": "PTS",
+     "alt": 4.5,
+     "o": 1.28,
+     "game": "HOU@PHI",
+     "tip": "11:30"
+    }
+   ],
+   "price": 1.97,
+   "frozen": false,
+   "result": ""
+  },
+  "POR@BOS": {
+   "id": "2026-12-24|sgm|POR@BOS",
+   "date": "2026-12-24",
+   "kind": "sgm",
+   "game": "POR@BOS",
+   "legs": [
+    {
+     "p": "Deni Avdija",
+     "t": "POR",
+     "s": "REB",
+     "alt": 4.5,
+     "o": 1.2,
+     "game": "POR@BOS",
+     "tip": "11:30"
+    },
+    {
+     "p": "Scoot Henderson",
+     "t": "POR",
+     "s": "PTS",
+     "alt": 9.5,
+     "o": 1.2,
+     "game": "POR@BOS",
+     "tip": "11:30"
+    },
+    {
+     "p": "Jrue Holiday",
+     "t": "POR",
+     "s": "REB",
+     "alt": 2.5,
+     "o": 1.22,
+     "game": "POR@BOS",
+     "tip": "11:30"
+    }
+   ],
+   "price": 1.76,
+   "frozen": false,
+   "result": ""
+  },
+  "SAS@BKN": {
+   "id": "2026-12-24|sgm|SAS@BKN",
+   "date": "2026-12-24",
+   "kind": "sgm",
+   "game": "SAS@BKN",
+   "legs": [
+    {
+     "p": "Victor Wembanyama",
+     "t": "SAS",
+     "s": "REB",
+     "alt": 8.5,
+     "o": 1.2,
+     "game": "SAS@BKN",
+     "tip": "11:30"
+    },
+    {
+     "p": "Egor Demin",
+     "t": "BKN",
+     "s": "PTS",
+     "alt": 5.5,
+     "o": 1.22,
+     "game": "SAS@BKN",
+     "tip": "11:30"
+    },
+    {
+     "p": "Stephon Castle",
+     "t": "SAS",
+     "s": "PTS",
+     "alt": 11.5,
+     "o": 1.22,
+     "game": "SAS@BKN",
+     "tip": "11:30"
+    }
+   ],
+   "price": 1.79,
+   "frozen": false,
+   "result": ""
+  },
+  "UTA@NYK": {
+   "id": "2026-12-24|sgm|UTA@NYK",
+   "date": "2026-12-24",
+   "kind": "sgm",
+   "game": "UTA@NYK",
+   "legs": [
+    {
+     "p": "Mikal Bridges",
+     "t": "NYK",
+     "s": "PTS",
+     "alt": 9.5,
+     "o": 1.24,
+     "game": "UTA@NYK",
+     "tip": "11:30"
+    },
+    {
+     "p": "Karl-Anthony Towns",
+     "t": "NYK",
+     "s": "AST",
+     "alt": 2.5,
+     "o": 1.26,
+     "game": "UTA@NYK",
+     "tip": "11:30"
+    },
+    {
+     "p": "Ace Bailey",
+     "t": "UTA",
+     "s": "PTS",
+     "alt": 9.5,
+     "o": 1.28,
+     "game": "UTA@NYK",
+     "tip": "11:30"
+    }
+   ],
+   "price": 2.0,
+   "frozen": false,
+   "result": ""
   }
  },
  "xgame": {
@@ -142,13 +332,13 @@
     "tip": "11:00"
    },
    {
-    "p": "John Collins",
-    "t": "DET",
-    "s": "PTS",
-    "alt": 8.5,
+    "p": "Deni Avdija",
+    "t": "POR",
+    "s": "REB",
+    "alt": 4.5,
     "o": 1.2,
-    "game": "DET@ATL",
-    "tip": "11:00"
+    "game": "POR@BOS",
+    "tip": "11:30"
    }
   ],
   "price": 1.73,
