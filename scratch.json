@@ -1,52 +1,6 @@
 {
- "generated": "2026-12-23T02:10:02Z",
+ "generated": "2026-12-23T23:15:03Z",
  "out": [
-  {
-   "kind": "out",
-   "date": "2026-12-21",
-   "game": "IND@LAL",
-   "id": "2530530",
-   "player": "T.J. McConnell",
-   "espn_name": "T.J. McConnell",
-   "team": "IND",
-   "status": "Out",
-   "utc": "2026-12-22T02:25:02Z",
-   "mins_to_tip": 34
-  },
-  {
-   "kind": "in",
-   "date": "2026-12-21",
-   "game": "MEM@NOP",
-   "id": "5041935",
-   "player": "Cameron Boozer",
-   "team": "MEM",
-   "status": "",
-   "utc": "2026-12-22T00:30:02Z",
-   "mins_to_tip": 29
-  },
-  {
-   "kind": "out",
-   "date": "2026-12-21",
-   "game": "NYK@CLE",
-   "id": "4576087",
-   "player": "Peyton Watson",
-   "espn_name": "Peyton Watson",
-   "team": "CLE",
-   "status": "Out",
-   "utc": "2026-12-21T23:30:02Z",
-   "mins_to_tip": 29
-  },
-  {
-   "kind": "in",
-   "date": "2026-12-21",
-   "game": "PHX@MIN",
-   "id": "4432847",
-   "player": "Terrence Shannon Jr.",
-   "team": "MIN",
-   "status": "",
-   "utc": "2026-12-21T23:40:02Z",
-   "mins_to_tip": 79
-  },
   {
    "kind": "in",
    "date": "2026-12-22",
@@ -69,6 +23,18 @@
    "status": "Out",
    "utc": "2026-12-22T22:50:02Z",
    "mins_to_tip": 69
+  },
+  {
+   "kind": "out",
+   "date": "2026-12-23",
+   "game": "CLE@WAS",
+   "id": "6583",
+   "player": "Anthony Davis",
+   "espn_name": "Anthony Davis",
+   "team": "WAS",
+   "status": "Out",
+   "utc": "2026-12-23T23:15:03Z",
+   "mins_to_tip": 44
   }
  ]
 }
