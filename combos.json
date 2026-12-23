@@ -1,141 +1,160 @@
 {
  "note": "Best 3 combos: 0u, tracked only. Product-of-odds price. Frozen at first tip.",
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "sgm": {
-  "TOR@WAS": {
-   "id": "2026-12-23|sgm|TOR@WAS",
-   "date": "2026-12-23",
+  "CHA@ORL": {
+   "id": "2026-12-24|sgm|CHA@ORL",
+   "date": "2026-12-24",
    "kind": "sgm",
-   "game": "TOR@WAS",
+   "game": "CHA@ORL",
    "legs": [
     {
-     "p": "Jakob Poeltl",
-     "t": "TOR",
-     "s": "PTS",
-     "alt": 6.5,
-     "o": 1.2,
-     "game": "TOR@WAS",
-     "tip": "11:00"
-    },
-    {
-     "p": "AJ Dybantsa",
-     "t": "WAS",
+     "p": "Brandon Miller",
+     "t": "CHA",
      "s": "AST",
      "alt": 1.5,
-     "o": 1.21,
-     "game": "TOR@WAS",
+     "o": 1.2,
+     "game": "CHA@ORL",
      "tip": "11:00"
     },
     {
-     "p": "Trae Young",
-     "t": "WAS",
+     "p": "Grayson Allen",
+     "t": "CHA",
+     "s": "AST",
+     "alt": 1.5,
+     "o": 1.22,
+     "game": "CHA@ORL",
+     "tip": "11:00"
+    },
+    {
+     "p": "Naz Reid",
+     "t": "CHA",
      "s": "PTS",
      "alt": 11.5,
-     "o": 1.22,
-     "game": "TOR@WAS",
+     "o": 1.24,
+     "game": "CHA@ORL",
      "tip": "11:00"
     }
    ],
-   "price": 1.77,
-   "frozen": true,
-   "result": "W",
-   "settled_price": 1.48,
-   "legs_result": [
-    "VOID",
-    "W",
-    "W"
-   ]
+   "price": 1.82,
+   "frozen": false,
+   "result": ""
   },
-  "DET@OKC": {
-   "id": "2026-12-23|sgm|DET@OKC",
-   "date": "2026-12-23",
+  "CLE@WAS": {
+   "id": "2026-12-24|sgm|CLE@WAS",
+   "date": "2026-12-24",
    "kind": "sgm",
-   "game": "DET@OKC",
+   "game": "CLE@WAS",
    "legs": [
     {
-     "p": "Shai Gilgeous-Alexander",
-     "t": "OKC",
-     "s": "PTS",
-     "alt": 24.5,
+     "p": "AJ Dybantsa",
+     "t": "WAS",
+     "s": "REB",
+     "alt": 4.5,
      "o": 1.2,
-     "game": "DET@OKC",
-     "tip": "12:00"
+     "game": "CLE@WAS",
+     "tip": "11:00"
     },
     {
-     "p": "Aday Mara",
-     "t": "OKC",
+     "p": "James Harden",
+     "t": "CLE",
      "s": "REB",
-     "alt": 5.5,
-     "o": 1.21,
-     "game": "DET@OKC",
-     "tip": "12:00"
+     "alt": 2.5,
+     "o": 1.2,
+     "game": "CLE@WAS",
+     "tip": "11:00"
     },
+    {
+     "p": "Kyshawn George",
+     "t": "WAS",
+     "s": "AST",
+     "alt": 2.5,
+     "o": 1.2,
+     "game": "CLE@WAS",
+     "tip": "11:00"
+    }
+   ],
+   "price": 1.73,
+   "frozen": false,
+   "result": ""
+  },
+  "DET@ATL": {
+   "id": "2026-12-24|sgm|DET@ATL",
+   "date": "2026-12-24",
+   "kind": "sgm",
+   "game": "DET@ATL",
+   "legs": [
     {
      "p": "John Collins",
      "t": "DET",
      "s": "PTS",
+     "alt": 8.5,
+     "o": 1.2,
+     "game": "DET@ATL",
+     "tip": "11:00"
+    },
+    {
+     "p": "Ausar Thompson",
+     "t": "DET",
+     "s": "PTS",
      "alt": 7.5,
-     "o": 1.22,
-     "game": "DET@OKC",
-     "tip": "12:00"
-    }
-   ],
-   "price": 1.77,
-   "frozen": true,
-   "result": "W",
-   "settled_price": 1.77,
-   "legs_result": [
-    "W",
-    "W",
-    "W"
-   ]
-  },
-  "DAL@GSW": {
-   "id": "2026-12-23|sgm|DAL@GSW",
-   "date": "2026-12-23",
-   "kind": "sgm",
-   "game": "DAL@GSW",
-   "legs": [
-    {
-     "p": "Caleb Martin",
-     "t": "DAL",
-     "s": "AST",
-     "alt": 1.5,
-     "o": 1.21,
-     "game": "DAL@GSW",
-     "tip": "14:30"
+     "o": 1.24,
+     "game": "DET@ATL",
+     "tip": "11:00"
     },
     {
-     "p": "Brandin Podziemski",
-     "t": "GSW",
+     "p": "Kevin Huerter",
+     "t": "DET",
      "s": "PTS",
-     "alt": 11.5,
-     "o": 1.22,
-     "game": "DAL@GSW",
-     "tip": "14:30"
-    },
-    {
-     "p": "Charles Bassey",
-     "t": "GSW",
-     "s": "PTS",
-     "alt": 6.5,
-     "o": 1.22,
-     "game": "DAL@GSW",
-     "tip": "14:30"
+     "alt": 5.5,
+     "o": 1.24,
+     "game": "DET@ATL",
+     "tip": "11:00"
     }
    ],
-   "price": 1.8,
-   "frozen": true,
-   "result": "W",
-   "settled_price": 1.8,
-   "legs_result": [
-    "W",
-    "W",
-    "W"
-   ]
+   "price": 1.85,
+   "frozen": false,
+   "result": ""
   }
  },
- "xgame": null,
+ "xgame": {
+  "id": "2026-12-24|xgame",
+  "date": "2026-12-24",
+  "kind": "xgame",
+  "game": "",
+  "legs": [
+   {
+    "p": "AJ Dybantsa",
+    "t": "WAS",
+    "s": "REB",
+    "alt": 4.5,
+    "o": 1.2,
+    "game": "CLE@WAS",
+    "tip": "11:00"
+   },
+   {
+    "p": "Brandon Miller",
+    "t": "CHA",
+    "s": "AST",
+    "alt": 1.5,
+    "o": 1.2,
+    "game": "CHA@ORL",
+    "tip": "11:00"
+   },
+   {
+    "p": "John Collins",
+    "t": "DET",
+    "s": "PTS",
+    "alt": 8.5,
+    "o": 1.2,
+    "game": "DET@ATL",
+    "tip": "11:00"
+   }
+  ],
+  "price": 1.73,
+  "frozen": false,
+  "result": ""
+ },
  "record": {
   "sgm": {
    "w": 72,
