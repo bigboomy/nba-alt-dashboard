@@ -341,7 +341,7 @@
     }
    ],
    "price": 1.82,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "TOR@MEM": {
@@ -379,7 +379,7 @@
     }
    ],
    "price": 2.15,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "IND@PHX": {
@@ -417,6 +417,82 @@
     }
    ],
    "price": 2.13,
+   "frozen": false,
+   "result": ""
+  },
+  "DAL@SAC": {
+   "id": "2026-12-24|sgm|DAL@SAC",
+   "date": "2026-12-24",
+   "kind": "sgm",
+   "game": "DAL@SAC",
+   "legs": [
+    {
+     "p": "Caleb Martin",
+     "t": "DAL",
+     "s": "AST",
+     "alt": 1.5,
+     "o": 1.21,
+     "game": "DAL@SAC",
+     "tip": "14:00"
+    },
+    {
+     "p": "Zach LaVine",
+     "t": "SAC",
+     "s": "PTS",
+     "alt": 11.5,
+     "o": 1.21,
+     "game": "DAL@SAC",
+     "tip": "14:00"
+    },
+    {
+     "p": "Cooper Flagg",
+     "t": "DAL",
+     "s": "REB",
+     "alt": 4.5,
+     "o": 1.22,
+     "game": "DAL@SAC",
+     "tip": "14:00"
+    }
+   ],
+   "price": 1.79,
+   "frozen": false,
+   "result": ""
+  },
+  "DEN@LAL": {
+   "id": "2026-12-24|sgm|DEN@LAL",
+   "date": "2026-12-24",
+   "kind": "sgm",
+   "game": "DEN@LAL",
+   "legs": [
+    {
+     "p": "Derrick Jones Jr.",
+     "t": "DEN",
+     "s": "REB",
+     "alt": 1.5,
+     "o": 1.21,
+     "game": "DEN@LAL",
+     "tip": "14:00"
+    },
+    {
+     "p": "Austin Reaves",
+     "t": "LAL",
+     "s": "REB",
+     "alt": 2.5,
+     "o": 1.22,
+     "game": "DEN@LAL",
+     "tip": "14:00"
+    },
+    {
+     "p": "Jamal Murray",
+     "t": "DEN",
+     "s": "PTS",
+     "alt": 17.5,
+     "o": 1.25,
+     "game": "DEN@LAL",
+     "tip": "14:00"
+    }
+   ],
+   "price": 1.85,
    "frozen": false,
    "result": ""
   }
