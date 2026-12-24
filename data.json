@@ -14595,6 +14595,27 @@
           "wowy_keys": "Dillon Brooks",
           "wowy_mu": 34.886
         },
+        "Devin Booker|PTS|29.5|LSR": {
+          "best_book": "palmerbet",
+          "best_price": 2.0,
+          "mm_min": 41.23,
+          "mm_mu": 36.159,
+          "n_books": 16,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.7264,
+          "p_pin": 0.4854,
+          "p_wowy": 0.6827,
+          "pin_edge_pp": -1.5,
+          "pin_line": 28.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.16,
+          "wowy_keys": "Dillon Brooks",
+          "wowy_mu": 34.886
+        },
         "Jordan Goodwin|PTS|5.5|WIN": {
           "best_book": "pointsbet",
           "best_price": 1.33,
@@ -15190,6 +15211,69 @@
           "std": 2.5,
           "t": "PHX",
           "tier": "A"
+        },
+        {
+          "alt": 29.5,
+          "e": 3.9,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-LEAN",
+            "CUSH",
+            "CAP",
+            "[ROLE?]",
+            "C0.98",
+            "Z0.06",
+            "TMO",
+            "PIN-1.5",
+            "TIER-C"
+          ],
+          "gs": 5,
+          "h": "70% (7/10)",
+          "l5": [
+            40,
+            35,
+            34,
+            40,
+            33
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-21",
+              "out": [
+                "Dillon Brooks"
+              ]
+            },
+            {
+              "d": "2026-12-20",
+              "out": [
+                "Dillon Brooks"
+              ]
+            },
+            null,
+            null,
+            null
+          ],
+          "o": 2.0,
+          "opp": "IND 14th fewest PTS allowed · pace -0.0",
+          "p": "Devin Booker",
+          "pmx": 0.6546,
+          "s": "PTS",
+          "st": "2",
+          "std": 29.5,
+          "t": "PHX",
+          "tier": "C"
+        }
+      ],
+      "lsr": [
+        {
+          "n": 1,
+          "out": [
+            "Braden Smith"
+          ],
+          "run": "20261224T012003Z_lsr_IND-PHX",
+          "utc": "2026-12-24T01:20:03Z"
         }
       ],
       "mkt": 224.5,
