@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T23:45:03Z",
+ "generated": "2026-12-24T00:10:02Z",
  "date": "2026-12-23",
  "teams": {
   "CHA": {
@@ -69,18 +69,18 @@
    "at": "2026-12-23T23:40:02Z"
   },
   "CHI": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Norman Powell",
-    "Isaac Okoro",
-    "Josh Giddey",
     "Matas Buzelis",
+    "Josh Giddey",
+    "Isaac Okoro",
     "Nic Claxton"
    ],
-   "at": "2026-12-23T23:00:03Z"
+   "at": "2026-12-24T00:10:02Z"
   },
   "MIA": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Klay Thompson",
     "Pelle Larsson",
@@ -88,21 +88,21 @@
     "Giannis Antetokounmpo",
     "Bam Adebayo"
    ],
-   "at": "2026-12-23T23:00:03Z"
+   "at": "2026-12-24T00:10:02Z"
   },
   "HOU": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Amen Thompson",
     "Marcus Smart",
+    "Amen Thompson",
     "Fred VanVleet",
     "Kevin Durant",
     "Alperen Sengun"
    ],
-   "at": "2026-12-23T23:45:03Z"
+   "at": "2026-12-24T00:10:02Z"
   },
   "PHI": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "VJ Edgecombe",
     "Jaylen Brown",
@@ -110,51 +110,51 @@
     "Dean Wade",
     "Adem Bona"
    ],
-   "at": "2026-12-23T23:00:03Z"
+   "at": "2026-12-24T00:10:02Z"
   },
   "BOS": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Jordan Walsh",
-    "Jayson Tatum",
-    "Derrick White",
     "Paul George",
+    "Derrick White",
+    "Jayson Tatum",
     "Neemias Queta"
    ],
-   "at": "2026-12-23T23:00:03Z"
+   "at": "2026-12-24T00:10:02Z"
   },
   "POR": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Jayson Kent",
-    "Toumani Camara",
-    "Jrue Holiday",
     "Deni Avdija",
+    "Toumani Camara",
+    "Scoot Henderson",
+    "Jayson Kent",
     "Donovan Clingan"
    ],
-   "at": "2026-12-23T23:00:03Z"
+   "at": "2026-12-24T00:10:02Z"
   },
   "BKN": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Trey Murphy III",
     "Danny Wolf",
+    "Trey Murphy III",
     "Mikel Brown Jr.",
     "Julius Randle",
     "Day'Ron Sharpe"
    ],
-   "at": "2026-12-23T23:00:03Z"
+   "at": "2026-12-24T00:10:02Z"
   },
   "SAS": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Stephon Castle",
-    "Julian Champagnie",
-    "Dylan Harper",
     "Devin Vassell",
+    "Dylan Harper",
+    "Julian Champagnie",
     "Victor Wembanyama"
    ],
-   "at": "2026-12-23T23:00:03Z"
+   "at": "2026-12-24T00:10:02Z"
   },
   "NYK": {
    "confirmed": false,
@@ -253,6 +253,11 @@
   "Brandon Miller|CHA": 1,
   "Christian Anderson|CHA": 0,
   "Desmond Bane|ORL": 1,
+  "Norman Powell|CHI": 1,
+  "Tre Jones|CHI": 0,
+  "Davion Mitchell|MIA": 1,
+  "Pelle Larsson|MIA": 1,
+  "Klay Thompson|MIA": 1,
   "Donovan Mitchell|CLE": 1,
   "James Harden|CLE": 1,
   "Trae Young|WAS": 1,
@@ -265,6 +270,26 @@
   "John Collins|DET": 1,
   "Kevin Huerter|DET": 0,
   "Ausar Thompson|DET": 1,
-  "Daniss Jenkins|DET": 1
+  "Daniss Jenkins|DET": 1,
+  "Fred VanVleet|HOU": 1,
+  "Kevin Durant|HOU": 1,
+  "Jaylen Brown|PHI": 1,
+  "Tyrese Maxey|PHI": 1,
+  "Dominick Barlow|PHI": 0,
+  "VJ Edgecombe|PHI": 1,
+  "Jrue Holiday|POR": 0,
+  "Toumani Camara|POR": 1,
+  "Deni Avdija|POR": 1,
+  "Scoot Henderson|POR": 1,
+  "Donovan Clingan|POR": 1,
+  "Julius Randle|BKN": 1,
+  "Trey Murphy III|BKN": 1,
+  "Day'Ron Sharpe|BKN": 1,
+  "Mikel Brown Jr.|BKN": 1,
+  "Danny Wolf|BKN": 1,
+  "Egor Demin|BKN": 0,
+  "Devin Vassell|SAS": 1,
+  "Stephon Castle|SAS": 1,
+  "Victor Wembanyama|SAS": 1
  }
 }
