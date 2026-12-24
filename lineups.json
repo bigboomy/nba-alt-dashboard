@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T00:10:02Z",
+ "generated": "2026-12-24T00:15:03Z",
  "date": "2026-12-23",
  "teams": {
   "CHA": {
@@ -157,26 +157,26 @@
    "at": "2026-12-24T00:10:02Z"
   },
   "NYK": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Josh Hart",
     "Mikal Bridges",
+    "Josh Hart",
     "Jalen Brunson",
     "OG Anunoby",
     "Karl-Anthony Towns"
    ],
-   "at": "2026-12-23T23:00:03Z"
+   "at": "2026-12-24T00:15:03Z"
   },
   "UTA": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Ace Bailey",
-    "Lauri Markkanen",
     "Keyonte George",
-    "Jaren Jackson Jr.",
-    "Jusuf Nurkić"
+    "Ace Bailey",
+    "Brice Sensabaugh",
+    "Lauri Markkanen",
+    "Jaren Jackson Jr."
    ],
-   "at": "2026-12-23T23:00:03Z"
+   "at": "2026-12-24T00:15:03Z"
   },
   "MIL": {
    "confirmed": false,
@@ -290,6 +290,15 @@
   "Egor Demin|BKN": 0,
   "Devin Vassell|SAS": 1,
   "Stephon Castle|SAS": 1,
-  "Victor Wembanyama|SAS": 1
+  "Victor Wembanyama|SAS": 1,
+  "Josh Hart|NYK": 1,
+  "Karl-Anthony Towns|NYK": 1,
+  "Mikal Bridges|NYK": 1,
+  "OG Anunoby|NYK": 1,
+  "Jusuf Nurkic|UTA": 0,
+  "Jaren Jackson Jr.|UTA": 1,
+  "Keyonte George|UTA": 1,
+  "Ace Bailey|UTA": 1,
+  "Brice Sensabaugh|UTA": 1
  }
 }
