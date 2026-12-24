@@ -13036,6 +13036,27 @@
       },
       "ctx": "Out TOP3: Scottie Barnes (TOR), Ty Jerome (MEM); Returning: Cameron Boozer; Depleted: none; missed last game: Cameron Boozer. Coverage: evaluated 14 of 14 players (28 of 28 player-stats); skipped: none",
       "cx": {
+        "Cameron Boozer|AST|2.5|LSR": {
+          "best_book": "tabtouch",
+          "best_price": 1.46,
+          "mm_min": 27.48,
+          "mm_mu": 4.32,
+          "n_books": 8,
+          "opp_lift": 0.0,
+          "opp_out": "REB1:Jakob Poeltl",
+          "p_mm": 0.805,
+          "p_pin": "",
+          "p_wowy": 0.805,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 4.32
+        },
         "Cameron Boozer|AST|3.5|lean": {
           "best_book": "pointsbet",
           "best_price": 2.0,
@@ -13771,6 +13792,70 @@
           "std": 2.5,
           "t": "TOR",
           "tier": "A"
+        },
+        {
+          "alt": 2.5,
+          "e": 4.9,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-LEAN",
+            "MISS",
+            "[ROLE?]",
+            "OPP-B2B",
+            "MU-4%",
+            "DNP-LAST",
+            "MT-",
+            "C0.55",
+            "Z1.18",
+            "TMO",
+            "OPP-OUT:REB1",
+            "BK-ladbrokes",
+            "TIER-B"
+          ],
+          "gs": 0,
+          "h": "90% (9/10)",
+          "l5": [
+            2,
+            null,
+            null,
+            null,
+            null
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-21",
+              "out": [
+                "Ty Jerome"
+              ]
+            },
+            {
+              "d": "2026-12-20",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-18",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-16",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-14",
+              "dnp": 1
+            }
+          ],
+          "o": 1.42,
+          "opp": "TOR 7th fewest AST allowed · pace -1.4",
+          "p": "Cameron Boozer",
+          "pmx": 0.7601,
+          "s": "AST",
+          "st": "4",
+          "std": 3.5,
+          "t": "MEM",
+          "tier": "B"
         }
       ],
       "lsr": [
@@ -13781,6 +13866,14 @@
           ],
           "run": "20261223T234503Z_lsr_TOR-MEM",
           "utc": "2026-12-23T23:45:03Z"
+        },
+        {
+          "n": 1,
+          "out": [
+            "Jamison Battle"
+          ],
+          "run": "20261224T000003Z_lsr_TOR-MEM",
+          "utc": "2026-12-24T00:00:03Z"
         }
       ],
       "mkt": 218.5,
