@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T02:40:02Z",
+ "generated": "2026-12-24T03:10:02Z",
  "date": "2026-12-23",
  "teams": {
   "CHA": {
@@ -311,26 +311,26 @@
    "at": "2026-12-24T02:40:02Z"
   },
   "GSW": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Brandin Podziemski",
     "Gui Santos",
     "Stephen Curry",
-    "Yaxel Lendeborg",
-    "Draymond Green"
+    "Draymond Green",
+    "Yaxel Lendeborg"
    ],
-   "at": "2026-12-24T02:00:03Z"
+   "at": "2026-12-24T03:10:02Z"
   },
   "LAC": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Brandon Ingram",
-    "Kobe Sanders",
-    "Darius Garland",
     "Aaron Gordon",
-    "Brook Lopez"
+    "Darius Garland",
+    "Baba Miller",
+    "Yanic Konan Niederhäuser"
    ],
-   "at": "2026-12-24T02:00:03Z"
+   "at": "2026-12-24T03:10:02Z"
   }
  },
  "items": {
@@ -370,6 +370,11 @@
   "Kevin Huerter|DET": 0,
   "Ausar Thompson|DET": 1,
   "Daniss Jenkins|DET": 1,
+  "Brandin Podziemski|GSW": 1,
+  "Yaxel Lendeborg|GSW": 1,
+  "Brandon Ingram|LAC": 1,
+  "Max Strus|LAC": 0,
+  "Darius Garland|LAC": 1,
   "Fred VanVleet|HOU": 1,
   "Kevin Durant|HOU": 1,
   "Jaylen Brown|PHI": 1,
