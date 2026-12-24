@@ -37,7 +37,7 @@
     }
    ],
    "price": 1.82,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "CLE@WAS": {
@@ -75,7 +75,7 @@
     }
    ],
    "price": 1.73,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "DET@ATL": {
@@ -113,7 +113,7 @@
     }
    ],
    "price": 1.85,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "CHI@MIA": {
@@ -151,7 +151,7 @@
     }
    ],
    "price": 1.83,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "HOU@PHI": {
@@ -189,7 +189,7 @@
     }
    ],
    "price": 1.97,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "POR@BOS": {
@@ -227,7 +227,7 @@
     }
    ],
    "price": 1.76,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "SAS@BKN": {
@@ -265,7 +265,7 @@
     }
    ],
    "price": 1.79,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "UTA@NYK": {
@@ -303,7 +303,7 @@
     }
    ],
    "price": 2.0,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "MIN@MIL": {
@@ -331,16 +331,16 @@
      "tip": "12:00"
     },
     {
-     "p": "Kyle Kuzma",
+     "p": "AJ Green",
      "t": "MIL",
      "s": "PTS",
-     "alt": 8.5,
-     "o": 1.26,
+     "alt": 4.5,
+     "o": 1.24,
      "game": "MIN@MIL",
      "tip": "12:00"
     }
    ],
-   "price": 1.84,
+   "price": 1.82,
    "frozen": false,
    "result": ""
   },
@@ -360,6 +360,15 @@
      "tip": "12:00"
     },
     {
+     "p": "Collin Murray-Boyles",
+     "t": "TOR",
+     "s": "AST",
+     "alt": 1.5,
+     "o": 1.29,
+     "game": "TOR@MEM",
+     "tip": "12:00"
+    },
+    {
      "p": "Cameron Boozer",
      "t": "MEM",
      "s": "PTS",
@@ -367,18 +376,47 @@
      "o": 1.3,
      "game": "TOR@MEM",
      "tip": "12:00"
-    },
-    {
-     "p": "RJ Barrett",
-     "t": "TOR",
-     "s": "AST",
-     "alt": 2.5,
-     "o": 1.3,
-     "game": "TOR@MEM",
-     "tip": "12:00"
     }
    ],
-   "price": 2.16,
+   "price": 2.15,
+   "frozen": false,
+   "result": ""
+  },
+  "IND@PHX": {
+   "id": "2026-12-24|sgm|IND@PHX",
+   "date": "2026-12-24",
+   "kind": "sgm",
+   "game": "IND@PHX",
+   "legs": [
+    {
+     "p": "Miles Bridges",
+     "t": "PHX",
+     "s": "PTS",
+     "alt": 11.5,
+     "o": 1.24,
+     "game": "IND@PHX",
+     "tip": "13:00"
+    },
+    {
+     "p": "Devin Booker",
+     "t": "PHX",
+     "s": "PTS",
+     "alt": 23.5,
+     "o": 1.29,
+     "game": "IND@PHX",
+     "tip": "13:00"
+    },
+    {
+     "p": "Jordan Goodwin",
+     "t": "PHX",
+     "s": "PTS",
+     "alt": 5.5,
+     "o": 1.33,
+     "game": "IND@PHX",
+     "tip": "13:00"
+    }
+   ],
+   "price": 2.13,
    "frozen": false,
    "result": ""
   }
@@ -418,7 +456,7 @@
    }
   ],
   "price": 1.73,
-  "frozen": false,
+  "frozen": true,
   "result": ""
  },
  "record": {
