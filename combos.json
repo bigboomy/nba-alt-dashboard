@@ -417,7 +417,7 @@
     }
    ],
    "price": 2.13,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "DAL@SAC": {
@@ -493,6 +493,44 @@
     }
    ],
    "price": 1.85,
+   "frozen": false,
+   "result": ""
+  },
+  "GSW@LAC": {
+   "id": "2026-12-24|sgm|GSW@LAC",
+   "date": "2026-12-24",
+   "kind": "sgm",
+   "game": "GSW@LAC",
+   "legs": [
+    {
+     "p": "Brandon Ingram",
+     "t": "LAC",
+     "s": "REB",
+     "alt": 3.5,
+     "o": 1.27,
+     "game": "GSW@LAC",
+     "tip": "14:30"
+    },
+    {
+     "p": "Brandin Podziemski",
+     "t": "GSW",
+     "s": "AST",
+     "alt": 2.5,
+     "o": 1.28,
+     "game": "GSW@LAC",
+     "tip": "14:30"
+    },
+    {
+     "p": "Yaxel Lendeborg",
+     "t": "GSW",
+     "s": "AST",
+     "alt": 2.5,
+     "o": 1.28,
+     "game": "GSW@LAC",
+     "tip": "14:30"
+    }
+   ],
+   "price": 2.08,
    "frozen": false,
    "result": ""
   }
