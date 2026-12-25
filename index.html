@@ -467,9 +467,9 @@ details.cds>summary::before,.scn>summary::before,details.cds[open]>summary::befo
 .sgrp>:first-child{border-top:0}.srow>span{min-width:0}.srow b{font-weight:600}.srow small,.sdet small{display:block;margin-top:2px;font-size:.8125rem;color:var(--muted);line-height:1.35}
 .srow .sseg{flex:none;width:auto}@media (max-width:380px){.srow:has(.smul){flex-wrap:wrap}}.srow .sseg button{min-width:44px}
 label.srow{cursor:pointer}
-.stg{flex:none;appearance:none;-webkit-appearance:none;width:51px;height:31px;margin:0;border-radius:999px;background:var(--line);position:relative;cursor:pointer;transition:background .15s}
-.stg::after{content:"";position:absolute;top:2px;left:2px;width:27px;height:27px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.25);transition:transform .15s}
-.stg:checked{background:#34C759}.stg:checked::after{transform:translateX(20px)}
+input.stg{flex:none;appearance:none;-webkit-appearance:none;width:51px;height:31px;margin:0;border-radius:999px;background:var(--line);position:relative;cursor:pointer;transition:background .15s}
+input.stg::after{content:"";position:absolute;top:2px;left:2px;width:27px;height:27px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.25);transition:transform .15s}
+input.stg:checked{background:#34C759}input.stg:checked::after{transform:translateX(20px)}
 .slk{flex:none;min-height:44px;padding:0 4px;border:0;background:none;color:var(--accent);font:600 .9375rem var(--body);cursor:pointer;white-space:nowrap}.slk:disabled{color:var(--muted);opacity:.6;cursor:default}.slk.arm{color:var(--bad)}
 .sbox{padding:12px 14px;font-size:.875rem;line-height:1.45}.sbox p{margin:0 0 8px}.sbox p:last-child{margin-bottom:0}.sbox .cap{color:var(--muted);font-size:.8125rem}
 .sdet{border-top:1px solid var(--line)}.sdet:first-child{border-top:0}.sdet>summary{list-style:none;cursor:pointer;padding:10px 14px;min-height:52px;display:flex;align-items:center}.sdet>summary::-webkit-details-marker{display:none}
@@ -793,6 +793,12 @@ h1,h2,h3,h4,.stat b{font-family:var(--disp);letter-spacing:-.01em}
 .skr .ska{flex:none;width:40px;height:40px;border-radius:50%}.skr .skn{flex:none;width:56px}
 @media (prefers-reduced-motion:no-preference){.skr i{animation:skp 1.4s ease-in-out infinite}@keyframes skp{50%{opacity:.45}}}
 .lerr{margin:0 0 14px;padding:14px;border-radius:14px;background:var(--card);font-size:.9375rem;line-height:1.45;color:var(--muted)}.lerr[hidden]{display:none}.lerr b{color:var(--text)}
+/* Design review step 2 (26 Dec): started and scratched leans can't be added */
+.addb.off{background:linear-gradient(var(--muted),var(--muted)) center/12px 2.5px no-repeat,linear-gradient(var(--muted),var(--muted)) center/2.5px 12px no-repeat,var(--chip);cursor:not-allowed}
+.addn{display:block}.c3>.addn{display:none}
+.blr.cpt.scr .cpx b,.blr.cpt.scr .cnm strong{text-decoration:line-through;text-decoration-thickness:2px}
+.tsoon.st{border-color:var(--line);color:var(--muted)}
+.rec3[hidden]{display:none}
 </style>
 <script>
 /* Light/dark toggle (Mitch 21 Nov: "I want the dashboard to be light for me"). Saved per device in localStorage;
@@ -1918,17 +1924,17 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     var ids=String(g.id).split('@'),tags=[];
     if(res)tags.push('<span class="cr '+esc(res.result)+'">'+(res.result==='W'?'\u2713':res.result==='L'?'\u2717':esc(cap1(String(res.result).toLowerCase())))+(res.actual?' '+esc(res.actual):'')+'</span>');
     if(av)tags.push('<span class="cw">Avoid</span>');if(sx)tags.push('<span class="cw">scratched</span>');if(kl)tags.push('<span class="cm">killed</span>');
-    if(soon&&!res)tags.push('<span class="cw">tips soon</span>');
+    if(!res&&hasTipped(g))tags.push('<span class="cm">Started</span>');else if(soon&&!res)tags.push('<span class="cw">tips soon</span>');
     if(!VIEW.ctx&&b.kout&&b.kout.names&&b.kout.names.length)tags.push('<span class="cw" title="'+esc(b.kout.names.join(' and ')+' ruled out tonight')+'">\u26a0 '+esc(b.kout.names.map(surname).join('/'))+' out</span>');
     if(cl)tags.push('<span class="cm">'+(cl==='TOOK'?'boomy\u2019s bet':'passed')+'</span>');
     var ex=(VIEW.l5&&b.l5&&b.l5.length?'<span class="cx5">'+l5Html(b)+'</span>':'')+(VIEW.rec?recLine(b):'')+(VIEW.ctx?ctxLine(g,b):'');
-    return '<button class="blr cpt'+(res?' r'+esc(res.result):'')+(kl?' killed':'')+'" type="button" aria-label="'+t.aria+(soon?', tips soon':'')+', open in its game" data-jump="'+esc(bid(g,b))+'" data-g="'+esc(g.id)+'">'+ring+
+    return '<button class="blr cpt'+(res?' r'+esc(res.result):'')+(kl?' killed':'')+(sx?' scr':'')+'" type="button" aria-label="'+t.aria+(!res&&hasTipped(g)?', game started':soon?', tips soon':'')+', open in its game" data-jump="'+esc(bid(g,b))+'" data-g="'+esc(g.id)+'">'+ring+
       '<span class="cnm"><strong>'+esc(b.p)+'</strong><small><span class="cmu">'+esc(ids[0]+' @ '+(ids[1]||''))+' \u00b7 '+esc(k==='LEAN'?'Lean':k)+'</span>'+tags.join('')+'</small></span>'+
       '<span class="cpx"><b>'+esc(b.s)+' '+esc(b.alt)+'</b><span>$'+b.o.toFixed(2)+(pc===null?'':' \u00b7 <em'+(pc>=80?' class="g"':'')+'>'+pc+'%</em>')+'</span></span>'+
       (kl?'<span></span>':addBtn(g,b))+ex+'</button>'}
   function blRow(x){if(VIEW.c)return blRowC(x);var b=x.b,t=tileFace(x.g,b),tm=tipIn(x.g),soon=tm>0&&tm<=SOON;
     return '<button class="blr" type="button" aria-label="'+t.aria+(soon?', tips soon':'')+', open in its game" data-jump="'+esc(bid(x.g,b))+'" data-g="'+esc(x.g.id)+'">'+
-      hsHtml(b.p)+'<span class="bln"><strong>'+esc(b.p)+'</strong>'+(stState([b])==='on'?'':sbHtml([b]))+'<span class="bg">'+mupHtml(x.g.id,'mS')+'</span>'+(soon?'<span class="tsoon">tips soon</span>':'')+'</span>'+
+      hsHtml(b.p)+'<span class="bln"><strong>'+esc(b.p)+'</strong>'+(stState([b])==='on'?'':sbHtml([b]))+'<span class="bg">'+mupHtml(x.g.id,'mS')+'</span>'+(!resFor(b)&&hasTipped(x.g)?'<span class="tsoon st">Started</span>':soon?'<span class="tsoon">tips soon</span>':'')+'</span>'+
       '<span class="blk">'+stPill(b.s)+l5Html(b)+'</span><span class="'+t.cls+'"'+t.sty+' aria-hidden="true">'+t.inner+'</span>'+recLine(b)+ctxLine(x.g,b)+'</button>'}
   function bestJump(box){
     Array.prototype.forEach.call(box.querySelectorAll('[data-jump]'),function(el){el.onclick=function(){
@@ -1980,7 +1986,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
       gone=sp?list.filter(function(x){return hasTipped(x.g)}).sort(bandSort):[],
       shown=LALLV?live:live.slice(0,LCAP);
     var ng=sp?G.filter(function(g){return !hasTipped(g)}).sort(function(a,b){return tipIn(a)-tipIn(b)})[0]:null;
-    TCOUNT={S:left(T.S).length,M:left(T.M).length,L:left(T.L).length};NEXTTIP=ng?ng.tip+' '+ng.id:'';
+    TCOUNT={S:left(T.S).length,M:left(T.M).length,L:left(T.L).length};var tc=toCome()[0];NEXTTIP=ng&&!(tc&&tc.min<tipMin(ng))?ng.tip+' '+ng.id:tc&&sp?hhmm(tc.min)+' '+tc.id:'';
     function sofar(l){var w=0,k=0;l.forEach(function(x){var r=resFor(x.b);if(r){if(r.result==='W')w++;else if(r.result==='L')k++}});return w+k?' \u00b7 '+w+'-'+k+' so far':' \u00b7 in play'}
     var seg='<div class="tseg" role="group" aria-label="Lean price">'+LEANBANDS.map(function(B){var t=B[0],n=left(T[t]).length;
       return '<button type="button" class="tab" data-band="'+t+'" aria-pressed="'+(cur===t)+'" aria-label="'+B[1]+', '+B[2]+', '+n+(sp?' leans still to tip':' leans')+'"><span class="tnm"><b>'+B[1]+'</b> '+n+'</span><span class="tsh">'+B[2]+'</span></button>'}).join('')+'</div>';
@@ -1988,10 +1994,10 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     var h=(np?'':'<p class="nob1"><b>No bets tonight</b> \u00b7 '+nlt+' lean'+(nlt===1?'':'s')+' tracked at 0u</p>')+
       (VIEW.hs.length?'<p class="nob1 hsn">Hiding '+VIEW.hs.map(function(x){return STW[x]||x}).join(', ')+' leans \u00b7 <button type="button" class="slk" data-opset>Change</button></p>':'')+
       '<div class="lhd"><h2>Leans</h2>'+frow()+'</div>'+
-      (ng?'<p class="ntip">Next tip <b>'+esc(ng.tip)+' '+esc(ng.id)+'</b> \u00b7 '+G.filter(hasTipped).length+' of '+G.length+' games started</p>':'')+seg+'<p class="bsub bhd">'+bandHead(cur)+'</p>'+
+      (sp?'<p class="ntip">Next tip <b>'+esc(NEXTTIP)+'</b> \u00b7 '+(ng?G.filter(hasTipped).length+' of '+Math.max(G.length,(todaySched()||[]).length)+' games started':'leans for it aren\u2019t posted yet')+'</p>':'')+seg+'<p class="bsub bhd">'+bandHead(cur)+'</p>'+
       (live.length?'<div class="pls">'+(VIEW.c||!VIEW.l5?'':ringKey(list.map(function(x){return x.b})))+shown.map(blRow).join('')+'</div>'+
         (live.length>LCAP?'<button type="button" class="cmore" id="lAll" aria-expanded="'+LALLV+'">'+(LALLV?'Show top '+LCAP:'Show all '+live.length+' '+CN+' leans'+(sp?' still to tip':''))+'</button>':'')
-        :'<div class="none">'+(gone.length?'No '+CN+' leans left to tip.':nf?'No '+CN+' leans match these filters.':'No '+CN+' leans tonight.')+'</div>')+
+        :'<div class="none">'+(gone.length?'Every '+CN+' lean posted so far has started.':nf?'No '+CN+' leans match these filters.':'No '+CN+' leans tonight.')+'</div>')+
       (gone.length?'<details class="lf stf" id="stLeans"'+(STOPEN?' open':'')+'><summary><span><b>Started ('+gone.length+')</b>'+sofar(gone)+'</span></summary><div class="pls">'+gone.map(blRow).join('')+'</div></details>':'')+
       '<button type="button" class="cdl-go" id="codesGo">What the codes mean</button>';
     box.innerHTML=h;box.hidden=false;
@@ -3098,8 +3104,14 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
      last, so the night's results read as one list. Started = scheduled tip on the Melbourne clock, as for the locks. */
   function tipIn(g){var iso=slateIso(),n=melNow();if(!iso||iso<n.iso)return -1e9;if(iso>n.iso)return 1e9;
     var m=/^(\d{1,2}):(\d{2})/.exec(g.tip||'');return m?(+m[1])*60+(+m[2])-n.min:1e9}
-  function splitOn(){if(!G.length)return false;var t=G.filter(hasTipped).length;return t>0&&t<G.length}
-  function tipSig(){return G.map(function(g){var m=tipIn(g);return m<=0?2:m<=SOON?1:0}).join('')}
+  /* Design review step 2 (26 Dec): when every posted game has tipped but the schedule still has games to come today, the
+     night isn't over, so the Started fold stays. Once the last scheduled game has tipped the leans read as one list. */
+  function toCome(){if(slateIso()!==melNow().iso)return [];var n=melNow().min,ids={};G.forEach(function(g){ids[g.id]=1});
+    return (todaySched()||[]).filter(function(x){return x.min>n&&!ids[x.id]})}
+  function splitOn(){if(!G.length)return false;var t=G.filter(hasTipped).length;return t>0&&(t<G.length||toCome().length>0)}
+  /* why a lean can't be added now: its own game has tipped, or he has been ruled out */
+  function addOff(g,b){return hasTipped(g)?'started':scrOf(g,b.p)?'scratched':''}
+  function tipSig(){return toCome().length+'|'+G.map(function(g){var m=tipIn(g);return m<=0?2:m<=SOON?1:0}).join('')}
   function hasTipped(g){
     var iso=slateIso(),n=melNow();if(!iso)return true;if(iso<n.iso)return true;if(iso>n.iso)return false;
     var m=/^(\d{1,2}):(\d{2})/.exec(g.tip||'');return m?n.min>=(+m[1])*60+(+m[2]):false;
@@ -3303,7 +3315,8 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   function findBid(id){var r=null;(G||[]).forEach(function(g){(g.picks||[]).concat(g.leans||[]).forEach(function(b){if(!r&&bid(g,b)===id)r={g:g,b:b}})});return r}
   function inSlip(id){return slipGet().legs.some(function(l){return l.id===id})}
   function legDesc(b){return cap1(STW[b.s]||b.s)+' '+b.alt+'+'}
-  function addBtn(g,b){var id=bid(g,b),on=inSlip(id);
+  function addBtn(g,b){var id=bid(g,b),on=inSlip(id),off=on?'':addOff(g,b);if(off&&resFor(b))return '<span class="addn"></span>';
+    if(off)return '<span class="addb off" role="button" tabindex="0" aria-disabled="true" data-add="'+esc(id)+'" aria-label="'+esc(b.p+' '+legDesc(b)+' can\u2019t be added: '+(off==='started'?'game started':'player ruled out'))+'"></span>';
     return '<span class="addb'+(on?' on':'')+'" role="button" tabindex="0" data-add="'+esc(id)+'" aria-pressed="'+on+'" aria-label="'+esc((on?'Remove ':'Add ')+b.p+' '+legDesc(b)+(on?' from':' to')+' My bets')+'"></span>'}
   function legLive(l){var x=findBid(l.id);if(x)return {b:x.b,g:x.g};return {b:{p:l.p,s:l.s,alt:l.alt,o:l.o,e:0,f:[],lean:!l.pk,g:l.g},g:null}}
   function legH(l,b){var h=b&&b.e!=null&&findBid(l.id)?hitP(b):l.h;return h==null?null:h}
@@ -3322,7 +3335,9 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   function slipToggle(id){var s=slipGet(),i=-1;s.legs.forEach(function(l,j){if(l.id===id)i=j});
     if(i>=0){var rm=s.legs.splice(i,1)[0];slipSave();slipDom(id,false);
       btoast('<span><b>'+esc(rm.p)+'</b> removed<small>My bets \u00b7 '+s.legs.length+' leg'+(s.legs.length===1?'':'s')+'</small></span>','Undo',function(){s.legs.splice(i,0,rm);slipSave();slipDom(id,true)});return}
-    var x=findBid(id);if(!x)return;var b=x.b;
+    var x=findBid(id);if(!x)return;var b=x.b,off=addOff(x.g,b);
+    /* the + may have been drawn before tip: check the clock on the tap, then redraw */
+    if(off){btoast('<span>'+(off==='started'?esc(x.g.id.replace('@',' @ '))+' has started':esc(b.p)+' is ruled out')+'<small>'+esc(b.p)+' not added to My bets</small></span>');games();if(curTab()==='hot')renderHot();return}
     s.legs.push({id:id,g:x.g.id,p:b.p,s:b.s,alt:b.alt,o:b.o,h:hitP(b),k:kindOf(b.f),pk:!b.lean,on:true});slipSave();slipDom(id,true);
     var c=slipCalc();
     btoast('<span class="tk" aria-hidden="true"></span><span><b>'+esc(b.p)+'</b> added<small>My bets \u00b7 '+c.all+' leg'+(c.all===1?'':'s')+(c.n>1?' \u00b7 $'+c.o.toFixed(2):'')+'</small></span>','View',function(){setTab('bets',true)})}
@@ -3458,10 +3473,10 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   function mbErr(t){btoast('<span>'+esc(t)+'</span>')}
   function slipDrop(ids){var s=slipGet(),gone=s.legs.filter(function(l){return ids.indexOf(l.id)>=0});s.legs=s.legs.filter(function(l){return ids.indexOf(l.id)<0});slipSave();
     gone.forEach(function(l){slipDom(l.id,false)});betsBadge()}
-  function slipPush(x){var s=slipGet(),b=x.b,id=bid(x.g,b);if(inSlip(id))return false;
+  function slipPush(x){var s=slipGet(),b=x.b,id=bid(x.g,b);if(inSlip(id)||addOff(x.g,b))return false;
     s.legs.push({id:id,g:x.g.id,p:b.p,s:b.s,alt:b.alt,o:b.o,h:hitP(b),k:kindOf(b.f),pk:!b.lean,on:true});slipSave();slipDom(id,true);return true}
-  function copyBet(bt){var n=0,miss=0;bt.legs.forEach(function(l){var x=findBid(l.b);if(!x||hasTipped(x.g)){miss++;return}if(slipPush(x))n++});renderBets();
-    btoast(n?'<span class="tk" aria-hidden="true"></span><span>'+n+' leg'+(n===1?'':'s')+' copied to your slip'+(miss?'<small>'+miss+' already started, left out</small>':'')+'</span>':'<span>Nothing copied<small>'+(miss?'Those games have started':'Already in your slip')+'</small></span>')}
+  function copyBet(bt){var n=0,miss=0;bt.legs.forEach(function(l){var x=findBid(l.b);if(!x||addOff(x.g,x.b)){miss++;return}if(slipPush(x))n++});renderBets();
+    btoast(n?'<span class="tk" aria-hidden="true"></span><span>'+n+' leg'+(n===1?'':'s')+' copied to your slip'+(miss?'<small>'+miss+' started or ruled out, left out</small>':'')+'</span>':'<span>Nothing copied<small>'+(miss?'Those games have started, or the player is out':'Already in your slip')+'</small></span>')}
   /* One-tap save (Mitch 2 Dec): no stake, odds or bookie to enter. Saves at the dashboard's own combined price,
      counted flat 1u. stake:1 and book:'Other' keep the live Sheet script happy until it is redeployed. */
   function openSave(){var s=slipGet(),boomy=isBoomy(),on=s.legs.filter(function(l){return l.on});if(!on.length)return;
