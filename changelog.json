@@ -5,6 +5,30 @@
    "date": "2026-12-26",
    "version": "v3.56",
    "component": "dashboard",
+   "title": "Slip and Record tidied",
+   "change": "The slip no longer shows a stake or dollar returns; saved bets still count as 1 unit. On Record, Reports, Picks and the Scoreboard now come first, with diagnostics and status last.",
+   "why": "Mitch 26 Dec: \"All six steps\" of the design review. The slip showed a $30 stake that was never saved, and Reports and Picks sat far down a long page."
+  },
+  {
+   "date": "2026-12-26",
+   "version": "v3.56",
+   "component": "dashboard",
+   "title": "A lean opens in a panel over the list",
+   "change": "Tapping a lean shows its line, price, book and status first, then the reasons, with each code explained in place. Closing it returns you to the same row.",
+   "why": "Mitch 26 Dec: \"All six steps\" of the design review. Opening a lean used to jump down the page with no way back on a phone."
+  },
+  {
+   "date": "2026-12-26",
+   "version": "v3.56",
+   "component": "dashboard",
+   "title": "Lean rows name the book and label the estimate",
+   "change": "Each lean shows the book with its price and \"est.\" before the confidence, now in grey; green is kept for results. The + is bigger, faint text is darker, and the page says leans, not picks, while staking is off.",
+   "why": "Mitch 26 Dec: \"All six steps\" of the design review. The book was never named, and a green percentage looked like a proven hit rate."
+  },
+  {
+   "date": "2026-12-26",
+   "version": "v3.56",
+   "component": "dashboard",
    "title": "Took it and Pass work before tip",
    "change": "A lean can be marked Took it or Pass before its game starts, and a tick shows only once the Sheet confirms the save. Saving moves to this phone only in the next change (Mitch 26 Dec: no more PINs); until then the page says the choice was not saved.",
    "why": "Mitch 26 Dec: \"All six steps\" of the design review. Leans only reach the Sheet after the games and Pass locks at tip, so a lean could never be passed."
