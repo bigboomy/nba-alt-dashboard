@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T03:35:01Z",
+  "generated": "2026-12-25T07:08:36Z",
   "engine": "nba-session v3.55-p4",
   "jobs": {
     "tick": {
@@ -9,8 +9,8 @@
     },
     "resolve": {
       "status": "ok",
-      "detail": "cohort resolve: nothing; totals daily: totals: 15 game(s) settled (15 same night), 15 new game(s) recorded (2026-12-24) - verified; leans settle: 160 new leans recorded; settled 160: 108-49, 3 void, -",
-      "last_run": "2026-12-24T07:17:58Z"
+      "detail": "cohort resolve: nothing; totals daily: nothing; leans settle: nothing; schedule.json: 5 games tomorrow, 5 with matchups; best3: 0 settled; results: sent; tiers: unchanged (computed 2026-12-25); hot ty",
+      "last_run": "2026-12-25T07:08:36Z"
     }
   }
 }
