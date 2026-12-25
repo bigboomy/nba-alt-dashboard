@@ -3945,9 +3945,838 @@
         "MIA": []
       },
       "tip": "06:30"
+    },
+    {
+      "abs": {
+        "LAL": [
+          {
+            "min": 33.8,
+            "name": "Luka Doncic",
+            "roles": [
+              "SC1",
+              "AST1"
+            ]
+          }
+        ],
+        "PHI": [
+          {
+            "min": 31.4,
+            "name": "Joel Embiid",
+            "roles": [
+              "SC3",
+              "REB1"
+            ]
+          }
+        ]
+      },
+      "b2b": [],
+      "box5": {
+        "Austin Reaves": {
+          "gp": 24,
+          "l5": {
+            "ast": 6.0,
+            "blk": 0.4,
+            "fg3": 3.2,
+            "fg3a": 7.8,
+            "fg_pct": 43.3,
+            "fga": 19.4,
+            "fgm": 8.4,
+            "fta": 7.0,
+            "ftm": 6.2,
+            "min": 35.4,
+            "pts": 26.2,
+            "reb": 5.0,
+            "stl": 0.6,
+            "to": 2.8
+          },
+          "n": 5,
+          "season": {
+            "ast": 5.2,
+            "blk": 0.2,
+            "fg3": 2.5,
+            "fg3a": 6.7,
+            "fg_pct": 47.4,
+            "fga": 17.5,
+            "fgm": 8.3,
+            "fta": 6.8,
+            "ftm": 6.1,
+            "min": 35.9,
+            "pts": 25.1,
+            "reb": 4.0,
+            "stl": 1.0,
+            "to": 3.2
+          },
+          "tg": 5
+        },
+        "LeBron James": {
+          "gp": 23,
+          "l5": {
+            "ast": 6.5,
+            "blk": 0.8,
+            "fg3": 3.2,
+            "fg3a": 6.8,
+            "fg_pct": 50.9,
+            "fga": 13.2,
+            "fgm": 6.8,
+            "fta": 2.0,
+            "ftm": 1.2,
+            "min": 33.5,
+            "pts": 18.0,
+            "reb": 4.2,
+            "stl": 1.2,
+            "to": 2.0
+          },
+          "n": 4,
+          "season": {
+            "ast": 6.5,
+            "blk": 0.6,
+            "fg3": 1.8,
+            "fg3a": 4.4,
+            "fg_pct": 51.2,
+            "fga": 13.2,
+            "fgm": 6.7,
+            "fta": 3.4,
+            "ftm": 2.5,
+            "min": 32.9,
+            "pts": 17.8,
+            "reb": 6.4,
+            "stl": 1.0,
+            "to": 2.4
+          },
+          "tg": 5
+        },
+        "VJ Edgecombe": {
+          "gp": 29,
+          "l5": {
+            "ast": 4.4,
+            "blk": 0.2,
+            "fg3": 1.0,
+            "fg3a": 4.0,
+            "fg_pct": 33.9,
+            "fga": 11.2,
+            "fgm": 3.8,
+            "fta": 1.2,
+            "ftm": 0.6,
+            "min": 35.6,
+            "pts": 9.2,
+            "reb": 4.2,
+            "stl": 2.4,
+            "to": 2.4
+          },
+          "n": 5,
+          "season": {
+            "ast": 4.5,
+            "blk": 0.4,
+            "fg3": 1.6,
+            "fg3a": 4.6,
+            "fg_pct": 43.6,
+            "fga": 11.6,
+            "fgm": 5.1,
+            "fta": 1.7,
+            "ftm": 1.3,
+            "min": 34.2,
+            "pts": 13.0,
+            "reb": 5.6,
+            "stl": 1.7,
+            "to": 1.5
+          },
+          "tg": 5
+        }
+      },
+      "cov": {
+        "players": [
+          14,
+          14
+        ],
+        "skipped": [
+          "Jake LaRavia PTS (no rung priced 1.40+ at or below std)"
+        ],
+        "stats": [
+          29,
+          30
+        ]
+      },
+      "ctx": "Out TOP3: Joel Embiid (PHI), Luka Doncic (LAL); Returning: Jaylen Brown; Depleted: none; missed last game: LeBron James. Coverage: evaluated 14 of 14 players (29 of 30 player-stats); skipped: Jake LaRavia PTS (no rung priced 1.40+ at or below std)",
+      "cx": {
+        "Austin Reaves|AST|4.5|WIN": {
+          "best_book": "ladbrokes",
+          "best_price": 1.24,
+          "mm_min": 41.84,
+          "mm_mu": 7.552,
+          "n_books": 8,
+          "opp_lift": 0.0,
+          "opp_out": "SC3/REB1:Joel Embiid",
+          "p_mm": 0.8469,
+          "p_pin": 0.7173,
+          "p_wowy": 0.8468,
+          "pin_edge_pp": -8.9,
+          "pin_line": 6.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.246,
+          "wowy_keys": "Luka Doncic",
+          "wowy_mu": 7.55
+        },
+        "LeBron James|AST|5.5|WIN": {
+          "best_book": "",
+          "best_price": "",
+          "mm_min": 38.41,
+          "mm_mu": 8.02,
+          "n_books": 0,
+          "opp_lift": 0.0,
+          "opp_out": "SC1/AST1:Luka Doncic",
+          "p_mm": 0.7704,
+          "p_pin": 0.6911,
+          "p_wowy": 0.7295,
+          "pin_edge_pp": -6.1,
+          "pin_line": 6.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.165,
+          "wowy_keys": "Joel Embiid",
+          "wowy_mu": 7.598
+        },
+        "LeBron James|PTS|14.5|MM90": {
+          "best_book": "playup",
+          "best_price": 1.25,
+          "mm_min": 38.41,
+          "mm_mu": 22.991,
+          "n_books": 6,
+          "opp_lift": 0.074,
+          "opp_out": "SC1/AST1:Luka Doncic",
+          "p_mm": 0.9078,
+          "p_pin": 0.7716,
+          "p_wowy": 0.842,
+          "pin_edge_pp": -2.8,
+          "pin_line": 19.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.116,
+          "wowy_keys": "Joel Embiid",
+          "wowy_mu": 20.866
+        },
+        "LeBron James|PTS|15.5|WIN": {
+          "best_book": "tabtouch",
+          "best_price": 1.43,
+          "mm_min": 38.41,
+          "mm_mu": 22.991,
+          "n_books": 3,
+          "opp_lift": 0.074,
+          "opp_out": "SC1/AST1:Luka Doncic",
+          "p_mm": 0.8739,
+          "p_pin": 0.719,
+          "p_wowy": 0.7938,
+          "pin_edge_pp": -3.3,
+          "pin_line": 19.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.116,
+          "wowy_keys": "Joel Embiid",
+          "wowy_mu": 20.866
+        },
+        "VJ Edgecombe|AST|2.5|HR80": {
+          "best_book": "bet365",
+          "best_price": 1.3,
+          "mm_min": 40.49,
+          "mm_mu": 6.313,
+          "n_books": 8,
+          "opp_lift": 0.0,
+          "opp_out": "SC1/AST1:Luka Doncic",
+          "p_mm": 0.9448,
+          "p_pin": 0.7596,
+          "p_wowy": 0.9134,
+          "pin_edge_pp": -2.2,
+          "pin_line": 3.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.102,
+          "wowy_keys": "Joel Embiid",
+          "wowy_mu": 5.658
+        },
+        "VJ Edgecombe|AST|3.5|lean": {
+          "best_book": "ladbrokes",
+          "best_price": 1.72,
+          "mm_min": 40.49,
+          "mm_mu": 6.313,
+          "n_books": 14,
+          "opp_lift": 0.0,
+          "opp_out": "SC1/AST1:Luka Doncic",
+          "p_mm": 0.8655,
+          "p_pin": 0.6038,
+          "p_wowy": 0.8055,
+          "pin_edge_pp": 2.2,
+          "pin_line": 3.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.102,
+          "wowy_keys": "Joel Embiid",
+          "wowy_mu": 5.658
+        }
+      },
+      "engine": "nba-session v3.55-p4",
+      "id": "PHI@LAL",
+      "leans": [
+        {
+          "alt": 3.5,
+          "e": 7.1,
+          "f": [
+            "LEAN",
+            "U0",
+            "MISS",
+            "[Std?]",
+            "[ROLE?]",
+            "RET-ADJ",
+            "MT+",
+            "C0.70",
+            "Z1.02",
+            "TMO",
+            "RET",
+            "PIN+2.2",
+            "OPP-OUT:SC1/AST1",
+            "RET2:Wade/Brown",
+            "BK-ladbrokes",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "80% (8/10)",
+          "l5": [
+            3,
+            5,
+            4,
+            4,
+            6
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-23",
+              "out": [
+                "LeBron James"
+              ]
+            },
+            null,
+            null,
+            null,
+            null
+          ],
+          "o": 1.72,
+          "opp": "LAL 7th most AST allowed · pace -0.6",
+          "p": "VJ Edgecombe",
+          "pmx": 0.8263,
+          "s": "AST",
+          "st": "4",
+          "std": 3.5,
+          "t": "PHI",
+          "tier": "B"
+        },
+        {
+          "alt": 2.5,
+          "e": 3.8,
+          "f": [
+            "LEAN",
+            "U0",
+            "HR80",
+            "[Std?]",
+            "[ROLE?]",
+            "RET-ADJ",
+            "MT+",
+            "C0.50",
+            "Z1.70",
+            "TMO",
+            "RET",
+            "PIN-2.2",
+            "OPP-OUT:SC1/AST1",
+            "RET2:Wade/Brown",
+            "BK-ladbrokes",
+            "MM90-ALSO",
+            "PMM0.94",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "100% (10/10)",
+          "l5": [
+            3,
+            5,
+            4,
+            4,
+            6
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-23",
+              "out": [
+                "LeBron James"
+              ]
+            },
+            null,
+            null,
+            null,
+            null
+          ],
+          "o": 1.28,
+          "opp": "LAL 7th most AST allowed · pace -0.6",
+          "p": "VJ Edgecombe",
+          "pmx": 0.9205,
+          "s": "AST",
+          "st": "5",
+          "std": 3.5,
+          "t": "PHI",
+          "tier": "B"
+        },
+        {
+          "alt": 14.5,
+          "e": -4.6,
+          "f": [
+            "LEAN",
+            "U0",
+            "MM90",
+            "PMM0.91",
+            "[ROLE?]",
+            "DNP-LAST",
+            "RET-ADJ",
+            "C0.78",
+            "Z0.84",
+            "TMO",
+            "PIN-2.8",
+            "OPP-OUT:SC1/AST1",
+            "BK-ladbrokes",
+            "TIER-B"
+          ],
+          "gs": 4,
+          "h": "70% (7/10)",
+          "l5": [
+            null,
+            21,
+            21,
+            14,
+            16
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-23",
+              "dnp": 1
+            },
+            null,
+            null,
+            {
+              "d": "2026-12-14",
+              "out": [
+                "Jaylen Brown"
+              ]
+            },
+            {
+              "d": "2026-12-12",
+              "out": [
+                "Jaylen Brown"
+              ]
+            }
+          ],
+          "o": 1.25,
+          "opp": "LAL 11th fewest PTS allowed · pace -0.6",
+          "p": "LeBron James",
+          "pmx": 0.8492,
+          "s": "PTS",
+          "st": "4",
+          "std": 19.5,
+          "t": "PHI",
+          "tier": "B"
+        },
+        {
+          "alt": 15.5,
+          "e": -3.8,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:PTS|minutes model 10pp+ over price|+",
+            "[ROLE?]",
+            "DNP-LAST",
+            "RET-ADJ",
+            "C0.83",
+            "Z0.64",
+            "TMO",
+            "PIN-3.3",
+            "OPP-OUT:SC1/AST1",
+            "BK-ladbrokes",
+            "TIER-B"
+          ],
+          "gs": 4,
+          "h": "70% (7/10)",
+          "l5": [
+            null,
+            21,
+            21,
+            14,
+            16
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-23",
+              "dnp": 1
+            },
+            null,
+            null,
+            {
+              "d": "2026-12-14",
+              "out": [
+                "Jaylen Brown"
+              ]
+            },
+            {
+              "d": "2026-12-12",
+              "out": [
+                "Jaylen Brown"
+              ]
+            }
+          ],
+          "o": 1.33,
+          "opp": "LAL 11th fewest PTS allowed · pace -0.6",
+          "p": "LeBron James",
+          "pmx": 0.8092,
+          "s": "PTS",
+          "st": "4",
+          "std": 19.5,
+          "t": "PHI",
+          "tier": "B"
+        },
+        {
+          "alt": 5.5,
+          "e": -8.4,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:AST|regular starter (gs >= 4)|+",
+            "[Std?]",
+            "[ROLE?]",
+            "DNP-LAST",
+            "RET-ADJ",
+            "C0.84",
+            "Z0.40",
+            "TMO",
+            "PIN-6.1",
+            "OPP-OUT:SC1/AST1",
+            "BK-ladbrokes",
+            "TIER-B"
+          ],
+          "gs": 4,
+          "h": "60% (6/10)",
+          "l5": [
+            null,
+            9,
+            6,
+            6,
+            5
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-23",
+              "dnp": 1
+            },
+            null,
+            null,
+            null,
+            null
+          ],
+          "o": 1.33,
+          "opp": "LAL 7th most AST allowed · pace -0.6",
+          "p": "LeBron James",
+          "pmx": 0.7221,
+          "s": "AST",
+          "st": "4",
+          "std": 7.5,
+          "t": "PHI",
+          "tier": "B"
+        },
+        {
+          "alt": 4.5,
+          "e": -11.9,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:AST|regular starter (gs >= 4)|+",
+            "[ROLE?]",
+            "C0.73",
+            "Z0.79",
+            "TMO",
+            "PIN-8.9",
+            "OPP-OUT:SC3/REB1",
+            "BK-ladbrokes",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "60% (6/10)",
+          "kout": {
+            "l5": 1,
+            "names": [
+              "Luka Doncic"
+            ]
+          },
+          "l5": [
+            4,
+            6,
+            8,
+            8,
+            4
+          ],
+          "l5x": [
+            null,
+            null,
+            {
+              "d": "2026-12-19",
+              "out": [
+                "Luka Doncic"
+              ]
+            },
+            null,
+            null
+          ],
+          "o": 1.24,
+          "opp": "PHI 9th most AST allowed · pace -0.6",
+          "p": "Austin Reaves",
+          "pmx": 0.8031,
+          "s": "AST",
+          "st": "4",
+          "std": 6.5,
+          "t": "LAL",
+          "tier": "B"
+        }
+      ],
+      "mkt": 219.5,
+      "mkt_o": 1.9,
+      "mkt_u": 1.9,
+      "mx": {
+        "exp_pace": 100.6,
+        "home_spread": -1.5,
+        "lg": {
+          "3PM": 13.2,
+          "AST": 26.0,
+          "PTS": 111.3,
+          "REB": 42.9,
+          "pace": 101.2
+        },
+        "seed": {
+          "LAL": {
+            "conf": "W",
+            "rec": "23-7",
+            "seed": 2
+          },
+          "PHI": {
+            "conf": "E",
+            "rec": "19-11",
+            "seed": 3
+          }
+        },
+        "teams": {
+          "LAL": {
+            "allow100": {
+              "3PM": 13.4,
+              "AST": 26.8,
+              "PTS": 110.6,
+              "REB": 41.9
+            },
+            "allow_rk": {
+              "3PM": 12,
+              "AST": 7,
+              "PTS": 20,
+              "REB": 24
+            },
+            "out": [
+              {
+                "min": 33.8,
+                "name": "Luka Doncic",
+                "roles": [
+                  "SC1",
+                  "AST1"
+                ]
+              }
+            ],
+            "pace": 101.6,
+            "rk": {
+              "ast": 25,
+              "blk": 3,
+              "dreb": 27,
+              "fg3_pct": 10,
+              "fg3a": 14,
+              "fg3m": 14,
+              "fg_pct": 4,
+              "ft_pct": 20,
+              "fta": 3,
+              "net": 6,
+              "opp_fg3_pct": 19,
+              "opp_fg_pct": 14,
+              "oppg": 14,
+              "oreb": 16,
+              "pace": 11,
+              "pf": 19,
+              "ppg": 3,
+              "reb": 23,
+              "stl": 1,
+              "tov": 22,
+              "ts_pct": 2
+            },
+            "v": {
+              "ast": 24.5,
+              "ats": "19-11-0",
+              "ats_away": "13-3-0",
+              "ats_home": "6-8-0",
+              "ats_l10": "6-4-0",
+              "away": "13-3",
+              "blk": 5.7,
+              "dreb": 30.0,
+              "fg3_pct": 36.2,
+              "fg3a": 38.5,
+              "fg3m": 13.9,
+              "fg_pct": 47.9,
+              "ft_pct": 77.9,
+              "fta": 28.2,
+              "gp": 30,
+              "home": "10-4",
+              "l10": "7-3",
+              "net": 4.7,
+              "opp_fg3_pct": 36.0,
+              "opp_fg_pct": 46.2,
+              "oppg": 112.4,
+              "oreb": 11.8,
+              "ou": "17-13-0",
+              "ou_l10": "6-4-0",
+              "pace": 101.8,
+              "pf": 21.6,
+              "ppg": 117.1,
+              "reb": 41.8,
+              "rec": "23-7",
+              "stl": 10.2,
+              "tov": 16.2,
+              "ts_pct": 60.2
+            }
+          },
+          "PHI": {
+            "allow100": {
+              "3PM": 13.0,
+              "AST": 26.5,
+              "PTS": 112.0,
+              "REB": 45.0
+            },
+            "allow_rk": {
+              "3PM": 20,
+              "AST": 9,
+              "PTS": 14,
+              "REB": 1
+            },
+            "out": [
+              {
+                "min": 31.4,
+                "name": "Joel Embiid",
+                "roles": [
+                  "SC3",
+                  "REB1"
+                ]
+              }
+            ],
+            "pace": 100.1,
+            "rk": {
+              "ast": 20,
+              "blk": 18,
+              "dreb": 23,
+              "fg3_pct": 25,
+              "fg3a": 26,
+              "fg3m": 28,
+              "fg_pct": 16,
+              "ft_pct": 4,
+              "fta": 11,
+              "net": 21,
+              "opp_fg3_pct": 14,
+              "opp_fg_pct": 25,
+              "oppg": 14,
+              "oreb": 29,
+              "pace": 24,
+              "pf": 4,
+              "ppg": 22,
+              "reb": 30,
+              "stl": 9,
+              "tov": 1,
+              "ts_pct": 20
+            },
+            "v": {
+              "ast": 25.4,
+              "ats": "13-17-0",
+              "ats_away": "6-7-0",
+              "ats_home": "7-10-0",
+              "ats_l10": "2-8-0",
+              "away": "8-5",
+              "blk": 4.6,
+              "dreb": 30.6,
+              "fg3_pct": 34.0,
+              "fg3a": 33.2,
+              "fg3m": 11.3,
+              "fg_pct": 45.8,
+              "ft_pct": 80.3,
+              "fta": 24.9,
+              "gp": 30,
+              "home": "11-6",
+              "l10": "3-7",
+              "net": -2.1,
+              "opp_fg3_pct": 35.7,
+              "opp_fg_pct": 47.3,
+              "oppg": 112.4,
+              "oreb": 9.7,
+              "ou": "13-17-0",
+              "ou_l10": "3-7-0",
+              "pace": 99.8,
+              "pf": 19.3,
+              "ppg": 110.3,
+              "reb": 40.3,
+              "rec": "19-11",
+              "stl": 8.4,
+              "tov": 12.1,
+              "ts_pct": 56.7
+            }
+          }
+        },
+        "win": {
+          "away": 45.2,
+          "home": 54.8,
+          "src": "market"
+        }
+      },
+      "out": {
+        "LAL": [
+          "Luka Doncic (Doncic (quadriceps) has been ruled out for Friday's game against the 76ers.)"
+        ],
+        "PHI": [
+          "Ariel Hukporti (Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.)",
+          "Joel Embiid (Embiid (ankle) has been ruled out for Friday's game against the Lakers, per the official NBA injury report.)"
+        ]
+      },
+      "picks": [],
+      "proj": null,
+      "q": {
+        "LAL": [],
+        "PHI": [
+          "LeBron James (James (back) is probable for Friday's game against the Lakers.)"
+        ]
+      },
+      "ret": {
+        "PHI": [
+          "Jaylen Brown"
+        ]
+      },
+      "tip": "09:00"
     }
   ],
-  "generated": "2026-12-25T18:00:03Z",
+  "generated": "2026-12-25T20:30:04Z",
   "totals": [
     [
       "SAS@NYK",
@@ -3958,6 +4787,11 @@
       "MIA@BOS",
       null,
       227.5
+    ],
+    [
+      "PHI@LAL",
+      null,
+      219.5
     ]
   ],
   "tz": "Melbourne time (AEDT)"
