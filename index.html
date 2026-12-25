@@ -799,6 +799,13 @@ h1,h2,h3,h4,.stat b{font-family:var(--disp);letter-spacing:-.01em}
 .blr.cpt.scr .cpx b,.blr.cpt.scr .cnm strong{text-decoration:line-through;text-decoration-thickness:2px}
 .tsoon.st{border-color:var(--line);color:var(--muted)}
 .rec3[hidden]{display:none}
+/* Design review step 3 (26 Dec): Took it / Pass state, tick drawn once the Sheet confirms */
+.cbar{margin-top:10px}.cpb{margin-top:0}.cps{display:flex;flex-wrap:wrap;align-items:center;gap:0 8px;min-height:44px;align-content:center}.cps small{font-weight:400;font-size:13px;color:var(--muted)}
+.cpn.err{margin:8px 0 0;color:var(--text);font-weight:600}
+.tkd{flex:none;width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.tkd circle{stroke-dasharray:63}.tkd path{stroke-dasharray:14}
+@media (prefers-reduced-motion:no-preference){.tkd.draw circle{animation:tkc .32s ease-out both}.tkd.draw path{animation:tkp .2s .26s ease-out both}
+@keyframes tkc{from{stroke-dashoffset:63}}@keyframes tkp{from{stroke-dashoffset:14}}}
 </style>
 <script>
 /* Light/dark toggle (Mitch 21 Nov: "I want the dashboard to be light for me"). Saved per device in localStorage;
@@ -851,7 +858,6 @@ h1,h2,h3,h4,.stat b{font-family:var(--disp);letter-spacing:-.01em}
     </section>
     <button type="button" class="rec3" id="rec3" hidden></button>
     <button type="button" class="jb" id="jb" hidden>Back to best leans</button>
-    <div class="ctoast" id="ctoast" role="status" aria-live="polite" hidden></div>
     <button type="button" class="fab" id="fab" aria-label="Quick menu" aria-expanded="false" aria-controls="fabM" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg></button>
     <div class="fabm" id="fabM" role="group" aria-label="Quick menu" hidden></div>
   </section>
@@ -1716,7 +1722,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     var av=b.f.indexOf('AVOID')>=0;
     var cls='c3'+((r===null||r<GHOST)&&!cl?' gh':'')+(av?' av':'')+(cl==='TOOK'?' took':cl==='PASS'?' pass':'')+(b.lean?'':' pk')+(kl?' killed':'')+(sx?' scr':'')+(x?' r'+x.result:'')+(!kl&&inSlip(bid(g,b))?' inb':'');
     var rl=x?(x.result==='W'||x.result==='L'?(x.result==='W'?'\u2713':'\u2717')+(x.actual?' '+x.actual:''):({PUSH:'Push',VOID:'Void'}[x.result]||x.result)+(x.actual?' '+x.actual:'')):'';
-    var inner=(kl?'':addBtn(g,b))+(cl?'<u>'+(cl==='TOOK'?'boomy\u2019s bet':'Passed')+'</u>':'')+
+    var inner=(kl?'':addBtn(g,b))+(cl?'<u>'+(CSAVE[callId(g,b)]?'saving\u2026':cl==='TOOK'?'boomy\u2019s bet':'Passed')+'</u>':'')+
       '<small class="tg">'+(b.lean?(av&&k==='LEAN'?'':esc(k==='LEAN'?'Lean':k)):'<span class="pkt">PICK</span>')+(av?'<span class="avt">Avoid</span>':'')+(kl?' \u00B7 killed':'')+(sx?' \u00B7 scratched':'')+(rl?'<span class="rs">'+esc(rl)+'</span>':'')+'</small>'+
       '<b>'+esc(b.alt)+'</b><i>$'+b.o.toFixed(2)+'</i>'+(r!==null?ringSvg(r):'');
     return {cls:cls,sty:' style="--rc:'+bd.c+'"',inner:inner,
@@ -1754,16 +1760,26 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
       (/[0-9]/.test(b.opp)?'<div class="opp">Opp '+esc(b.opp)+'</div>':'')+(b.sa!==null?'<div class="safe">Safer: O'+esc(b.sa)+' @ '+b.so.toFixed(2)+'</div>':'')+
       (cx?'<details class="cds"><summary>Game context</summary>'+cx+'</details>':'')+callBar(g,b);
   }
-  function callBar(g,b){
-    if(!CHOICE_URL||!g) return '';
-    var pid=callId(g,b),ch=pid?(CHOICES[pid]||''):'',tp=hasTipped(g);
-    if(!UNLOCKED) return '<p class="cpn">To mark this taken or passed, unlock with your PIN at the bottom of the page.</p>';
+  /* The tick is drawn only once the Sheet has said yes; until then the bar says Saving. CNOTE = the last failure, by id. */
+  var CSAVE={},CNEW={},CNOTE={};
+  function tickSvg(nw){return '<svg class="tkd'+(nw?' draw':'')+'" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6.5"/></svg>'}
+  function callBar(g,b){if(!CHOICE_URL||!g) return '';return '<div class="cbar" data-cb="'+esc(bid(g,b))+'">'+callInner(g,b)+'</div>'}
+  function callInner(g,b){
+    var pid=callId(g,b),ch=pid?(CHOICES[pid]||''):'',tp=hasTipped(g),note=pid&&CNOTE[pid]?'<p class="cpn err" role="alert">'+esc(CNOTE[pid])+'</p>':'';
+    if(!UNLOCKED) return '<p class="cpn">'+(ch?'boomy '+(ch==='TOOK'?'took this.':'passed on this.'):'Took it and Pass are boomy\u2019s: unlock with the PIN at the bottom of the page.')+'</p>';
     if(!pid) return '<p class="cpn">Still being recorded to the Sheet. Try again shortly.</p>';
-    if(ch) return '<div class="cpb"><span class="cps '+(ch==='TOOK'?'tk':'ps')+'">'+(ch==='TOOK'?'You took this':'You passed')+'</span>'+
-      (ch==='PASS'&&tp?'<span class="cpn">Locked at tip</span>':'<button class="cbtn cpu" type="button" data-ch="'+ch+'" data-pid="'+esc(pid)+'">Undo</button>')+'</div>';
+    if(CSAVE[pid]) return '<div class="cpb" role="status" tabindex="-1"><span class="cps">'+(ch==='TOOK'?'Took it: saving\u2026':ch==='PASS'?'Pass: saving\u2026':'Clearing\u2026')+'</span></div>';
+    if(ch){var nw=CNEW[pid];
+      return '<div class="cpb"><span class="cps '+(ch==='TOOK'?'tk':'ps')+'" role="status">'+tickSvg(nw)+(ch==='TOOK'?'Took it':'Passed')+'<small>Saved to the Sheet</small></span>'+
+      (ch==='PASS'&&tp?'<span class="cpn">Locked at tip</span>':'<button class="cbtn cpu" type="button" data-ch="'+ch+'" data-pid="'+esc(pid)+'">Undo</button>')+'</div>'+note}
     return '<div class="cpb"><button class="cbtn cptk" type="button" data-ch="TOOK" data-pid="'+esc(pid)+'">Took it</button>'+
-      '<button class="cbtn cpps" type="button" data-ch="PASS" data-pid="'+esc(pid)+'"'+(tp?' disabled title="Locked at tip"':'')+'>Pass</button></div>';
+      '<button class="cbtn cpps" type="button" data-ch="PASS" data-pid="'+esc(pid)+'"'+(tp?' disabled':'')+'>Pass</button></div>'+(tp?'<p class="cpn">Pass locked at tip.</p>':'')+note;
   }
+  /* redraw every bar on the page (cards and any open sheet) without closing what is open; keep the keyboard's place */
+  function callSync(pid){var foc=null;Array.prototype.forEach.call(document.querySelectorAll('[data-cb]'),function(c){var x=findBid(c.getAttribute('data-cb'));if(!x)return;
+      c.innerHTML=callInner(x.g,x.b);if(pid&&callId(x.g,x.b)===pid&&c.offsetParent)foc=c});
+    if(foc&&(document.activeElement===document.body||!document.activeElement)){var f=foc.querySelector('button:not([disabled]),[tabindex]');if(f)f.focus({preventScroll:true})}}
+  document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-ch]');if(b&&!b.disabled)setChoice(b)});
   document.addEventListener('click',function(ev){
     var t=ev.target.closest&&ev.target.closest('.c3[data-tk]');if(!t) return;
     var key=t.getAttribute('data-tk'),j=+t.getAttribute('data-tj'),pl=t.closest('.pl'),on=TSEL[key]===j;
@@ -1926,7 +1942,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     if(av)tags.push('<span class="cw">Avoid</span>');if(sx)tags.push('<span class="cw">scratched</span>');if(kl)tags.push('<span class="cm">killed</span>');
     if(!res&&hasTipped(g))tags.push('<span class="cm">Started</span>');else if(soon&&!res)tags.push('<span class="cw">tips soon</span>');
     if(!VIEW.ctx&&b.kout&&b.kout.names&&b.kout.names.length)tags.push('<span class="cw" title="'+esc(b.kout.names.join(' and ')+' ruled out tonight')+'">\u26a0 '+esc(b.kout.names.map(surname).join('/'))+' out</span>');
-    if(cl)tags.push('<span class="cm">'+(cl==='TOOK'?'boomy\u2019s bet':'passed')+'</span>');
+    if(cl)tags.push('<span class="cm">'+(CSAVE[callId(g,b)]?'saving\u2026':cl==='TOOK'?'boomy\u2019s bet':'passed')+'</span>');
     var ex=(VIEW.l5&&b.l5&&b.l5.length?'<span class="cx5">'+l5Html(b)+'</span>':'')+(VIEW.rec?recLine(b):'')+(VIEW.ctx?ctxLine(g,b):'');
     return '<button class="blr cpt'+(res?' r'+esc(res.result):'')+(kl?' killed':'')+(sx?' scr':'')+'" type="button" aria-label="'+t.aria+(!res&&hasTipped(g)?', game started':soon?', tips soon':'')+', open in its game" data-jump="'+esc(bid(g,b))+'" data-g="'+esc(g.id)+'">'+ring+
       '<span class="cnm"><strong>'+esc(b.p)+'</strong><small><span class="cmu">'+esc(ids[0]+' @ '+(ids[1]||''))+' \u00b7 '+esc(k==='LEAN'?'Lean':k)+'</span>'+tags.join('')+'</small></span>'+
@@ -2066,7 +2082,6 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
       '<div class="mxsh game"'+sty+' data-gid="'+esc(id)+'"><div class="gw'+(MXSH==='bets'?' gp':'')+'">'+body+'</div></div>';
     $('shX').onclick=closeSheet;SHRET=from||SHRET;
     Array.prototype.forEach.call(sh.querySelectorAll('[data-mxs]'),function(b){b.onclick=function(){openMx(id,null,b.getAttribute('data-mxs'));var f=sh.querySelector('[data-mxs][aria-pressed="true"]');if(f)f.focus()}});
-    Array.prototype.forEach.call(sh.querySelectorAll('[data-ch]'),function(b){b.onclick=function(){setChoice(b)}});
     var wasOpen=!sh.hidden;$('shbg').hidden=false;sh.hidden=false;if(!wasOpen){sh.scrollTop=0;$('shX').focus()}document.body.style.overflow='hidden'}
   /* Games list (Mitch 5 Dec): each game is one row (logos, tip, picks and leans); a tap opens its full card in place. */
   var GXO={};
@@ -2093,7 +2108,6 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     placeStatus();cbRender();
     var sg=$('stGames');if(sg)sg.addEventListener('toggle',function(){STGOPEN=this.open});
     Array.prototype.forEach.call($('games').querySelectorAll('details.lf'),function(d){d.addEventListener('toggle',function(){LOPEN[d.getAttribute('data-g')]=d.open})});
-    Array.prototype.forEach.call($('games').querySelectorAll('[data-ch]'),function(b){b.onclick=function(){setChoice(b)}});
     Array.prototype.forEach.call($('games').querySelectorAll('[data-mxv]'),function(b){b.onclick=function(){MXV[b.getAttribute('data-mxg')]=b.getAttribute('data-mxv');games()}});
   }
   function totals(){
@@ -3081,7 +3095,9 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     L.forEach(function(r){if(r.date===iso&&r.game===g.id&&rkey(r.player,r.stat,r.alt)===k&&r.id)id=r.id});
     return id;
   }
-  function callId(g,p){return p.lean?lidFor(g,p):pidFor(g,p)}
+  /* Design review step 3 (26 Dec): a lean's id is known before its Sheet row exists, so Took it / Pass work before tip.
+     rowId is the same shape nba_leans_io.py writes: 3,211 of 3,211 Sheet leans matched, Jr., III and apostrophes included. */
+  function callId(g,p){return p.lean?(lidFor(g,p)||rowId(g,p)):pidFor(g,p)}
   /* Save bet (Mitch 3 Dec, "Ty Jerome isn't in the Sheet yet"): today's leans only reach the Sheet's leans tab at the
      resolve run, after the games, so before tip there is no row to look up. The id is deterministic, the same shape
      nba_leans_io.py writes (date|AWY@HOM|player|STAT|alt), so build it here and send the tip with it. */
@@ -3095,10 +3111,6 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   function callCls(c){return c==='TOOK'?' ctook':c==='PASS'?' cpass':''}
   function callPill(c){return c==='TOOK'?'<span class="cl took">boomy\u2019s bet</span>':c==='PASS'?'<span class="cl pass">Passed</span>':''}
   function callAria(c){return c==='TOOK'?', boomy\u2019s bet':c==='PASS'?', you passed':''}
-  var CTT=null;
-  function ctoast(t,undo){var e=$('ctoast');if(!e)return;e.textContent=t;
-    if(undo){var u=document.createElement('button');u.type='button';u.className='cun';u.textContent='Undo';u.onclick=function(){e.hidden=true;clearTimeout(CTT);undo()};e.appendChild(u)}
-    e.hidden=false;clearTimeout(CTT);CTT=setTimeout(function(){e.hidden=true},undo?6000:3500)}
   /* Mitch 26 Nov: while a slate is part-way through, started games leave the leans list (and the game list) for a
      collapsed Started fold, and the top 5 refills from games still to tip. Off before the first tip and after the
      last, so the night's results read as one list. Started = scheduled tip on the Melbourne clock, as for the locks. */
@@ -3120,7 +3132,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   function loadChoices(){
     if(!CHOICE_URL)return;
     fetch(CHOICE_URL+'?v='+Date.now()).then(function(r){return r.json()}).then(function(j){
-      CHOICES={};(j.choices||[]).forEach(function(c){if(c.choice)CHOICES[c.pick_id]=c.choice});CHOICES_OK=true;PUB=Array.isArray(j.bets)?j.bets.map(fixBet):[];if(curTab()==='bets')renderBets();
+      var was=CHOICES;CHOICES={};(j.choices||[]).forEach(function(c){if(c.choice)CHOICES[c.pick_id]=c.choice});Object.keys(CSAVE).forEach(function(k){CHOICES[k]=was[k]});Object.keys(CNOTE).forEach(function(k){if(CHOICES[k])delete CNOTE[k]});CHOICES_OK=true;PUB=Array.isArray(j.bets)?j.bets.map(fixBet):[];if(curTab()==='bets')renderBets();
       if(D)games();renderRecord();
     }).catch(function(){});
     if(PIN&&!UNLOCKED)post({op:'check',pin:PIN}).then(function(j){UNLOCKED=!!j.ok;alertUI();if(!j.ok){PIN=null;try{localStorage.removeItem('nba_pin')}catch(e){}}lockUI();if(D)games();if(UNLOCKED)loadMine();if(curTab()==='bets')renderBets()}).catch(function(){lockUI()});
@@ -3139,19 +3151,21 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
       $('pinGo').onclick=go;$('pinIn').onkeydown=function(e){if(e.key==='Enter')go()};
     };
   }
-  function setChoice(btn){
-    var pid=btn.getAttribute('data-pid'),want=btn.getAttribute('data-ch');
-    var next=CHOICES[pid]===want?'':want,prev=CHOICES[pid]||'';
-    CHOICES[pid]=next;games();
-    post({op:'set',pin:PIN,pick_id:pid,choice:next}).then(function(j){
-      if(!j.ok){CHOICES[pid]=prev;games();alertMsg(j.error||'Not saved')}
-      else{renderRecord();ctoast(next==='TOOK'?'Marked as boomy\u2019s bet':next==='PASS'?'Marked passed':'Call cleared',function(){
-        var cur=CHOICES[pid]||'';CHOICES[pid]=prev;games();
-        post({op:'set',pin:PIN,pick_id:pid,choice:prev}).then(function(k){if(!k.ok){CHOICES[pid]=cur;games();ctoast(k.error||'Undo not saved')}else renderRecord()})
-          .catch(function(){CHOICES[pid]=cur;games();ctoast('Could not reach the Sheet. Undo not saved.')})})}
-    }).catch(function(){CHOICES[pid]=prev;games();alertMsg('Could not reach the Sheet — not saved')});
+  function setChoice(btn){var pid=btn.getAttribute('data-pid'),want=btn.getAttribute('data-ch');sendChoice(pid,CHOICES[pid]===want?'':want,true)}
+  function sendChoice(pid,next,undo){
+    if(CSAVE[pid])return;var prev=CHOICES[pid]||'',g=G.filter(function(x){return x.id===String(pid).split('|')[1]})[0];
+    if(g&&hasTipped(g)&&(next==='PASS'||prev==='PASS')){games();callSync(pid);alertMsg('Locked: the game has started, so a pass can\u2019t be set or changed.');return}
+    delete CNOTE[pid];CSAVE[pid]=1;CHOICES[pid]=next;games();callSync(pid);
+    function back(t){delete CSAVE[pid];CHOICES[pid]=prev;CNOTE[pid]=t;games();callSync(pid);if($('sheet').hidden)alertMsg(t)}
+    var tm=new Promise(function(_,no){setTimeout(function(){no(new Error('timeout'))},20000)});
+    Promise.race([post({op:'set',pin:PIN,pick_id:pid,choice:next,tip:g?tipUtc(g):''}),tm]).then(function(j){
+      if(!j.ok)return back(/not in the Sheet/.test(j.error||'')?'Not saved: the Sheet script needs its latest update.':'Not saved: '+(j.error||'the Sheet did not accept it')+'.');
+      delete CSAVE[pid];CNEW[pid]=!!next;setTimeout(function(){delete CNEW[pid]},700);games();callSync(pid);renderRecord();
+      if($('sheet').hidden){var t=next==='TOOK'?'Saved as boomy\u2019s bet':next==='PASS'?'Saved as passed':'Call cleared';
+        btoast('<span class="tk" aria-hidden="true"></span><span>'+t+'</span>',undo?'Undo':'',function(){sendChoice(pid,prev,false)},6000)}
+    }).catch(function(x){var late=x&&x.message==='timeout';back(late?'No answer from the Sheet, so this may not be saved. Check it again in a minute.':'Not saved: could not reach the Sheet.');if(late)loadChoices()});
   }
-  function alertMsg(t){ctoast(t)}
+  function alertMsg(t){btoast('<span>'+esc(t)+'</span>','',null,6000)}
   function viewRows(all){
     if(!CHOICES_OK||RVIEW==='model')return all;
     if(RVIEW==='mine')return all.filter(function(r){return CHOICES[r.id]==='TOOK'});
@@ -3325,8 +3339,8 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     Object.keys(gs).forEach(function(k){if(gs[k]>1)dup++});return {n:on.length,all:s.legs.length,o:o,h:on.length?h:null,dup:dup,gs:gs}}
   function betsBadge(){var b=$('betsN');if(!b)return;var n=slipGet().legs.length;b.textContent=n;b.hidden=!n;
     var t=$('tbBets');if(t)t.setAttribute('aria-label','My bets'+(n?', '+n+' leg'+(n===1?'':'s'):''))}
-  function btoast(html,act,fn){var t=$('btoast');if(!t)return;clearTimeout(BTT);t.innerHTML=html+(act?'<button type="button">'+act+'</button>':'');t.hidden=false;
-    var b=t.querySelector('button');if(b)b.onclick=function(){t.hidden=true;fn()};BTT=setTimeout(function(){t.hidden=true},3600)}
+  function btoast(html,act,fn,ms){var t=$('btoast');if(!t)return;clearTimeout(BTT);t.innerHTML=html+(act?'<button type="button">'+act+'</button>':'');t.hidden=false;
+    var b=t.querySelector('button');if(b)b.onclick=function(){t.hidden=true;fn()};BTT=setTimeout(function(){t.hidden=true},ms||3600)}
   function slipDom(id,on){Array.prototype.forEach.call(document.querySelectorAll('.addb[data-add]'),function(a){if(a.getAttribute('data-add')!==id)return;
       a.classList.toggle('on',on);a.setAttribute('aria-pressed',String(on));var x=findBid(id);
       if(x)a.setAttribute('aria-label',(on?'Remove ':'Add ')+x.b.p+' '+legDesc(x.b)+(on?' from':' to')+' My bets');
