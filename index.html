@@ -1920,7 +1920,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   /* Mitch 2 Dec (NBA P4 brief: "Three tabs", then "Yes, replace them"): Tonight's leans sit in three price tabs instead
      of the A/B/C tier buttons, and each lean shows its type's 30-day record at that price against what its own price
      needs. Record = W/L only (voids and AVOID rows out), 30 days up to the latest settled slate, type = kindOf (=
-     tiers.kinds_of()[0]); under 10 settled it falls back to the whole band. Sort: margin high to low, then player hit %,
+     tiers.kinds_of()[0]); under 10 settled it falls back to the whole band. Sort: hit chance high to low (Mitch 26 Dec),
      AVOID last. Display only: tiers still run in the pipeline (Best 3 reads A, AVOID goes to C). */
   var BANDS=[['S','Short','$1.20-1.35'],['M','Mid','$1.36-1.70'],['L','Long','$1.71+']],LBAND='S',BREC=null,BRECSRC=null;
   try{var lb0=localStorage.getItem('nba_band');if(/^[SML]$/.test(lb0||''))LBAND=lb0}catch(e){}
@@ -1943,7 +1943,8 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     return '<span class="bfm'+(hot?' hot':'')+'">'+(hot?'\ud83d\udd25 ':'')+'<b>'+who+'</b> \u00b7 '+Math.round(r.hit)+'% ('+r.w+' of '+r.n+') \u00b7 <span class="nw">needs '+Math.round(r.need)+'%'+
       '<span class="mgp '+(r.mg>=0?'pos':'neg')+'" aria-label="'+(m>=0?m+' points above':(-m)+' points below')+' what the price needs">'+(m>0?'+':m<0?'\u2212':'\u00b1')+Math.abs(m)+'</span></span></span>'}
   function bandSort(a,b){var av=a.b.f.indexOf('AVOID')>=0,bv=b.b.f.indexOf('AVOID')>=0;if(av!==bv)return av?1:-1;
-    var ra=leanRec(a.b),rb=leanRec(b.b),ma=ra&&ra.mg!==null?ra.mg:-1e9,mb=rb&&rb.mg!==null?rb.mg:-1e9;return mb-ma||b.h-a.h}
+    var d=b.h-a.h;if(Math.abs(d)>1e-9)return d;   /* Mitch 26 Dec: highest confidence first; the type record only breaks ties */
+    var ra=leanRec(a.b),rb=leanRec(b.b),ma=ra&&ra.mg!==null?ra.mg:-1e9,mb=rb&&rb.mg!==null?rb.mg:-1e9;return mb-ma}
   function bandHead(c){var R=bandRec(),x=R&&R[c+'|*'],B=bandMeta(c);
     return '<b>'+esc(B[1])+' '+B[2]+':</b> '+(x&&x.n?x.w+' of '+x.n+' ('+Math.round(100*x.w/x.n)+'%) \u00b7 needs '+Math.round(x.ne/x.n)+'% on average \u00b7 last 30 days':'none settled in the last 30 days')}
   function coreLeans(box,L){
@@ -1956,7 +1957,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     var T={S:by('S'),M:by('M'),L:by('L')},cur=T[LBAND]?LBAND:'S',list=T[cur],CN=bandMeta(cur)[1];
     var np=G.reduce(function(a,g){return a+g.picks.length},0),sp=splitOn(),
       left=function(l){return sp?l.filter(function(x){return !hasTipped(x.g)}):l},live=left(list),
-      gone=sp?list.filter(function(x){return hasTipped(x.g)}).sort(function(a,b){return (a.g.tip<b.g.tip?-1:a.g.tip>b.g.tip?1:0)||a.b.o-b.b.o}):[],
+      gone=sp?list.filter(function(x){return hasTipped(x.g)}).sort(bandSort):[],
       shown=LALLV?live:live.slice(0,LCAP);
     var ng=sp?G.filter(function(g){return !hasTipped(g)}).sort(function(a,b){return tipIn(a)-tipIn(b)})[0]:null;
     TCOUNT={S:left(T.S).length,M:left(T.M).length,L:left(T.L).length};NEXTTIP=ng?ng.tip+' '+ng.id:'';

@@ -2,6 +2,22 @@
  "note": "Newest first. One entry per change to a skill or scheduled task. Written by whoever ships the change (Analyst for strategy, Architect for plumbing). Keep each field to one sentence.",
  "changes": [
   {
+   "date": "2026-12-26",
+   "version": "v3.56",
+   "component": "window",
+   "title": "Leans from the add rules need 70% confidence",
+   "change": "A lean created by an add rule (type WIN) now shows only if its confidence is 70% or more, the same number shown on the page. Each rule is still scored on every short line, including the ones this hides.",
+   "why": "Mitch 26 Dec: \"Yes add the floor\". Under 70% these leans landed 63 of 91 (69% against 77% needed); at 70% or more, 838 of 1,105 (76% against 79%). Switching off the Pinnacle-disagrees assists block on 25 Dec had let more of them through."
+  },
+  {
+   "date": "2026-12-26",
+   "version": "v3.56",
+   "component": "dashboard",
+   "title": "Leans sorted by confidence",
+   "change": "Leans now run from highest confidence to lowest in every price tab and in the Started list. Any lean marked AVOID stays at the bottom.",
+   "why": "Mitch 26 Dec: \"I want them sorted by highest confidence to lowest\". They were sorted by how each lean's type had done against its price, so a low-confidence lean could sit near the top."
+  },
+  {
    "date": "2026-12-25",
    "version": "v3.55",
    "component": "window",
