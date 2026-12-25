@@ -3,6 +3,14 @@
  "changes": [
   {
    "date": "2026-12-25",
+   "version": "v3.55",
+   "component": "window",
+   "title": "Three small blocks moved to measuring only",
+   "change": "AST bench player, REB opponent key player out and PTS star big back (night 3+) no longer stop leans or show AVOID. They are still scored, and come back to Mitch if they pass the new bar: 150 flagged picks over 30+ team-games, 2pp or more under the rest. REB last-10 rate 70% or less is now the only block still acting.",
+   "why": "Mitch 25 Dec: \"Measure only\". Since they started they had 88, 90 and 2 flagged picks, too few to judge, so every block now meets the same standard."
+  },
+  {
+   "date": "2026-12-25",
    "version": "v3.54",
    "component": "window",
    "title": "PTS opponent-out block back to measuring",
