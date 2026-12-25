@@ -5,6 +5,22 @@
    "date": "2026-12-26",
    "version": "v3.56",
    "component": "dashboard",
+   "title": "Started and scratched leans can't be added",
+   "change": "The + is off once a lean's game has tipped or the player is ruled out, and the clock is checked when you tap. The Started group stays while games are still to come today; after the last tip it is one list again.",
+   "why": "Mitch 26 Dec: \"All six steps\" of the design review. Between games, leans that had already started looked live."
+  },
+  {
+   "date": "2026-12-26",
+   "version": "v3.56",
+   "component": "dashboard",
+   "title": "One status line on every tab",
+   "change": "Every tab now says whether the data is loading, up to date, a saved copy (with its time) or failed, with Retry. The page no longer says \"none\" about data that hasn't loaded.",
+   "why": "Mitch 26 Dec: \"All six steps\" of the design review. A failed load could look like a normal page or an empty record."
+  },
+  {
+   "date": "2026-12-26",
+   "version": "v3.56",
+   "component": "dashboard",
    "title": "Picks record is back",
    "change": "Record > Picks shows the settled picks again. If the page itself hits an error, it now says so instead of blaming the Sheet.",
    "why": "Mitch 26 Dec: \"All six steps\" of the design review. A name clash in the page code had hidden the record since 2 Dec; no record data was lost or changed."
