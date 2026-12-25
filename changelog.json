@@ -6,7 +6,7 @@
    "version": "v3.56",
    "component": "dashboard",
    "title": "Took it and Pass work before tip",
-   "change": "A lean can be marked Took it or Pass before its game starts, and a tick shows only once the Sheet confirms the save. This needs the new Sheet script; until it is redeployed the page says the choice was not saved.",
+   "change": "A lean can be marked Took it or Pass before its game starts, and a tick shows only once the Sheet confirms the save. Saving moves to this phone only in the next change (Mitch 26 Dec: no more PINs); until then the page says the choice was not saved.",
    "why": "Mitch 26 Dec: \"All six steps\" of the design review. Leans only reach the Sheet after the games and Pass locks at tip, so a lean could never be passed."
   },
   {

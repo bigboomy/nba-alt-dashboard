@@ -9,7 +9,6 @@
  * Reads are public: everyone sees your Taken/Passed calls and, for saved bets, ONLY the legs (Mitch 2 Dec: friends see
  * "boomy's bet" on those legs and in their My bets page). Odds, stake, bookie and results in dollars come back only
  * with the PIN (op bets_mine). Writes need the PIN.
- * A lean can be marked before it has a row in the Sheet: the page sends its id and tip time (26 Dec).
  * Rules: a PASS can only be set or changed before tip (no hindsight passes). TOOK can be set any time.
  * A bet can be deleted or edited only before its first leg tips; after that it can only be marked void or cashed out.
  * A deleted bet keeps its row (status DEL); nothing is ever removed from the tab.
@@ -23,8 +22,6 @@ const SHEET_ID = '1OfVQgtxsqubqwPgXdnjxndwm4TnAPfOnpPwvPbKmBJA';
 const HEAD = ['pick_id', 'choice', 'set_at', 'tip_utc'];
 const BHEAD = ['bet_id', 'slate', 'placed_at', 'legs', 'odds', 'stake', 'book', 'status', 'cash', 'first_tip_utc', 'set_took', 'updated_at'];
 const BOOKS = ['Pointsbet', 'TAB', 'Sportsbet', 'Other'];
-const VER = '2026-12-26';   // shown in the public feed, so a check can tell which version is live
-const LEAN_ID = /^\d{4}-\d{2}-\d{2}\|[A-Z]{2,4}@[A-Z]{2,4}\|[^|]+\|[A-Z0-9+]+\|\d+(\.\d+)?$/;   // date|AWY@HOM|player|STAT|alt
 const PUB_DAYS = 8;   // public feed: tonight plus the last 7 days
 const PHEAD = ['endpoint', 'sub', 'device', 'added_at', 'status', 'updated_at'];
 const PUSH_HOSTS = /^https:\/\/([a-z0-9-]+\.)*(push\.apple\.com|fcm\.googleapis\.com|push\.services\.mozilla\.com|notify\.windows\.com)\//;
@@ -134,7 +131,7 @@ function doGet() {
   const v = tab().getDataRange().getValues().slice(1).filter(r => r[0] && r[1]);
   const lo = Utilities.formatDate(new Date(Date.now() - PUB_DAYS * 864e5), 'Australia/Melbourne', 'yyyy-MM-dd');
   const bets = betRows().filter(b => b.status !== 'DEL' && b.slate >= lo).map(pubBet);
-  return out({ ok: true, ver: VER, choices: v.map(r => ({ pick_id: String(r[0]), choice: String(r[1]), set_at: String(r[2]) })), bets: bets });
+  return out({ ok: true, choices: v.map(r => ({ pick_id: String(r[0]), choice: String(r[1]), set_at: String(r[2]) })), bets: bets });
 }
 
 function tipOf(pickId) {
@@ -195,16 +192,8 @@ function doPost(e) {
 
   const id = String(b.pick_id || ''), choice = String(b.choice || '');
   if (!id || ['TOOK', 'PASS', ''].indexOf(choice) < 0) return out({ ok: false, error: 'bad pick or choice' });
-  let tip = tipOf(id);
-  // 26 Dec (Mitch, "All six steps"): a lean has no row until the resolve run, after the games, so Took it / Pass takes a
-  // well-formed id with the tip the dashboard sends. The tip must fall on the id's own Melbourne date, so the
-  // no-passes-after-tip lock can't be dodged by a missing or wrong time.
-  if (tip === null) {
-    if (!LEAN_ID.test(id)) return out({ ok: false, error: 'pick not in the Sheet yet' });
-    const t = new Date(String(b.tip || ''));
-    if (isNaN(t) || Utilities.formatDate(t, 'Australia/Melbourne', 'yyyy-MM-dd') !== id.slice(0, 10)) return out({ ok: false, error: 'Tip time missing. Reload the page and try again.' });
-    tip = t.toISOString();
-  }
+  const tip = tipOf(id);
+  if (tip === null) return out({ ok: false, error: 'pick not in the Sheet yet' });
   const lock = LockService.getScriptLock(); lock.waitLock(10000);
   try {
     const err = putChoice(id, choice, tip);
@@ -227,7 +216,7 @@ function betSave(x) {
     let tip = id ? tipOf(id) : null;
     // 3 Dec (Mitch): today's leans only reach the leans tab at the resolve run, after the games. Accept a well-formed
     // id (date|AWY@HOM|player|STAT|alt, the shape nba_leans_io.py writes) with the tip the dashboard sends.
-    if (tip === null && LEAN_ID.test(id)) {
+    if (tip === null && /^\d{4}-\d{2}-\d{2}\|[A-Z]{2,4}@[A-Z]{2,4}\|[^|]+\|[A-Z0-9+]+\|\d+(\.\d+)?$/.test(id)) {
       const t = new Date(String(l.tip || ''));
       tip = isNaN(t) ? '' : t.toISOString();
     }
