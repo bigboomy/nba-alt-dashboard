@@ -5,6 +5,14 @@
    "date": "2026-12-26",
    "version": "v3.56",
    "component": "dashboard",
+   "title": "No more PIN: choices and bets stay on your phone",
+   "change": "Took it, Pass and saved bets now work without a PIN and are saved only on the phone you use; a phone that had the PIN copies its earlier choices and bets across once. The shared list of boomy's bets is gone.",
+   "why": "Mitch 26 Dec: \"I want to do away with PINs - saving picks are to device only\". On an iPhone, Safari and the home-screen app keep separate data, so use one of them."
+  },
+  {
+   "date": "2026-12-26",
+   "version": "v3.56",
+   "component": "dashboard",
    "title": "Slip and Record tidied",
    "change": "The slip no longer shows a stake or dollar returns; saved bets still count as 1 unit. On Record, Reports, Picks and the Scoreboard now come first, with diagnostics and status last.",
    "why": "Mitch 26 Dec: \"All six steps\" of the design review. The slip showed a $30 stake that was never saved, and Reports and Picks sat far down a long page."
