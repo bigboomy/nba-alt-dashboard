@@ -2216,18 +2216,22 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   /* Data status (design review step 1, 26 Dec): one line on every tab says loading / up to date / saved copy from <time> /
      failed + Retry, for the slate (data.json) and for the Sheet. Nothing on the page may say "none" about data that has
      not loaded. state per source: load | ok | saved (an older copy is showing) | fail (nothing to show). */
-  var DST={slate:'load',sheet:'load',leans:'load',sched:'load',at:null,copy:null,sat:null,old:false,busy:false},DSH='';
+  var DST={slate:'load',sheet:'load',leans:'load',sched:'load',at:null,copy:null,sat:null,old:false,busy:false,draw:{}},DSH='';
   function getx(url,kind){var c=window.AbortController?new AbortController():null,t=null;
     return Promise.race([fetch(url,{cache:'no-store',signal:c?c.signal:undefined}).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return kind==='text'?r.text():r.json()}),
       new Promise(function(_,no){t=setTimeout(function(){no(new Error('timeout'));if(c)c.abort()},20000)})])
       .then(function(v){clearTimeout(t);return v},function(x){clearTimeout(t);throw x})}
   function dsTm(ms){var d=new Date(ms),s=d.toDateString()===new Date().toDateString();return d.toLocaleString([],s?{hour:'numeric',minute:'2-digit'}:{weekday:'short',day:'numeric',month:'short',hour:'numeric',minute:'2-digit'})}
   function recsBad(){return DST.leans==='fail'||DST.leans==='saved'||DST.sheet==='fail'||DST.sheet==='saved'}
+  /* 26 Dec: a fault while drawing is this page's, not the data's. The data stays marked as loaded and the line says so. */
+  function drawFault(k,e){if(window.console)console.error(e);DST.draw[k]=1;try{dsLine()}catch(x){}}
+  function drawBad(){return Object.keys(DST.draw).length>0}
   function dsLine(){
     var b=$('dstat');if(!b)return;var S=DST,m=[],cl='ok',rt=false,h=null;try{h=healthCheck()}catch(e){}
     if(S.slate==='fail'){cl='bad';rt=true;m.push('<b>Could not load today\u2019s leans.</b> '+(S.old?'The copy saved on this phone is from an earlier day, so it isn\u2019t shown.':'Check your connection.'))}
-    else if(S.slate==='saved'){cl='warn';rt=true;m.push('<b>Saved copy from '+esc(dsTm(S.copy))+'.</b> The latest could not load, so lines and prices may have changed.')}
+    else if(S.slate==='saved'){cl='warn';rt=true;m.push('<b>'+(S.copy?'Saved copy from '+esc(dsTm(S.copy)):'An earlier copy is showing')+'.</b> The latest could not load, so lines and prices may have changed.')}
     else if(S.slate==='load'){cl='load';m.push('Loading today\u2019s leans\u2026')}
+    if(drawBad()){rt=true;if(cl!=='bad')cl='warn';m.push('<b>'+(S.slate==='ok'?'The data loaded, but this page hit an error showing it.':'This page also hit an error showing the data.')+'</b> Some of it may be missing or out of date.')}
     if(S.slate!=='load'){
       if(recsBad()){rt=true;if(cl==='ok')cl='warn';var gone=S.leans==='fail'||S.sheet==='fail';
         m.push('<b>Could not read the Sheet.</b> '+(gone?(S.leans==='fail'&&S.sheet==='fail'?'Results and records are missing.':S.leans==='fail'?'Lean results and records are missing.':'The picks record is missing.'):'Results and records are from '+esc(dsTm(S.sat))+'.'))}
@@ -2244,7 +2248,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   }
   function dsSet(k,v){DST[k]=v;dsLine();if(typeof curTab==='function'&&curTab()==='hot')renderHot()}
   function dsRetry(){var S=DST,jobs=[];S.busy=true;dsLine();$('dstat').tabIndex=-1;$('dstat').focus({preventScroll:true});
-    if(S.slate!=='ok')jobs.push(loadSlate());if(S.sheet!=='ok')jobs.push(loadSheet());if(S.leans!=='ok')jobs.push(loadLeans());if(S.sched!=='ok')jobs.push(loadSched());loadHealth();
+    if(S.slate!=='ok'||S.draw.slate)jobs.push(loadSlate());if(S.sheet!=='ok')jobs.push(loadSheet());if(S.leans!=='ok'||S.draw.leans)jobs.push(loadLeans());if(S.sched!=='ok')jobs.push(loadSched());loadHealth();
     var end=function(){S.busy=false;dsLine();if(curTab()==='hot')renderHot()};Promise.all(jobs).then(end,end)}
   var LASTDATA=null;
   function init(data){
@@ -2482,8 +2486,10 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     if(DST.leans!=='ok'||(melNow().min>=RUNS.resolve&&resTally().done<resTally().n))loadLeans();
   }
   function loadSlate(){
-    return getx('data.json?v='+Date.now()).then(function(j){init(j);DST.slate='ok';DST.old=false;DST.at=Date.now();dsSet('slate','ok');runStatus();
-      try{localStorage.setItem('nba_last',JSON.stringify({at:Date.now(),d:j}))}catch(e){}}).catch(slateFail)}
+    return getx('data.json?v='+Date.now()).then(function(j){if(!j||typeof j!=='object'||Array.isArray(j))throw new Error('bad data');return j}).then(function(j){
+      DST.slate='ok';DST.old=false;DST.at=Date.now();delete DST.draw.slate;init(j);dsSet('slate','ok');runStatus();
+      /* only a copy this page could draw is kept for the next failed load */
+      try{localStorage.setItem('nba_last',JSON.stringify({at:Date.now(),d:j}))}catch(e){}},slateFail).catch(function(e){drawFault('slate',e)})}
   function loadSheet(){
     return getx(CSV_URL,'text').then(function(t){var rows=CORE.normRows(CORE.parseCSV(t));if(!rows.length)throw new Error('empty');
         ROWS=rows;CSVFAIL=false;FETCHED=new Date();DST.sheet='ok';foot()},function(x){throw x})
@@ -2671,8 +2677,8 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   function absOf(team,name){return ABSL&&ABSL.teams[team]&&ABSL.teams[team][name]||null}
   function sgn(v){return v===null||v===undefined?'—':(v>0?'+':'')+Number(v).toFixed(1)}
   function loadSched(){
-    return getx('schedule.json?v='+Date.now()).then(function(j){SCHED=j;dsSet('sched','ok');if(D){init(LASTDATA);}else{nextLine();if(DST.slate==='fail')tngRender()}})
-      .catch(function(){dsSet('sched',SCHED?'ok':'fail');if(D||DST.slate==='fail')tngRender()});
+    return getx('schedule.json?v='+Date.now()).then(function(j){SCHED=j;dsSet('sched','ok');if(D){init(LASTDATA);}else{nextLine();if(DST.slate==='fail')tngRender()}},
+      function(){dsSet('sched',SCHED?'ok':'fail');if(D||DST.slate==='fail')tngRender()}).catch(function(e){drawFault('slate',e)});
   }
   /* ---------- model totals (spec: claude/NBA_Totals_Tracker_Spec.md rev b, §B rules) ---------- */
   var TOT_URL="https://docs.google.com/spreadsheets/d/e/2PACX-1vRk37gFqBJkXc1gzISmNg3mHtoYKWgw1976R-8Pe3Imo66e5r09-2aC5M5jvHBjlAbqpzATPX4HCaRL/pub?gid=849274921&single=true&output=csv";
@@ -3081,9 +3087,11 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
       LEANS=objs.filter(function(o){return String(o.lean_id||'').trim()&&/^\d{4}-\d{2}-\d{2}$/.test(String(o.date||'').trim())}).map(function(o){
         return {kind:kindOf(String(o.flags||'').split(/\s+/)),tier:(String(o.flags||'').match(/(^|\s)TIER-([ABC])(\s|$)/)||[])[2]||'',id:String(o.lean_id||'').trim(),date:String(o.date).trim(),game:String(o.game||'').trim(),player:String(o.player||''),stat:String(o.stat||'').trim().toUpperCase(),alt:numOrNull(o.alt),actual:String(o.actual||'').trim(),odds:numOrNull(o.odds),result:String(o.result||'').trim().toUpperCase(),team:String(o.team||'').trim(),hr:/(^|\s)HR80(\s|$)/.test(String(o.flags||'')),hr85:/(^|\s)HR85(\s|$)/.test(String(o.flags||'')),pin:/(^|\s)PIN(\s|$)/.test(String(o.flags||'')),mm:/(^|\s)MM90(\s|$)/.test(String(o.flags||'')),mma:/(^|\s)MM90-ALSO(\s|$)/.test(String(o.flags||'')),l5:/(^|\s)L5P(\s|$)/.test(String(o.flags||'')),fo:/(^|\s)FO(\s|$)/.test(String(o.flags||'')),wt:/(^|\s)WIN(\s|$)/.test(String(o.flags||'')),wid:(String(o.flags||'').match(/(^|\s)WIN:(\S+)/)||[])[2]||'',ol:/(^|\s)OUTLIFT(\s|$)/.test(String(o.flags||'')),ls:/(^|\s)LSR(\s|$)/.test(String(o.flags||'')),av:/(^|\s)AVOID(\s|$)/.test(String(o.flags||'')),lk:(String(o.flags||'').match(/(^|\s)LSR-([A-Z0-9]+)/)||[])[2]||''}}).filter(function(r){return r.odds!==null&&r.odds>1});
       LALL=LEANS.slice();
-      HRS=LEANS.filter(function(r){return r.hr});HR85S=LEANS.filter(function(r){return r.hr85});PINS=LEANS.filter(function(r){return r.pin});MMS=LEANS.filter(function(r){return r.mm&&!r.ls});MMA=LEANS.filter(function(r){return r.mma&&!r.mm&&!r.ls});OLS=LEANS.filter(function(r){return r.ol});LSS=LEANS.filter(function(r){return r.ls});L5S=LEANS.filter(function(r){return r.l5&&!r.ls});FOS=LEANS.filter(function(r){return r.fo&&!r.l5&&!r.mm&&!r.hr&&!r.ls});WTS=LEANS.filter(function(r){return r.wt&&!r.fo&&!r.l5&&!r.mm&&!r.hr&&!r.ls});LEANS=LEANS.filter(function(r){return !r.hr&&!r.hr85&&!r.pin&&!r.mm&&!r.l5&&!r.fo&&!r.wt&&!r.ol&&!r.ls});renderHr();renderPin();renderMm();renderL5();renderFo();renderWt();renderOl();renderLs();
-      LEANFAIL=false;DST.sat=Date.now();dsSet('leans','ok');renderLeans();renderBoard();renderCharts();if(D){games();runStatus()}if(AUT)renderAut();
-    }).catch(function(){if(LALL){dsSet('leans','saved');return}LEANFAIL=true;dsSet('leans','fail');renderCard();renderBoard();if(D)games();renderLeans();renderHr();renderPin();renderMm();renderL5();renderFo();renderWt();renderOl();renderLs()});
+      HRS=LEANS.filter(function(r){return r.hr});HR85S=LEANS.filter(function(r){return r.hr85});PINS=LEANS.filter(function(r){return r.pin});MMS=LEANS.filter(function(r){return r.mm&&!r.ls});MMA=LEANS.filter(function(r){return r.mma&&!r.mm&&!r.ls});OLS=LEANS.filter(function(r){return r.ol});LSS=LEANS.filter(function(r){return r.ls});L5S=LEANS.filter(function(r){return r.l5&&!r.ls});FOS=LEANS.filter(function(r){return r.fo&&!r.l5&&!r.mm&&!r.hr&&!r.ls});WTS=LEANS.filter(function(r){return r.wt&&!r.fo&&!r.l5&&!r.mm&&!r.hr&&!r.ls});LEANS=LEANS.filter(function(r){return !r.hr&&!r.hr85&&!r.pin&&!r.mm&&!r.l5&&!r.fo&&!r.wt&&!r.ol&&!r.ls});
+    }).then(function(){
+      LEANFAIL=false;DST.leans='ok';DST.sat=Date.now();delete DST.draw.leans;renderHr();renderPin();renderMm();renderL5();renderFo();renderWt();renderOl();renderLs();
+      dsSet('leans','ok');renderLeans();renderBoard();renderCharts();if(D){games();runStatus()}if(AUT)renderAut();
+    },function(){if(LALL){dsSet('leans','saved');return}LEANFAIL=true;dsSet('leans','fail');renderCard();renderBoard();if(D)games();renderLeans();renderHr();renderPin();renderMm();renderL5();renderFo();renderWt();renderOl();renderLs()}).catch(function(e){drawFault('leans',e)});
   }
   /* ---------- phone alerts (web push). Mitch 5 Dec: revived. The phone saves its subscription to the Sheet's
      private push tab (op push_sub; no PIN needed since 5 Dec so friends can turn alerts on, friend phones are tagged); the P4 slate job reads that tab and sends one alert per run with picks,
@@ -3277,7 +3285,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   }
   /* Critique 25 Nov: a failed load names the file, falls back to the last copy this phone saw, and offers a retry. */
   function slateFail(){
-    if(D){DST.copy=DST.slate==='saved'?DST.copy:DST.at;dsSet('slate','saved');runStatus();return}
+    if(D){DST.copy=DST.slate==='saved'?DST.copy:DST.at||DST.copy;dsSet('slate','saved');runStatus();return}
     var c=null,iso=null,n=melNow();try{c=JSON.parse(localStorage.getItem('nba_last')||'null');iso=c&&c.d?slateIso(String(c.d.date||'')):null}catch(e){}
     /* yesterday's copy is cleared once today's runs start, so there would be nothing true to show from it */
     var old=!!(iso&&iso<n.iso&&n.min>=RUNS.first);
