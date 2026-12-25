@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-25T15:30:03Z",
+ "generated": "2026-12-25T16:45:03Z",
  "date": "2026-12-25",
  "teams": {
   "NYK": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Josh Hart",
     "Mikal Bridges",
-    "Jalen Brunson",
     "OG Anunoby",
+    "Jalen Brunson",
+    "Josh Hart",
     "Karl-Anthony Towns"
    ],
-   "at": "2026-12-25T15:30:03Z"
+   "at": "2026-12-25T16:45:03Z"
   },
   "SAS": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Stephon Castle",
     "Julian Champagnie",
@@ -22,8 +22,20 @@
     "Devin Vassell",
     "Victor Wembanyama"
    ],
-   "at": "2026-12-25T15:30:03Z"
+   "at": "2026-12-25T16:45:03Z"
   }
  },
- "items": {}
+ "items": {
+  "Josh Hart|NYK": 1,
+  "Karl-Anthony Towns|NYK": 1,
+  "Mikal Bridges|NYK": 1,
+  "Jalen Brunson|NYK": 1,
+  "OG Anunoby|NYK": 1,
+  "Devin Vassell|SAS": 1,
+  "Julian Champagnie|SAS": 1,
+  "Stephon Castle|SAS": 1,
+  "Dylan Harper|SAS": 1,
+  "Victor Wembanyama|SAS": 1,
+  "Tobias Harris|SAS": 0
+ }
 }
