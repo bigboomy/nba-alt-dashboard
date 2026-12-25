@@ -4,6 +4,14 @@
   {
    "date": "2026-12-26",
    "version": "v3.56",
+   "component": "dashboard",
+   "title": "Picks record is back",
+   "change": "Record > Picks shows the settled picks again. If the page itself hits an error, it now says so instead of blaming the Sheet.",
+   "why": "Mitch 26 Dec: \"All six steps\" of the design review. A name clash in the page code had hidden the record since 2 Dec; no record data was lost or changed."
+  },
+  {
+   "date": "2026-12-26",
+   "version": "v3.56",
    "component": "window",
    "title": "Leans from the add rules need 70% confidence",
    "change": "A lean created by an add rule (type WIN) now shows only if its confidence is 70% or more, the same number shown on the page. Each rule is still scored on every short line, including the ones this hides.",

@@ -1922,10 +1922,10 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
      needs. Record = W/L only (voids and AVOID rows out), 30 days up to the latest settled slate, type = kindOf (=
      tiers.kinds_of()[0]); under 10 settled it falls back to the whole band. Sort: hit chance high to low (Mitch 26 Dec),
      AVOID last. Display only: tiers still run in the pipeline (Best 3 reads A, AVOID goes to C). */
-  var BANDS=[['S','Short','$1.20-1.35'],['M','Mid','$1.36-1.70'],['L','Long','$1.71+']],LBAND='S',BREC=null,BRECSRC=null;
+  var LEANBANDS=[['S','Short','$1.20-1.35'],['M','Mid','$1.36-1.70'],['L','Long','$1.71+']],LBAND='S',BREC=null,BRECSRC=null;
   try{var lb0=localStorage.getItem('nba_band');if(/^[SML]$/.test(lb0||''))LBAND=lb0}catch(e){}
   function pxBand(o){return o<=1.355?'S':o<1.705?'M':'L'}
-  function bandMeta(c){for(var i=0;i<BANDS.length;i++)if(BANDS[i][0]===c)return BANDS[i];return BANDS[0]}
+  function bandMeta(c){for(var i=0;i<LEANBANDS.length;i++)if(LEANBANDS[i][0]===c)return LEANBANDS[i];return LEANBANDS[0]}
   function bandRec(){
     var LS=(typeof LALL!=='undefined'&&LALL)||null;if(!LS)return null;if(BRECSRC===LS&&BREC)return BREC;
     var st=LS.filter(function(r){return (r.result==='W'||r.result==='L')&&!r.av&&r.odds>1}),mx=st.reduce(function(a,r){return r.date>a?r.date:a},''),lo=mx?addDays(mx,-29):'',R={};
@@ -1962,7 +1962,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     var ng=sp?G.filter(function(g){return !hasTipped(g)}).sort(function(a,b){return tipIn(a)-tipIn(b)})[0]:null;
     TCOUNT={S:left(T.S).length,M:left(T.M).length,L:left(T.L).length};NEXTTIP=ng?ng.tip+' '+ng.id:'';
     function sofar(l){var w=0,k=0;l.forEach(function(x){var r=resFor(x.b);if(r){if(r.result==='W')w++;else if(r.result==='L')k++}});return w+k?' \u00b7 '+w+'-'+k+' so far':' \u00b7 in play'}
-    var seg='<div class="tseg" role="group" aria-label="Lean price">'+BANDS.map(function(B){var t=B[0],n=left(T[t]).length;
+    var seg='<div class="tseg" role="group" aria-label="Lean price">'+LEANBANDS.map(function(B){var t=B[0],n=left(T[t]).length;
       return '<button type="button" class="tab" data-band="'+t+'" aria-pressed="'+(cur===t)+'" aria-label="'+B[1]+', '+B[2]+', '+n+(sp?' leans still to tip':' leans')+'"><span class="tnm"><b>'+B[1]+'</b> '+n+'</span><span class="tsh">'+B[2]+'</span></button>'}).join('')+'</div>';
     var nlt=G.reduce(function(a,g){return a+g.leans.filter(function(b){return b.f.indexOf('OUTLIFT')<0}).length},0);
     var h=(np?'':'<p class="nob1"><b>No bets tonight</b> \u00b7 '+nlt+' lean'+(nlt===1?'':'s')+' tracked at 0u</p>')+
@@ -3177,7 +3177,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     if(!on&&!f.hidden)fabClose(false);f.hidden=!on}
   window.addEventListener('scroll',function(){if(FABRAF)return;FABRAF=requestAnimationFrame(function(){FABRAF=0;fabSync()})},{passive:true});
   function fabOpen(){var m=$('fabM'),f=$('fab');if(!m||!f)return;var jb=$('jb'),back=jb&&!jb.hidden,nf=fCount();
-    m.innerHTML='<div class="fmt" role="group" aria-label="Lean price">'+BANDS.map(function(B){var t=B[0];
+    m.innerHTML='<div class="fmt" role="group" aria-label="Lean price">'+LEANBANDS.map(function(B){var t=B[0];
         return '<button type="button" data-ft="'+t+'" aria-pressed="'+(LBAND===t)+'" aria-label="'+B[1]+', '+B[2]+', '+TCOUNT[t]+' leans"><b>'+B[1]+'</b><small>'+TCOUNT[t]+'</small></button>'}).join('')+'</div>'+
       '<button type="button" class="fmi" data-fa="filter">Filter'+(nf?' <b class="fmn">'+nf+'</b>':'')+'<small>Game, stat, lean type, Only \ud83d\udd25</small></button>'+
       '<button type="button" class="fmi" data-fa="codes">What the codes mean<small>Opens over this page</small></button>'+
@@ -3709,9 +3709,12 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     .then(function(t){
       ROWS=CORE.normRows(CORE.parseCSV(t));
       if(!ROWS.length)throw new Error('empty');
-      FETCHED=new Date();foot();renderRecord();if(D)games();
+      FETCHED=new Date();foot();
     })
-    .catch(function(){CSVFAIL=true;renderRecord()});
+    .catch(function(){CSVFAIL=true})
+    .then(function(){renderRecord();if(!CSVFAIL&&D)games()})
+    /* 26 Dec: a fault while drawing is not a Sheet failure (a name clash hid the picks record from 2 Dec, blamed on the Sheet) */
+    .catch(function(e){if(window.console)console.error(e);var b=$('rec');if(b)b.innerHTML='<div class="msg">The record loaded, but this page hit an error showing it. The Sheet is fine.</div>'});
   fetch('changelog.json?v='+Date.now(),{cache:'no-store'})
     .then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json()})
     .then(function(j){LOG=j;renderVer()}).catch(function(){});
