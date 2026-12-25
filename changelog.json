@@ -2,6 +2,78 @@
  "note": "Newest first. One entry per change to a skill or scheduled task. Written by whoever ships the change (Analyst for strategy, Architect for plumbing). Keep each field to one sentence.",
  "changes": [
   {
+   "date": "2026-12-25",
+   "version": "v3.54",
+   "component": "window",
+   "title": "PTS opponent-out block back to measuring",
+   "change": "The block on points overs when a key opponent is out no longer stops leans or shows AVOID. It is still scored every night. It can act again only if Mitch approves it after about 150 new flagged picks.",
+   "why": "Mitch 25 Dec, Fable review: \"All seven\". Approved on 23 Dec from a short burst. Since it started, the 36 picks it flagged landed 12.6pp more often than the rest, over 7 team-games."
+  },
+  {
+   "date": "2026-12-25",
+   "version": "v3.54",
+   "component": "pipeline",
+   "title": "New blocks need about 150 new picks before they act",
+   "change": "A new block now only measures until it has 150 flagged picks over 30 or more team-games and those picks land at least 2pp less often than the rest. Only then is Mitch asked. If a block stops and starts again, the old approval no longer counts. Replaces acting on short bursts for blocks; add windows are unchanged.",
+   "why": "Mitch 25 Dec, Fable review. Blocks were approved from the same short run that suggested them, and most faded on new picks."
+  },
+  {
+   "date": "2026-12-25",
+   "version": "v3.54",
+   "component": "pipeline",
+   "title": "AVOID only at the prices the blocks were tested on",
+   "change": "Blocks now act, and AVOID shows, only on items priced from $1.20 to under $1.35. Longer prices are left alone.",
+   "why": "Mitch 25 Dec, Fable review. Every block was measured on short prices. AVOID leans at $1.35 and longer went 78-36."
+  },
+  {
+   "date": "2026-12-25",
+   "version": "v3.54",
+   "component": "window",
+   "title": "Five more rules moved to measuring only",
+   "change": "REB FG% hot, AST Pinnacle disagrees, bench players on a teammate's first night back (RET1), rebounds with minutes up (RU) and the first-night-out tier (FO) no longer stop or add anything. All are still scored.",
+   "why": "Mitch 25 Dec, Fable review. None passed on new picks. On corrected data: REB FG% hot +0.2pp (107), AST Pinnacle disagrees +1.7pp (365), RET1 73.8% v 74.7% (951). RU was lower, 69.6% v 74.8%, but on 102 picks, under the new bar."
+  },
+  {
+   "date": "2026-12-25",
+   "version": "v3.54",
+   "component": "window",
+   "title": "Four earlier blocks keep acting",
+   "change": "REB last-10 rate 70% or less, AST bench player, REB opponent key player out and PTS star big back (night 3+) stay on under their earlier approvals. Only the first passes the new bar today: 621 picks, 2.3pp under the rest.",
+   "why": "Mitch 25 Dec: the bar is for new blocks. The other three are too small to judge (88, 90 and 2 picks), so they go back to Mitch."
+  },
+  {
+   "date": "2026-12-25",
+   "version": "v3.54",
+   "component": "pipeline",
+   "title": "Tier A must reach break-even",
+   "change": "A lean type is tier A only when its 30-day hit rate is at least 70% and at or above what its prices need. Before, it could sit up to 10pp under. LSR can't rise above tier B. The CAP and CUSH locks stay.",
+   "why": "Mitch 25 Dec, Fable review. WIN, MM90, HR80 and FO were all tier A while landing 2 to 3pp under their prices. LSR failed its own test. Tier A gets much smaller, so Best 3 will often have too few legs."
+  },
+  {
+   "date": "2026-12-25",
+   "version": "v3.54",
+   "component": "dashboard",
+   "title": "Break-even shown on every tier row",
+   "change": "The scoreboard now shows hit rate against the rate the prices need, by lean type and by tier A, B and C. HR80 and MM90 read \"Not confirmed\". The Windows scorecard has a Measuring label and the new block rule.",
+   "why": "Mitch 25 Dec, Fable review: a 78% hit rate looks good until you see the prices need 81%."
+  },
+  {
+   "date": "2026-12-25",
+   "version": "v3.54",
+   "component": "pipeline",
+   "title": "Fairer test data for every window",
+   "change": "The daily scan now uses only prices from the books we hold, and no longer uses who actually played as if it was known before tip. Blocks are judged against the picks they did not flag, counting only days after they started. Errors in window checks are logged and shown in the run message instead of being hidden.",
+   "why": "Mitch 25 Dec, Fable review findings 5 and 6. All approvals were re-checked on the corrected data."
+  },
+  {
+   "date": "2026-12-25",
+   "version": "v3.54",
+   "component": "pipeline",
+   "title": "Replays match the live run, and leans get a near-tip price",
+   "change": "A replay now rebuilds only the games in the saved run, and never writes to the live log or sends an alert. The live run also records a price for each lean 2 to 12 minutes before tip, in a local file. Measurement only.",
+   "why": "Mitch 25 Dec, Fable review. Replays had sent false failure alerts, and there was no way to tell whether lean prices were real or which way they moved."
+  },
+  {
    "date": "2026-12-23",
    "version": "v3.53",
    "component": "pipeline",

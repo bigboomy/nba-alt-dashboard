@@ -913,14 +913,14 @@ h1,h2,h3,h4,.stat b{font-family:var(--disp);letter-spacing:-.01em}
   <tr data-re="^L5P-ALSO$"><td class="lgc">L5P-ALSO</td><td>This rung also meets the L5P rule (another tier or lean already has the line).</td><td class="lge">Info</td></tr>
   <tr data-re="^MM90-ALSO$"><td class="lgc">MM90-ALSO</td><td>This rung also meets the MM90 rule (another tier already has the line).</td><td class="lge">Info</td></tr>
   <tr data-re="^PMM"><td class="lgc">PMM0.93</td><td>Minutes-model P(over) for MM90 items. The panel also shows the minutes-mixture figure when there is one.</td><td class="lge">Info</td></tr>
-  <tr data-re="^FO$"><td class="lgc">FO</td><td>FO tier (from 24 Nov): first night a rotation teammate (20+ min) is out, rebounds or assists, short rung at $1.20-1.34. Outside the lean cap.</td><td class="lge">0u test</td></tr>
+  <tr data-re="^FO$"><td class="lgc">FO</td><td>FO tier (from 24 Nov): first night a rotation teammate (20+ min) is out, rebounds or assists, short rung at $1.20-1.34. Closed to new leans from 25 Dec (v3.54): measured only.</td><td class="lge">Closed</td></tr>
   <tr data-re="^FO:"><td class="lgc">FO:Surname</td><td>First night without that teammate (20+ min). On points it is a tag only; on rebounds and assists it can make an FO item.</td><td class="lge">Info</td></tr>
-  <tr data-re="^RET1$"><td class="lgc">RET1</td><td>Would have been a pick, but it is the first night a key teammate is back, so it drops to a lean (v3.36).</td><td class="lge">0u</td></tr>
+  <tr data-re="^RET1$"><td class="lgc">RET1</td><td>Would have been a pick, but it is the first night a key teammate is back, so it dropped to a lean (v3.36). Measured only from 25 Dec (v3.54).</td><td class="lge">0u</td></tr>
   <tr data-re="^RET1:"><td class="lgc">RET1:Surname</td><td>First night back for that teammate: the usage he soaked up while out may go back to him.</td><td class="lge">Caution</td></tr>
-  <tr data-re="^AVOID$"><td class="lgc">AVOID</td><td>Verdict Avoid: this player and stat is on a teammate's first night back (RET1 window on). Shown as an Avoid pill on the tile.</td><td class="lge">Avoid</td></tr>
+  <tr data-re="^AVOID$"><td class="lgc">AVOID</td><td>Verdict Avoid: a block is acting on this player and stat at this price. Blocks act only at $1.20-1.35, the prices they are tested on (v3.54). Shown as an Avoid pill on the tile.</td><td class="lge">Avoid</td></tr>
   <tr data-re="^RET2:"><td class="lgc">RET2:Surname</td><td>Nights 2-4 after that teammate came back (his first 1-3 games back). From v3.39, assists here drop to a 0u lean (see RET2-BLK).</td><td class="lge">Info</td></tr>
   <tr data-re="^RET2-BLK$"><td class="lgc">RET2-BLK</td><td>Assists on nights 2-4 of a rotation teammate's return: would have been a pick, drops to a 0u lean with Avoid (v3.39, window RET2-AST).</td><td class="lge">0u</td></tr>
-  <tr data-re="^RU$"><td class="lgc">RU</td><td>Role up: his last-3 average minutes are at least 4 above his last-10 average. From v3.37 it blocks a pick (see RU-BLK).</td><td class="lge">Caution</td></tr>
+  <tr data-re="^RU$"><td class="lgc">RU</td><td>Role up: his last-3 average minutes are at least 4 above his last-10 average. It blocked rebound picks from v3.37 to 25 Dec (see RU-BLK); measured only since v3.54.</td><td class="lge">Caution</td></tr>
   <tr data-re="^RU-BLK$"><td class="lgc">RU-BLK</td><td>Would have been a pick, but his minutes just jumped (RU), so it drops to a 0u lean (v3.37).</td><td class="lge">0u</td></tr>
   <tr data-re="^WIN$"><td class="lgc">WIN</td><td>WIN tier (from v3.38): an item inside a condition window the engine adds at 0u, such as points overs against a tough defence. Outside the lean cap.</td><td class="lge">0u test</td></tr>
   <tr data-re="^WIN:"><td class="lgc">WIN:PTS-TOUGH</td><td>Which condition window the item sits in. Each one is listed in the Windows scorecard.</td><td class="lge">Info</td></tr>
@@ -1861,6 +1861,8 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   function viewApply(){var w=document.querySelector('.wrap');if(!w)return;['ph','l5','rec','ctx'].forEach(function(k){w.classList.toggle('no-'+k,!VIEW[k])});w.classList.toggle('v-compact',!!VIEW.c)}
   function loadTiers(){fetch('tiers.json?v='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()})
     .then(function(j){if(j&&j.stats&&typeof j.stats==='object'){TJ=j;if(D)games()}}).catch(function(){})}
+  function tierBe(t){if(!TJ||!TJ.stats)return null;var n=0,w=0,b=0;Object.keys(TJ.stats).forEach(function(k){var x=TJ.stats[k]||{};
+    if((x.tier||'B')!==t||!(+x.n>0)||x.hit==null)return;var be=x.be!=null?+x.be:+x.hit-(+x.gap||0);n+=+x.n;w+=+x.hit*x.n;b+=be*x.n});return n?{n:n,hit:w/n,be:b/n}:null}
   function tierHit(t){
     if(TJ&&TJ.stats){var n=0,w=0;Object.keys(TJ.stats).forEach(function(k){var x=TJ.stats[k]||{},tt=x.tier||(TJ.table&&TJ.table[k]);
       if(tt!==t||!(+x.n>0)||x.hit==null)return;var h=+x.hit;if(h<=1)h*=100;n+=+x.n;w+=h*(+x.n)});
@@ -2134,7 +2136,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     var rows=[],L=typeof LALL!=='undefined'&&LALL?LALL:(LEANS||[]),end=null;
     [ROWS||[],L].forEach(function(a){var d=CORE.asOfDate(a);if(d&&(end===null||d>end))end=d});
     function win(a,days){var rg=end?CORE.windowRange(end,days):null;return rg?a.filter(function(r){return r.date>=rg.from&&r.date<=rg.to}):[]}
-    function line(lab,a){return '<div class="w"><i>'+lab+'</i><span>'+(a.n?a.w+'-'+a.l+' · '+pct(a.hit)+' · <span class="'+(a.u>=0?'pos':'neg')+'">'+u(a.u)+'</span>':'none settled')+'</span></div>'}
+    function line(lab,a){return '<div class="w"><i>'+lab+'</i><span>'+(a.n?a.w+'-'+a.l+' · '+pct(a.hit)+(a.impl!=null?' v '+pct(a.impl):'')+' · <span class="'+(a.u>=0?'pos':'neg')+'">'+u(a.u)+'</span>':'none settled')+'</span></div>'}
     /* Critique 27 Nov: one line when both windows hold the same bets (a tier under 3 days old), one muted line when neither has any. */
     function add(k,label,a3,a7){rows.push({k:k,t:label,h:!a7.n?'<div class="w"><i>Last 7 days</i><span>none settled</span></div>':
       a3.n===a7.n&&a3.w===a7.w?line('Last 3 and 7 days',a7):line('Last 3 days',a3)+line('Last 7 days',a7)})}
@@ -2155,7 +2157,10 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     if(L&&L.length) tier('','All leans (0u)',L);
     if(ROWS) add('rec','Picks (staked)',pk(win(ROWS,3)),pk(win(ROWS,7)));
     else if(CSVFAIL) rows.push({k:'rec',t:'Picks',h:'<div class="m">The Google Sheet could not be read, so the picks record is missing. Reload the page to try again.</div>'});
-    rows.push({hd:'Leans by tier, all 0u'});
+    rows.push({hd:'Leans by type, all 0u'});
+    /* v3.54 (Mitch 25 Dec, Fable review): hit v break-even everywhere a tier is judged; A must reach break-even. */
+    var tr=['A','B','C'].map(function(t){var x=tierBe(t);return x?'<div class="w"><i>Tier '+t+'</i><span>'+x.n+' settled · '+pct(x.hit)+' v '+pct(x.be)+'</span></div>':''}).join('');
+    if(tr) rows.push({k:'',t:'Tiers, 30 days',h:tr+'<div class="m">Second number = the hit rate the prices need. Tier A must reach it.</div>'});
     tier('leansSec','Plain leans',LEANS);
     tier('hrSec','HR80',typeof HRS!=='undefined'?HRS:null);
     tier('mmSec','MM90',typeof MMS!=='undefined'?MMS:null);
@@ -2620,6 +2625,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     settled.forEach(function(r){tg[r.date+'|'+(r.team||r.game)]=1});var ntg=Object.keys(tg).length;
     var verdict=all.n<60?'<b>Collecting: '+all.n+' of 60 settled, '+ntg+' of 30 team-games.</b> ':
       (all.hit<76?'<b>KILL: under 76% over '+all.n+'.</b> ':
+      all.gap<0?'<b>Not confirmed: '+all.hit.toFixed(1)+'% over '+all.n+', the prices need '+all.impl.toFixed(1)+'%.</b> ':
       (all.hit>=80?(ntg>=30?'<b>CONFIRM: 80%+ over '+all.n+'. Mitch decides on staking.</b> ':'<b>80%+ but only '+ntg+' of 30 team-games: keep collecting.</b> '):'<b>Between 76% and 80% over '+all.n+': keep collecting.</b> '));
     box.innerHTML=head+tbl(row('7d',leanSum(win(7)))+row('Since 21 Nov',all)+oldRow)+
       '<p class="cap">'+verdict+'Best-priced rung at $1.20-1.29 (best of Pointsbet, Ladbrokes and Sportsbet from 22 Nov; Pointsbet only before) where every game of the matchup-adjusted sample (8+ games) cleared the line, line at most 70% of the average. Break-even at $1.25 is 80%. ROI is shown, not judged. Units are notional, flat 1u; nothing is staked. '+note+' As of '+fdate(asOf)+(all.v?' · '+all.v+' void':'')+(pend?' · '+pend+' pending':'')+'.</p></details>';
@@ -2652,6 +2658,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     var verdict=ntg<60?'<b>Collecting: '+ntg+' of 60 team-games ('+all.n+' settled).</b> ':
       (all.gap<=-3?'<b>REJECT: '+sg(all.gap,1)+'pp under break-even over '+ntg+' team-games.</b> ':
       (all.gap>=0&&lo80>-2?'<b>CONFIRM: at or above break-even over '+ntg+' team-games, 80% CI floor '+sg(lo80,1)+'pp. Mitch decides on staking.</b> ':
+      all.gap<0?'<b>Not confirmed: '+all.hit.toFixed(1)+'% over '+ntg+' team-games, the prices need '+all.impl.toFixed(1)+'%.</b> ':
       (ntg<120?'<b>Unclear at 60, extended to 120: '+ntg+' of 120 team-games (gap '+sg(all.gap,1)+'pp, 80% CI floor '+sg(lo80,1)+'pp).</b> ':
       '<b>Still unclear at '+ntg+' team-games (gap '+sg(all.gap,1)+'pp, 80% CI floor '+sg(lo80,1)+'pp): Mitch decides.</b> ')));
     box.innerHTML=head+'<div class="ts"><table style="min-width:0"><thead><tr><th></th><th>n</th><th>W-L</th><th>Hit</th><th>Break-even</th><th>Gap</th><th>Units</th></tr></thead><tbody>'+
@@ -2733,7 +2740,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   }
   function bindWt(){var f=$('wtFold');if(f)f.addEventListener('toggle',function(){WT_OPEN=this.open})}
   /* ---------- Windows scorecard (nba-session v3.36). windows.json, written after each resolve: one row per window code.
-     Action windows change what is logged (RET1 blocks picks, FO adds a tier); watch windows only count. Display only. */
+     Action windows change what is logged; measuring and watch windows only count (v3.54). Display only. */
   var WJ=null,WIN_OPEN=false,WINFAIL=false;
   /* ---------- Best 3 combos (nba-session v3.44, Mitch approved 28 Nov via NBA P4). combos.json: one 3-leg same-game
      ticket per qualifying game and one across-games ticket, priced as the product of the leg odds, frozen at its first
@@ -2795,25 +2802,25 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
       (WJ?'situations the engine acts on or watches, since '+esc(fdate(WJ.since||'2026-11-24')):'situations the engine acts on or watches')+'</span></span></summary>';
     if(!WJ){box.innerHTML=head+'<div class="none">'+(WINFAIL?'No scorecard yet. It is written after each resolve, from the 24 Nov slate.':'Loading…')+'</div></details>';bindWin();return}
     function pc(x){return x===null||x===undefined||x===''?null:+x}
-    var codes=Object.keys(WJ.windows),AO={action:0,pending:1,watch:2,off:3};
-    codes.sort(function(a,b){var A=WJ.windows[a],B=WJ.windows[b];return (AO[A.mode]==null?3:AO[A.mode])-(AO[B.mode]==null?3:AO[B.mode])||a.localeCompare(b)});
+    var codes=Object.keys(WJ.windows),AO={action:0,pending:1,measuring:2,watch:3,stopped:4,off:5};
+    codes.sort(function(a,b){var A=WJ.windows[a],B=WJ.windows[b];return (AO[A.mode]==null?4:AO[A.mode])-(AO[B.mode]==null?4:AO[B.mode])||a.localeCompare(b)});
     var flag=0;
     var rows=codes.map(function(c){var w=WJ.windows[c]||{},r=w.rec||{},n=+r.n||0,act=w.mode==='action';
       var hit=pc(r.hit),be=pc(r.be),gap=pc(r.gap);
       var P=act?w.p_beat:r.p_above,Pv=P===undefined||P===null||P===''?null:+P;
-      var st=w.mode==='off'?'off':w.mode==='pending'?'pnd':(!act&&n>=30&&Pv!==null&&(Pv>.8||Pv<.2))?'sig':(act&&n>=30&&Pv!==null&&Pv>.8)?'rdy':'';
-      var pm=w.promote;if(pm&&st!=='off'&&st!=='pnd')st=pm==='ready'?'rdy':'hld';if(st)flag++;
+      var st=w.mode==='off'?'off':w.mode==='pending'?'pnd':w.mode==='measuring'?'mea':w.mode==='stopped'?'':(!act&&n>=30&&Pv!==null&&(Pv>.8||Pv<.2))?'sig':(act&&n>=30&&Pv!==null&&Pv>.8)?'rdy':'';
+      var pm=w.promote;if(pm&&st!=='off'&&st!=='pnd'&&st!=='mea'&&w.mode!=='stopped')st=pm==='ready'?'rdy':'hld';if(st&&st!=='mea')flag++;
       var al=w.alone||{},an=+al.n||0,aw=+al.w||0,alo=+al.l||0,ab=pc(al.be),ap=al.p_beat===undefined||al.p_beat===null||al.p_beat===''?null:+al.p_beat;
       var alTxt=an?'<div class="cd-m">Alone '+aw+'-'+alo+(al.tg!=null?' ('+(+al.tg)+' tg)':'')+(aw+alo?', '+(100*aw/(aw+alo)).toFixed(0)+'%':'')+(ab!==null?' v '+ab.toFixed(0)+'%':'')+(ap!==null?', P '+ap.toFixed(2):'')+'</div>':'';
-      var lab={pnd:'Waiting for Mitch\u2019s OK',off:'Switched off'+(w.off_at?' '+esc(fdate(String(w.off_at).slice(0,10))):''),sig:'Signal',rdy:'Ready to promote',hld:pm==='waiting on alone sample'?'Passed, waiting on alone sample':'Passed, but alone record doesn’t beat the price'}[st]||'';
+      var lab={pnd:'Waiting for Mitch\u2019s OK',mea:'Measuring only',off:'Switched off'+(w.off_at?' '+esc(fdate(String(w.off_at).slice(0,10))):''),sig:'Signal',rdy:'Ready to promote',hld:pm==='waiting on alone sample'?'Passed, waiting on alone sample':'Passed, but alone record doesn’t beat the price'}[st]||'';
       return '<tr class="'+(st?'w'+st:'')+'"><td><b>'+esc(c)+'</b> <span class="wmo">'+esc(w.mode||'')+(w.direction&&w.direction!=='watch'?' · '+esc(w.direction):'')+'</span>'+(lab?' <span class="wfl">'+lab+'</span>':'')+(w.text?'<div class="cd-m">'+esc(w.text)+'</div>':'')+alTxt+'</td>'+
         '<td>'+(n?(+r.w||0)+'-'+(+r.l||0)+'<div class="mu">'+(+r.tg||0)+' tg</div>':'—')+'</td>'+
         '<td>'+(n&&hit!==null?hit.toFixed(0)+'%':'—')+(n&&be!==null?'<div class="mu">v '+be.toFixed(0)+'%</div>':'')+'</td>'+
         '<td class="'+(gap===null||!n?'':gap>=0?'aut-good':'aut-bad')+'">'+(n&&gap!==null?(gap>=0?'+':'−')+Math.abs(gap).toFixed(1)+'pp':'—')+'</td>'+
         '<td>'+(n&&Pv!==null?Pv.toFixed(2):'—')+'</td></tr>'}).join('');
-    box.innerHTML=head+'<div class="aut"><p class="aut-n">One row per window. <b>Action</b> windows change what gets logged (RET1 blocks a pick, FO adds a 0u tier); <b>watch</b> windows only count how items in that situation do. '+
+    box.innerHTML=head+'<div class="aut"><p class="aut-n">One row per window. <b>Action</b> windows change what gets logged (a + window adds a 0u lean, a − window stops one at $1.20-1.35); <b>watch</b> windows only count how items in that situation do. '+
       'W-L counts items, with team-games (tg, the real sample) under it; hit is against break-even (the hit rate the prices need). P is the chance the true hit rate beats break-even (action) or beats the items outside the window (watch). '+
-      'Pending rows are blocks waiting for Mitch\u2019s OK. Highlighted: switched off; watch rows at 30+ items with P over 0.80 or under 0.20 (signal); action rows at 30+ items with P over 0.80 (ready to promote). Where the engine gives its own promotion verdict, that wins: a window that passed on its full record is only ready if its alone record (picks where no other window fired, shown as Alone under the name) also beats the price. Mitch decides any change.'+(flag?'':' Nothing highlighted yet.')+'</p>'+
+      '<b>Measuring</b> rows are blocks still collecting: a new block needs about 150 new flagged picks over 30+ team-games, landing 2pp+ less than the rest, before Mitch is asked. Pending rows passed that and wait for his OK. RET1, RU and FO only measure from 25 Dec. For blocks, P is the chance the flagged picks do worse than the rest. Highlighted: switched off; watch rows at 30+ items with P over 0.80 or under 0.20 (signal); action rows at 30+ items with P over 0.80 (ready to promote). Where the engine gives its own promotion verdict, that wins: a window that passed on its full record is only ready if its alone record (picks where no other window fired, shown as Alone under the name) also beats the price. Mitch decides any change.'+(flag?'':' Nothing highlighted yet.')+'</p>'+
       '<div class="ts"><table style="min-width:0"><thead><tr><th>Window</th><th>W-L</th><th>Hit</th><th>Gap</th><th>P</th></tr></thead><tbody>'+rows+'</tbody></table></div>'+
       '<p class="cap">Updated '+esc(String(WJ.updated||'').replace('T',' ').slice(0,16))+'. Display only.</p></div></details>';
     bindWin();
@@ -2881,7 +2888,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     var roi=function(s){return s.n?100*s.u/s.n:null};
     var row=function(label,s){var r=roi(s);return '<tr><td>'+label+'</td><td>'+s.n+'</td><td>'+s.w+'-'+s.l+'</td><td>'+(s.hit===null?'—':s.hit.toFixed(1)+'%')+'</td><td>'+(s.impl===null?'—':s.impl.toFixed(1)+'%')+'</td><td class="'+cls(s.u)+'">'+sg(s.u,2)+'u</td><td class="'+(r===null?'':(r>5?'pos':(r<0?'neg':'')))+'">'+(r===null?'—':sg(r,1)+'%')+'</td></tr>'};
     var all=leanSum(LSS),ra=roi(all);
-    var verdict=all.n<40?'<b>Collecting: '+all.n+' of 40 settled.</b> ':(ra>5?'<b>CONFIRM: flat ROI above +5% over '+all.n+'. Mitch decides on staking.</b> ':(ra<0?'<b>KILL: flat ROI below 0 over '+all.n+'.</b> ':'<b>Flat ROI between 0 and +5% over '+all.n+': keep collecting.</b> '));
+    var verdict=all.n<40?'<b>Collecting: '+all.n+' of 40 settled.</b> ':(ra>5?'<b>CONFIRM: flat ROI above +5% over '+all.n+'. Mitch decides on staking.</b> ':(ra<0?'<b>KILL: flat ROI below 0 over '+all.n+'. Capped at tier B from 25 Dec.</b> ':'<b>Flat ROI between 0 and +5% over '+all.n+': keep collecting.</b> '));
     box.innerHTML=head+'<div class="ts"><table style="min-width:0"><thead><tr><th></th><th>n</th><th>W-L</th><th>Hit</th><th>Implied</th><th>Units</th><th>ROI</th></tr></thead><tbody>'+
       row('7d',leanSum(win(7)))+row('Since 19 Nov',all)+['PICK','LEAN','HR80','MM90','HR85','PIN','OUTLIFT'].map(function(k){var xs=LSS.filter(function(r){return r.lk===k});return xs.length?row('as '+k,leanSum(xs)):''}).join('')+'</tbody></table></div>'+
       '<p class="cap">'+verdict+'When a watched player (top-3, rotation or questionable) turns OUT at least 10 min before tip, that game is re-run and anything new to it is logged here at 0u; LSR-PICK / LEAN / HR80 / PIN / OUTLIFT says what it would have been. The original picks and leans are never changed. Units are notional, flat 1u; nothing is staked. As of '+fdate(asOf)+(all.v?' · '+all.v+' void':'')+(pend?' · '+pend+' pending':'')+'.</p></details>';
