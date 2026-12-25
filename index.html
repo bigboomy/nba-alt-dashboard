@@ -777,6 +777,22 @@ h1,h2,h3,h4,.stat b{font-family:var(--disp);letter-spacing:-.01em}
 .rxg .tt{box-shadow:inset 0 0 0 1.5px var(--text)}
 .rxc .tseg{margin:6px 0 8px}.rxc .tseg .tab{min-height:36px}
 @media (min-width:900px){#recCharts:not([hidden]){display:grid;grid-template-columns:1fr 1fr;grid-template-areas:'bars dots' 'grid grid';gap:14px;align-items:start;margin-bottom:14px}#recCharts .rxc{margin:0}#recCharts .rxc:nth-child(1){grid-area:bars}#recCharts .rxc:nth-child(2){grid-area:grid}#recCharts .rxc:nth-child(3){grid-area:dots}}
+/* Design review step 1 (26 Dec): shared data status, loading skeletons, load errors */
+.sub{margin-bottom:2px}.sub:empty{display:none}
+.dst{display:flex;align-items:center;flex-wrap:wrap;gap:2px 8px;margin:0 0 12px;font-size:.8125rem;line-height:1.4;color:var(--muted)}
+.dst>span:nth-child(2){flex:1 1 0;min-width:0}
+.dst .dot{flex:none;width:8px;height:8px;border-radius:50%;background:var(--good)}
+.dst.load .dot{background:var(--muted)}
+.dst.warn,.dst.bad{margin-top:8px;gap:8px 10px;padding:8px 8px 8px 12px;border-radius:12px;background:var(--card);color:var(--text);border:1px solid var(--warn);font-size:.875rem}
+.dst.bad{border-color:var(--bad)}.dst.warn .dot{background:var(--warn)}.dst.bad .dot{background:var(--bad)}
+.dst .cbtn{flex:none;min-height:44px;min-width:64px;font-weight:600}.dst:focus{outline:none}
+.sk{display:none}.wrap.ld .sk,#paneHot .sk{display:block}.wrap.ld #gamesFold,.wrap.ld #paneAhead,.wrap.nod #gamesFold,.wrap.nod #paneAhead,.wrap.nod #best{display:none}
+.sk{padding:4px 14px;border-radius:14px;background:var(--card)}
+.skr{display:flex;align-items:center;gap:12px;min-height:60px;border-top:1px solid var(--line)}.skr:first-child{border-top:0}
+.skr i{display:block;height:11px;border-radius:6px;background:var(--chip)}.skr span{flex:1}.skr span i:first-child{width:62%}.skr span i+i{width:38%;margin-top:8px}
+.skr .ska{flex:none;width:40px;height:40px;border-radius:50%}.skr .skn{flex:none;width:56px}
+@media (prefers-reduced-motion:no-preference){.skr i{animation:skp 1.4s ease-in-out infinite}@keyframes skp{50%{opacity:.45}}}
+.lerr{margin:0 0 14px;padding:14px;border-radius:14px;background:var(--card);font-size:.9375rem;line-height:1.45;color:var(--muted)}.lerr[hidden]{display:none}.lerr b{color:var(--text)}
 </style>
 <script>
 /* Light/dark toggle (Mitch 21 Nov: "I want the dashboard to be light for me"). Saved per device in localStorage;
@@ -804,18 +820,22 @@ h1,h2,h3,h4,.stat b{font-family:var(--disp);letter-spacing:-.01em}
 })();
 </script>
 </head>
-<body><div class="wrap" data-tab="games">
+<body><div class="wrap ld" data-tab="games">
   <div class="hrow"><div class="brand"><img class="mascot" src="icon.svg" alt="" width="40" height="40"><h1>bigboomy's NBA piggy bank</h1></div><button class="thm" type="button" id="setBtn" aria-label="Settings" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button></div>
-  <p class="sub" id="sub">Loading slate…</p>
-  <div class="stale" id="health" role="status" hidden></div>
+  <p class="sub" id="sub"></p>
+  <div class="dst load" id="dstat" role="status"><span class="dot" aria-hidden="true"></span><span>Loading today’s leans…</span></div>
   <nav class="tbar" id="tbar" aria-label="Sections"><button type="button" id="tbGames" data-tab="games" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1.2"/><circle cx="4.5" cy="12" r="1.2"/><circle cx="4.5" cy="18" r="1.2"/></svg><span>Games</span></button><button type="button" data-tab="tonight"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.5"/></svg><span>Leans</span></button><button type="button" data-tab="hot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21c-3.9 0-7-2.8-7-6.6 0-3.1 2.1-5.2 3.6-7 .4 1.6 1.3 2.7 2.4 3.2C11 7 12.6 4.6 15 3c-.3 2.6.9 4.4 2.3 6.1 1 1.3 1.7 2.8 1.7 4.8C19 18 15.9 21 12 21z"/></svg><span>Hot</span></button><button type="button" data-tab="bets" id="tbBets"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v2.5a2.5 2.5 0 0 0 0 5V17a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.5a2.5 2.5 0 0 0 0-5z"/><path d="M14.5 6v2M14.5 11v2M14.5 16v2"/></svg><span>My bets</span><b class="tbb" id="betsN" hidden></b></button><button type="button" data-tab="record"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V11M12 20V4M19 20v-7"/></svg><span>Record</span></button></nav>
   <div class="btoast" id="btoast" role="status" aria-live="polite" hidden></div><div class="asbg" id="asbg" hidden></div><div class="asht" id="asht" role="dialog" aria-modal="true" aria-label="Clear My bets" hidden></div>
   <section class="pane" data-pane="games" id="paneGames" aria-label="Games">
+    <div class="sk skg" aria-hidden="true"><div class="skr"><i class="ska"></i><span><i></i><i></i></span><i class="skn"></i></div><div class="skr"><i class="ska"></i><span><i></i><i></i></span><i class="skn"></i></div><div class="skr"><i class="ska"></i><span><i></i><i></i></span><i class="skn"></i></div><div class="skr"><i class="ska"></i><span><i></i><i></i></span><i class="skn"></i></div></div>
+    <div class="lerr" data-lerr hidden></div>
     <section class="tng" id="tnGames" aria-label="Today's games" hidden></section>
     <p class="none" id="tnNone" hidden>No NBA games today.</p>
   </section>
 
-  <section id="slate" class="pane" data-pane="tonight" aria-label="Leans" hidden>
+  <section id="slate" class="pane" data-pane="tonight" aria-label="Leans">
+    <div class="sk skl" aria-hidden="true"><div class="skr"><i class="ska"></i><span><i></i><i></i></span><i class="skn"></i></div><div class="skr"><i class="ska"></i><span><i></i><i></i></span><i class="skn"></i></div><div class="skr"><i class="ska"></i><span><i></i><i></i></span><i class="skn"></i></div><div class="skr"><i class="ska"></i><span><i></i><i></i></span><i class="skn"></i></div><div class="skr"><i class="ska"></i><span><i></i><i></i></span><i class="skn"></i></div></div>
+    <div class="lerr" data-lerr hidden></div>
     <div id="tnTop"></div>
     <div class="tabs" id="tabs" role="group" aria-label="Filter by game" hidden></div>
     <section class="best" id="best" aria-label="Tonight's leans" hidden></section>
@@ -844,7 +864,7 @@ h1,h2,h3,h4,.stat b{font-family:var(--disp);letter-spacing:-.01em}
     <div id="ahead"></div>
   </section>
 
-  <section class="pane" data-pane="hot" id="paneHot" aria-label="Hot"></section>
+  <section class="pane" data-pane="hot" id="paneHot" aria-label="Hot"><h2 class="sec">Hot</h2><div class="sk skh" aria-hidden="true"><div class="skr"><i class="ska"></i><span><i></i><i></i></span><i class="skn"></i></div><div class="skr"><i class="ska"></i><span><i></i><i></i></span><i class="skn"></i></div><div class="skr"><i class="ska"></i><span><i></i><i></i></span><i class="skn"></i></div><div class="skr"><i class="ska"></i><span><i></i><i></i></span><i class="skn"></i></div></div></section>
 
   <section class="pane" data-pane="bets" id="paneBets" aria-label="My bets"></section>
 
@@ -1321,8 +1341,8 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   }
 
   /* ---------- slate ---------- */
-  function slateIso(){
-    var m=/(\d{1,2})\s+([A-Za-z]{3})\w*\s+(\d{4})/.exec(D&&D.date||'');
+  function slateIso(ds){
+    var m=/(\d{1,2})\s+([A-Za-z]{3})\w*\s+(\d{4})/.exec(typeof ds==='string'?ds:D&&D.date||'');
     if(!m||!MONI[m[2]]) return null;
     return m[3]+'-'+('0'+MONI[m[2]]).slice(-2)+'-'+('0'+m[1]).slice(-2);
   }
@@ -1946,7 +1966,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     var d=b.h-a.h;if(Math.abs(d)>1e-9)return d;   /* Mitch 26 Dec: highest confidence first; the type record only breaks ties */
     var ra=leanRec(a.b),rb=leanRec(b.b),ma=ra&&ra.mg!==null?ra.mg:-1e9,mb=rb&&rb.mg!==null?rb.mg:-1e9;return mb-ma}
   function bandHead(c){var R=bandRec(),x=R&&R[c+'|*'],B=bandMeta(c);
-    return '<b>'+esc(B[1])+' '+B[2]+':</b> '+(x&&x.n?x.w+' of '+x.n+' ('+Math.round(100*x.w/x.n)+'%) \u00b7 needs '+Math.round(x.ne/x.n)+'% on average \u00b7 last 30 days':'none settled in the last 30 days')}
+    return '<b>'+esc(B[1])+' '+B[2]+':</b> '+(x&&x.n?x.w+' of '+x.n+' ('+Math.round(100*x.w/x.n)+'%) \u00b7 needs '+Math.round(x.ne/x.n)+'% on average \u00b7 last 30 days':R?'none settled in the last 30 days':DST.leans==='fail'?'30-day record not available, the Sheet could not be read':'loading the 30-day record\u2026')}
   function coreLeans(box,L){
     L=L.filter(fpass);var nf=fCount();
     function by(t){return L.filter(function(x){return pxBand(x.b.o)===t}).sort(bandSort)}
@@ -2008,14 +2028,14 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     return L.sort(function(a,b){return a.min-b.min||(a.id<b.id?-1:1)});
   }
   function tngRender(){
-    var el=$('tnGames');if(!el) return;var L=tngList(),nn=$('tnNone');if(nn)nn.hidden=!!L.length||!SCHED;if(!L.length){el.hidden=true;el.innerHTML='';return}
+    var el=$('tnGames');if(!el) return;var L=tngList(),nn=$('tnNone');if(nn){var sf=DST.sched==='fail';nn.hidden=!!L.length||!(SCHED||sf)||(DST.slate==='load'&&!D);nn.textContent=sf?'Could not load today\u2019s games. Use Retry at the top of the page.':'No NBA games today.'}if(!L.length){el.hidden=true;el.innerHTML='';return}
     var n=melNow();
     el.innerHTML='<h2 class="sec">Today\u2019s games <small>'+L.length+' game'+(L.length===1?'':'s')+' \u00b7 tap a game for its matchup</small></h2><div class="tngl">'+L.map(function(x){
       var t=String(x.id).split('@'),sty=' style="--ta:'+(TCOL[t[0]]||'#12233F')+';--th:'+(TCOL[t[1]]||'#12233F')+'"',ok=x.min<1e9,tip=ok&&n.min>=x.min,st='',w=x.mx&&x.mx.win;
       if(tip) st='<span class="st">Started</span>';
       var lb='';if(x.g){var np=x.g.picks.length,nl=x.g.leans.filter(function(b){return b.f.indexOf('OUTLIFT')<0}).length;
         lb='<button type="button" class="tnl" data-tngl="'+esc(x.id)+'" aria-label="'+esc(x.id)+' leans">'+(np?np+' pick'+(np===1?'':'s')+' \u00b7 ':'')+nl+' lean'+(nl===1?'':'s')+'</button>'}
-      if(!tip&&!x.g&&ok){var fr=firstRun(x.min);st=x.min-30<=n.min?'not analysed':fr===null?'no picks run':fr<=n.min?'picks posting soon':'picks ~'+hm(fr)}
+      if(!tip&&!x.g&&ok&&DST.slate!=='fail'){var fr=firstRun(x.min);st=x.min-30<=n.min?'not analysed':fr===null?'no picks run':fr<=n.min?'picks posting soon':'picks ~'+hm(fr)}
       var fav='';if(w&&w.home!=null&&w.away!=null){var hf=+w.home>=+w.away;fav=(hf?t[1]:t[0])+' '+(hf?+w.home:+w.away).toFixed(0)+'% to win'}
       return '<div class="tnt'+(tip?' tip':'')+'"'+sty+'><button type="button" class="tnm" data-tng="'+esc(x.id)+'" aria-label="'+esc(x.id)+(ok?', tip '+hm(x.min):'')+', open matchup stats">'+mupHtml(x.id,'mM')+
         '<span class="tns">'+(ok?'<b>'+hm(x.min)+'</b>':'')+(fav?'<span>'+esc(fav)+'</span>':'')+'</span>'+(st?'<span class="tns">'+st+'</span>':'')+'</button>'+lb+'</div>'}).join('')+'</div>';
@@ -2029,6 +2049,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     var t=String(id).split('@'),sty=' style="--ta:'+(TCOL[t[0]]||'#12233F')+';--th:'+(TCOL[t[1]]||'#12233F')+'"',body='',lc='';
     if(MXSH==='bets'){
       if(x.g){var gi=G.indexOf(x.g),sv=MXV[id],lo=LOPEN[id];MXV[id]='bets';try{var tmp=document.createElement('div');tmp.innerHTML=gameHtml(x.g,gi);var gw=tmp.querySelector('.gw');body=gw?gw.innerHTML:''}catch(e){}MXV[id]=sv;LOPEN[id]=lo}
+      if(!body&&(DST.slate==='fail'||DST.slate==='load'))body='<div class="none">'+(DST.slate==='fail'?'Leans could not load. Close this and use Retry at the top of the page.':'Loading leans\u2026')+'</div>';
       if(!body){var fr=x.min<1e9?firstRun(x.min):null;body='<div class="none">No leans for this game yet'+(fr!==null&&!x.g?'. Picks post around '+hm(fr)+'.':'.')+'</div>'}
     } else {try{body=mxHtml(g)}catch(e){body='<div class="none">No team stats for this game yet.</div>'}}
     if(x.g){var np=x.g.picks.length,nl=x.g.leans.filter(function(b){return b.f.indexOf('OUTLIFT')<0}).length;lc=(np?np+' pick'+(np===1?'':'s')+' \u00b7 ':'')+nl}
@@ -2075,6 +2096,39 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
       html+='<tr><td>'+esc(t.id)+'</td><td>'+esc(fix(t.proj,1))+'</td><td>'+esc(fix(t.mkt,1))+'</td><td class="'+(g===null?'':(g>=0?'pos':'neg'))+'">'+(g===null?'—':(g>=0?'+':'')+g.toFixed(1))+'</td></tr>'}catch(e){}});
     $('totals').querySelector('tbody').innerHTML=html;
   }
+  /* Data status (design review step 1, 26 Dec): one line on every tab says loading / up to date / saved copy from <time> /
+     failed + Retry, for the slate (data.json) and for the Sheet. Nothing on the page may say "none" about data that has
+     not loaded. state per source: load | ok | saved (an older copy is showing) | fail (nothing to show). */
+  var DST={slate:'load',sheet:'load',leans:'load',sched:'load',at:null,copy:null,sat:null,old:false,busy:false},DSH='';
+  function getx(url,kind){var c=window.AbortController?new AbortController():null,t=null;
+    return Promise.race([fetch(url,{cache:'no-store',signal:c?c.signal:undefined}).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return kind==='text'?r.text():r.json()}),
+      new Promise(function(_,no){t=setTimeout(function(){no(new Error('timeout'));if(c)c.abort()},20000)})])
+      .then(function(v){clearTimeout(t);return v},function(x){clearTimeout(t);throw x})}
+  function dsTm(ms){var d=new Date(ms),s=d.toDateString()===new Date().toDateString();return d.toLocaleString([],s?{hour:'numeric',minute:'2-digit'}:{weekday:'short',day:'numeric',month:'short',hour:'numeric',minute:'2-digit'})}
+  function recsBad(){return DST.leans==='fail'||DST.leans==='saved'||DST.sheet==='fail'||DST.sheet==='saved'}
+  function dsLine(){
+    var b=$('dstat');if(!b)return;var S=DST,m=[],cl='ok',rt=false,h=null;try{h=healthCheck()}catch(e){}
+    if(S.slate==='fail'){cl='bad';rt=true;m.push('<b>Could not load today\u2019s leans.</b> '+(S.old?'The copy saved on this phone is from an earlier day, so it isn\u2019t shown.':'Check your connection.'))}
+    else if(S.slate==='saved'){cl='warn';rt=true;m.push('<b>Saved copy from '+esc(dsTm(S.copy))+'.</b> The latest could not load, so lines and prices may have changed.')}
+    else if(S.slate==='load'){cl='load';m.push('Loading today\u2019s leans\u2026')}
+    if(S.slate!=='load'){
+      if(recsBad()){rt=true;if(cl==='ok')cl='warn';var gone=S.leans==='fail'||S.sheet==='fail';
+        m.push('<b>Could not read the Sheet.</b> '+(gone?(S.leans==='fail'&&S.sheet==='fail'?'Results and records are missing.':S.leans==='fail'?'Lean results and records are missing.':'The picks record is missing.'):'Results and records are from '+esc(dsTm(S.sat))+'.'))}
+      else if(cl==='ok'&&(S.leans==='load'||S.sheet==='load')){cl='load';m.push('Leans loaded, loading results and records\u2026')}
+      if(S.sched==='fail'&&S.slate!=='fail'){rt=true;if(cl==='ok'||cl==='load')cl='warn';m.push('<b>Could not load the game schedule.</b> Later games may be missing.')}
+      if(h){if(cl==='ok'||cl==='load')cl=h.cls;m.push(h.msg)}
+      if(!m.length)m.push('Up to date \u00b7 '+esc(dsTm(Math.max(S.at||0,0)||Date.now())))}
+    if(S.busy){m=['Trying again\u2026'];rt=false;cl='load'}
+    var x='<span class="dot" aria-hidden="true"></span><span>'+m.join(' ')+'</span>'+(rt?'<button type="button" class="cbtn" id="dsRetry">Retry</button>':'');
+    if(x!==DSH||b.getAttribute('data-c')!==cl){DSH=x;b.setAttribute('aria-live',cl==='ok'?'off':'polite');b.setAttribute('data-c',cl);b.className='dst '+cl;b.innerHTML=x;
+      var r=$('dsRetry');if(r)r.onclick=dsRetry}
+    var w=document.querySelector('.wrap');w.classList.toggle('ld',S.slate==='load'&&!D);w.classList.toggle('nod',S.slate==='fail');
+    Array.prototype.forEach.call(document.querySelectorAll('[data-lerr]'),function(p){var on=S.slate==='fail';p.hidden=!on;if(on)p.innerHTML='<b>'+(p.closest('#paneGames')?'Leans for these games could not load.':'Leans could not load.')+'</b> Use Retry at the top of the page.'});
+  }
+  function dsSet(k,v){DST[k]=v;dsLine();if(typeof curTab==='function'&&curTab()==='hot')renderHot()}
+  function dsRetry(){var S=DST,jobs=[];S.busy=true;dsLine();$('dstat').tabIndex=-1;$('dstat').focus({preventScroll:true});
+    if(S.slate!=='ok')jobs.push(loadSlate());if(S.sheet!=='ok')jobs.push(loadSheet());if(S.leans!=='ok')jobs.push(loadLeans());if(S.sched!=='ok')jobs.push(loadSched());loadHealth();
+    var end=function(){S.busy=false;dsLine();if(curTab()==='hot')renderHot()};Promise.all(jobs).then(end,end)}
   var LASTDATA=null;
   function init(data){
     if(!data||typeof data!=='object'||Array.isArray(data)) throw new Error('bad data');
@@ -2157,7 +2211,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     function tier(k,label,arr){if(!arr) return;var a3=leanSum(win(arr,3)),a7=leanSum(win(arr,7));add(k,label,a3,a7)}
     if(L&&L.length) tier('','All leans (0u)',L);
     if(ROWS) add('rec','Picks (staked)',pk(win(ROWS,3)),pk(win(ROWS,7)));
-    else if(CSVFAIL) rows.push({k:'rec',t:'Picks',h:'<div class="m">The Google Sheet could not be read, so the picks record is missing. Reload the page to try again.</div>'});
+    else if(CSVFAIL) rows.push({k:'rec',t:'Picks',h:'<div class="m">The Google Sheet could not be read, so the picks record is missing.</div>'});
     rows.push({hd:'Leans by type, all 0u'});
     /* v3.54 (Mitch 25 Dec, Fable review): hit v break-even everywhere a tier is judged; A must reach break-even. */
     var tr=['A','B','C'].map(function(t){var x=tierBe(t);return x?'<div class="w"><i>Tier '+t+'</i><span>'+x.n+' settled · '+pct(x.hit)+' v '+pct(x.be)+'</span></div>':''}).join('');
@@ -2171,7 +2225,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     tier('pinSec','PIN',typeof PINS!=='undefined'?PINS:null);
     tier('olSec','OUTLIFT (killed 20 Nov)',typeof OLS!=='undefined'?OLS:null);
     tier('lsSec','Late-scratch re-run',typeof LSS!=='undefined'?LSS:null);
-    if(!rows.length){box.innerHTML='<h2>Scoreboard</h2><p class="load">Loading…</p>';return}
+    if(!(ROWS||[]).length&&!L.length){box.innerHTML='<h2>Scoreboard</h2>'+(CSVFAIL&&LEANFAIL?'<div class="msg">The Google Sheet could not be read, so there are no records to show.</div>':'<p class="load">Loading\u2026</p>');return}
     box.innerHTML='<h2>Scoreboard</h2><p class="cap bcap">Flat 1u each'+(end?', up to '+fdate(end):'')+'. Tap a row for its full breakdown.</p>'+rows.map(function(r){if(r.hd) return '<p class="bhd">'+esc(r.hd)+'</p>';if(!r.k) return '<div class="brow'+(r.all?' ball':'')+'"><div class="t"><b>'+r.t+'</b></div>'+r.h+'</div>';return '<button type="button" class="brow" data-go="'+r.k+'"><div class="t"><b>'+r.t+'</b></div>'+r.h+'<span class="go" aria-hidden="true"></span></button>'}).join('');
     Array.prototype.forEach.call(box.querySelectorAll('[data-go]'),function(b){b.onclick=function(){
       var mr=$('moreRec'),t=$(b.getAttribute('data-go'));if(mr)mr.open=true;
@@ -2216,7 +2270,8 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   }
   function runStatus(){
     var box=$('stale');if(!box||!D) return;
-    var n=melNow(),iso=slateIso(),today=iso===n.iso,cls='info',msg='';
+    if(DST.slate==='saved'||DST.slate==='fail'){box.hidden=true;nextLine();return}
+    var n=melNow(),iso=slateIso(),today=iso===n.iso,cls='info',msg='',hb=null;try{hb=healthCheck()}catch(e){}
     var ng=G.length,np=G.reduce(function(a,g){return a+g.picks.length},0);
     var ts=todaySched(),nx=nextPick(n);
     // window open = before 15:00 (+lag) and, when the schedule is known, a game is still to be picked
@@ -2232,7 +2287,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     } else if(inWindow){
       cls='info live';
       msg='<b>Picks still coming in.</b> '+ng+' game'+(ng===1?'':'s')+' so far ('+np+' pick'+(np===1?'':'s')+'). '+
-        (nx?nxt:'Each game is picked about 90 min before tip. ')+'This page updates itself.';
+        (nx?nxt:'Each game is picked about 90 min before tip. ')+(hb?'':'This page updates itself.');
     } else if(!ng&&ts&&ts.length){
       cls='';msg='<b>No games were analysed today.</b> '+ts.length+' game'+(ts.length===1?' was':'s were')+' on, so a slate run may have had a problem.';
     } else {
@@ -2295,10 +2350,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     return out;
   }
   function healthBanner(){
-    var box=$('health');if(!box) return;
-    var h=null;try{h=healthCheck()}catch(e){h=null}
-    if(!h){box.hidden=true;box.innerHTML='';return}
-    box.className='stale'+(h.cls==='bad'?' bad':'');box.innerHTML='<span class="dot" aria-hidden="true"></span>'+h.msg;box.hidden=false;
+    dsLine();
   }
   function loadHealth(){
     fetch('health.json?v='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()})
@@ -2308,11 +2360,20 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     REFRESH=null;REFRESH_AT=0;
     loadSched();loadHealth();
     loadAbs();loadScr();
-    fetch('data.json?v='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(init).catch(function(){runStatus()});
-    fetch(CSV_URL,{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(t){
-      var rows=CORE.normRows(CORE.parseCSV(t));if(rows.length){ROWS=rows;FETCHED=new Date();foot();renderRecord();if(D){games();runStatus()}}
-    }).catch(function(){});
+    loadSlate();loadSheet();
+    /* the leans tab is only worth re-reading when it is missing or once tonight's results are due */
+    if(DST.leans!=='ok'||(melNow().min>=RUNS.resolve&&resTally().done<resTally().n))loadLeans();
   }
+  function loadSlate(){
+    return getx('data.json?v='+Date.now()).then(function(j){init(j);DST.slate='ok';DST.old=false;DST.at=Date.now();dsSet('slate','ok');runStatus();
+      try{localStorage.setItem('nba_last',JSON.stringify({at:Date.now(),d:j}))}catch(e){}}).catch(slateFail)}
+  function loadSheet(){
+    return getx(CSV_URL,'text').then(function(t){var rows=CORE.normRows(CORE.parseCSV(t));if(!rows.length)throw new Error('empty');
+        ROWS=rows;CSVFAIL=false;FETCHED=new Date();DST.sheet='ok';foot()},function(x){throw x})
+      .catch(function(){DST.sheet=ROWS?'saved':'fail';if(!ROWS)CSVFAIL=true})
+      .then(function(){if(ROWS&&DST.sheet==='ok')DST.sat=Date.now();dsLine();renderRecord();if(CSVFAIL)renderBoard();if(D){games();runStatus()}})
+      /* 26 Dec: a fault while drawing is not a Sheet failure (a name clash hid the picks record from 2 Dec, blamed on the Sheet) */
+      .catch(function(e){if(window.console)console.error(e);var b=$('rec');if(b)b.innerHTML='<div class="msg">The record loaded, but this page hit an error showing it. The Sheet is fine.</div>'})}
   setInterval(function(){if(D){runStatus();if(tipSig()!==TIPSIG){tabs();games()}}healthBanner()},60000);
   document.addEventListener('visibilitychange',function(){if(!document.hidden&&D){var n=melNow();if(n.min>=RUNS.first)reloadData()}});
   /* ---------- next slate line ----------
@@ -2493,8 +2554,8 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   function absOf(team,name){return ABSL&&ABSL.teams[team]&&ABSL.teams[team][name]||null}
   function sgn(v){return v===null||v===undefined?'—':(v>0?'+':'')+Number(v).toFixed(1)}
   function loadSched(){
-    fetch('schedule.json?v='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()})
-      .then(function(j){SCHED=j;if(D){init(LASTDATA);}else nextLine()}).catch(function(){});
+    return getx('schedule.json?v='+Date.now()).then(function(j){SCHED=j;dsSet('sched','ok');if(D){init(LASTDATA);}else{nextLine();if(DST.slate==='fail')tngRender()}})
+      .catch(function(){dsSet('sched',SCHED?'ok':'fail');if(D||DST.slate==='fail')tngRender()});
   }
   /* ---------- model totals (spec: claude/NBA_Totals_Tracker_Spec.md rev b, §B rules) ---------- */
   var TOT_URL="https://docs.google.com/spreadsheets/d/e/2PACX-1vRk37gFqBJkXc1gzISmNg3mHtoYKWgw1976R-8Pe3Imo66e5r09-2aC5M5jvHBjlAbqpzATPX4HCaRL/pub?gid=849274921&single=true&output=csv";
@@ -2589,7 +2650,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   function renderLeans(){
     var box=$('leansSec');if(!box) return;
     var head='<details class="fold" id="leanFold"'+(LEAN_OPEN?' open':'')+'><summary><span>Leans (0u) <span class="meta">tracked only, never staked</span></span></summary>';
-    if(LEANFAIL||!LEANS){box.innerHTML=head+'<div class="none">'+(LEANFAIL?'Leans data isn\'t available yet (the Sheet\'s leans tab isn\'t published).':'Loading…')+'</div></details>';bindLean();return}
+    if(LEANFAIL||!LEANS){box.innerHTML=head+'<div class="none">'+(LEANFAIL?'The Sheet\u2019s leans tab could not be read.':'Loading…')+'</div></details>';bindLean();return}
     var settled=LEANS.filter(function(r){return r.result==='W'||r.result==='L'}),asOf=null;
     settled.forEach(function(r){if(!asOf||r.date>asOf)asOf=r.date});
     var pend=LEANS.filter(function(r){return !r.result}).length;
@@ -2897,15 +2958,15 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   }
   function bindLs(){var f=$('lsFold');if(f)f.addEventListener('toggle',function(){LS_OPEN=this.open})}
   function loadLeans(){
-    fetch(LEAN_URL,{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(t){
+    return getx(LEAN_URL,'text').then(function(t){
       if(/^\s*</.test(t))throw 0;
       var objs=CORE.parseCSV(t);if(objs.length&&!('lean_id' in objs[0]))throw 0;
       LEANS=objs.filter(function(o){return String(o.lean_id||'').trim()&&/^\d{4}-\d{2}-\d{2}$/.test(String(o.date||'').trim())}).map(function(o){
         return {kind:kindOf(String(o.flags||'').split(/\s+/)),tier:(String(o.flags||'').match(/(^|\s)TIER-([ABC])(\s|$)/)||[])[2]||'',id:String(o.lean_id||'').trim(),date:String(o.date).trim(),game:String(o.game||'').trim(),player:String(o.player||''),stat:String(o.stat||'').trim().toUpperCase(),alt:numOrNull(o.alt),actual:String(o.actual||'').trim(),odds:numOrNull(o.odds),result:String(o.result||'').trim().toUpperCase(),team:String(o.team||'').trim(),hr:/(^|\s)HR80(\s|$)/.test(String(o.flags||'')),hr85:/(^|\s)HR85(\s|$)/.test(String(o.flags||'')),pin:/(^|\s)PIN(\s|$)/.test(String(o.flags||'')),mm:/(^|\s)MM90(\s|$)/.test(String(o.flags||'')),mma:/(^|\s)MM90-ALSO(\s|$)/.test(String(o.flags||'')),l5:/(^|\s)L5P(\s|$)/.test(String(o.flags||'')),fo:/(^|\s)FO(\s|$)/.test(String(o.flags||'')),wt:/(^|\s)WIN(\s|$)/.test(String(o.flags||'')),wid:(String(o.flags||'').match(/(^|\s)WIN:(\S+)/)||[])[2]||'',ol:/(^|\s)OUTLIFT(\s|$)/.test(String(o.flags||'')),ls:/(^|\s)LSR(\s|$)/.test(String(o.flags||'')),av:/(^|\s)AVOID(\s|$)/.test(String(o.flags||'')),lk:(String(o.flags||'').match(/(^|\s)LSR-([A-Z0-9]+)/)||[])[2]||''}}).filter(function(r){return r.odds!==null&&r.odds>1});
       LALL=LEANS.slice();
       HRS=LEANS.filter(function(r){return r.hr});HR85S=LEANS.filter(function(r){return r.hr85});PINS=LEANS.filter(function(r){return r.pin});MMS=LEANS.filter(function(r){return r.mm&&!r.ls});MMA=LEANS.filter(function(r){return r.mma&&!r.mm&&!r.ls});OLS=LEANS.filter(function(r){return r.ol});LSS=LEANS.filter(function(r){return r.ls});L5S=LEANS.filter(function(r){return r.l5&&!r.ls});FOS=LEANS.filter(function(r){return r.fo&&!r.l5&&!r.mm&&!r.hr&&!r.ls});WTS=LEANS.filter(function(r){return r.wt&&!r.fo&&!r.l5&&!r.mm&&!r.hr&&!r.ls});LEANS=LEANS.filter(function(r){return !r.hr&&!r.hr85&&!r.pin&&!r.mm&&!r.l5&&!r.fo&&!r.wt&&!r.ol&&!r.ls});renderHr();renderPin();renderMm();renderL5();renderFo();renderWt();renderOl();renderLs();
-      LEANFAIL=false;renderLeans();renderBoard();renderCharts();if(D){games();runStatus()}if(AUT)renderAut();
-    }).catch(function(){LEANFAIL=true;renderLeans();renderHr();renderPin();renderMm();renderL5();renderFo();renderWt();renderOl();renderLs()});
+      LEANFAIL=false;DST.sat=Date.now();dsSet('leans','ok');renderLeans();renderBoard();renderCharts();if(D){games();runStatus()}if(AUT)renderAut();
+    }).catch(function(){if(LALL){dsSet('leans','saved');return}LEANFAIL=true;dsSet('leans','fail');renderCard();renderBoard();if(D)games();renderLeans();renderHr();renderPin();renderMm();renderL5();renderFo();renderWt();renderOl();renderLs()});
   }
   /* ---------- phone alerts (web push). Mitch 5 Dec: revived. The phone saves its subscription to the Sheet's
      private push tab (op push_sub; no PIN needed since 5 Dec so friends can turn alerts on, friend phones are tagged); the P4 slate job reads that tab and sends one alert per run with picks,
@@ -3093,11 +3154,12 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   }
   /* Critique 25 Nov: a failed load names the file, falls back to the last copy this phone saw, and offers a retry. */
   function slateFail(){
-    var c=null;try{c=JSON.parse(localStorage.getItem('nba_last')||'null')}catch(e){}
-    var rt='<button type="button" class="cbtn" onclick="location.reload()">Retry</button>';
-    if(c&&c.d){try{init(c.d);var b=$('stale');b.className='stale';b.hidden=false;
-      b.innerHTML='<span class="dot" aria-hidden="true"></span><b>Could not load today\u2019s picks (data.json).</b> Showing the copy this device saved '+esc(new Date(c.at).toLocaleString([],{dateStyle:'medium',timeStyle:'short'}))+'. Check your connection, then '+rt;placeStatus();return}catch(e){}}
-    $('slate').hidden=false;var gf=$('gamesFold');if(gf)gf.open=true;$('games').innerHTML='<div class="game err"><div class="none err"><b>Could not load today\u2019s picks (data.json).</b> Check your connection, then '+rt+'</div></div>'}
+    if(D){DST.copy=DST.slate==='saved'?DST.copy:DST.at;dsSet('slate','saved');runStatus();return}
+    var c=null,iso=null,n=melNow();try{c=JSON.parse(localStorage.getItem('nba_last')||'null');iso=c&&c.d?slateIso(String(c.d.date||'')):null}catch(e){}
+    /* yesterday's copy is cleared once today's runs start, so there would be nothing true to show from it */
+    var old=!!(iso&&iso<n.iso&&n.min>=RUNS.first);
+    if(c&&c.d&&iso&&!old){try{DST.copy=c.at;DST.slate='saved';init(c.d);dsSet('slate','saved');return}catch(e){D=null;G=[]}}
+    DST.old=old;dsSet('slate','fail');$('sub').textContent='';tngRender()}
   function foot(){
     var t=FETCHED?FETCHED.toLocaleString([],{dateStyle:'medium',timeStyle:'short'}):'not loaded';
     $('src').textContent='Record read from the Google Sheet (cohort tab) at '+t+'.';
@@ -3150,7 +3212,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   function renderCard(){
     var box=$('tierCard');if(!box)return;
     var rs=tierRows().filter(function(r){return r[2]&&$(r[0])&&$(r[0]).innerHTML});
-    if(!rs.length){box.innerHTML=LEANFAIL?'':'<h3 class="rgh">Tiers on test</h3><p class="load">Loading…</p>';return}
+    if(!rs.length){box.innerHTML='<h3 class="rgh">Tiers on test</h3>'+(LEANFAIL?'<p class="none">The Sheet could not be read, so tier records are missing.</p>':'<p class="load">Loading\u2026</p>');return}
     box.innerHTML='<h3 class="rgh">Tiers on test</h3><p class="cap tcap">All tracked at 0u. Tap a tier for its full breakdown.</p><div class="tcl">'+rs.map(function(r){
       var s=leanSum(r[2]),cp=$(r[0]).querySelector('.cap'),cb=cp&&cp.querySelector('b'),v=cb?cb.textContent.replace(/\s+$/,''):'';
       /* first sentence only; KILLED keeps just its date; FO and WIN are tested in the Windows scorecard */
@@ -3274,7 +3336,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
      dollars come back only with the PIN. Bets settle from the legs' own results in the Sheet; before the first tip a
      bet can be edited or deleted, after it only marked cashed out or void. Display and record only: nothing here
      changes a pick, lean, tier or stake rule. */
-  var MB_KEY='nba_mybets',MINE=null,PUB=[],SCRIPT_OLD=false,BOOKS=['Pointsbet','TAB','Sportsbet','Other'],PINOPEN=false,PASTOPEN=false,SVME=false,LRIX=null,LRSRC=null;
+  var MB_KEY='nba_mybets',MINE=null,MINEFAIL=false,PUB=[],SCRIPT_OLD=false,BOOKS=['Pointsbet','TAB','Sportsbet','Other'],PINOPEN=false,PASTOPEN=false,SVME=false,LRIX=null,LRSRC=null;
   function isBoomy(){return !!(UNLOCKED&&PIN)}
   function fm(v){v=Math.round((+v||0)*100)/100;return v%1?v.toFixed(2):String(v)}
   function locGet(){var a=[];try{a=JSON.parse(localStorage.getItem(MB_KEY)||'[]')}catch(e){}if(!Array.isArray(a))a=[];
@@ -3362,6 +3424,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
       if(pt.length)h+='<h3 class="bsh">boomy\u2019s bets tonight</h3><p class="bshs">The legs boomy took. Copy one into your slip to build your own.</p>'+pt.map(function(b){return betCard(b,'pub')}).join('')}
     var mine=boomy?(MINE||[]):locGet(),tn=mine.filter(function(b){return b.slate===iso}).sort(byPlaced);
     if(boomy&&SCRIPT_OLD)h+='<p class="mwarn">Saving bets needs the updated Sheet script. Paste tools/choices_apps_script.gs into the Sheet\u2019s Apps Script and deploy a new version.</p>';
+    else if(boomy&&MINE===null&&MINEFAIL)h+='<div class="lerr"><b>Your saved bets could not load.</b> The Sheet could not be reached. <button type="button" class="lnk" data-minert>Try again</button></div>';
     else if(boomy&&MINE===null)h+='<p class="load">Loading your bets\u2026</p>';
     if(tn.length)h+='<h3 class="bsh">'+(boomy?'boomy\u2019s bets tonight':'Your bets tonight')+'</h3>'+tn.map(function(b){return betCard(b,boomy?'mine':'loc')}).join('');
     return h}
@@ -3389,8 +3452,8 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   function fixTime(v){v=String(v==null?'':v).trim();if(!v||/^\d{4}-\d{2}-\d{2}T/.test(v))return v;var d=new Date(v.replace(/\s*\(.*\)$/,''));return isNaN(d)?v:d.toISOString()}
   function fixBet(b){if(!b||typeof b!=='object')return b;b.slate=fixSlate(b.slate);['placed_at','first_tip_utc','updated_at'].forEach(function(k){if(k in b)b[k]=fixTime(b[k])});return b}
   function loadMine(){if(!isBoomy())return;post({op:'bets_mine',pin:PIN}).then(function(j){
-      if(j.ok){MINE=(j.bets||[]).map(fixBet);SCRIPT_OLD=false}else if(/bad pick/.test(j.error||'')){MINE=[];SCRIPT_OLD=true}else if(/PIN/.test(j.error||'')){pinForget();return}else MINE=MINE||[];
-      if(curTab()==='bets')renderBets();renderLedger()}).catch(function(){})}
+      MINEFAIL=false;if(j.ok){MINE=(j.bets||[]).map(fixBet);SCRIPT_OLD=false}else if(/bad pick/.test(j.error||'')){MINE=[];SCRIPT_OLD=true}else if(/PIN/.test(j.error||'')){pinForget();return}else MINE=MINE||[];
+      if(curTab()==='bets')renderBets();renderLedger()}).catch(function(){MINEFAIL=true;if(curTab()==='bets')renderBets()})}
   function mbFind(id,mode){var a=mode==='mine'?(MINE||[]):mode==='pub'?PUB:locGet();return a.filter(function(b){return b.bet_id===id})[0]||null}
   function mbErr(t){btoast('<span>'+esc(t)+'</span>')}
   function slipDrop(ids){var s=slipGet(),gone=s.legs.filter(function(l){return ids.indexOf(l.id)>=0});s.legs=s.legs.filter(function(l){return ids.indexOf(l.id)<0});slipSave();
@@ -3448,6 +3511,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     Array.prototype.forEach.call(el.querySelectorAll('[data-swdel]'),swipeDel);
     var pf=$('pastFold');if(pf)pf.addEventListener('toggle',function(){PASTOPEN=this.open});
     var pi=el.querySelector('[data-pinin]');if(pi)pi.onclick=function(){PINOPEN=true;renderBets();var x=$('bpinIn');if(x)x.focus()};
+    var mr=el.querySelector('[data-minert]');if(mr)mr.onclick=function(){MINEFAIL=false;renderBets();loadMine()};
     var po=el.querySelector('[data-pinout]');if(po)po.onclick=pinForget;
     var pg=el.querySelector('[data-pingo]');if(pg){var gofn=function(){var v=($('bpinIn').value||'').trim();if(!v)return;$('bpinMsg').textContent='Checking\u2026';
         pinTry(v,function(){PINOPEN=false;renderBets();btoast('<span class="tk" aria-hidden="true"></span><span>Signed in as boomy on this phone</span>')},function(e){var m=$('bpinMsg');if(m)m.textContent=e})};
@@ -3623,7 +3687,9 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   var HEMPTY=false;
   function renderHot(){var el=$('paneHot');if(!el)return;var F=formAll();
     var h='<h2 class="sec">Hot</h2>';
-    if(!F){el.innerHTML=h+'<p class="load">Loading lean form\u2026</p>';return}
+    if(DST.slate==='fail'){el.innerHTML=h+'<div class="lerr"><b>Tonight\u2019s leans could not load.</b> Use Retry at the top of the page.</div>';return}
+    if(!F&&LEANFAIL){el.innerHTML=h+'<div class="lerr"><b>Hit rates could not load.</b> The Sheet could not be read. Tonight\u2019s leans are still on the Leans tab.</div>';return}
+    if(!F||(DST.slate==='load'&&!D)){if(!el.querySelector('.skh'))el.innerHTML=h+'<div class="sk skh" aria-hidden="true">'+[1,2,3,4].map(function(){return '<div class="skr"><i class="ska"></i><span><i></i><i></i></span><i class="skn"></i></div>'}).join('')+'</div>';return}
     var tn={};(G||[]).forEach(function(g){g.leans.forEach(function(b){if(b.tier&&b.f.indexOf('OUTLIFT')<0&&statOn(b.s)){var k=kindOf(b.f);(tn[k]=tn[k]||[]).push({g:g,b:b})}})});
     var ks=Object.keys(F).filter(function(k){return F[k].n30>0});
     function hp(k){var x=F[k];return x.n7?x.w7/x.n7:x.w30/x.n30}
@@ -3704,23 +3770,11 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   })();
   var CSV_URL="https://docs.google.com/spreadsheets/d/e/2PACX-1vRk37gFqBJkXc1gzISmNg3mHtoYKWgw1976R-8Pe3Imo66e5r09-2aC5M5jvHBjlAbqpzATPX4HCaRL/pub?gid=0&single=true&output=csv";
   renderRecord();
-  fetch(CSV_URL,{cache:'no-store'})
-    .then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.text()})
-    .then(function(t){
-      ROWS=CORE.normRows(CORE.parseCSV(t));
-      if(!ROWS.length)throw new Error('empty');
-      FETCHED=new Date();foot();
-    })
-    .catch(function(){CSVFAIL=true})
-    .then(function(){renderRecord();if(!CSVFAIL&&D)games()})
-    /* 26 Dec: a fault while drawing is not a Sheet failure (a name clash hid the picks record from 2 Dec, blamed on the Sheet) */
-    .catch(function(e){if(window.console)console.error(e);var b=$('rec');if(b)b.innerHTML='<div class="msg">The record loaded, but this page hit an error showing it. The Sheet is fine.</div>'});
+  loadSheet();
   fetch('changelog.json?v='+Date.now(),{cache:'no-store'})
     .then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json()})
     .then(function(j){LOG=j;renderVer()}).catch(function(){});
-  fetch('data.json?v='+Date.now(),{cache:'no-store'})
-    .then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json()})
-    .then(function(j){init(j);try{localStorage.setItem('nba_last',JSON.stringify({at:Date.now(),d:j}))}catch(e){}}).catch(slateFail);
+  loadSlate();
   loadSched();loadHealth();loadAbs();loadScr();loadAut();loadRev();loadWin();loadTiers();loadCombos();loadHeads();
   renderTotals();loadTotals();
   renderLeans();renderHr();renderPin();renderOl();renderLs();loadLeans();
