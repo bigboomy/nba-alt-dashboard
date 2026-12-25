@@ -5,6 +5,14 @@
    "date": "2026-12-26",
    "version": "v3.56",
    "component": "dashboard",
+   "title": "Took it and Pass work before tip",
+   "change": "A lean can be marked Took it or Pass before its game starts, and a tick shows only once the Sheet confirms the save. This needs the new Sheet script; until it is redeployed the page says the choice was not saved.",
+   "why": "Mitch 26 Dec: \"All six steps\" of the design review. Leans only reach the Sheet after the games and Pass locks at tip, so a lean could never be passed."
+  },
+  {
+   "date": "2026-12-26",
+   "version": "v3.56",
+   "component": "dashboard",
    "title": "Started and scratched leans can't be added",
    "change": "The + is off once a lean's game has tipped or the player is ruled out, and the clock is checked when you tap. The Started group stays while games are still to come today; after the last tip it is one list again.",
    "why": "Mitch 26 Dec: \"All six steps\" of the design review. Between games, leans that had already started looked live."
