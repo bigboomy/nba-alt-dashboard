@@ -439,7 +439,7 @@ details.cds>summary::before,.scn>summary::before,details.cds[open]>summary::befo
 .cp .kt{margin:2px 0 6px}
 .cdl{display:grid;grid-template-columns:auto 1fr;gap:5px 10px;margin:8px 0;font-size:14px;line-height:1.35}
 .cdl dt{font:700 13px/1.4 var(--body);color:var(--text);white-space:nowrap}.cdl dd{margin:0;color:var(--muted);text-wrap:pretty}
-.cdl .v{font-weight:700}.cdl .v.g{color:var(--good)}.cdl .v.w{color:var(--warn)}
+.cdl .v{font-weight:700}.cdl .v.g{color:var(--text)}.cdl .v.w{color:var(--warn)}
 .cpb{display:flex;gap:8px;align-items:center;margin-top:10px}
 .cpb .cbtn{flex:1;min-height:44px;font-size:15px;font-weight:700}
 .cpb .cptk{background:var(--good);border-color:var(--good);color:var(--card)}
@@ -828,6 +828,21 @@ h1,h2,h3,h4,.stat b{font-family:var(--disp);letter-spacing:-.01em}
 @media (max-width:360px){.best{padding-left:12px;padding-right:12px}.blr.cpt,#best .blr.cpt{grid-template-columns:36px minmax(0,1fr) 44px;column-gap:7px}.blr.cpt .crg,.blr.cpt .crg svg{width:36px;height:36px}.blr.cpt .crg .hs{width:28px;height:28px}.blr.cpt>.addb{margin-right:-6px}
 .cl1{font-size:15px;gap:6px}.cl2{font-size:12.5px;gap:6px}.blr:not(.cpt) .bg .tlg{display:none}}
 @media (max-width:360px){.cl2{font-size:12px;gap:4px}}
+/* Design review step 5 (26 Dec): the lean sheet */
+#shT small{margin-left:4px;padding:2px 8px;border-radius:999px;background:var(--chip);color:var(--muted);font:600 12px/1.4 var(--body);vertical-align:2px}
+.shx{min-width:44px;padding:0 4px}
+.lsm{display:flex;align-items:center;gap:10px;margin:0 0 10px;font-size:14px;color:var(--muted)}.lsm>span{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px}.lsm .hs{flex:none}
+.lsl{margin:0;font:700 26px/1.15 var(--disp);letter-spacing:-.01em}
+.lsp{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 6px;margin:4px 0 0;font-size:17px;font-variant-numeric:tabular-nums}.lsp b{font-weight:700}.lsp span{margin-left:auto;color:var(--muted);font-size:15px}
+.lss{margin:10px 0 0;padding:0;list-style:none;font-size:15px;line-height:1.5}.lss .W{color:var(--good)}.lss .L{color:var(--bad)}.lss .w{color:var(--amb)}
+#sheet .cpb{display:flex;gap:8px}#sheet .cbtn{min-height:48px}
+.lsw{margin-top:18px;padding-top:4px;border-top:1px solid var(--line);font-size:15px;line-height:1.45}.lsw h3{margin:16px 0 4px;font:600 15px/1.3 var(--body);color:var(--text)}.lsw p{margin:6px 0}.lsw .bfm,.lsw .bcx{display:inline;font-size:15px;color:inherit;white-space:normal}
+.lsf{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
+.lsc{border-bottom:1px solid var(--line)}.lsc summary{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:44px;cursor:pointer;list-style:none}.lsc summary::-webkit-details-marker{display:none}
+.lsc summary::after{content:'';flex:none;width:7px;height:7px;margin:0 4px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg)}.lsc[open]>summary::after{transform:rotate(-135deg)}
+.lsc summary span{flex:1;min-width:0}.lsc code{font:500 13px/1.3 var(--body);color:var(--muted);overflow-wrap:anywhere}.lsc p{margin:0 0 12px;color:var(--muted)}div.lsc{padding-top:10px}div.lsc:last-child,.lsn{border-bottom:0}div.lsc p{margin-top:2px}
+#lsMx{width:100%;margin:18px 0 4px}.btoast{z-index:55}
+.cp .row1{display:flex;flex-wrap:wrap;gap:4px 12px}
 </style>
 <script>
 /* Light/dark toggle (Mitch 21 Nov: "I want the dashboard to be light for me"). Saved per device in localStorage;
@@ -1990,18 +2005,54 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
       '<span class="cl2"><span class="cst"><span class="cm">'+esc(k==='LEAN'?'Lean':k)+'</span>'+tags.join('')+'</span><span class="cpr">'+(pc===null?'no estimate':'est. '+pc+'%')+'</span></span></span>'+
       (kl?'<span></span>':addBtn(g,b))+ex+'</div>'}
   /* The row's own button covers the row and sits under the + button, so neither is inside the other. */
-  function rowBtn(x,t,soon){return '<button class="brb" type="button" aria-label="'+t.aria+(!resFor(x.b)&&hasTipped(x.g)?', game started':soon?', tips soon':'')+', open in its game" data-jump="'+esc(bid(x.g,x.b))+'" data-g="'+esc(x.g.id)+'"></button>'}
+  function rowBtn(x,t,soon){return '<button class="brb" type="button" aria-label="'+t.aria+(!resFor(x.b)&&hasTipped(x.g)?', game started':soon?', tips soon':'')+', open details" data-jump="'+esc(bid(x.g,x.b))+'" data-g="'+esc(x.g.id)+'"></button>'}
   function blRow(x){if(VIEW.c)return blRowC(x);var b=x.b,t=tileFace(x.g,b),tm=tipIn(x.g),soon=tm>0&&tm<=SOON;
     return '<div class="blr">'+rowBtn(x,t,soon)+
       hsHtml(b.p)+'<span class="bln" aria-hidden="true"><strong>'+esc(b.p)+'</strong>'+(stState([b])==='on'?'':sbHtml([b]))+'<span class="bg">'+mupHtml(x.g.id,'mS')+'</span>'+(!resFor(b)&&hasTipped(x.g)?'<span class="tsoon st">Started</span>':soon?'<span class="tsoon">tips soon</span>':'')+'</span>'+
       '<span class="blk">'+stPill(b.s)+l5Html(b)+'</span><span class="c3w"><span class="'+t.cls+'"'+t.sty+' aria-hidden="true">'+t.inner+'</span>'+t.add+'</span>'+recLine(b)+ctxLine(x.g,b)+'</div>'}
-  function bestJump(box){
-    Array.prototype.forEach.call(box.querySelectorAll('[data-jump]'),function(el){el.onclick=function(){
-      GXO[el.getAttribute('data-g')]=true;LOPEN[el.getAttribute('data-g')]=true;MXV[el.getAttribute('data-g')]='bets';games();
-      var t=null;Array.prototype.forEach.call($('games').querySelectorAll('.c3[data-bid]'),function(x){if(x.getAttribute('data-bid')===el.getAttribute('data-jump'))t=x});
-      if(t){var dd=t.closest&&t.closest('details.stg');if(dd&&!dd.open){dd.open=true;STGOPEN=true}if(t.getAttribute('aria-expanded')!=='true')t.click();t.scrollIntoView({block:'center',behavior:'smooth'});t.focus({preventScroll:true});
-        var jb=$('jb');JBFROM=el.getAttribute('data-jump');jb.hidden=false;JBAT=Date.now()}}});
-  }
+  function bestJump(box){Array.prototype.forEach.call(box.querySelectorAll('[data-jump]'),function(el){el.onclick=function(){openLean(el.getAttribute('data-jump'),el)}})}
+  /* Design review step 5 (26 Dec): a lean opens in a bottom sheet over the list. Line, price, book and status first, then
+     Took it / Pass, then the reasons with each code explained in place. LSH = the open lean; LSBACK = our own history
+     entry, so the phone's back button closes the sheet instead of leaving the page. */
+  var LSH=null,LSFROM=null,LSBACK=false;
+  function leanStatus(g,b){var x=resFor(b),sx=scrOf(g,b.p),tm=tipIn(g),L=[],k=b.kout;
+    if(x)L.push('<b class="'+(x.result==='W'?'W':x.result==='L'?'L':'')+'">'+({W:'\u2713 Won',L:'\u2717 Lost',PUSH:'Push',VOID:'Void'}[x.result]||esc(x.result))+'</b>'+(x.actual?' with '+esc(x.actual):''));
+    else if(hasTipped(g))L.push('<b>Started.</b> This price is no longer available.');
+    else L.push((tm>0&&tm<=SOON?'<b class="w">Tips soon</b>, ':'Not started. Tips ')+(tipMin(g)<1e9?hm(tipMin(g)):esc(g.tip)));
+    if(sx)L.push('<b class="w">Scratched:</b> ruled '+esc(String(sx.status||'out').toLowerCase()));
+    if(b.f.indexOf('AVOID')>=0)L.push('<b class="w">Avoid:</b> the engine flags this one');
+    if(k&&k.names&&k.names.length)L.push('<b class="w">\u26a0 '+esc(k.names.join(' and '))+' out tonight</b>'+(k.l5?', '+k.l5+' of the last 5 without '+(k.names.length>1?'them':'him'):''));
+    return L.map(function(t){return '<li>'+t+'</li>'}).join('')}
+  function leanHead(g,b){var p=estPct(b),bk=bookOf(b);
+    return '<p class="lsl">Over '+esc(b.alt)+' '+esc(STW[b.s]||b.s)+'</p><p class="lsp"><b>$'+b.o.toFixed(2)+'</b> '+(bk?'at '+esc(bk):'(book unknown)')+'<span>'+(p===null?'no estimate':'est. '+p+'%')+'</span></p><ul class="lss">'+leanStatus(g,b)+'</ul>'}
+  function codeRows(b){var k=kindTag(b),A={g:[],w:[],n:[]};
+    b.f.forEach(function(f){if(f==='LEAN'||f===k||/^U\d/.test(f)||/^BK-/.test(f))return;var mm='';try{mm=codeMeaning(f)}catch(e){}var v=codeVerdict(f);
+      mm=(mm||'Not in the legend yet.')+(/^PMM/.test(f)&&b.pmx!==null?' Minutes-mixture model: '+Math.round(b.pmx*100)+'%.':'');
+      A[v?v[1]:'n'].push(v?'<details class="lsc" data-c="'+esc(f)+'"><summary><span>'+esc(v[0])+'</span><code>'+esc(f)+'</code></summary><p>'+esc(mm)+'</p></details>':'<div class="lsc"><code>'+esc(f)+'</code><p>'+esc(mm)+'</p></div>')});
+    return (A.g.length?'<h3>For it</h3>'+A.g.join(''):'')+(A.w.length?'<h3>Check first</h3>'+A.w.join(''):'')+(A.n.length?'<details class="lsc lsn" data-c="*"><summary><span>'+A.n.length+' other code'+(A.n.length===1?'':'s')+'</span></summary>'+A.n.join('')+'</details>':'')}
+  function openLean(id,from){var sh=$('sheet'),x=findBid(id);if(!sh||!x)return;var g=x.g,b=x.b,k=kindTag(b),kn=hitKN(b.h),pe=estPct(b);
+    var why='<p>'+(k==='LEAN'?'':'<b>'+esc(k)+'.</b> ')+esc(KGLOSS[k]||'')+'</p>'+
+      (b.l5&&b.l5.length?'<p class="lsf"><span>Last 5, newest last</span>'+l5Html(b)+'</p>':'')+
+      (kn?'<p>Cleared '+kn[0]+' of his last '+kn[1]+' games.</p>':'')+
+      (pe===null?'':'<p>'+pe+'% is the engine\u2019s estimate, not a hit rate: the '+Math.round(100/b.o)+'% this price needs '+(b.e>=0?'plus':'minus')+' '+Math.abs(b.e).toFixed(1)+' points of edge.</p>')+
+      '<p>30-day record: '+recLine(b)+'</p>'+(ctxLine(g,{p:b.p,s:b.s})?'<p>Last 5 average: '+ctxLine(g,{p:b.p,s:b.s})+'</p>':'')+
+      (/[0-9]/.test(b.opp)?'<p>Opponent: '+esc(b.opp)+'</p>':'')+(b.sa!==null?'<p>Safer line: over '+esc(b.sa)+' at $'+b.so.toFixed(2)+'</p>':'');
+    sh.innerHTML='<div class="shh"><h2 id="shT">'+esc(b.p)+' <small>'+(b.lean?'Lean':'Pick')+'</small></h2><button type="button" class="shx" id="shX">Done</button></div>'+
+      '<p class="lsm">'+hsHtml(b.p)+'<span>'+mupHtml(g.id,'mM')+(sbHtml([b])||'')+'</span></p>'+
+      '<div id="lsH">'+leanHead(g,b)+'</div>'+callBar(g,b)+'<div class="lsw"><h3>Why it\u2019s listed</h3>'+why+codeRows(b)+'</div>'+
+      '<button type="button" class="cmore" id="lsMx">'+esc(String(g.id).replace('@',' @ '))+' matchup</button>';
+    LSH=id;LSFROM=from&&from.closest('.pane')?from.closest('.pane').getAttribute('data-pane'):null;SHRET=null;
+    $('shX').onclick=closeSheet;$('lsMx').onclick=function(){var r=LSH;openMx(g.id,null,'mx');if($('shT')&&!$('lsH')){sh.scrollTop=0;$('shX').focus()}LSH=r};
+    $('shbg').hidden=false;sh.hidden=false;sh.scrollTop=0;document.body.style.overflow='hidden';$('shX').focus({preventScroll:true});
+    if(!LSBACK){try{history.pushState({lean:1},'');LSBACK=true}catch(e){}}}
+  /* the list was redrawn behind the sheet (a tip, a result, a scratch): bring the top of the sheet up to date, leave the rest */
+  function leanSync(){var h=$('lsH');if(!LSH||!h||$('sheet').hidden)return;var x=findBid(LSH);
+    if(!x){h.innerHTML='<p class="lsl">No longer on tonight\u2019s list</p>';return}
+    var t=leanHead(x.g,x.b);if(h._t!==t){h._t=t;h.innerHTML=t}callSync()}
+  function leanRow(id){var r=null;Array.prototype.forEach.call(document.querySelectorAll((LSFROM?'.pane[data-pane="'+LSFROM+'"] ':'')+'[data-jump]'),function(x){if(!r&&x.getAttribute('data-jump')===id&&x.offsetParent)r=x});
+    if(!r){var st=document.querySelector('#stLeans>summary');if(st&&st.offsetParent)r=st}return r}   /* its game tipped while it was open: the row is in Started now */
+  window.addEventListener('popstate',function(){if(LSBACK){LSBACK=false;closeSheet()}});
+  try{if(history.state&&history.state.lean)history.replaceState(null,'')}catch(e){}
   /* Mitch 2 Dec (NBA P4 brief: "Three tabs", then "Yes, replace them"): Tonight's leans sit in three price tabs instead
      of the A/B/C tier buttons, and each lean shows its type's 30-day record at that price against what its own price
      needs. Record = W/L only (voids and AVOID rows out), 30 days up to the latest settled slate, type = kindOf (=
@@ -2141,7 +2192,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     G.forEach(function(g,gi){if(sel!=='ALL'&&g.id!==sel)return;var x='';try{x=gRow(g,gameHtml(g,gi))}catch(e){}if(sp&&hasTipped(g))gh+=x;else html+=x});
     if(gh)html+='<details class="stg" id="stGames"'+(STGOPEN?' open':'')+'><summary><span><b>Started games ('+G.filter(hasTipped).length+')</b> \u00b7 locked at tip</span></summary>'+gh+'</details>';
     if(!html&&D&&D.cleared){var ts=todaySched();html='<div class="game"><div class="none">'+(ts&&!ts.length?'No NBA games today.':'No games analysed yet today.')+'</div></div>'}
-    $('games').innerHTML=html;tngRender();
+    $('games').innerHTML=html;tngRender();leanSync();
     var ah=$('ahead');if(ah){var ax=pendHtml()+upHtml();ah.innerHTML=ax}
     upWire();
     var gf=$('gamesFold'),gnp=G.reduce(function(a,g){return a+g.picks.length},0);
@@ -3803,7 +3854,8 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     var ts=this.closest&&this.closest('[data-tsec]');if(ts&&ts.hidden)showTier(ts.id,false);
     for(var d=this.parentElement;d;d=d.parentElement)if(d.tagName==='DETAILS'&&!d.open)d.open=true;
     return siv.apply(this,arguments)}})();
-  function hashGo(){var h=location.hash.slice(1);if(!h)return;var el=document.getElementById(h);if(!el)return;
+  function hashGo(e){var h=location.hash.slice(1);if(!h)return;if(!$('sheet').hidden){if(!e)return;closeSheet()}   /* a late retry never closes what is open; a new link does */
+    var el=document.getElementById(h);if(!el)return;
     var f=el.querySelector('details.fold');if(f)f.open=true;el.scrollIntoView({block:'start'})}
   window.addEventListener('hashchange',hashGo);
   function renderSheet(){
@@ -3828,10 +3880,12 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     $('shClr').onclick=function(){fClear('all');renderSheet();$('shX').focus()};
   }
   function openSheet(){var sh=$('sheet');if(!sh)return;renderSheet();$('shbg').hidden=false;sh.hidden=false;document.body.style.overflow='hidden';$('shX').focus()}
-  function closeSheet(){var sh=$('sheet');if(!sh||sh.hidden)return;$('shbg').hidden=true;sh.hidden=true;document.body.style.overflow='';var o=SHRET&&!SHRET.hidden?SHRET:$('fOpen');SHRET=null;if(o)o.focus()}
+  function closeSheet(){var sh=$('sheet');if(!sh||sh.hidden)return;$('shbg').hidden=true;sh.hidden=true;document.body.style.overflow='';var id=LSH,o=id?leanRow(id):null;LSH=null;
+    if(id&&LSBACK){LSBACK=false;history.back()}
+    o=o||(SHRET&&!SHRET.hidden?SHRET:$('fOpen'));SHRET=null;if(o)o.focus({preventScroll:!!id})}
   document.addEventListener('keydown',function(e){var sh=$('sheet');if(!sh||sh.hidden)return;
     if(e.key==='Escape'){e.preventDefault();closeSheet();return}
-    if(e.key==='Tab'){var f=sh.querySelectorAll('button,input'),a=f[0],z=f[f.length-1];
+    if(e.key==='Tab'){var f=Array.prototype.filter.call(sh.querySelectorAll('button:not([disabled]),input,summary,a[href]'),function(q){return q.offsetParent}),a=f[0],z=f[f.length-1];
       if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}});
   (function(){
     $('shbg').onclick=closeSheet;
