@@ -285,6 +285,48 @@
       },
       "ctx": "Out TOP3: Damian Lillard (POR); Returning: none; Depleted: none; missed last game: Anthony Davis. Coverage: evaluated 12 of 12 players (26 of 27 player-stats); skipped: AJ Dybantsa AST (no rung priced 1.40+ at or below std)",
       "cx": {
+        "AJ Dybantsa|PTS|13.5|LSR": {
+          "best_book": "",
+          "best_price": "",
+          "mm_min": 40.64,
+          "mm_mu": 23.026,
+          "n_books": 0,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.9338,
+          "p_pin": 0.7723,
+          "p_wowy": 0.7862,
+          "pin_edge_pp": 0.3,
+          "pin_line": 18.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.035,
+          "wowy_keys": "Kyshawn George;Anthony Davis",
+          "wowy_mu": 18.467
+        },
+        "AJ Dybantsa|REB|4.5|LSR": {
+          "best_book": "ladbrokes",
+          "best_price": 1.24,
+          "mm_min": 40.64,
+          "mm_mu": 9.159,
+          "n_books": 6,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.9145,
+          "p_pin": 0.7469,
+          "p_wowy": 0.8517,
+          "pin_edge_pp": -6.0,
+          "pin_line": 6.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.022,
+          "wowy_keys": "Kyshawn George;Anthony Davis",
+          "wowy_mu": 7.978
+        },
         "Anthony Davis|REB|8.5|WIN": {
           "best_book": "tabtouch",
           "best_price": 1.32,
@@ -326,6 +368,27 @@
           "wowy_L": 1.0,
           "wowy_keys": "",
           "wowy_mu": 7.891
+        },
+        "Deni Avdija|REB|6.5|LSR": {
+          "best_book": "ladbrokes",
+          "best_price": 1.48,
+          "mm_min": 35.97,
+          "mm_mu": 9.753,
+          "n_books": 8,
+          "opp_lift": 0.067,
+          "opp_out": "SC2:Kyshawn George;SC1/REB1:Anthony Davis",
+          "p_mm": 0.8065,
+          "p_pin": 0.6511,
+          "p_wowy": 0.8065,
+          "pin_edge_pp": -2.5,
+          "pin_line": 7.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 9.753
         },
         "Deni Avdija|REB|7.5|lean": {
           "best_book": "ladbrokes",
@@ -432,6 +495,27 @@
           "wowy_keys": "",
           "wowy_mu": 12.224
         },
+        "Sidy Cissoko|REB|1.5|LSR": {
+          "best_book": "tabtouch",
+          "best_price": 1.27,
+          "mm_min": 23.14,
+          "mm_mu": 3.288,
+          "n_books": 7,
+          "opp_lift": 0.067,
+          "opp_out": "SC2:Kyshawn George;SC1/REB1:Anthony Davis",
+          "p_mm": 0.8133,
+          "p_pin": "",
+          "p_wowy": 0.8133,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 3.288
+        },
         "Toumani Camara|PTS|11.5|lean": {
           "best_book": "betr",
           "best_price": 1.56,
@@ -515,6 +599,27 @@
           "wowy_L": 1.0,
           "wowy_keys": "",
           "wowy_mu": 8.914
+        },
+        "Trae Young|PTS|13.5|LSR": {
+          "best_book": "ladbrokes",
+          "best_price": 1.33,
+          "mm_min": 40.2,
+          "mm_mu": 22.207,
+          "n_books": 3,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.9242,
+          "p_pin": 0.7438,
+          "p_wowy": 0.6404,
+          "pin_edge_pp": -0.8,
+          "pin_line": 17.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 0.922,
+          "wowy_keys": "Kyshawn George;Anthony Davis",
+          "wowy_mu": 15.836
         }
       },
       "engine": "nba-session v3.56-p4",
@@ -1089,6 +1194,296 @@
           "std": 3.5,
           "t": "WAS",
           "tier": "B"
+        },
+        {
+          "alt": 6.5,
+          "e": 3.8,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-LEAN",
+            "MISS",
+            "[ROLE?]",
+            "MU+5%",
+            "OT-ADJ",
+            "C0.67",
+            "Z0.89",
+            "TMO",
+            "PIN-2.5",
+            "OPP-OUT:SC1/SC2/REB1",
+            "REB-OPP",
+            "BK-ladbrokes",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "90% (9/10)",
+          "l5": [
+            12,
+            6,
+            12,
+            10,
+            3
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-23",
+              "ot": 1
+            },
+            null,
+            {
+              "d": "2026-12-19",
+              "ot": 1
+            },
+            null,
+            null
+          ],
+          "o": 1.48,
+          "opp": "WAS 3rd most REB allowed · pace +0.7",
+          "p": "Deni Avdija",
+          "pmx": 0.7528,
+          "s": "REB",
+          "st": "4",
+          "std": 7.5,
+          "t": "POR",
+          "tier": "B"
+        },
+        {
+          "alt": 4.5,
+          "e": -2.1,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-MM90",
+            "PMM0.91",
+            "[Std?]",
+            "[ROLE?]",
+            "REB-ANC",
+            "C0.58",
+            "Z1.08",
+            "TMO",
+            "PIN-6.0",
+            "FO:George",
+            "BK-ladbrokes",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "90% (9/10)",
+          "kout": {
+            "l5": 2,
+            "names": [
+              "Anthony Davis"
+            ]
+          },
+          "l5": [
+            5,
+            6,
+            9,
+            6,
+            5
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-23",
+              "out": [
+                "Anthony Davis"
+              ]
+            },
+            null,
+            null,
+            {
+              "d": "2026-12-18",
+              "out": [
+                "Anthony Davis"
+              ]
+            },
+            null
+          ],
+          "o": 1.24,
+          "opp": "POR 12th fewest REB allowed · pace +0.7",
+          "p": "AJ Dybantsa",
+          "pmx": 0.8773,
+          "s": "REB",
+          "st": "3",
+          "std": 5.5,
+          "t": "WAS",
+          "tier": "B"
+        },
+        {
+          "alt": 13.5,
+          "e": -1.9,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-WIN",
+            "WIN:PTS|minutes model 10pp+ over price|+",
+            "[ROLE?]",
+            "C0.80",
+            "Z0.79",
+            "TMO",
+            "PIN-0.8",
+            "FO:George",
+            "BK-ladbrokes",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "70% (7/10)",
+          "l5": [
+            19,
+            12,
+            21,
+            13,
+            17
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-23",
+              "out": [
+                "Anthony Davis"
+              ]
+            },
+            null,
+            null,
+            {
+              "d": "2026-12-18",
+              "out": [
+                "Anthony Davis"
+              ]
+            },
+            null
+          ],
+          "o": 1.33,
+          "opp": "POR 4th fewest PTS allowed · pace +0.7",
+          "p": "Trae Young",
+          "pmx": 0.8664,
+          "s": "PTS",
+          "st": "3",
+          "std": 17.5,
+          "t": "WAS",
+          "tier": "B"
+        },
+        {
+          "alt": 13.5,
+          "e": 1.0,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-WIN",
+            "WIN:PTS|minutes model 10pp+ over price|+",
+            "[Std?]",
+            "[ROLE?]",
+            "C0.76",
+            "Z0.94",
+            "TMO",
+            "PIN+0.3",
+            "FO:George",
+            "BK-ladbrokes",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "80% (8/10)",
+          "l5": [
+            18,
+            23,
+            10,
+            18,
+            19
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-23",
+              "out": [
+                "Anthony Davis"
+              ]
+            },
+            null,
+            null,
+            {
+              "d": "2026-12-18",
+              "out": [
+                "Anthony Davis"
+              ]
+            },
+            null
+          ],
+          "o": 1.3,
+          "opp": "POR 4th fewest PTS allowed · pace +0.7",
+          "p": "AJ Dybantsa",
+          "pmx": 0.8799,
+          "s": "PTS",
+          "st": "3",
+          "std": 19.5,
+          "t": "WAS",
+          "tier": "B"
+        },
+        {
+          "alt": 1.5,
+          "e": -0.5,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-WIN",
+            "WIN:REB|same-position teammate minutes up (L5 +15%), own flat or down, spread under 10|+",
+            "[Std?]",
+            "[ROLE?]",
+            "MU+5%",
+            "OT-ADJ",
+            "MT-",
+            "C0.44",
+            "Z1.00",
+            "TMO",
+            "OPP-OUT:SC1/SC2/REB1",
+            "REB-OPP",
+            "RET2:Holiday",
+            "TIER-B"
+          ],
+          "gs": 0,
+          "h": "80% (8/10)",
+          "l5": [
+            1,
+            1,
+            2,
+            4,
+            5
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-23",
+              "ot": 1
+            },
+            null,
+            {
+              "d": "2026-12-19",
+              "ot": 1
+            },
+            null,
+            null
+          ],
+          "o": 1.22,
+          "opp": "WAS 3rd most REB allowed · pace +0.7",
+          "p": "Sidy Cissoko",
+          "pmx": 0.7781,
+          "s": "REB",
+          "st": "5",
+          "std": 2.5,
+          "t": "POR",
+          "tier": "B"
+        }
+      ],
+      "lsr": [
+        {
+          "n": 5,
+          "out": [
+            "Deandre Ayton",
+            "Kyshawn George",
+            "Anthony Davis"
+          ],
+          "run": "20261226T172003Z_lsr_POR-WAS",
+          "utc": "2026-12-26T17:20:03Z"
         }
       ],
       "mkt": 221.5,
