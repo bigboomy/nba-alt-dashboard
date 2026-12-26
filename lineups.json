@@ -1,29 +1,37 @@
 {
- "generated": "2026-12-26T17:10:03Z",
+ "generated": "2026-12-26T17:45:03Z",
  "date": "2026-12-26",
  "teams": {
   "POR": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Jayson Kent",
+    "Deni Avdija",
     "Toumani Camara",
     "Ja Morant",
-    "Deni Avdija",
+    "Jayson Kent",
     "Donovan Clingan"
    ],
-   "at": "2026-12-26T16:30:03Z"
+   "at": "2026-12-26T17:45:03Z"
   },
   "WAS": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Bilal Coulibaly",
     "AJ Dybantsa",
+    "Bilal Coulibaly",
     "Trae Young",
     "Will Riley",
     "Alex Sarr"
    ],
-   "at": "2026-12-26T17:10:03Z"
+   "at": "2026-12-26T17:45:03Z"
   }
  },
- "items": {}
+ "items": {
+  "Jrue Holiday|POR": 0,
+  "Toumani Camara|POR": 1,
+  "Deni Avdija|POR": 1,
+  "Scoot Henderson|POR": 0,
+  "Trae Young|WAS": 1,
+  "Kyshawn George|WAS": 0,
+  "Anthony Davis|WAS": 0
+ }
 }
