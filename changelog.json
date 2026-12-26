@@ -5,6 +5,14 @@
    "date": "2026-12-26",
    "version": "v3.56",
    "component": "dashboard",
+   "title": "Green rings are back on the game cards",
+   "change": "On game cards the ring is dark green at 85% or more, mid green at 80-84%, light green at 75-79% and grey below that, by the estimate shown. The compact Leans and Hot rows stay grey.",
+   "why": "Mitch 26 Dec: \"bring back green on the game cards\". They went grey in the design review the same morning."
+  },
+  {
+   "date": "2026-12-26",
+   "version": "v3.56",
+   "component": "dashboard",
    "title": "No more PIN: choices and bets stay on your phone",
    "change": "Took it, Pass and saved bets now work without a PIN and are saved only on the phone you use; a phone that had the PIN copies its earlier choices and bets across once. The shared list of boomy's bets is gone.",
    "why": "Mitch 26 Dec: \"I want to do away with PINs - saving picks are to device only\". On an iPhone, Safari and the home-screen app keep separate data, so use one of them."
