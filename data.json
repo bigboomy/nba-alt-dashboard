@@ -1700,14 +1700,744 @@
         ]
       },
       "tip": "05:00"
+    },
+    {
+      "abs": {
+        "ATL": [],
+        "CHA": [
+          {
+            "min": 25.7,
+            "name": "Coby White",
+            "roles": [
+              "SC2",
+              "AST1"
+            ]
+          },
+          {
+            "min": 24.1,
+            "name": "Moussa Diabate",
+            "roles": [
+              "REB1"
+            ]
+          }
+        ]
+      },
+      "b2b": [],
+      "box5": {
+        "Dyson Daniels": {
+          "gp": 29,
+          "l5": {
+            "ast": 7.8,
+            "blk": 0.4,
+            "fg3": 0.0,
+            "fg3a": 1.6,
+            "fg_pct": 46.9,
+            "fga": 6.4,
+            "fgm": 3.0,
+            "fta": 1.6,
+            "ftm": 1.0,
+            "min": 32.6,
+            "pts": 7.0,
+            "reb": 9.4,
+            "stl": 3.2,
+            "to": 1.2
+          },
+          "n": 5,
+          "season": {
+            "ast": 5.9,
+            "blk": 0.3,
+            "fg3": 0.3,
+            "fg3a": 1.7,
+            "fg_pct": 48.5,
+            "fga": 8.1,
+            "fgm": 3.9,
+            "fta": 1.6,
+            "ftm": 0.9,
+            "min": 32.4,
+            "pts": 9.0,
+            "reb": 8.2,
+            "stl": 2.9,
+            "to": 1.5
+          },
+          "tg": 5
+        },
+        "Grayson Allen": {
+          "gp": 25,
+          "l5": {
+            "ast": 3.2,
+            "blk": 0.0,
+            "fg3": 2.2,
+            "fg3a": 6.0,
+            "fg_pct": 44.4,
+            "fga": 10.8,
+            "fgm": 4.8,
+            "fta": 1.4,
+            "ftm": 1.2,
+            "min": 29.4,
+            "pts": 13.0,
+            "reb": 3.0,
+            "stl": 2.2,
+            "to": 1.2
+          },
+          "n": 5,
+          "season": {
+            "ast": 3.0,
+            "blk": 0.2,
+            "fg3": 2.9,
+            "fg3a": 6.7,
+            "fg_pct": 44.8,
+            "fga": 9.6,
+            "fgm": 4.3,
+            "fta": 2.8,
+            "ftm": 2.5,
+            "min": 28.2,
+            "pts": 14.0,
+            "reb": 3.2,
+            "stl": 1.1,
+            "to": 1.9
+          },
+          "tg": 5
+        },
+        "Onyeka Okongwu": {
+          "gp": 29,
+          "l5": {
+            "ast": 2.8,
+            "blk": 1.4,
+            "fg3": 3.4,
+            "fg3a": 7.6,
+            "fg_pct": 49.3,
+            "fga": 13.8,
+            "fgm": 6.8,
+            "fta": 2.2,
+            "ftm": 1.6,
+            "min": 29.0,
+            "pts": 18.6,
+            "reb": 7.2,
+            "stl": 1.2,
+            "to": 1.0
+          },
+          "n": 5,
+          "season": {
+            "ast": 2.7,
+            "blk": 0.9,
+            "fg3": 2.0,
+            "fg3a": 6.0,
+            "fg_pct": 48.8,
+            "fga": 11.5,
+            "fgm": 5.6,
+            "fta": 2.2,
+            "ftm": 1.6,
+            "min": 30.5,
+            "pts": 14.9,
+            "reb": 7.9,
+            "stl": 0.9,
+            "to": 1.4
+          },
+          "tg": 5
+        }
+      },
+      "cov": {
+        "players": [
+          11,
+          11
+        ],
+        "skipped": [],
+        "stats": [
+          27,
+          27
+        ]
+      },
+      "ctx": "Out TOP3: Coby White (CHA), Jalen Johnson (ATL); Returning: none; Depleted: ATL (3 rotation out); missed last game: none. Coverage: evaluated 11 of 11 players (27 of 27 player-stats); skipped: none",
+      "cx": {
+        "Dyson Daniels|AST|4.5|WIN": {
+          "best_book": "tabtouch",
+          "best_price": 1.27,
+          "mm_min": 32.96,
+          "mm_mu": 5.759,
+          "n_books": 8,
+          "opp_lift": 0.0,
+          "opp_out": "SC2/AST1:Coby White;REB1:Moussa Diabate",
+          "p_mm": 0.6406,
+          "p_pin": 0.711,
+          "p_wowy": 0.6406,
+          "pin_edge_pp": -8.3,
+          "pin_line": 6.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 5.759
+        },
+        "Grayson Allen|PTS|9.5|WIN": {
+          "best_book": "tab",
+          "best_price": 1.28,
+          "mm_min": 35.01,
+          "mm_mu": 16.858,
+          "n_books": 16,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.8397,
+          "p_pin": 0.7936,
+          "p_wowy": 0.7168,
+          "pin_edge_pp": -0.0,
+          "pin_line": 14.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.1,
+          "wowy_keys": "Coby White;Moussa Diabate",
+          "wowy_mu": 13.973
+        },
+        "Onyeka Okongwu|AST|1.5|WIN": {
+          "best_book": "tabtouch",
+          "best_price": 1.33,
+          "mm_min": 29.4,
+          "mm_mu": 2.9,
+          "n_books": 12,
+          "opp_lift": 0.0,
+          "opp_out": "SC2/AST1:Coby White;REB1:Moussa Diabate",
+          "p_mm": 0.7515,
+          "p_pin": "",
+          "p_wowy": 0.7515,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 2.9
+        },
+        "Onyeka Okongwu|PTS|9.5|WIN": {
+          "best_book": "ladbrokes",
+          "best_price": 1.2,
+          "mm_min": 29.4,
+          "mm_mu": 16.48,
+          "n_books": 16,
+          "opp_lift": 0.074,
+          "opp_out": "SC2/AST1:Coby White;REB1:Moussa Diabate",
+          "p_mm": 0.883,
+          "p_pin": 0.836,
+          "p_wowy": 0.883,
+          "pin_edge_pp": 0.3,
+          "pin_line": 15.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 16.48
+        }
+      },
+      "engine": "nba-session v3.56-p4",
+      "id": "CHA@ATL",
+      "leans": [
+        {
+          "alt": 9.5,
+          "e": -2.3,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:PTS-TOUGH",
+            "[ROLE?]",
+            "MU-3%",
+            "OT-ADJ",
+            "C0.73",
+            "Z0.43",
+            "TMO",
+            "PIN±0.0",
+            "FO:White",
+            "BK-ladbrokes",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "70% (7/10)",
+          "l5": [
+            0,
+            22,
+            8,
+            28,
+            7
+          ],
+          "l5x": [
+            null,
+            null,
+            {
+              "d": "2026-12-19",
+              "ot": 1
+            },
+            {
+              "d": "2026-12-18",
+              "out": [
+                "Coby White"
+              ]
+            },
+            null
+          ],
+          "o": 1.26,
+          "opp": "ATL 5th fewest PTS allowed · pace -1.5",
+          "p": "Grayson Allen",
+          "pmx": 0.7955,
+          "s": "PTS",
+          "st": "4",
+          "std": 13.5,
+          "t": "CHA",
+          "tier": "B"
+        },
+        {
+          "alt": 9.5,
+          "e": 1.9,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:PTS|L10 rate >= 90%|+",
+            "[ROLE?]",
+            "C0.56",
+            "Z1.22",
+            "TMO",
+            "PIN+0.3",
+            "OPP-OUT:SC2/AST1/REB1",
+            "BK-ladbrokes",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "90% (9/10)",
+          "l5": [
+            21,
+            28,
+            9,
+            17,
+            18
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-23",
+              "out": [
+                "Jalen Johnson"
+              ]
+            },
+            {
+              "d": "2026-12-20",
+              "out": [
+                "Jalen Johnson"
+              ]
+            },
+            {
+              "d": "2026-12-19",
+              "out": [
+                "Jalen Johnson"
+              ]
+            },
+            {
+              "d": "2026-12-17",
+              "out": [
+                "Jalen Johnson"
+              ]
+            },
+            {
+              "d": "2026-12-14",
+              "out": [
+                "Jalen Johnson"
+              ]
+            }
+          ],
+          "o": 1.2,
+          "opp": "CHA 12th most PTS allowed · pace -1.5",
+          "p": "Onyeka Okongwu",
+          "pmx": 0.8341,
+          "s": "PTS",
+          "st": "4",
+          "std": 14.5,
+          "t": "ATL",
+          "tier": "B"
+        },
+        {
+          "alt": 4.5,
+          "e": -8.5,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:AST|regular starter (gs >= 4)|+",
+            "[ROLE?]",
+            "C0.77",
+            "Z0.58",
+            "TMO",
+            "PIN-8.3",
+            "OPP-OUT:SC2/AST1/REB1",
+            "BK-ladbrokes",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "70% (7/10)",
+          "kout": {
+            "l5": 5,
+            "names": [
+              "Jalen Johnson"
+            ]
+          },
+          "l5": [
+            6,
+            7,
+            7,
+            8,
+            11
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-23",
+              "out": [
+                "Jalen Johnson"
+              ]
+            },
+            {
+              "d": "2026-12-20",
+              "out": [
+                "Jalen Johnson"
+              ]
+            },
+            {
+              "d": "2026-12-19",
+              "out": [
+                "Jalen Johnson"
+              ]
+            },
+            {
+              "d": "2026-12-17",
+              "out": [
+                "Jalen Johnson"
+              ]
+            },
+            {
+              "d": "2026-12-14",
+              "out": [
+                "Jalen Johnson"
+              ]
+            }
+          ],
+          "o": 1.26,
+          "opp": "CHA 13th fewest AST allowed · pace -1.5",
+          "p": "Dyson Daniels",
+          "pmx": 0.5975,
+          "s": "AST",
+          "st": "3",
+          "std": 6.5,
+          "t": "ATL",
+          "tier": "B"
+        },
+        {
+          "alt": 1.5,
+          "e": 3.3,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:AST|regular starter (gs >= 4)|+",
+            "[ROLE?]",
+            "C0.51",
+            "Z0.70",
+            "TMO",
+            "OPP-OUT:SC2/AST1/REB1",
+            "BK-ladbrokes",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "90% (9/10)",
+          "kout": {
+            "l5": 5,
+            "names": [
+              "Jalen Johnson"
+            ]
+          },
+          "l5": [
+            2,
+            5,
+            3,
+            2,
+            2
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-23",
+              "out": [
+                "Jalen Johnson"
+              ]
+            },
+            {
+              "d": "2026-12-20",
+              "out": [
+                "Jalen Johnson"
+              ]
+            },
+            {
+              "d": "2026-12-19",
+              "out": [
+                "Jalen Johnson"
+              ]
+            },
+            {
+              "d": "2026-12-17",
+              "out": [
+                "Jalen Johnson"
+              ]
+            },
+            {
+              "d": "2026-12-14",
+              "out": [
+                "Jalen Johnson"
+              ]
+            }
+          ],
+          "o": 1.3,
+          "opp": "CHA 13th fewest AST allowed · pace -1.5",
+          "p": "Onyeka Okongwu",
+          "pmx": 0.7215,
+          "s": "AST",
+          "st": "4",
+          "std": 2.5,
+          "t": "ATL",
+          "tier": "B"
+        }
+      ],
+      "mkt": 211.5,
+      "mkt_o": 1.9,
+      "mkt_u": 1.9,
+      "mx": {
+        "exp_pace": 99.6,
+        "home_spread": -5.5,
+        "lg": {
+          "3PM": 13.2,
+          "AST": 26.0,
+          "PTS": 111.2,
+          "REB": 42.9,
+          "pace": 101.1
+        },
+        "seed": {
+          "ATL": {
+            "conf": "E",
+            "rec": "18-11",
+            "seed": 4
+          },
+          "CHA": {
+            "conf": "E",
+            "rec": "11-18",
+            "seed": 12
+          }
+        },
+        "teams": {
+          "ATL": {
+            "allow100": {
+              "3PM": 12.5,
+              "AST": 26.1,
+              "PTS": 109.3,
+              "REB": 43.0
+            },
+            "allow_rk": {
+              "3PM": 25,
+              "AST": 17,
+              "PTS": 26,
+              "REB": 15
+            },
+            "out": [],
+            "pace": 102.7,
+            "rk": {
+              "ast": 1,
+              "blk": 28,
+              "dreb": 14,
+              "fg3_pct": 29,
+              "fg3a": 5,
+              "fg3m": 13,
+              "fg_pct": 22,
+              "ft_pct": 13,
+              "fta": 27,
+              "net": 8,
+              "opp_fg3_pct": 3,
+              "opp_fg_pct": 17,
+              "oppg": 12,
+              "oreb": 3,
+              "pace": 4,
+              "pf": 10,
+              "ppg": 10,
+              "reb": 7,
+              "stl": 4,
+              "tov": 14,
+              "ts_pct": 25
+            },
+            "v": {
+              "ast": 29.2,
+              "ats": "14-15-0",
+              "ats_away": "8-7-0",
+              "ats_home": "6-8-0",
+              "ats_l10": "5-5-0",
+              "away": "10-5",
+              "blk": 3.8,
+              "dreb": 32.0,
+              "fg3_pct": 33.5,
+              "fg3a": 42.1,
+              "fg3m": 14.1,
+              "fg_pct": 45.0,
+              "ft_pct": 78.4,
+              "fta": 21.3,
+              "gp": 29,
+              "home": "8-6",
+              "l10": "5-5",
+              "net": 2.8,
+              "opp_fg3_pct": 33.6,
+              "opp_fg_pct": 46.5,
+              "oppg": 111.4,
+              "oreb": 13.2,
+              "ou": "15-14-0",
+              "ou_l10": "6-4-0",
+              "pace": 103.3,
+              "pf": 20.7,
+              "ppg": 114.2,
+              "reb": 45.2,
+              "rec": "18-11",
+              "stl": 9.5,
+              "tov": 14.8,
+              "ts_pct": 56.0
+            }
+          },
+          "CHA": {
+            "allow100": {
+              "3PM": 13.9,
+              "AST": 26.0,
+              "PTS": 112.2,
+              "REB": 41.4
+            },
+            "allow_rk": {
+              "3PM": 5,
+              "AST": 18,
+              "PTS": 12,
+              "REB": 28
+            },
+            "out": [
+              {
+                "min": 25.7,
+                "name": "Coby White",
+                "roles": [
+                  "SC2",
+                  "AST1"
+                ]
+              },
+              {
+                "min": 24.1,
+                "name": "Moussa Diabate",
+                "roles": [
+                  "REB1"
+                ]
+              }
+            ],
+            "pace": 98.1,
+            "rk": {
+              "ast": 29,
+              "blk": 17,
+              "dreb": 18,
+              "fg3_pct": 22,
+              "fg3a": 3,
+              "fg3m": 6,
+              "fg_pct": 30,
+              "ft_pct": 2,
+              "fta": 29,
+              "net": 23,
+              "opp_fg3_pct": 30,
+              "opp_fg_pct": 21,
+              "oppg": 6,
+              "oreb": 1,
+              "pace": 30,
+              "pf": 10,
+              "ppg": 30,
+              "reb": 4,
+              "stl": 29,
+              "tov": 28,
+              "ts_pct": 29
+            },
+            "v": {
+              "ast": 22.9,
+              "ats": "14-15-0",
+              "ats_away": "6-6-0",
+              "ats_home": "8-9-0",
+              "ats_l10": "7-3-0",
+              "away": "3-9",
+              "blk": 4.7,
+              "dreb": 31.1,
+              "fg3_pct": 34.3,
+              "fg3a": 42.8,
+              "fg3m": 14.7,
+              "fg_pct": 42.6,
+              "ft_pct": 81.7,
+              "fta": 20.3,
+              "gp": 29,
+              "home": "8-9",
+              "l10": "6-4",
+              "net": -3.9,
+              "opp_fg3_pct": 38.5,
+              "opp_fg_pct": 46.9,
+              "oppg": 108.7,
+              "oreb": 14.6,
+              "ou": "14-15-0",
+              "ou_l10": "5-5-0",
+              "pace": 97.0,
+              "pf": 20.7,
+              "ppg": 104.8,
+              "reb": 45.7,
+              "rec": "11-18",
+              "stl": 7.0,
+              "tov": 17.1,
+              "ts_pct": 55.1
+            }
+          }
+        },
+        "win": {
+          "away": 33.0,
+          "home": 67.0,
+          "src": "market"
+        }
+      },
+      "out": {
+        "ATL": [
+          "Aaron Wiggins (Wiggins has been diagnosed with left Achilles tendinitis and will be re-evaluated in 10-14 days, Brad Rowland of the Locked On Podcast Network reports.)",
+          "Asa Newell (Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he will be re-evaluated in approximately four months, Brad Rowland of the Locked On Podcast Network reports.)",
+          "CJ McCollum (The Hawks announced Tuesday that McCollum (calf) has progressed to basketball activities and will be re-evaluated in approximately 10-to-14 days.)",
+          "Henri Veesaar (Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.)",
+          "Jalen Johnson (Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kevin Chouinard of the Hawks' official site reports.)",
+          "Mouhamed Gueye (Atlanta recalled Gueye (foot) from the G League's College Park Skyhawks on Tuesday.)"
+        ],
+        "CHA": [
+          "Coby White (White (groin) has been ruled out for Saturday's game against the Hawks.)",
+          "Kon Knueppel (Knueppel (hamstring) is listed as out for Monday's game against the 76ers.)",
+          "Moussa Diabate (Diabate (concussion) has been ruled out for Saturday's game against the Hawks.)"
+        ]
+      },
+      "picks": [],
+      "proj": null,
+      "q": {
+        "ATL": [],
+        "CHA": [
+          "Grayson Allen (Allen (knee) is listed as questionable for Saturday's game against the Hawks.)"
+        ]
+      },
+      "tip": "07:30"
     }
   ],
-  "generated": "2026-12-26T16:30:03Z",
+  "generated": "2026-12-26T19:00:03Z",
   "totals": [
     [
       "POR@WAS",
       null,
       221.5
+    ],
+    [
+      "CHA@ATL",
+      null,
+      211.5
     ]
   ],
   "tz": "Melbourne time (AEDT)"
