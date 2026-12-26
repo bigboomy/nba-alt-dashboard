@@ -840,6 +840,7 @@ h1,h2,h3,h4,.stat b{font-family:var(--disp);letter-spacing:-.01em}
 .tab{color:var(--text)}#diagRec{margin-top:8px}#guide{margin-top:28px}.multi .mnote{margin:8px 0 0}
 .seg .tab[aria-pressed=true]{color:#fff}
 .bemp .addb{width:26px;height:26px}.bemp .addb::before{left:0;top:0;box-shadow:none}
+.tns .fin{color:var(--text);font-weight:600}.tnr{color:var(--text)}.tno{white-space:normal;overflow-wrap:anywhere}.tnu{padding:2px 8px;border-radius:999px;background:var(--chip);color:var(--text);font-weight:600}
 </style>
 <script>
 /* Light/dark toggle (Mitch 21 Nov: "I want the dashboard to be light for me"). Saved per device in localStorage;
@@ -2139,18 +2140,39 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     if(cur)G.forEach(function(g){if(!L.some(function(x){return x.id===g.id})){var m=tipMin(g);L.push({id:g.id,min:m,mx:g.mx,g:g})}});
     return L.sort(function(a,b){return a.min-b.min||(a.id<b.id?-1:1)});
   }
+  /* Games tab facts (Mitch 26 Dec, "Build first three"): result once settled, key players out, lineups confirmed. Each is
+     shown only when the data says so: a missing fact shows nothing, never "none". Display only. */
+  var LUP=null;
+  function loadLup(){return getx('lineups.json?v='+Date.now()).then(function(j){LUP=j&&j.teams&&typeof j.teams==='object'?j:null}).then(tngRender).catch(function(){})}
+  /* lineups.json is dated by the US (New York) day, so a team's confirmed five from another day never counts */
+  function lupTxt(id){if(!LUP)return '';var tip='',t=String(id).split('@');
+    (SCHED&&SCHED.games||[]).forEach(function(x){if((TEAMC[x.away]||x.away)+'@'+(TEAMC[x.home]||x.home)===id&&melOf(new Date(x.tip_utc)).iso===melNow().iso)tip=x.tip_utc});if(!tip)return '';
+    if(new Intl.DateTimeFormat('en-CA',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date(tip))!==LUP.date)return '';
+    var ok=t.filter(function(x){return LUP.teams[x]&&LUP.teams[x].confirmed===true});return ok.length===2?'Lineups in':ok.length===1?ok[0]+' lineup in':''}
+  /* key players out: each team's top three when the leans were posted, plus late scratches who have a lean; minus anyone ruled back in */
+  function keyOuts(g){var o=[],t=String(g.id).split('@');t.forEach(function(x){top3Out(g,x,null).forEach(function(n){if(o.indexOf(n)<0)o.push(n)})});
+    g.picks.concat(g.leans).forEach(function(b){if(scrOf(g,b.p)&&o.indexOf(b.p)<0)o.push(b.p)});
+    var back=(RETS[g.id]||[]).map(function(r){return r.player});o=o.filter(function(n){return back.indexOf(n)<0});
+    var ln=o.map(function(n){return String(n).trim().split(/\s+/).slice(1).join(' ')||n});
+    return ln.map(function(x,i){return ln.indexOf(x)===ln.lastIndexOf(x)?x:shortName(o[i])})}
+  function gameRes(g){var c=function(a){var w=0,n=0,p=0;a.forEach(function(b){var r=resFor(b);if(!r)p++;else if(r.result==='W'){w++;n++}else if(r.result==='L')n++});return {w:w,n:n,p:p,d:a.length-p}},
+      P=c(g.picks),L=c(g.leans.filter(function(b){return b.f.indexOf('OUTLIFT')<0}));if(!P.d&&!L.d)return null;
+    var x=[];[[P,'pick'],[L,'lean']].forEach(function(k){if(k[0].n)x.push(k[0].w+' of '+k[0].n+' '+k[1]+(k[0].n===1?'':'s')+' hit')});if(!x.length)x.push('all void');
+    if(P.p+L.p)x.push(P.p+L.p+' to settle');return x}
   function tngRender(){
     var el=$('tnGames');if(!el) return;var L=tngList(),nn=$('tnNone');if(nn){var sf=DST.sched==='fail';nn.hidden=!!L.length||!(SCHED||sf)||(DST.slate==='load'&&!D);nn.textContent=sf?'Could not load today\u2019s games. Use Retry at the top of the page.':'No NBA games today.'}if(!L.length){el.hidden=true;el.innerHTML='';return}
     var n=melNow();
     el.innerHTML='<h2 class="sec">Today\u2019s games <small>'+L.length+' game'+(L.length===1?'':'s')+' \u00b7 tap a game for its matchup</small></h2><div class="tngl">'+L.map(function(x){
       var t=String(x.id).split('@'),sty=' style="--ta:'+(TCOL[t[0]]||'#12233F')+';--th:'+(TCOL[t[1]]||'#12233F')+'"',ok=x.min<1e9,tip=ok&&n.min>=x.min,st='',w=x.mx&&x.mx.win;
-      if(tip) st='<span class="st">Started</span>';
+      var res=tip&&x.g?gameRes(x.g):null,outs=x.g&&!res?keyOuts(x.g):[],lu=ok&&!tip?lupTxt(x.id):'';
+      if(tip) st=res?'<span class="fin">Finished</span>':'<span class="st">Started</span>';
       var lb='';if(x.g){var np=x.g.picks.length,nl=x.g.leans.filter(function(b){return b.f.indexOf('OUTLIFT')<0}).length;
         lb='<button type="button" class="tnl" data-tngl="'+esc(x.id)+'" aria-label="'+esc(x.id)+' leans">'+(np?np+' pick'+(np===1?'':'s')+' \u00b7 ':'')+nl+' lean'+(nl===1?'':'s')+'</button>'}
       if(!tip&&!x.g&&ok&&DST.slate!=='fail'){var fr=firstRun(x.min);st=x.min-30<=n.min?'not analysed':fr===null?'no run planned':fr<=n.min?pWord()+' posting soon':pWord()+' ~'+hm(fr)}
       var fav='';if(w&&w.home!=null&&w.away!=null){var hf=+w.home>=+w.away;fav=(hf?t[1]:t[0])+' '+(hf?+w.home:+w.away).toFixed(0)+'% to win'}
-      return '<div class="tnt'+(tip?' tip':'')+'"'+sty+'><button type="button" class="tnm" data-tng="'+esc(x.id)+'" aria-label="'+esc(x.id)+(ok?', tip '+hm(x.min):'')+', open matchup stats">'+mupHtml(x.id,'mM')+
-        '<span class="tns">'+(ok?'<b>'+hm(x.min)+'</b>':'')+(fav?'<span>'+esc(fav)+'</span>':'')+'</span>'+(st?'<span class="tns">'+st+'</span>':'')+'</button>'+lb+'</div>'}).join('')+'</div>';
+      return '<div class="tnt'+(tip?' tip':'')+'"'+sty+'><button type="button" class="tnm" data-tng="'+esc(x.id)+'" aria-label="'+esc(x.id)+(ok?', tip '+hm(x.min):'')+esc((res?', finished, '+res.join(', '):tip?', started':'')+(outs.length?', out: '+outs.join(', '):'')+(lu?', '+lu.replace(/in$/,'confirmed'):''))+', open matchup stats">'+mupHtml(x.id,'mM')+
+        '<span class="tns">'+(ok?'<b>'+hm(x.min)+'</b>':'')+(fav?'<span>'+esc(fav)+'</span>':'')+'</span>'+(st?'<span class="tns">'+st+'</span>':'')+(res?'<span class="tns tnr">'+res.map(function(r){return '<span>'+esc(r)+'</span>'}).join('')+'</span>':'')+
+        (outs.length?'<span class="tns tno"><span><b>Out:</b> '+esc(outs.join(', '))+'</span></span>':'')+(lu?'<span class="tns"><span class="tnu">'+esc(lu)+'</span></span>':'')+'</button>'+lb+'</div>'}).join('')+'</div>';
     el.hidden=false;
     Array.prototype.forEach.call(el.querySelectorAll('[data-tng]'),function(b){b.onclick=function(){openMx(b.getAttribute('data-tng'),b,'mx')}});
     Array.prototype.forEach.call(el.querySelectorAll('[data-tngl]'),function(b){b.onclick=function(){openMx(b.getAttribute('data-tngl'),b,'bets')}});
@@ -2473,7 +2495,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   function reloadData(){
     REFRESH=null;REFRESH_AT=0;
     loadSched();loadHealth();
-    loadAbs();loadScr();
+    loadAbs();loadScr();loadLup();
     loadSlate();loadSheet();
     /* the leans tab is only worth re-reading when it is missing or once tonight's results are due */
     if(DST.leans!=='ok'||(melNow().min>=RUNS.resolve&&resTally().done<resTally().n))loadLeans();
@@ -3859,7 +3881,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     .then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json()})
     .then(function(j){LOG=j;renderVer()}).catch(function(){});
   loadSlate();
-  loadSched();loadHealth();loadAbs();loadScr();loadAut();loadRev();loadWin();loadTiers();loadCombos();loadHeads();
+  loadSched();loadHealth();loadAbs();loadScr();loadLup();loadAut();loadRev();loadWin();loadTiers();loadCombos();loadHeads();
   renderTotals();loadTotals();
   renderLeans();renderHr();renderPin();renderOl();renderLs();loadLeans();
   alertUI();clearBadge();moveOld();
