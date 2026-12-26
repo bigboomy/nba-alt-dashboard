@@ -2599,6 +2599,27 @@
       },
       "ctx": "Out TOP3: Tyrese Haliburton (IND), Darryn Peterson (UTA); Returning: none; Depleted: none; missed last game: none. Coverage: evaluated 11 of 11 players (26 of 26 player-stats); skipped: none",
       "cx": {
+        "Ace Bailey|PTS|13.5|LSR": {
+          "best_book": "palmerbet",
+          "best_price": 1.88,
+          "mm_min": 34.95,
+          "mm_mu": 18.83,
+          "n_books": 7,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.8076,
+          "p_pin": 0.561,
+          "p_wowy": 0.6694,
+          "pin_edge_pp": 2.6,
+          "pin_line": 14.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 16.333
+        },
         "Ace Bailey|PTS|9.5|MM90": {
           "best_book": "playup",
           "best_price": 1.24,
@@ -2620,6 +2641,27 @@
           "wowy_keys": "",
           "wowy_mu": 16.333
         },
+        "Brice Sensabaugh|PTS|11.5|LSR": {
+          "best_book": "pointsbet",
+          "best_price": 1.8,
+          "mm_min": 26.28,
+          "mm_mu": 14.463,
+          "n_books": 8,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.6175,
+          "p_pin": 0.6239,
+          "p_wowy": 0.5033,
+          "pin_edge_pp": 6.8,
+          "pin_line": 12.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 12.545
+        },
         "Keyonte George|AST|5.5|WIN": {
           "best_book": "tabtouch",
           "best_price": 1.27,
@@ -2640,6 +2682,48 @@
           "wowy_L": 1.0,
           "wowy_keys": "",
           "wowy_mu": 7.833
+        },
+        "Lauri Markkanen|PTS|13.5|LSR": {
+          "best_book": "tabtouch",
+          "best_price": 1.23,
+          "mm_min": 35.58,
+          "mm_mu": 22.641,
+          "n_books": 5,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.9286,
+          "p_pin": 0.8139,
+          "p_wowy": 0.8407,
+          "pin_edge_pp": -1.3,
+          "pin_line": 19.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 19.638
+        },
+        "Lauri Markkanen|PTS|14.5|LSR": {
+          "best_book": "playup",
+          "best_price": 1.3,
+          "mm_min": 35.58,
+          "mm_mu": 22.641,
+          "n_books": 14,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.8992,
+          "p_pin": 0.765,
+          "p_wowy": 0.7904,
+          "pin_edge_pp": -1.6,
+          "pin_line": 19.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 19.638
         },
         "Obi Toppin|PTS|6.5|HR80": {
           "best_book": "pointsbet",
@@ -2695,6 +2779,27 @@
           "p_pin": 0.772,
           "p_wowy": 0.7873,
           "pin_edge_pp": -0.9,
+          "pin_line": 22.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 22.889
+        },
+        "Pascal Siakam|PTS|19.5|LSR": {
+          "best_book": "pointsbet",
+          "best_price": 1.48,
+          "mm_min": 30.92,
+          "mm_mu": 22.889,
+          "n_books": 16,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.6778,
+          "p_pin": 0.6746,
+          "p_wowy": 0.6778,
+          "pin_edge_pp": -0.1,
           "pin_line": 22.5,
           "v_score": "",
           "v_text": "",
@@ -2992,6 +3097,285 @@
           "std": 7.5,
           "t": "UTA",
           "tier": "B"
+        },
+        {
+          "alt": 13.5,
+          "e": 6.1,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-LEAN",
+            "CUSH",
+            "CAP",
+            "[ROLE?]",
+            "RET-ADJ",
+            "C0.83",
+            "Z0.55",
+            "TMO",
+            "PIN+2.6",
+            "RET1:Collier",
+            "FO:Nurkic",
+            "TIER-C"
+          ],
+          "gs": 5,
+          "h": "70% (7/10)",
+          "l5": [
+            22,
+            24,
+            18,
+            14,
+            17
+          ],
+          "o": 1.87,
+          "opp": "IND 11th fewest PTS allowed · pace +1.9",
+          "p": "Ace Bailey",
+          "pmx": 0.7412,
+          "s": "PTS",
+          "st": "2",
+          "std": 13.5,
+          "t": "UTA",
+          "tier": "C"
+        },
+        {
+          "alt": 19.5,
+          "e": 3.0,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-LEAN",
+            "CUSH",
+            "[ROLE?]",
+            "MU+3%",
+            "C0.86",
+            "Z0.49",
+            "TMO",
+            "PIN-0.1",
+            "TIER-C"
+          ],
+          "gs": 5,
+          "h": "80% (8/10)",
+          "l5": [
+            20,
+            22,
+            24,
+            18,
+            14
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-23",
+              "out": [
+                "Tyrese Haliburton"
+              ]
+            },
+            {
+              "d": "2026-12-21",
+              "out": [
+                "Tyrese Haliburton"
+              ]
+            },
+            {
+              "d": "2026-12-20",
+              "out": [
+                "Tyrese Haliburton"
+              ]
+            },
+            {
+              "d": "2026-12-17",
+              "out": [
+                "Tyrese Haliburton"
+              ]
+            },
+            null
+          ],
+          "o": 1.48,
+          "opp": "UTA 7th most PTS allowed · pace +1.9",
+          "p": "Pascal Siakam",
+          "pmx": 0.6048,
+          "s": "PTS",
+          "st": "4",
+          "std": 22.5,
+          "t": "IND",
+          "tier": "C"
+        },
+        {
+          "alt": 11.5,
+          "e": 6.2,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-PIN",
+            "BK-pointsbet",
+            "[ROLE?]",
+            "RET-ADJ",
+            "MT-",
+            "C0.83",
+            "Z0.27",
+            "TMO",
+            "PIN+6.8",
+            "FO:Nurkic",
+            "TIER-A"
+          ],
+          "gs": 1,
+          "h": "60% (6/10)",
+          "l5": [
+            8,
+            9,
+            20,
+            13,
+            6
+          ],
+          "o": 1.8,
+          "opp": "IND 11th fewest PTS allowed · pace +1.9",
+          "p": "Brice Sensabaugh",
+          "pmx": 0.5751,
+          "s": "PTS",
+          "st": "2",
+          "std": 12.5,
+          "t": "UTA",
+          "tier": "A"
+        },
+        {
+          "alt": 13.5,
+          "e": -1.6,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-MM90",
+            "PMM0.93",
+            "[ROLE?]",
+            "OT-ADJ",
+            "C0.70",
+            "Z0.85",
+            "TMO",
+            "PIN-1.3",
+            "RET1:Collier",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "80% (8/10)",
+          "l5": [
+            30,
+            20,
+            13,
+            11,
+            19
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-23",
+              "out": [
+                "Darryn Peterson"
+              ]
+            },
+            {
+              "d": "2026-12-20",
+              "out": [
+                "Darryn Peterson"
+              ]
+            },
+            {
+              "d": "2026-12-18",
+              "out": [
+                "Darryn Peterson"
+              ]
+            },
+            {
+              "d": "2026-12-16",
+              "out": [
+                "Darryn Peterson"
+              ]
+            },
+            null
+          ],
+          "o": 1.21,
+          "opp": "IND 11th fewest PTS allowed · pace +1.9",
+          "p": "Lauri Markkanen",
+          "pmx": 0.8729,
+          "s": "PTS",
+          "st": "4",
+          "std": 19.5,
+          "t": "UTA",
+          "tier": "B"
+        },
+        {
+          "alt": 14.5,
+          "e": -3.3,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-WIN",
+            "WIN:PTS|minutes model 10pp+ over price|+",
+            "[ROLE?]",
+            "OT-ADJ",
+            "C0.75",
+            "Z0.70",
+            "TMO",
+            "PIN-1.6",
+            "RET1:Collier",
+            "BK-sportsbet",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "70% (7/10)",
+          "l5": [
+            30,
+            20,
+            13,
+            11,
+            19
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-23",
+              "out": [
+                "Darryn Peterson"
+              ]
+            },
+            {
+              "d": "2026-12-20",
+              "out": [
+                "Darryn Peterson"
+              ]
+            },
+            {
+              "d": "2026-12-18",
+              "out": [
+                "Darryn Peterson"
+              ]
+            },
+            {
+              "d": "2026-12-16",
+              "out": [
+                "Darryn Peterson"
+              ]
+            },
+            null
+          ],
+          "o": 1.28,
+          "opp": "IND 11th fewest PTS allowed · pace +1.9",
+          "p": "Lauri Markkanen",
+          "pmx": 0.836,
+          "s": "PTS",
+          "st": "3",
+          "std": 19.5,
+          "t": "UTA",
+          "tier": "B"
+        }
+      ],
+      "lsr": [
+        {
+          "n": 5,
+          "out": [
+            "Jusuf Nurkic"
+          ],
+          "run": "20261226T212003Z_lsr_IND-UTA",
+          "utc": "2026-12-26T21:20:03Z"
         }
       ],
       "mkt": 232.5,
