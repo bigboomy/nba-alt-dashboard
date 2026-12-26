@@ -842,6 +842,16 @@ h1,h2,h3,h4,.stat b{font-family:var(--disp);letter-spacing:-.01em}
 .bemp .addb{width:26px;height:26px}.bemp .addb::before{left:0;top:0;box-shadow:none}
 .tne{margin:0 0 10px}.tns .fin{color:var(--text);font-weight:600}.tnr{color:var(--text)}.tno{white-space:normal;overflow-wrap:anywhere}.tnu{padding:2px 8px;border-radius:999px;background:var(--chip);color:var(--text);font-weight:600}
 @media(max-width:374px){.tnt .mup{gap:3px;font-size:.875rem}.tnt .mup .mt{gap:3px}.tnt .mup .tlg{width:18px;height:18px}}
+/* Blacklist (Mitch 26 Dec, "C. Whole player"): grey photo, red cross, own group under the leans. .hbk takes the photo's place, so it follows every .hs size and position. */
+.hbk{position:relative;display:inline-block;background:none}.hbk .hsi{display:block;width:100%;height:100%;border-radius:50%;background:var(--chip);object-fit:cover;object-position:50% 20%;filter:grayscale(1);opacity:.5}
+.hbk .hsi.hi{display:grid;place-items:center;color:var(--muted);font:600 12px/1 var(--body);opacity:1}
+.bkx{position:absolute;right:-5px;bottom:-5px;box-sizing:content-box;width:15px;height:15px;border:2px solid var(--card);border-radius:50%;background:var(--bad);background-clip:padding-box}
+.bkx::before,.bkx::after{content:'';position:absolute;left:3px;top:6.5px;width:9px;height:2px;border-radius:1px;background:var(--card);transform:rotate(45deg)}.bkx::after{transform:rotate(-45deg)}
+.blr.cpt.blkd .cl1 strong,.blr.cpt.blkd .cl1 b,.blr.cpt.blkd .cpr b,.pl.blkd .nm strong,.blr.blkd .bln strong{color:var(--muted);font-weight:500}.blr.cpt.blkd .crg b{color:var(--muted)}
+.ckb{color:var(--bad);font-weight:600}.nm .ckb{font-size:13px}.pl.blkd .t3,.blr.blkd .c3w{filter:grayscale(1)}
+.blkb{display:flex;align-items:center;gap:12px;width:100%;min-height:52px;margin:10px 0 0;padding:10px 14px;border:0;border-radius:12px;background:var(--row);color:var(--bad);font:600 .9375rem/1.3 var(--body);text-align:left;cursor:pointer}.blkb small{display:block;margin-top:2px;color:var(--muted);font-weight:400;font-size:.8125rem}
+.blkb svg{flex:none;width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}.blkb.on{color:var(--accent)}.blkb:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.shh{z-index:2}.srow.bkr{justify-content:flex-start}.srow.bkr>span:nth-child(2){flex:1}.srow.bkr .hs{width:36px;height:36px}
 </style>
 <script>
 /* Light/dark toggle (Mitch 21 Nov: "I want the dashboard to be light for me"). Saved per device in localStorage;
@@ -1775,7 +1785,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
       var b5='';try{b5=box5Html(g,P,sn)}catch(e){}
       if(b5) b5=b5.replace('<details class="scn b5"','<details class="scn b5" data-dd="'+esc(key)+'"'+(DOPEN[key]?' open':''));
       var sx=scrOf(g,P.n);
-      return '<div class="pl'+(sx?' scr':'')+'"><div class="nm">'+hsHtml(P.n)+'<strong>'+esc(P.n)+'</strong>'+sbHtml(P.bs)+(sx?'<span class="sx" title="Ruled '+esc(sx.status||'OUT')+(sx.mins_to_tip!=null?', '+esc(sx.mins_to_tip)+' min before tip':'')+'">Late scratch</span>':'')+'<span class="tm">'+esc(b0.t||'')+'</span>'+tm+
+      return '<div class="pl'+(sx?' scr':'')+(isBl(P.n)?' blkd':'')+'"><div class="nm">'+hsHtml(P.n)+'<strong>'+esc(P.n)+'</strong>'+(isBl(P.n)?'<span class="ckb">Blacklisted</span>':'')+sbHtml(P.bs)+(sx?'<span class="sx" title="Ruled '+esc(sx.status||'OUT')+(sx.mins_to_tip!=null?', '+esc(sx.mins_to_tip)+' min before tip':'')+'">Late scratch</span>':'')+'<span class="tm">'+esc(b0.t||'')+'</span>'+tm+
         (b5?'<button type="button" class="dt" data-dk="'+esc(key)+'" aria-expanded="'+(DOPEN[key]?'true':'false')+'">Details <span aria-hidden="true">\u203A</span></button>':'')+'</div>'+b5+rows+'</div>'}).join('');
   }
   var CPN=0,DOPEN={},GHOST=.7;
@@ -1793,7 +1803,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
       '<small class="tg">'+(b.lean?(av&&k==='LEAN'?'':esc(k==='LEAN'?'Lean':k)):'<span class="pkt">PICK</span>')+(av?'<span class="avt">Avoid</span>':'')+(kl?' \u00B7 killed':'')+(sx?' \u00B7 scratched':'')+(rl?'<span class="rs">'+esc(rl)+'</span>':'')+'</small>'+
       '<b>'+esc(b.alt)+'</b><i>$'+b.o.toFixed(2)+'</i><span class="bkl2">'+(r!==null?'<span>est. '+Math.round(r*100)+'%</span>':'')+'<span>'+esc(bookTxt(b))+'</span></span>'+(r!==null?ringSvg(r):'');
     return {cls:cls,add:kl?'':addBtn(g,b),sty:' style="--rc:'+tband(r)+'"',inner:inner,
-      aria:betLabel(b)+', '+(b.lean?(k==='LEAN'?'lean':k):'pick')+(av?', verdict avoid':'')+(kl?', killed OUTLIFT tier, record only':'')+(sx?', late scratch, ruled out':'')+callAria(cl)+sbAria([b])};
+      aria:betLabel(b)+', '+(b.lean?(k==='LEAN'?'lean':k):'pick')+(av?', verdict avoid':'')+(kl?', killed OUTLIFT tier, record only':'')+(sx?', late scratch, ruled out':'')+callAria(cl)+sbAria([b])+(isBl(b.p)?', blacklisted':'')};
   }
   function tileHtml(g,b,o){var t=tileFace(g,b);
     return '<span class="c3w"><button type="button" class="'+t.cls+(o.on?' sel':'')+'"'+t.sty+' aria-label="'+t.aria+'" aria-expanded="'+(o.on?'true':'false')+'" aria-controls="'+o.id+'" data-tk="'+esc(o.key)+'" data-tj="'+o.j+'" data-bid="'+esc(bid(g,b))+'" data-g="'+esc(g.id)+'">'+t.inner+'</button>'+t.add+'</span>'}
@@ -1960,8 +1970,17 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   var TJ=null,LTIER='A',LALLV=false,LCAP=5,STOPEN=false,STGOPEN=false,TIPSIG='',SOON=30;
   /* View settings (Mitch 5 Dec, Settings sheet): card style, what each lean card shows, how many before Show all and the
      page a new day opens on. Per phone (localStorage nba_view). Warnings (teammate out, Avoid, tips soon, scratched) always show. */
-  var VIEW=(function(){var v={c:1,cap:5,ph:1,l5:0,rec:0,ctx:0,open:'games',hs:[]};try{var o=JSON.parse(localStorage.getItem('nba_view')||'null');if(o&&typeof o==='object')for(var k in v)if(k in o)v[k]=o[k]}catch(e){}
+  var VIEW=(function(){var v={c:1,cap:5,ph:1,l5:0,rec:0,ctx:0,open:'games',hs:[],blo:1};try{var o=JSON.parse(localStorage.getItem('nba_view')||'null');if(o&&typeof o==='object')for(var k in v)if(k in o)v[k]=o[k]}catch(e){}
     if([5,10,999].indexOf(+v.cap)<0)v.cap=5;if(['games','tonight','last'].indexOf(v.open)<0)v.open='games';v.hs=Array.isArray(v.hs)?v.hs.filter(function(x){return ['PTS','REB','AST','3PM'].indexOf(x)>=0}):[];if(v.hs.length>=4)v.hs=[];return v})();
+  /* Blacklist (Mitch 26 Dec): players he doesn't want to back, by name, on this phone only (nba_black: name -> {t team, at ms}).
+     Display only: his leans still settle and count in the Record. Phone and Telegram alerts can't know about it. */
+  var BL_KEY='nba_black',BLK={};
+  function blRead(){var o=null;try{o=JSON.parse(localStorage.getItem(BL_KEY)||'{}')}catch(e){}BLK=Object.create(null);if(o&&typeof o==='object'&&!Array.isArray(o))Object.keys(o).forEach(function(k){if(o[k]&&typeof o[k]==='object')BLK[k]=o[k]})}
+  function isBl(n){return !!BLK[n]}
+  function blSet(n,on,t){blRead();if(on)BLK[n]={t:t||'',at:Date.now()};else delete BLK[n];var ok=keep(BL_KEY,BLK);if(!ok)blRead();if(D)games();if(curTab()==='bets')renderBets();else if(curTab()==='hot')renderHot();return ok}
+  function blBtn(b){var on=isBl(b.p);return '<button type="button" class="blkb'+(on?' on':'')+'" id="blkGo"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/>'+(on?'<path d="M8 12.5l2.8 2.8L16.2 9.5"/>':'<path d="M5.7 5.7l12.6 12.6"/>')+'</svg><span>'+
+    (on?'Remove '+esc(b.p)+' from the blacklist':'Blacklist '+esc(b.p))+'<small id="blkN" role="status">'+(on?'Blacklisted on this phone.':'Greys him out on this phone. You can undo it.')+'</small></span></button>'}
+  blRead();
   function statOn(st){return VIEW.hs.indexOf(st)<0}
   LCAP=+VIEW.cap;
   function viewSave(){try{localStorage.setItem('nba_view',JSON.stringify(VIEW))}catch(e){}}
@@ -1999,9 +2018,9 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   /* Compact lean row (Mitch 5 Dec): photo inside the model-% ring, name, matchup and type, line and price, add button.
      Warnings stay on the row; the Settings switches add the last 5, type record and minutes lines back. */
   function blRowC(x){var b=x.b,g=x.g,t=tileFace(g,b),r=hitP(b),k=kindTag(b),tm=tipIn(g),soon=tm>0&&tm<=SOON,
-      av=b.f.indexOf('AVOID')>=0,kl=b.f.indexOf('OUTLIFT')>=0,sx=scrOf(g,b.p),res=resFor(b),cl=callOf(g,b),pc=r===null?null:Math.round(r*100),C=113.1;
-    var ring='<span class="crg" aria-hidden="true"><svg viewBox="0 0 40 40"><circle class="rb" cx="20" cy="20" r="18"/>'+(pc===null?'':'<circle cx="20" cy="20" r="18" style="stroke:var(--est)" stroke-dasharray="'+(C*pc/100).toFixed(1)+' '+C+'"/>')+'</svg>'+
-      (VIEW.ph?hsHtml(b.p):'<b>'+(pc===null?'\u2013':pc)+'</b>')+'</span>';
+      av=b.f.indexOf('AVOID')>=0,kl=b.f.indexOf('OUTLIFT')>=0,sx=scrOf(g,b.p),res=resFor(b),cl=callOf(g,b),pc=r===null?null:Math.round(r*100),C=113.1,bl=isBl(b.p);
+    var ring='<span class="crg" aria-hidden="true">'+(bl?'':'<svg viewBox="0 0 40 40"><circle class="rb" cx="20" cy="20" r="18"/>'+(pc===null?'':'<circle cx="20" cy="20" r="18" style="stroke:var(--est)" stroke-dasharray="'+(C*pc/100).toFixed(1)+' '+C+'"/>')+'</svg>')+
+      (VIEW.ph?hsHtml(b.p):'<b>'+(pc===null?'\u2013':pc)+'</b>'+(bl?'<i class="bkx"></i>':''))+'</span>';
     var ids=String(g.id).split('@'),tags=[];
     if(res)tags.push('<span class="cr '+esc(res.result)+'">'+(res.result==='W'?'\u2713':res.result==='L'?'\u2717':esc(cap1(String(res.result).toLowerCase())))+(res.actual?' '+esc(res.actual):'')+'</span>');
     if(av)tags.push('<span class="cw">Avoid</span>');if(sx)tags.push('<span class="cw">scratched</span>');if(kl)tags.push('<span class="cm">killed</span>');
@@ -2009,16 +2028,16 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     if(!VIEW.ctx&&b.kout&&b.kout.names&&b.kout.names.length)tags.push('<span class="cw" title="'+esc(b.kout.names.join(' and ')+' ruled out tonight')+'">\u26a0 '+esc(b.kout.names.map(surname).join('/'))+' out</span>');
     if(cl)tags.push('<span class="cm">'+(cl==='TOOK'?'your bet':'passed')+'</span>');
     var ex=(VIEW.l5&&b.l5&&b.l5.length?'<span class="cx5">'+l5Html(b)+'</span>':'')+(VIEW.rec?recLine(b):'')+(VIEW.ctx?ctxLine(g,b):'');
-    return '<div class="blr cpt'+(res?' r'+esc(res.result):'')+(kl?' killed':'')+(sx?' scr':'')+'">'+rowBtn(x,t,soon)+ring+
+    return '<div class="blr cpt'+(bl?' blkd':'')+(res?' r'+esc(res.result):'')+(kl?' killed':'')+(sx?' scr':'')+'">'+rowBtn(x,t,soon)+ring+
       '<span class="cmn" aria-hidden="true"><span class="cl1"><strong class="cnn" data-n="'+esc(b.p)+'">'+esc(b.p)+'</strong><b>'+esc(b.s)+' '+esc(b.alt)+'</b></span>'+
       '<span class="cl2"><span class="cmu">'+esc(ids[0]+' @ '+(ids[1]||''))+'</span><span class="cpr"><b>$'+b.o.toFixed(2)+'</b> '+esc(bookTxt(b))+'</span></span>'+
-      '<span class="cl2"><span class="cst"><span class="cm">'+esc(k==='LEAN'?'Lean':k)+'</span>'+tags.join('')+'</span><span class="cpr">'+(pc===null?'no estimate':'est. '+pc+'%')+'</span></span></span>'+
+      '<span class="cl2"><span class="cst"><span class="'+(bl?'ckb">Blacklisted':'cm">'+esc(k==='LEAN'?'Lean':k))+'</span>'+tags.join('')+'</span><span class="cpr">'+(pc===null?'no estimate':'est. '+pc+'%')+'</span></span></span>'+
       (kl?'<span></span>':addBtn(g,b))+ex+'</div>'}
   /* The row's own button covers the row and sits under the + button, so neither is inside the other. */
   function rowBtn(x,t,soon){return '<button class="brb" type="button" aria-label="'+t.aria+(!resFor(x.b)&&hasTipped(x.g)?', game started':soon?', tips soon':'')+', open details" data-jump="'+esc(bid(x.g,x.b))+'" data-g="'+esc(x.g.id)+'"></button>'}
   function blRow(x){if(VIEW.c)return blRowC(x);var b=x.b,t=tileFace(x.g,b),tm=tipIn(x.g),soon=tm>0&&tm<=SOON;
-    return '<div class="blr">'+rowBtn(x,t,soon)+
-      hsHtml(b.p)+'<span class="bln" aria-hidden="true"><strong>'+esc(b.p)+'</strong>'+(stState([b])==='on'?'':sbHtml([b]))+'<span class="bg">'+mupHtml(x.g.id,'mS')+'</span>'+(!resFor(b)&&hasTipped(x.g)?'<span class="tsoon st">Started</span>':soon?'<span class="tsoon">tips soon</span>':'')+'</span>'+
+    return '<div class="blr'+(isBl(b.p)?' blkd':'')+'">'+rowBtn(x,t,soon)+
+      hsHtml(b.p)+'<span class="bln" aria-hidden="true"><strong>'+esc(b.p)+'</strong>'+(isBl(b.p)?'<span class="ckb">Blacklisted</span>':'')+(stState([b])==='on'?'':sbHtml([b]))+'<span class="bg">'+mupHtml(x.g.id,'mS')+'</span>'+(!resFor(b)&&hasTipped(x.g)?'<span class="tsoon st">Started</span>':soon?'<span class="tsoon">tips soon</span>':'')+'</span>'+
       '<span class="blk">'+stPill(b.s)+l5Html(b)+'</span><span class="c3w"><span class="'+t.cls+'"'+t.sty+' aria-hidden="true">'+t.inner+'</span>'+t.add+'</span>'+recLine(b)+ctxLine(x.g,b)+'</div>'}
   function bestJump(box){Array.prototype.forEach.call(box.querySelectorAll('[data-jump]'),function(el){el.onclick=function(){openLean(el.getAttribute('data-jump'),el)}})}
   /* Design review step 5 (26 Dec): a lean opens in a bottom sheet over the list. Line, price, book and status first, then
@@ -2048,10 +2067,11 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
       '<p>30-day record: '+recLine(b)+'</p>'+(ctxLine(g,{p:b.p,s:b.s})?'<p>Last 5 average: '+ctxLine(g,{p:b.p,s:b.s})+'</p>':'')+
       (/[0-9]/.test(b.opp)?'<p>Opponent: '+esc(b.opp)+'</p>':'')+(b.sa!==null?'<p>Safer line: over '+esc(b.sa)+' at $'+b.so.toFixed(2)+'</p>':'');
     sh.innerHTML='<div class="shh"><h2 id="shT">'+esc(b.p)+' <small>'+(b.lean?'Lean':'Pick')+'</small></h2><button type="button" class="shx" id="shX">Done</button></div>'+
-      '<p class="lsm">'+hsHtml(b.p)+'<span>'+mupHtml(g.id,'mM')+(sbHtml([b])||'')+'</span></p>'+
-      '<div id="lsH">'+leanHead(g,b)+'</div>'+callBar(g,b)+'<div class="lsw"><h3>Why it\u2019s listed</h3>'+why+codeRows(b)+'</div>'+
+      '<p class="lsm"><span id="lsP">'+hsHtml(b.p)+'</span><span>'+mupHtml(g.id,'mM')+(sbHtml([b])||'')+'</span></p>'+
+      '<div id="lsH">'+leanHead(g,b)+'</div>'+callBar(g,b)+'<div id="lsB">'+blBtn(b)+'</div><div class="lsw"><h3>Why it\u2019s listed</h3>'+why+codeRows(b)+'</div>'+
       '<button type="button" class="cmore" id="lsMx">'+esc(String(g.id).replace('@',' @ '))+' matchup</button>';
     LSH=id;LSFROM=from&&from.closest('.pane')?from.closest('.pane').getAttribute('data-pane'):null;SHRET=null;
+    $('lsB').onclick=function(e){if(!e.target.closest('#blkGo'))return;var ok=blSet(b.p,!isBl(b.p),b.t);$('lsP').innerHTML=hsHtml(b.p);$('lsB').innerHTML=blBtn(b);if(!ok)$('blkN').textContent='Not saved: this phone wouldn\u2019t keep it.';$('blkGo').focus({preventScroll:true})};
     $('shX').onclick=closeSheet;$('lsMx').onclick=function(){var r=LSH;openMx(g.id,null,'mx');if($('shT')&&!$('lsH')){sh.scrollTop=0;$('shX').focus()}LSH=r};
     $('shbg').hidden=false;sh.hidden=false;sh.scrollTop=0;document.body.style.overflow='hidden';$('shX').focus({preventScroll:true});
     if(!LSBACK){try{history.pushState({lean:1},'');LSBACK=true}catch(e){}}}
@@ -2102,8 +2122,9 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
        the tonight record names its tier so it reconciles with the banner's all-leans count. */
     var T={S:by('S'),M:by('M'),L:by('L')},cur=T[LBAND]?LBAND:'S',list=T[cur],CN=bandMeta(cur)[1];
     var np=G.reduce(function(a,g){return a+g.picks.length},0),sp=splitOn(),
-      left=function(l){return sp?l.filter(function(x){return !hasTipped(x.g)}):l},live=left(list),
-      gone=sp?list.filter(function(x){return hasTipped(x.g)}).sort(bandSort):[],
+      left=function(l){return l.filter(function(x){return !(sp&&hasTipped(x.g))&&!isBl(x.b.p)})},live=left(list),
+      blk=list.filter(function(x){return isBl(x.b.p)&&!(sp&&hasTipped(x.g))}),
+      gone=sp?list.filter(function(x){return hasTipped(x.g)}).sort(function(a,b){return isBl(a.b.p)-isBl(b.b.p)||bandSort(a,b)}):[],
       shown=LALLV?live:live.slice(0,LCAP);
     var ng=sp?G.filter(function(g){return !hasTipped(g)}).sort(function(a,b){return tipIn(a)-tipIn(b)})[0]:null;
     TCOUNT={S:left(T.S).length,M:left(T.M).length,L:left(T.L).length};var tc=toCome()[0];NEXTTIP=ng&&!(tc&&tc.min<tipMin(ng))?ng.tip+' '+ng.id:tc&&sp?hhmm(tc.min)+' '+tc.id:'';
@@ -2117,12 +2138,14 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
       (sp?'<p class="ntip">Next tip <b>'+esc(NEXTTIP)+'</b> \u00b7 '+(ng?G.filter(hasTipped).length+' of '+Math.max(G.length,(todaySched()||[]).length)+' games started':'leans for it aren\u2019t posted yet')+'</p>':'')+seg+'<p class="bsub bhd">'+bandHead(cur)+'</p>'+
       (live.length?'<div class="pls">'+(VIEW.c||!VIEW.l5?'':ringKey(list.map(function(x){return x.b})))+shown.map(blRow).join('')+'</div>'+
         (live.length>LCAP?'<button type="button" class="cmore" id="lAll" aria-expanded="'+LALLV+'">'+(LALLV?'Show top '+LCAP:'Show all '+live.length+' '+CN+' leans'+(sp?' still to tip':''))+'</button>':'')
-        :'<div class="none">'+(gone.length?'Every '+CN+' lean posted so far has started.':nf?'No '+CN+' leans match these filters.':'No '+CN+' leans tonight.')+'</div>')+
+        :'<div class="none">'+(blk.length?'Every '+CN+' lean '+(gone.length?'still to tip':'here')+' is blacklisted.':gone.length?'Every '+CN+' lean posted so far has started.':nf?'No '+CN+' leans match these filters.':'No '+CN+' leans tonight.')+'</div>')+
+      (blk.length?'<details class="lf stf" id="blLeans"'+(VIEW.blo?' open':'')+'><summary><span><b>Blacklisted ('+blk.length+')</b> \u00b7 on this phone</span></summary><div class="pls">'+blk.map(blRow).join('')+'</div></details>':'')+
       (gone.length?'<details class="lf stf" id="stLeans"'+(STOPEN?' open':'')+'><summary><span><b>Started ('+gone.length+')</b>'+sofar(gone)+'</span></summary><div class="pls">'+gone.map(blRow).join('')+'</div></details>':'')+
       '<button type="button" class="cdl-go" id="codesGo">What the codes mean</button>';
     box.innerHTML=h;box.hidden=false;fitWatch(box);
     if(tf!==ti){var pl=box.querySelector('.tgl');pl.getBoundingClientRect();pl.style.setProperty('--i',ti)}GLIDE=null;   /* the list is already the new one; only the pill moves */
     Array.prototype.forEach.call(box.querySelectorAll('[data-band]'),function(b){b.onclick=function(){GLIDE='SML'.indexOf(LBAND);LBAND=b.getAttribute('data-band');LALLV=false;try{localStorage.setItem('nba_band',LBAND)}catch(e){}bestLeans();var nb=$('best').querySelector('[data-band="'+LBAND+'"]');if(nb)nb.focus()}});
+    var bd=$('blLeans');if(bd)bd.addEventListener('toggle',function(){if(+this.open!==VIEW.blo){VIEW.blo=+this.open;viewSave()}});
     var sl=$('stLeans');if(sl)sl.addEventListener('toggle',function(){STOPEN=this.open});
     var fo=$('fOpen');if(fo)fo.onclick=openSheet;
     Array.prototype.forEach.call(box.querySelectorAll('[data-clr]'),function(b){b.onclick=function(){fClear(b.getAttribute('data-clr'))}});
@@ -2137,7 +2160,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     var np=G.reduce(function(a,g){return a+g.picks.length},0),L=[];
     G.forEach(function(g){g.leans.forEach(function(b){var h=hitP(b);if(h!==null&&b.f.indexOf('OUTLIFT')<0)L.push({g:g,b:b,h:h})})});
     if(np||sel!=='ALL'||!L.length){box.hidden=true;box.innerHTML='';return}
-    L.sort(function(a,b){return b.h-a.h});
+    L.sort(function(a,b){return isBl(a.b.p)-isBl(b.b.p)||b.h-a.h});
     var top=L.slice(0,5),tw=0,tl=0,td=0;top.forEach(function(x){var r=resFor(x.b);if(r){td++;if(r.result==='W')tw++;else if(r.result==='L')tl++}});
     box.innerHTML=(td===top.length?'<h2>Tonight\'s best leans: '+tw+'-'+tl+'</h2><p class="bsub">Settled. Highest chance first, tracked at 0u, never staked. Tap one to see it in its game.</p>'
       :'<h2>Best leans tonight</h2><p class="bsub">No pick cleared every gate. Highest chance first, tracked at 0u, never staked. Tap one to see it in its game.</p>')+
@@ -3000,6 +3023,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   function mupHtml(id,sz){var t=String(id).split('@');if(t.length!==2)return esc(id);
     return '<span class="mup '+(sz||'mM')+'"><span class="mt">'+tlHtml(t[0])+'<span>'+esc(t[0])+'</span></span><span class="at">@</span><span class="mt">'+tlHtml(t[1])+'<span>'+esc(t[1])+'</span></span></span>'}
   function hsHtml(n){var id=HSX&&HSX[n];
+    if(isBl(n))return '<span class="hs hbk" title="Blacklisted">'+(id&&/^\d+$/.test(id)?'<img class="hsi" src="img/players/'+id+'.png" alt="" loading="lazy" decoding="async" onerror="this.replaceWith(Object.assign(document.createElement(\'span\'),{className:\'hsi hi\',textContent:\''+esc(hsIni(n))+'\'}))">':'<span class="hsi hi" aria-hidden="true">'+esc(hsIni(n))+'</span>')+'<i class="bkx" aria-hidden="true"></i></span>';
     if(id&&/^\d+$/.test(id))return '<img class="hs" src="img/players/'+id+'.png" alt="" width="40" height="40" loading="lazy" decoding="async" onerror="this.replaceWith(Object.assign(document.createElement(\'span\'),{className:\'hs hi\',textContent:\''+esc(hsIni(n))+'\'}))">';
     return '<span class="hs hi" aria-hidden="true">'+esc(hsIni(n))+'</span>'}
   function hsIni(n){var w=String(n||'').replace(/\b(Jr\.?|Sr\.?|II|III|IV)$/i,'').trim().split(/\s+/);return ((w[0]||'').charAt(0)+(w.length>1?w[w.length-1].charAt(0):'')).toUpperCase().replace(/[^A-Z]/g,'')}
@@ -3174,6 +3198,9 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   var RESETARM=false,CLOG=null;
   function segH(nm,cur,opts){return '<div class="sseg" role="group" aria-label="'+esc(nm)+'">'+opts.map(function(o){return '<button type="button" data-set="'+nm+'" data-v="'+esc(o[0])+'" aria-pressed="'+(String(cur)===String(o[0]))+'">'+esc(o[1])+'</button>'}).join('')+'</div>'}
   function tgH(k,lab,sub){return '<label class="srow"><span><b>'+lab+'</b>'+(sub?'<small>'+sub+'</small>':'')+'</span><input type="checkbox" class="stg" data-tg="'+k+'"'+(VIEW[k]?' checked':'')+' role="switch"></label>'}
+  function blList(){var N=Object.keys(BLK).sort(function(a,b){return (+BLK[b].at||0)-(+BLK[a].at||0)});
+    return (N.length?'<div class="sgrp">'+N.map(function(n){var o=BLK[n],d=+o.at?melOf(new Date(+o.at)).iso:'';return '<div class="srow bkr">'+hsHtml(n)+'<span><b>'+esc(n)+'</b><small>'+esc([o.t,d?'added '+fdate(d):''].filter(Boolean).join(', '))+'</small></span><button type="button" class="slk" data-unbl="'+esc(n)+'" aria-label="Remove '+esc(n)+' from the blacklist">Remove</button></div>'}).join('')+'</div>':'')+
+      '<p class="sft">'+(N.length?'Greyed out on this phone only. Alerts can still name them.':'None. To add one, open a lean and tap Blacklist.')+'</p>'}
   function renderSettings(){var sh=$('sheet');if(!sh)return;var nl=0;try{nl=slipGet().legs.length}catch(e){}
     var cl=(CLOG||[]).slice(0,5);
     sh.innerHTML='<div class="shh"><h2 id="shT">Settings</h2><button type="button" class="shx" id="shX">Done</button></div>'+
@@ -3183,14 +3210,16 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
         '<div class="srow"><span><b>Stats to show</b><small>Hidden stats leave the Leans list and Hot</small></span><div class="sseg smul" role="group" aria-label="Stats to show">'+['PTS','REB','AST','3PM'].map(function(x){return '<button type="button" data-stat="'+x+'" aria-pressed="'+statOn(x)+'">'+x+'</button>'}).join('')+'</div></div>'+
         '<div class="srow"><span><b>Leans before Show all</b></span>'+segH('cap',LCAP,[[5,'5'],[10,'10'],[999,'All']])+'</div></div>'+
       '<p class="sft">Always shown: line, price, model %, teammate out, Avoid, tips soon.</p>'+
+      '<h3 class="sh3">Blacklisted players</h3>'+blList()+
       '<h3 class="sh3">Alerts</h3><div class="sgrp"><div class="sbox" id="alertBody" role="status"></div></div>'+
       '<h3 class="sh3">Opening the app</h3>'+segH('open',VIEW.open,[['games','Games'],['tonight','Leans'],['last','Where I left it']])+'<p class="sft">The page a new day opens on.</p>'+
       '<h3 class="sh3">This phone</h3><div class="sgrp"><div class="srow"><span><b>Clear the multi builder</b><small>'+nl+' leg'+(nl===1?'':'s')+'</small></span><button type="button" class="slk" data-act="clrslip"'+(nl?'':' disabled')+'>Clear</button></div>'+
-        '<div class="srow"><span><b>Reset this phone</b><small>Tabs, filters, these settings and the saved copy. Keeps your calls, bets and alerts.</small></span><button type="button" class="slk'+(RESETARM?' arm':'')+'" data-act="reset">'+(RESETARM?'Tap to confirm':'Reset')+'</button></div></div><p class="sft">Choices and bets are saved on this phone only. Clearing the browser\u2019s data removes them.</p>'+
+        '<div class="srow"><span><b>Reset this phone</b><small>Tabs, filters, these settings and the saved copy. Keeps your calls, bets, blacklist and alerts.</small></span><button type="button" class="slk'+(RESETARM?' arm':'')+'" data-act="reset">'+(RESETARM?'Tap to confirm':'Reset')+'</button></div></div><p class="sft">Choices, bets and your blacklist are saved on this phone only. Clearing the browser\u2019s data removes them.</p>'+
       '<h3 class="sh3">About</h3><div class="sgrp">'+(cl.length?'<details class="sdet"><summary><span><b>What\u2019s new</b><small>'+esc(cl[0].title||'')+'</small></span></summary><ul>'+cl.map(function(c){return '<li><b>'+esc(fdate(String(c.date||'')))+'</b> '+esc(c.title||'')+'</li>'}).join('')+'</ul></details>':'')+
         '<div class="srow"><span><b>Data</b><small>'+esc(($('sub')||{}).textContent||'')+'</small></span></div></div>'+
       '<p class="sft"><b>Not betting advice.</b> Gambling Help 1800 858 858.</p>';
     $('shX').onclick=closeSheet;
+    Array.prototype.forEach.call(sh.querySelectorAll('[data-unbl]'),function(b){b.onclick=function(){var y=sh.scrollTop,ok=blSet(b.getAttribute('data-unbl'),false);if(!ok){b.textContent='Not saved';return}renderSettings();sh.scrollTop=y;var f=sh.querySelector('[data-unbl]')||$('shX');f.focus({preventScroll:true})}});
     Array.prototype.forEach.call(sh.querySelectorAll('[data-set]'),function(b){b.onclick=function(){var k=b.getAttribute('data-set'),v=b.getAttribute('data-v');
       if(k==='theme'){if(window.setThemeMode)setThemeMode(v)}else if(k==='c')VIEW.c=+v;else if(k==='cap'){VIEW.cap=+v;LCAP=+v;LALLV=false}else if(k==='open')VIEW.open=v;
       setDone(k,v)}});
@@ -3464,7 +3493,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   function findBid(id){var r=null;(G||[]).forEach(function(g){(g.picks||[]).concat(g.leans||[]).forEach(function(b){if(!r&&bid(g,b)===id)r={g:g,b:b}})});return r}
   function inSlip(id){return slipGet().legs.some(function(l){return l.id===id})}
   function legDesc(b){return cap1(STW[b.s]||b.s)+' '+b.alt+'+'}
-  function addBtn(g,b){var id=bid(g,b),on=inSlip(id),off=on?'':addOff(g,b);if(off&&resFor(b))return '<span class="addn"></span>';
+  function addBtn(g,b){var id=bid(g,b),on=inSlip(id),off=on?'':addOff(g,b);if(!on&&isBl(b.p)||off&&resFor(b))return '<span class="addn"></span>';
     if(off)return '<button type="button" class="addb off" aria-disabled="true" data-add="'+esc(id)+'" aria-label="'+esc(b.p+' '+legDesc(b)+' can\u2019t be added: '+(off==='started'?'game started':'player ruled out'))+'"></button>';
     return '<button type="button" class="addb'+(on?' on':'')+'" data-add="'+esc(id)+'" aria-pressed="'+on+'" aria-label="'+esc((on?'Remove ':'Add ')+b.p+' '+legDesc(b)+(on?' from':' to')+' My bets')+'"></button>'}
   function legLive(l){var x=findBid(l.id);if(x)return {b:x.b,g:x.g};return {b:{p:l.p,s:l.s,alt:l.alt,o:l.o,e:0,f:[],lean:!l.pk,g:l.g},g:null}}
@@ -3485,6 +3514,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     if(i>=0){var rm=s.legs.splice(i,1)[0];slipSave();slipDom(id,false);
       btoast('<span><b>'+esc(rm.p)+'</b> removed<small>My bets \u00b7 '+s.legs.length+' leg'+(s.legs.length===1?'':'s')+'</small></span>','Undo',function(){s.legs.splice(i,0,rm);slipSave();slipDom(id,true)});return}
     var x=findBid(id);if(!x)return;var b=x.b,off=addOff(x.g,b);
+    if(isBl(b.p)){btoast('<span>'+esc(b.p)+' is blacklisted<small>Not added to My bets</small></span>');games();return}
     /* the + may have been drawn before tip: check the clock on the tap, then redraw */
     if(off){btoast('<span>'+(off==='started'?esc(x.g.id.replace('@',' @ '))+' has started':esc(b.p)+' is ruled out')+'<small>'+esc(b.p)+' not added to My bets</small></span>');games();if(curTab()==='hot')renderHot();return}
     s.legs.push({id:id,g:x.g.id,p:b.p,s:b.s,alt:b.alt,o:b.o,h:hitP(b),k:kindOf(b.f),pk:!b.lean,on:true});slipSave();slipDom(id,true);

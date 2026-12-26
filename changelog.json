@@ -5,6 +5,14 @@
    "date": "2026-12-26",
    "version": "v3.56",
    "component": "dashboard",
+   "title": "Blacklist a player",
+   "change": "Open a lean and tap Blacklist: his photo greys out with a red cross everywhere, his leans move to a Blacklisted group at the bottom of the Leans tab, and they can't be added to a multi. Undo it in the same place or in Settings.",
+   "why": "Mitch 26 Dec: \"C. Whole player\", saved to the device only. Display only: his leans still settle and count in the Record, and phone or Telegram alerts can still name him."
+  },
+  {
+   "date": "2026-12-26",
+   "version": "v3.56",
+   "component": "dashboard",
    "title": "Early results as games end",
    "change": "The 5-minute check now grades a game's leans once ESPN has it final, and the dashboard shows them as early results until the 18:07 settle, which always wins. The Record, saved bets, tiers and the Sheet still use the 18:07 settle only.",
    "why": "Mitch 26 Dec: \"is it a big ask that leans are settled as the games end?\", then \"Yes, build it\". Box scores can be corrected after the final whistle, so nothing early is written to the Sheet. Display only: no betting rule changed."
