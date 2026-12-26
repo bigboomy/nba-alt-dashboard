@@ -1,1076 +1,1770 @@
 {
-  "generated": "2026-12-25T07:07:02Z",
+  "generated": "2026-12-26T07:07:02Z",
   "games": [
     {
-      "away": "San Antonio Spurs",
-      "home": "New York Knicks",
-      "tip_utc": "2026-12-25T17:00:00Z",
+      "away": "Portland Trail Blazers",
+      "home": "Washington Wizards",
+      "tip_utc": "2026-12-26T18:00:00Z",
       "mx": {
         "teams": {
-          "SAS": {
-            "v": {
-              "gp": 33,
-              "rec": "26-7",
-              "home": "12-4",
-              "away": "14-3",
-              "l10": "8-2",
-              "ppg": 114.6,
-              "oppg": 105.3,
-              "fg_pct": 46.1,
-              "opp_fg_pct": 43.6,
-              "fg3_pct": 33.8,
-              "fg3m": 12.6,
-              "fg3a": 37.2,
-              "opp_fg3_pct": 35.1,
-              "ft_pct": 79.2,
-              "fta": 25.2,
-              "ts_pct": 57.2,
-              "ast": 27.5,
-              "stl": 8.5,
-              "reb": 47.0,
-              "oreb": 12.1,
-              "dreb": 35.0,
-              "tov": 13.0,
-              "blk": 6.2,
-              "pf": 18.6,
-              "pace": 100.9,
-              "net": 9.3,
-              "ats": "14-19-0",
-              "ats_home": "6-10-0",
-              "ats_away": "8-9-0",
-              "ats_l10": "5-5-0",
-              "ou": "12-21-0",
-              "ou_l10": "2-8-0"
-            },
-            "rk": {
-              "ppg": 9,
-              "oppg": 2,
-              "fg_pct": 15,
-              "opp_fg_pct": 3,
-              "fg3_pct": 27,
-              "fg3m": 19,
-              "fg3a": 16,
-              "opp_fg3_pct": 10,
-              "ft_pct": 9,
-              "fta": 8,
-              "ts_pct": 18,
-              "ast": 10,
-              "stl": 8,
-              "reb": 1,
-              "oreb": 12,
-              "dreb": 1,
-              "tov": 3,
-              "blk": 1,
-              "pf": 1,
-              "pace": 16,
-              "net": 1
-            },
-            "pace": 100.9,
-            "allow100": {
-              "PTS": 106.7,
-              "REB": 43.3,
-              "AST": 25.3,
-              "3PM": 12.6
-            },
-            "allow_rk": {
-              "PTS": 30,
-              "REB": 11,
-              "AST": 25,
-              "3PM": 24
-            },
-            "out": []
-          },
-          "NYK": {
+          "POR": {
             "v": {
               "gp": 30,
-              "rec": "15-15",
-              "home": "7-7",
-              "away": "8-8",
+              "rec": "17-13",
+              "home": "7-6",
+              "away": "10-7",
               "l10": "3-7",
-              "ppg": 109.2,
-              "oppg": 107.3,
-              "fg_pct": 44.9,
-              "opp_fg_pct": 44.2,
-              "fg3_pct": 36.2,
-              "fg3m": 14.7,
-              "fg3a": 40.5,
-              "opp_fg3_pct": 34.6,
-              "ft_pct": 79.1,
-              "fta": 20.3,
-              "ts_pct": 56.7,
-              "ast": 26.9,
-              "stl": 6.9,
-              "reb": 44.2,
-              "oreb": 11.5,
-              "dreb": 32.7,
-              "tov": 13.9,
-              "blk": 4.3,
-              "pf": 21.4,
-              "pace": 98.6,
-              "net": 1.9,
-              "ats": "11-19-0",
-              "ats_home": "6-8-0",
-              "ats_away": "5-11-0",
-              "ats_l10": "2-8-0",
-              "ou": "13-17-0",
-              "ou_l10": "6-4-0"
-            },
-            "rk": {
-              "ppg": 25,
-              "oppg": 3,
-              "fg_pct": 22,
-              "opp_fg_pct": 4,
-              "fg3_pct": 10,
-              "fg3m": 6,
-              "fg3a": 8,
-              "opp_fg3_pct": 8,
-              "ft_pct": 10,
-              "fta": 29,
-              "ts_pct": 20,
-              "ast": 13,
-              "stl": 30,
-              "reb": 11,
-              "oreb": 18,
-              "dreb": 5,
-              "tov": 7,
-              "blk": 23,
-              "pf": 15,
-              "pace": 29,
-              "net": 12
-            },
-            "pace": 99.2,
-            "allow100": {
-              "PTS": 109.8,
-              "REB": 43.0,
-              "AST": 25.8,
-              "3PM": 13.8
-            },
-            "allow_rk": {
-              "PTS": 22,
-              "REB": 13,
-              "AST": 20,
-              "3PM": 5
-            },
-            "out": []
-          }
-        },
-        "exp_pace": 99.0,
-        "home_spread": null,
-        "lg": {
-          "pace": 101.2,
-          "PTS": 111.3,
-          "REB": 42.9,
-          "AST": 26.0,
-          "3PM": 13.2
-        },
-        "seed": {
-          "SAS": {
-            "conf": "W",
-            "seed": 1,
-            "rec": "26-7"
-          },
-          "NYK": {
-            "conf": "E",
-            "seed": 7,
-            "rec": "15-15"
-          }
-        },
-        "win": {
-          "home": 38.3,
-          "away": 61.7,
-          "src": "model"
-        }
-      },
-      "inj": {
-        "SAS": [
-          {
-            "name": "De'Aaron Fox",
-            "status": "Out"
-          },
-          {
-            "name": "Jayden Quaintance",
-            "status": "Out"
-          },
-          {
-            "name": "Keldon Johnson",
-            "status": "Out"
-          },
-          {
-            "name": "Maliq Brown",
-            "status": "Day-To-Day"
-          }
-        ],
-        "NYK": [
-          {
-            "name": "Jordan Clarkson",
-            "status": "Out"
-          },
-          {
-            "name": "Landry Shamet",
-            "status": "Out"
-          },
-          {
-            "name": "Miles McBride",
-            "status": "Out"
-          },
-          {
-            "name": "Mohamed Diawara",
-            "status": "Out"
-          }
-        ]
-      }
-    },
-    {
-      "away": "Miami Heat",
-      "home": "Boston Celtics",
-      "tip_utc": "2026-12-25T19:30:00Z",
-      "mx": {
-        "teams": {
-          "MIA": {
-            "v": {
-              "gp": 30,
-              "rec": "20-10",
-              "home": "13-4",
-              "away": "7-6",
-              "l10": "7-3",
-              "ppg": 118.5,
-              "oppg": 116.8,
-              "fg_pct": 47.3,
-              "opp_fg_pct": 46.9,
-              "fg3_pct": 35.5,
-              "fg3m": 14.3,
-              "fg3a": 40.4,
-              "opp_fg3_pct": 37.7,
-              "ft_pct": 73.3,
-              "fta": 28.6,
-              "ts_pct": 58.9,
-              "ast": 29.1,
-              "stl": 8.0,
-              "reb": 43.0,
-              "oreb": 11.0,
-              "dreb": 32.0,
-              "tov": 14.6,
+              "ppg": 112.9,
+              "oppg": 110.4,
+              "fg_pct": 44.2,
+              "opp_fg_pct": 43.5,
+              "fg3_pct": 34.1,
+              "fg3m": 15.1,
+              "fg3a": 44.2,
+              "opp_fg3_pct": 34.3,
+              "ft_pct": 76.1,
+              "fta": 26.0,
+              "ts_pct": 56.6,
+              "ast": 24.9,
+              "stl": 7.2,
+              "reb": 46.4,
+              "oreb": 13.1,
+              "dreb": 33.3,
+              "tov": 16.3,
               "blk": 5.4,
-              "pf": 19.9,
-              "pace": 104.2,
-              "net": 1.7,
-              "ats": "12-18-0",
-              "ats_home": "9-8-0",
-              "ats_away": "3-10-0",
+              "pf": 21.7,
+              "pace": 102.5,
+              "net": 2.5,
+              "ats": "16-14-0",
+              "ats_home": "5-8-0",
+              "ats_away": "11-6-0",
               "ats_l10": "3-7-0",
-              "ou": "15-15-0",
-              "ou_l10": "5-5-0"
-            },
-            "rk": {
-              "ppg": 1,
-              "oppg": 24,
-              "fg_pct": 7,
-              "opp_fg_pct": 21,
-              "fg3_pct": 16,
-              "fg3m": 12,
-              "fg3a": 9,
-              "opp_fg3_pct": 28,
-              "ft_pct": 29,
-              "fta": 2,
-              "ts_pct": 5,
-              "ast": 2,
-              "stl": 16,
-              "reb": 17,
-              "oreb": 23,
-              "dreb": 15,
-              "tov": 12,
-              "blk": 5,
-              "pf": 6,
-              "pace": 2,
-              "net": 13
-            },
-            "pace": 103.4,
-            "allow100": {
-              "PTS": 111.8,
-              "REB": 42.8,
-              "AST": 26.8,
-              "3PM": 13.8
-            },
-            "allow_rk": {
-              "PTS": 16,
-              "REB": 16,
-              "AST": 6,
-              "3PM": 6
-            },
-            "out": []
-          },
-          "BOS": {
-            "v": {
-              "gp": 31,
-              "rec": "23-8",
-              "home": "13-2",
-              "away": "10-6",
-              "l10": "10-0",
-              "ppg": 113.0,
-              "oppg": 103.8,
-              "fg_pct": 44.9,
-              "opp_fg_pct": 42.8,
-              "fg3_pct": 37.3,
-              "fg3m": 16.4,
-              "fg3a": 44.1,
-              "opp_fg3_pct": 33.1,
-              "ft_pct": 76.3,
-              "fta": 21.5,
-              "ts_pct": 57.3,
-              "ast": 27.0,
-              "stl": 8.4,
-              "reb": 45.5,
-              "oreb": 13.4,
-              "dreb": 32.1,
-              "tov": 14.7,
-              "blk": 4.4,
-              "pf": 21.1,
-              "pace": 99.7,
-              "net": 9.1,
-              "ats": "16-15-0",
-              "ats_home": "6-9-0",
-              "ats_away": "10-6-0",
-              "ats_l10": "6-4-0",
-              "ou": "14-17-0",
-              "ou_l10": "6-4-0"
-            },
-            "rk": {
-              "ppg": 15,
-              "oppg": 1,
-              "fg_pct": 22,
-              "opp_fg_pct": 1,
-              "fg3_pct": 4,
-              "fg3m": 1,
-              "fg3a": 2,
-              "opp_fg3_pct": 2,
-              "ft_pct": 24,
-              "fta": 26,
-              "ts_pct": 17,
-              "ast": 11,
-              "stl": 9,
-              "reb": 5,
-              "oreb": 2,
-              "dreb": 12,
-              "tov": 14,
-              "blk": 19,
-              "pf": 14,
-              "pace": 25,
-              "net": 3
-            },
-            "pace": 100.0,
-            "allow100": {
-              "PTS": 106.8,
-              "REB": 43.0,
-              "AST": 25.5,
-              "3PM": 13.5
-            },
-            "allow_rk": {
-              "PTS": 29,
-              "REB": 15,
-              "AST": 22,
-              "3PM": 11
-            },
-            "out": []
-          }
-        },
-        "exp_pace": 102.3,
-        "home_spread": null,
-        "lg": {
-          "pace": 101.2,
-          "PTS": 111.3,
-          "REB": 42.9,
-          "AST": 26.0,
-          "3PM": 13.2
-        },
-        "seed": {
-          "MIA": {
-            "conf": "E",
-            "seed": 2,
-            "rec": "20-10"
-          },
-          "BOS": {
-            "conf": "E",
-            "seed": 1,
-            "rec": "23-8"
-          }
-        },
-        "win": {
-          "home": 72.9,
-          "away": 27.1,
-          "src": "model"
-        }
-      },
-      "inj": {
-        "MIA": [],
-        "BOS": [
-          {
-            "name": "Amari Williams",
-            "status": "Out"
-          }
-        ]
-      }
-    },
-    {
-      "away": "Philadelphia 76ers",
-      "home": "Los Angeles Lakers",
-      "tip_utc": "2026-12-25T22:00:00Z",
-      "mx": {
-        "teams": {
-          "PHI": {
-            "v": {
-              "gp": 30,
-              "rec": "19-11",
-              "home": "11-6",
-              "away": "8-5",
-              "l10": "3-7",
-              "ppg": 110.3,
-              "oppg": 112.4,
-              "fg_pct": 45.8,
-              "opp_fg_pct": 47.3,
-              "fg3_pct": 34.0,
-              "fg3m": 11.3,
-              "fg3a": 33.2,
-              "opp_fg3_pct": 35.7,
-              "ft_pct": 80.3,
-              "fta": 24.9,
-              "ts_pct": 56.7,
-              "ast": 25.4,
-              "stl": 8.4,
-              "reb": 40.3,
-              "oreb": 9.7,
-              "dreb": 30.6,
-              "tov": 12.1,
-              "blk": 4.6,
-              "pf": 19.3,
-              "pace": 99.8,
-              "net": -2.1,
-              "ats": "13-17-0",
-              "ats_home": "7-10-0",
-              "ats_away": "6-7-0",
-              "ats_l10": "2-8-0",
-              "ou": "13-17-0",
+              "ou": "11-19-0",
               "ou_l10": "3-7-0"
             },
             "rk": {
-              "ppg": 22,
-              "oppg": 14,
-              "fg_pct": 16,
-              "opp_fg_pct": 25,
-              "fg3_pct": 25,
-              "fg3m": 28,
-              "fg3a": 26,
-              "opp_fg3_pct": 14,
-              "ft_pct": 4,
-              "fta": 11,
-              "ts_pct": 20,
-              "ast": 20,
-              "stl": 9,
-              "reb": 30,
-              "oreb": 29,
-              "dreb": 23,
-              "tov": 1,
-              "blk": 18,
-              "pf": 4,
-              "pace": 24,
-              "net": 21
+              "ppg": 16,
+              "oppg": 10,
+              "fg_pct": 28,
+              "opp_fg_pct": 2,
+              "fg3_pct": 23,
+              "fg3m": 3,
+              "fg3a": 1,
+              "opp_fg3_pct": 5,
+              "ft_pct": 25,
+              "fta": 4,
+              "ts_pct": 22,
+              "ast": 23,
+              "stl": 27,
+              "reb": 2,
+              "oreb": 5,
+              "dreb": 2,
+              "tov": 22,
+              "blk": 5,
+              "pf": 19,
+              "pace": 6,
+              "net": 9
             },
-            "pace": 100.1,
+            "pace": 102.2,
             "allow100": {
-              "PTS": 112.0,
-              "REB": 45.0,
-              "AST": 26.5,
-              "3PM": 13.0
+              "PTS": 109.1,
+              "REB": 42.6,
+              "AST": 23.9,
+              "3PM": 12.4
             },
             "allow_rk": {
-              "PTS": 14,
-              "REB": 1,
-              "AST": 9,
-              "3PM": 20
+              "PTS": 27,
+              "REB": 19,
+              "AST": 30,
+              "3PM": 27
             },
             "out": []
           },
-          "LAL": {
+          "WAS": {
             "v": {
-              "gp": 30,
-              "rec": "23-7",
-              "home": "10-4",
-              "away": "13-3",
-              "l10": "7-3",
-              "ppg": 117.1,
-              "oppg": 112.4,
-              "fg_pct": 47.9,
-              "opp_fg_pct": 46.2,
-              "fg3_pct": 36.2,
-              "fg3m": 13.9,
-              "fg3a": 38.5,
-              "opp_fg3_pct": 36.0,
-              "ft_pct": 77.9,
-              "fta": 28.2,
-              "ts_pct": 60.2,
+              "gp": 31,
+              "rec": "11-20",
+              "home": "6-9",
+              "away": "5-11",
+              "l10": "4-6",
+              "ppg": 108.9,
+              "oppg": 115.1,
+              "fg_pct": 45.7,
+              "opp_fg_pct": 46.0,
+              "fg3_pct": 35.0,
+              "fg3m": 11.5,
+              "fg3a": 33.0,
+              "opp_fg3_pct": 36.5,
+              "ft_pct": 78.2,
+              "fta": 24.7,
+              "ts_pct": 56.6,
               "ast": 24.5,
-              "stl": 10.2,
-              "reb": 41.8,
-              "oreb": 11.8,
-              "dreb": 30.0,
-              "tov": 16.2,
-              "blk": 5.7,
-              "pf": 21.6,
-              "pace": 101.8,
-              "net": 4.7,
-              "ats": "19-11-0",
-              "ats_home": "6-8-0",
-              "ats_away": "13-3-0",
+              "stl": 7.2,
+              "reb": 42.4,
+              "oreb": 10.2,
+              "dreb": 32.2,
+              "tov": 14.3,
+              "blk": 6.0,
+              "pf": 20.5,
+              "pace": 100.7,
+              "net": -6.2,
+              "ats": "15-16-0",
+              "ats_home": "7-8-0",
+              "ats_away": "8-8-0",
               "ats_l10": "6-4-0",
-              "ou": "17-13-0",
+              "ou": "13-18-0",
+              "ou_l10": "5-5-0"
+            },
+            "rk": {
+              "ppg": 26,
+              "oppg": 22,
+              "fg_pct": 16,
+              "opp_fg_pct": 11,
+              "fg3_pct": 21,
+              "fg3m": 25,
+              "fg3a": 27,
+              "opp_fg3_pct": 23,
+              "ft_pct": 16,
+              "fta": 13,
+              "ts_pct": 22,
+              "ast": 25,
+              "stl": 27,
+              "reb": 21,
+              "oreb": 27,
+              "dreb": 10,
+              "tov": 10,
+              "blk": 2,
+              "pf": 8,
+              "pace": 18,
+              "net": 26
+            },
+            "pace": 100.8,
+            "allow100": {
+              "PTS": 113.0,
+              "REB": 44.9,
+              "AST": 27.8,
+              "3PM": 13.6
+            },
+            "allow_rk": {
+              "PTS": 6,
+              "REB": 3,
+              "AST": 1,
+              "3PM": 8
+            },
+            "out": []
+          }
+        },
+        "exp_pace": 101.8,
+        "home_spread": null,
+        "lg": {
+          "pace": 101.1,
+          "PTS": 111.2,
+          "REB": 42.9,
+          "AST": 26.0,
+          "3PM": 13.2
+        },
+        "seed": {
+          "POR": {
+            "conf": "W",
+            "seed": 8,
+            "rec": "17-13"
+          },
+          "WAS": {
+            "conf": "E",
+            "seed": 14,
+            "rec": "11-20"
+          }
+        },
+        "win": {
+          "home": 35.8,
+          "away": 64.2,
+          "src": "model"
+        }
+      },
+      "inj": {
+        "POR": [
+          {
+            "name": "Damian Lillard",
+            "status": "Out"
+          },
+          {
+            "name": "Shaedon Sharpe",
+            "status": "Out"
+          },
+          {
+            "name": "Vit Krejci",
+            "status": "Out"
+          }
+        ],
+        "WAS": [
+          {
+            "name": "Anthony Davis",
+            "status": "Day-To-Day"
+          },
+          {
+            "name": "Jamir Watkins",
+            "status": "Out"
+          },
+          {
+            "name": "Justin Champagnie",
+            "status": "Out"
+          },
+          {
+            "name": "Kyshawn George",
+            "status": "Day-To-Day"
+          },
+          {
+            "name": "Tristan Vukcevic",
+            "status": "Out"
+          }
+        ]
+      }
+    },
+    {
+      "away": "Charlotte Hornets",
+      "home": "Atlanta Hawks",
+      "tip_utc": "2026-12-26T20:30:00Z",
+      "mx": {
+        "teams": {
+          "CHA": {
+            "v": {
+              "gp": 29,
+              "rec": "11-18",
+              "home": "8-9",
+              "away": "3-9",
+              "l10": "6-4",
+              "ppg": 104.8,
+              "oppg": 108.7,
+              "fg_pct": 42.6,
+              "opp_fg_pct": 46.9,
+              "fg3_pct": 34.3,
+              "fg3m": 14.7,
+              "fg3a": 42.8,
+              "opp_fg3_pct": 38.5,
+              "ft_pct": 81.7,
+              "fta": 20.3,
+              "ts_pct": 55.1,
+              "ast": 22.9,
+              "stl": 7.0,
+              "reb": 45.7,
+              "oreb": 14.6,
+              "dreb": 31.1,
+              "tov": 17.1,
+              "blk": 4.7,
+              "pf": 20.7,
+              "pace": 97.0,
+              "net": -3.9,
+              "ats": "14-15-0",
+              "ats_home": "8-9-0",
+              "ats_away": "6-6-0",
+              "ats_l10": "7-3-0",
+              "ou": "14-15-0",
+              "ou_l10": "5-5-0"
+            },
+            "rk": {
+              "ppg": 30,
+              "oppg": 6,
+              "fg_pct": 30,
+              "opp_fg_pct": 21,
+              "fg3_pct": 22,
+              "fg3m": 6,
+              "fg3a": 3,
+              "opp_fg3_pct": 30,
+              "ft_pct": 2,
+              "fta": 29,
+              "ts_pct": 29,
+              "ast": 29,
+              "stl": 29,
+              "reb": 4,
+              "oreb": 1,
+              "dreb": 18,
+              "tov": 28,
+              "blk": 17,
+              "pf": 10,
+              "pace": 30,
+              "net": 23
+            },
+            "pace": 98.1,
+            "allow100": {
+              "PTS": 112.2,
+              "REB": 41.4,
+              "AST": 26.0,
+              "3PM": 13.9
+            },
+            "allow_rk": {
+              "PTS": 12,
+              "REB": 28,
+              "AST": 18,
+              "3PM": 5
+            },
+            "out": []
+          },
+          "ATL": {
+            "v": {
+              "gp": 29,
+              "rec": "18-11",
+              "home": "8-6",
+              "away": "10-5",
+              "l10": "5-5",
+              "ppg": 114.2,
+              "oppg": 111.4,
+              "fg_pct": 45.0,
+              "opp_fg_pct": 46.5,
+              "fg3_pct": 33.5,
+              "fg3m": 14.1,
+              "fg3a": 42.1,
+              "opp_fg3_pct": 33.6,
+              "ft_pct": 78.4,
+              "fta": 21.3,
+              "ts_pct": 56.0,
+              "ast": 29.2,
+              "stl": 9.5,
+              "reb": 45.2,
+              "oreb": 13.2,
+              "dreb": 32.0,
+              "tov": 14.8,
+              "blk": 3.8,
+              "pf": 20.7,
+              "pace": 103.3,
+              "net": 2.8,
+              "ats": "14-15-0",
+              "ats_home": "6-8-0",
+              "ats_away": "8-7-0",
+              "ats_l10": "5-5-0",
+              "ou": "15-14-0",
               "ou_l10": "6-4-0"
             },
             "rk": {
-              "ppg": 3,
-              "oppg": 14,
+              "ppg": 10,
+              "oppg": 12,
+              "fg_pct": 22,
+              "opp_fg_pct": 17,
+              "fg3_pct": 29,
+              "fg3m": 13,
+              "fg3a": 5,
+              "opp_fg3_pct": 3,
+              "ft_pct": 13,
+              "fta": 27,
+              "ts_pct": 25,
+              "ast": 1,
+              "stl": 4,
+              "reb": 7,
+              "oreb": 3,
+              "dreb": 14,
+              "tov": 14,
+              "blk": 28,
+              "pf": 10,
+              "pace": 4,
+              "net": 8
+            },
+            "pace": 102.7,
+            "allow100": {
+              "PTS": 109.3,
+              "REB": 43.0,
+              "AST": 26.1,
+              "3PM": 12.5
+            },
+            "allow_rk": {
+              "PTS": 26,
+              "REB": 15,
+              "AST": 17,
+              "3PM": 25
+            },
+            "out": []
+          }
+        },
+        "exp_pace": 99.6,
+        "home_spread": null,
+        "lg": {
+          "pace": 101.1,
+          "PTS": 111.2,
+          "REB": 42.9,
+          "AST": 26.0,
+          "3PM": 13.2
+        },
+        "seed": {
+          "CHA": {
+            "conf": "E",
+            "seed": 12,
+            "rec": "11-18"
+          },
+          "ATL": {
+            "conf": "E",
+            "seed": 4,
+            "rec": "18-11"
+          }
+        },
+        "win": {
+          "home": 71.2,
+          "away": 28.8,
+          "src": "model"
+        }
+      },
+      "inj": {
+        "CHA": [
+          {
+            "name": "Coby White",
+            "status": "Out"
+          },
+          {
+            "name": "Grayson Allen",
+            "status": "Day-To-Day"
+          },
+          {
+            "name": "Kon Knueppel",
+            "status": "Out"
+          },
+          {
+            "name": "Moussa Diabate",
+            "status": "Out"
+          }
+        ],
+        "ATL": [
+          {
+            "name": "Aaron Wiggins",
+            "status": "Out"
+          },
+          {
+            "name": "Asa Newell",
+            "status": "Out"
+          },
+          {
+            "name": "CJ McCollum",
+            "status": "Out"
+          },
+          {
+            "name": "Henri Veesaar",
+            "status": "Out"
+          },
+          {
+            "name": "Jalen Johnson",
+            "status": "Out"
+          },
+          {
+            "name": "Mouhamed Gueye",
+            "status": "Out"
+          }
+        ]
+      }
+    },
+    {
+      "away": "Indiana Pacers",
+      "home": "Utah Jazz",
+      "tip_utc": "2026-12-26T22:00:00Z",
+      "mx": {
+        "teams": {
+          "IND": {
+            "v": {
+              "gp": 30,
+              "rec": "13-17",
+              "home": "6-8",
+              "away": "7-9",
+              "l10": "7-3",
+              "ppg": 113.8,
+              "oppg": 112.7,
+              "fg_pct": 47.6,
+              "opp_fg_pct": 46.0,
+              "fg3_pct": 35.5,
+              "fg3m": 12.4,
+              "fg3a": 34.8,
+              "opp_fg3_pct": 35.8,
+              "ft_pct": 77.4,
+              "fta": 23.4,
+              "ts_pct": 58.1,
+              "ast": 28.1,
+              "stl": 7.7,
+              "reb": 42.6,
+              "oreb": 10.4,
+              "dreb": 32.2,
+              "tov": 13.8,
+              "blk": 4.3,
+              "pf": 19.0,
+              "pace": 101.7,
+              "net": 1.1,
+              "ats": "18-12-0",
+              "ats_home": "8-6-0",
+              "ats_away": "10-6-0",
+              "ats_l10": "8-2-0",
+              "ou": "13-17-0",
+              "ou_l10": "5-5-0"
+            },
+            "rk": {
+              "ppg": 12,
+              "oppg": 16,
               "fg_pct": 4,
-              "opp_fg_pct": 14,
-              "fg3_pct": 10,
-              "fg3m": 14,
-              "fg3a": 14,
-              "opp_fg3_pct": 19,
-              "ft_pct": 20,
-              "fta": 3,
-              "ts_pct": 2,
-              "ast": 25,
-              "stl": 1,
-              "reb": 23,
-              "oreb": 16,
-              "dreb": 27,
-              "tov": 22,
-              "blk": 3,
-              "pf": 19,
+              "opp_fg_pct": 11,
+              "fg3_pct": 16,
+              "fg3m": 21,
+              "fg3a": 21,
+              "opp_fg3_pct": 16,
+              "ft_pct": 21,
+              "fta": 18,
+              "ts_pct": 9,
+              "ast": 7,
+              "stl": 19,
+              "reb": 20,
+              "oreb": 26,
+              "dreb": 10,
+              "tov": 6,
+              "blk": 23,
+              "pf": 3,
               "pace": 11,
-              "net": 6
+              "net": 14
             },
             "pace": 101.6,
             "allow100": {
               "PTS": 110.6,
-              "REB": 41.9,
-              "AST": 26.8,
+              "REB": 43.4,
+              "AST": 25.4,
               "3PM": 13.4
             },
             "allow_rk": {
               "PTS": 20,
-              "REB": 24,
-              "AST": 7,
+              "REB": 11,
+              "AST": 22,
+              "3PM": 14
+            },
+            "out": []
+          },
+          "UTA": {
+            "v": {
+              "gp": 31,
+              "rec": "8-23",
+              "home": "3-12",
+              "away": "5-11",
+              "l10": "4-6",
+              "ppg": 111.4,
+              "oppg": 117.3,
+              "fg_pct": 46.3,
+              "opp_fg_pct": 46.1,
+              "fg3_pct": 35.5,
+              "fg3m": 13.3,
+              "fg3a": 37.4,
+              "opp_fg3_pct": 35.8,
+              "ft_pct": 75.5,
+              "fta": 24.9,
+              "ts_pct": 57.7,
+              "ast": 26.8,
+              "stl": 7.7,
+              "reb": 43.5,
+              "oreb": 10.9,
+              "dreb": 32.6,
+              "tov": 17.4,
+              "blk": 5.0,
+              "pf": 22.6,
+              "pace": 103.0,
+              "net": -6.0,
+              "ats": "15-16-0",
+              "ats_home": "7-8-0",
+              "ats_away": "8-8-0",
+              "ats_l10": "7-3-0",
+              "ou": "15-16-0",
+              "ou_l10": "8-2-0"
+            },
+            "rk": {
+              "ppg": 19,
+              "oppg": 26,
+              "fg_pct": 14,
+              "opp_fg_pct": 13,
+              "fg3_pct": 16,
+              "fg3m": 18,
+              "fg3a": 15,
+              "opp_fg3_pct": 16,
+              "ft_pct": 27,
+              "fta": 11,
+              "ts_pct": 15,
+              "ast": 13,
+              "stl": 19,
+              "reb": 14,
+              "oreb": 24,
+              "dreb": 6,
+              "tov": 29,
+              "blk": 13,
+              "pf": 25,
+              "pace": 5,
+              "net": 25
+            },
+            "pace": 102.6,
+            "allow100": {
+              "PTS": 113.0,
+              "REB": 42.5,
+              "AST": 25.3,
+              "3PM": 13.1
+            },
+            "allow_rk": {
+              "PTS": 7,
+              "REB": 20,
+              "AST": 23,
+              "3PM": 18
+            },
+            "out": []
+          }
+        },
+        "exp_pace": 103.0,
+        "home_spread": null,
+        "lg": {
+          "pace": 101.1,
+          "PTS": 111.2,
+          "REB": 42.9,
+          "AST": 26.0,
+          "3PM": 13.2
+        },
+        "seed": {
+          "IND": {
+            "conf": "E",
+            "seed": 9,
+            "rec": "13-17"
+          },
+          "UTA": {
+            "conf": "W",
+            "seed": 12,
+            "rec": "8-23"
+          }
+        },
+        "win": {
+          "home": 39.4,
+          "away": 60.6,
+          "src": "model"
+        }
+      },
+      "inj": {
+        "IND": [
+          {
+            "name": "Ben Sheppard",
+            "status": "Out"
+          },
+          {
+            "name": "Quenton Jackson",
+            "status": "Out"
+          },
+          {
+            "name": "Tyrese Haliburton",
+            "status": "Out"
+          }
+        ],
+        "UTA": [
+          {
+            "name": "Darryn Peterson",
+            "status": "Out"
+          },
+          {
+            "name": "Josh Green",
+            "status": "Out"
+          },
+          {
+            "name": "Jusuf Nurkic",
+            "status": "Day-To-Day"
+          },
+          {
+            "name": "Lauri Markkanen",
+            "status": "Day-To-Day"
+          }
+        ]
+      }
+    },
+    {
+      "away": "New Orleans Pelicans",
+      "home": "Brooklyn Nets",
+      "tip_utc": "2026-12-26T23:00:00Z",
+      "mx": {
+        "teams": {
+          "NOP": {
+            "v": {
+              "gp": 32,
+              "rec": "8-24",
+              "home": "4-15",
+              "away": "4-9",
+              "l10": "1-9",
+              "ppg": 112.3,
+              "oppg": 118.6,
+              "fg_pct": 44.6,
+              "opp_fg_pct": 47.4,
+              "fg3_pct": 33.5,
+              "fg3m": 10.3,
+              "fg3a": 30.7,
+              "opp_fg3_pct": 34.8,
+              "ft_pct": 79.7,
+              "fta": 29.6,
+              "ts_pct": 55.6,
+              "ast": 22.9,
+              "stl": 9.6,
+              "reb": 42.9,
+              "oreb": 12.0,
+              "dreb": 30.9,
+              "tov": 15.1,
+              "blk": 5.2,
+              "pf": 22.9,
+              "pace": 103.9,
+              "net": -6.3,
+              "ats": "16-16-0",
+              "ats_home": "8-11-0",
+              "ats_away": "8-5-0",
+              "ats_l10": "4-6-0",
+              "ou": "18-14-0",
+              "ou_l10": "6-4-0"
+            },
+            "rk": {
+              "ppg": 17,
+              "oppg": 27,
+              "fg_pct": 27,
+              "opp_fg_pct": 26,
+              "fg3_pct": 29,
+              "fg3m": 30,
+              "fg3a": 30,
+              "opp_fg3_pct": 9,
+              "ft_pct": 5,
+              "fta": 1,
+              "ts_pct": 27,
+              "ast": 29,
+              "stl": 2,
+              "reb": 17,
+              "oreb": 15,
+              "dreb": 20,
+              "tov": 16,
+              "blk": 10,
+              "pf": 27,
+              "pace": 3,
+              "net": 27
+            },
+            "pace": 103.2,
+            "allow100": {
+              "PTS": 113.3,
+              "REB": 44.1,
+              "AST": 26.3,
+              "3PM": 13.2
+            },
+            "allow_rk": {
+              "PTS": 4,
+              "REB": 6,
+              "AST": 12,
+              "3PM": 17
+            },
+            "out": []
+          },
+          "BKN": {
+            "v": {
+              "gp": 30,
+              "rec": "11-19",
+              "home": "4-11",
+              "away": "7-8",
+              "l10": "6-4",
+              "ppg": 109.8,
+              "oppg": 114.2,
+              "fg_pct": 44.7,
+              "opp_fg_pct": 46.8,
+              "fg3_pct": 36.9,
+              "fg3m": 15.3,
+              "fg3a": 41.4,
+              "opp_fg3_pct": 35.8,
+              "ft_pct": 78.4,
+              "fta": 25.0,
+              "ts_pct": 57.9,
+              "ast": 24.9,
+              "stl": 8.1,
+              "reb": 41.9,
+              "oreb": 11.4,
+              "dreb": 30.5,
+              "tov": 17.4,
+              "blk": 4.4,
+              "pf": 25.0,
+              "pace": 100.5,
+              "net": -4.3,
+              "ats": "18-12-0",
+              "ats_home": "7-8-0",
+              "ats_away": "11-4-0",
+              "ats_l10": "7-3-0",
+              "ou": "17-13-0",
+              "ou_l10": "5-5-0"
+            },
+            "rk": {
+              "ppg": 23,
+              "oppg": 20,
+              "fg_pct": 26,
+              "opp_fg_pct": 18,
+              "fg3_pct": 6,
+              "fg3m": 2,
+              "fg3a": 7,
+              "opp_fg3_pct": 16,
+              "ft_pct": 13,
+              "fta": 9,
+              "ts_pct": 11,
+              "ast": 23,
+              "stl": 12,
+              "reb": 23,
+              "oreb": 20,
+              "dreb": 24,
+              "tov": 29,
+              "blk": 20,
+              "pf": 30,
+              "pace": 20,
+              "net": 24
+            },
+            "pace": 100.6,
+            "allow100": {
+              "PTS": 113.1,
+              "REB": 41.5,
+              "AST": 26.3,
+              "3PM": 13.4
+            },
+            "allow_rk": {
+              "PTS": 5,
+              "REB": 27,
+              "AST": 13,
               "3PM": 12
             },
             "out": []
           }
         },
-        "exp_pace": 100.6,
+        "exp_pace": 102.7,
         "home_spread": null,
         "lg": {
-          "pace": 101.2,
-          "PTS": 111.3,
+          "pace": 101.1,
+          "PTS": 111.2,
           "REB": 42.9,
           "AST": 26.0,
           "3PM": 13.2
         },
         "seed": {
-          "PHI": {
-            "conf": "E",
-            "seed": 3,
-            "rec": "19-11"
-          },
-          "LAL": {
+          "NOP": {
             "conf": "W",
-            "seed": 2,
-            "rec": "23-7"
+            "seed": 13,
+            "rec": "8-24"
+          },
+          "BKN": {
+            "conf": "E",
+            "seed": 13,
+            "rec": "11-19"
           }
         },
         "win": {
-          "home": 71.5,
-          "away": 28.5,
+          "home": 61.3,
+          "away": 38.7,
           "src": "model"
         }
       },
       "inj": {
-        "PHI": [
+        "NOP": [
           {
-            "name": "Adem Bona",
-            "status": "Day-To-Day"
-          },
-          {
-            "name": "Ariel Hukporti",
+            "name": "Bennedict Mathurin",
             "status": "Out"
           },
           {
-            "name": "Joel Embiid",
+            "name": "Karlo Matkovic",
             "status": "Out"
-          },
-          {
-            "name": "LeBron James",
-            "status": "Day-To-Day"
           }
         ],
-        "LAL": [
+        "BKN": [
           {
-            "name": "Luka Doncic",
+            "name": "Nolan Traore",
             "status": "Out"
           }
         ]
       }
     },
     {
-      "away": "Oklahoma City Thunder",
-      "home": "Minnesota Timberwolves",
-      "tip_utc": "2026-12-26T01:00:00Z",
+      "away": "Toronto Raptors",
+      "home": "Orlando Magic",
+      "tip_utc": "2026-12-27T00:00:00Z",
       "mx": {
         "teams": {
-          "OKC": {
+          "TOR": {
             "v": {
               "gp": 30,
-              "rec": "16-14",
-              "home": "8-5",
-              "away": "8-9",
-              "l10": "6-4",
-              "ppg": 113.2,
-              "oppg": 110.8,
-              "fg_pct": 46.9,
-              "opp_fg_pct": 44.2,
-              "fg3_pct": 36.0,
-              "fg3m": 11.5,
-              "fg3a": 32.0,
-              "opp_fg3_pct": 36.3,
-              "ft_pct": 78.2,
-              "fta": 21.6,
-              "ts_pct": 56.7,
-              "ast": 23.5,
-              "stl": 7.7,
-              "reb": 44.7,
-              "oreb": 12.1,
-              "dreb": 32.6,
-              "tov": 12.6,
-              "blk": 4.9,
-              "pf": 19.0,
-              "pace": 100.2,
-              "net": 2.4,
-              "ats": "12-18-0",
-              "ats_home": "5-8-0",
-              "ats_away": "7-10-0",
-              "ats_l10": "4-6-0",
-              "ou": "18-12-0",
-              "ou_l10": "7-3-0"
+              "rec": "12-18",
+              "home": "7-8",
+              "away": "5-10",
+              "l10": "4-6",
+              "ppg": 111.3,
+              "oppg": 112.4,
+              "fg_pct": 45.5,
+              "opp_fg_pct": 48.4,
+              "fg3_pct": 33.8,
+              "fg3m": 11.3,
+              "fg3a": 33.4,
+              "opp_fg3_pct": 37.8,
+              "ft_pct": 75.4,
+              "fta": 25.7,
+              "ts_pct": 55.7,
+              "ast": 27.6,
+              "stl": 9.2,
+              "reb": 40.8,
+              "oreb": 13.2,
+              "dreb": 27.6,
+              "tov": 13.5,
+              "blk": 4.3,
+              "pf": 23.8,
+              "pace": 99.7,
+              "net": -1.1,
+              "ats": "15-15-0",
+              "ats_home": "8-7-0",
+              "ats_away": "7-8-0",
+              "ats_l10": "5-5-0",
+              "ou": "15-15-0",
+              "ou_l10": "5-5-0"
             },
             "rk": {
-              "ppg": 13,
-              "oppg": 11,
-              "fg_pct": 10,
-              "opp_fg_pct": 4,
-              "fg3_pct": 13,
-              "fg3m": 25,
-              "fg3a": 29,
-              "opp_fg3_pct": 21,
-              "ft_pct": 15,
-              "fta": 25,
-              "ts_pct": 20,
-              "ast": 28,
-              "stl": 18,
-              "reb": 9,
-              "oreb": 12,
-              "dreb": 6,
-              "tov": 2,
-              "blk": 15,
-              "pf": 2,
-              "pace": 22,
-              "net": 11
+              "ppg": 20,
+              "oppg": 15,
+              "fg_pct": 19,
+              "opp_fg_pct": 30,
+              "fg3_pct": 27,
+              "fg3m": 28,
+              "fg3a": 25,
+              "opp_fg3_pct": 28,
+              "ft_pct": 28,
+              "fta": 5,
+              "ts_pct": 26,
+              "ast": 9,
+              "stl": 7,
+              "reb": 27,
+              "oreb": 3,
+              "dreb": 30,
+              "tov": 4,
+              "blk": 23,
+              "pf": 29,
+              "pace": 25,
+              "net": 18
             },
-            "pace": 100.4,
+            "pace": 100.1,
             "allow100": {
-              "PTS": 111.0,
-              "REB": 43.8,
-              "AST": 26.1,
-              "3PM": 14.6
+              "PTS": 112.6,
+              "REB": 42.4,
+              "AST": 25.5,
+              "3PM": 12.9
             },
             "allow_rk": {
-              "PTS": 17,
-              "REB": 7,
-              "AST": 16,
-              "3PM": 1
+              "PTS": 10,
+              "REB": 21,
+              "AST": 21,
+              "3PM": 22
             },
             "out": []
           },
-          "MIN": {
+          "ORL": {
             "v": {
-              "gp": 31,
-              "rec": "21-10",
-              "home": "10-7",
-              "away": "11-3",
+              "gp": 29,
+              "rec": "15-14",
+              "home": "3-9",
+              "away": "12-5",
               "l10": "6-4",
-              "ppg": 115.5,
-              "oppg": 108.5,
-              "fg_pct": 48.0,
-              "opp_fg_pct": 44.2,
-              "fg3_pct": 38.3,
-              "fg3m": 13.7,
-              "fg3a": 35.9,
-              "opp_fg3_pct": 34.4,
-              "ft_pct": 67.5,
-              "fta": 25.0,
-              "ts_pct": 58.1,
-              "ast": 25.8,
-              "stl": 8.2,
-              "reb": 46.1,
-              "oreb": 12.8,
-              "dreb": 33.3,
-              "tov": 15.5,
-              "blk": 5.0,
-              "pf": 21.5,
-              "pace": 102.4,
-              "net": 7.1,
-              "ats": "18-13-0",
-              "ats_home": "8-9-0",
-              "ats_away": "10-4-0",
-              "ats_l10": "2-8-0",
-              "ou": "14-17-0",
+              "ppg": 109.6,
+              "oppg": 109.2,
+              "fg_pct": 45.7,
+              "opp_fg_pct": 45.5,
+              "fg3_pct": 36.7,
+              "fg3m": 14.4,
+              "fg3a": 39.2,
+              "opp_fg3_pct": 37.2,
+              "ft_pct": 78.1,
+              "fta": 22.6,
+              "ts_pct": 57.8,
+              "ast": 26.5,
+              "stl": 7.4,
+              "reb": 44.3,
+              "oreb": 11.9,
+              "dreb": 32.4,
+              "tov": 15.6,
+              "blk": 4.3,
+              "pf": 22.2,
+              "pace": 98.8,
+              "net": 0.3,
+              "ats": "14-15-0",
+              "ats_home": "2-10-0",
+              "ats_away": "12-5-0",
+              "ats_l10": "6-4-0",
+              "ou": "14-15-0",
               "ou_l10": "6-4-0"
             },
             "rk": {
-              "ppg": 6,
-              "oppg": 5,
-              "fg_pct": 3,
-              "opp_fg_pct": 4,
-              "fg3_pct": 1,
-              "fg3m": 15,
-              "fg3a": 19,
-              "opp_fg3_pct": 6,
-              "ft_pct": 30,
-              "fta": 9,
-              "ts_pct": 9,
-              "ast": 18,
-              "stl": 12,
-              "reb": 3,
-              "oreb": 8,
-              "dreb": 2,
+              "ppg": 24,
+              "oppg": 9,
+              "fg_pct": 16,
+              "opp_fg_pct": 8,
+              "fg3_pct": 8,
+              "fg3m": 8,
+              "fg3a": 12,
+              "opp_fg3_pct": 25,
+              "ft_pct": 18,
+              "fta": 20,
+              "ts_pct": 14,
+              "ast": 15,
+              "stl": 25,
+              "reb": 11,
+              "oreb": 16,
+              "dreb": 8,
               "tov": 18,
-              "blk": 12,
-              "pf": 18,
-              "pace": 7,
-              "net": 4
+              "blk": 23,
+              "pf": 23,
+              "pace": 28,
+              "net": 15
             },
-            "pace": 102.1,
+            "pace": 99.4,
             "allow100": {
-              "PTS": 107.4,
-              "REB": 41.8,
-              "AST": 24.2,
-              "3PM": 12.1
-            },
-            "allow_rk": {
-              "PTS": 28,
-              "REB": 25,
-              "AST": 29,
-              "3PM": 30
-            },
-            "out": []
-          }
-        },
-        "exp_pace": 101.4,
-        "home_spread": null,
-        "lg": {
-          "pace": 101.2,
-          "PTS": 111.3,
-          "REB": 42.9,
-          "AST": 26.0,
-          "3PM": 13.2
-        },
-        "seed": {
-          "OKC": {
-            "conf": "W",
-            "seed": 9,
-            "rec": "16-14"
-          },
-          "MIN": {
-            "conf": "W",
-            "seed": 4,
-            "rec": "21-10"
-          }
-        },
-        "win": {
-          "home": 67.2,
-          "away": 32.8,
-          "src": "model"
-        }
-      },
-      "inj": {
-        "OKC": [
-          {
-            "name": "Ajay Mitchell",
-            "status": "Out"
-          },
-          {
-            "name": "Cason Wallace",
-            "status": "Out"
-          },
-          {
-            "name": "Chet Holmgren",
-            "status": "Out"
-          },
-          {
-            "name": "Jalen Williams",
-            "status": "Out"
-          },
-          {
-            "name": "Jaylin Williams",
-            "status": "Out"
-          },
-          {
-            "name": "Thomas Sorber",
-            "status": "Out"
-          }
-        ],
-        "MIN": [
-          {
-            "name": "Anthony Edwards",
-            "status": "Out"
-          },
-          {
-            "name": "Bones Hyland",
-            "status": "Out"
-          },
-          {
-            "name": "Donte DiVincenzo",
-            "status": "Out"
-          },
-          {
-            "name": "Joan Beringer",
-            "status": "Out"
-          },
-          {
-            "name": "Jonathan Kuminga",
-            "status": "Day-To-Day"
-          },
-          {
-            "name": "Terrence Shannon Jr.",
-            "status": "Out"
-          }
-        ]
-      }
-    },
-    {
-      "away": "Denver Nuggets",
-      "home": "Golden State Warriors",
-      "tip_utc": "2026-12-26T03:30:00Z",
-      "mx": {
-        "teams": {
-          "DEN": {
-            "v": {
-              "gp": 28,
-              "rec": "16-12",
-              "home": "5-6",
-              "away": "11-6",
-              "l10": "5-5",
-              "ppg": 116.1,
-              "oppg": 114.9,
-              "fg_pct": 48.6,
-              "opp_fg_pct": 46.5,
-              "fg3_pct": 35.5,
-              "fg3m": 11.5,
-              "fg3a": 32.5,
-              "opp_fg3_pct": 36.0,
-              "ft_pct": 81.9,
-              "fta": 25.3,
-              "ts_pct": 59.6,
-              "ast": 28.2,
-              "stl": 9.1,
-              "reb": 41.5,
-              "oreb": 9.4,
-              "dreb": 32.1,
-              "tov": 13.6,
-              "blk": 4.4,
-              "pf": 20.3,
-              "pace": 102.1,
-              "net": 1.2,
-              "ats": "12-16-0",
-              "ats_home": "3-8-0",
-              "ats_away": "9-8-0",
-              "ats_l10": "4-6-0",
-              "ou": "11-17-0",
-              "ou_l10": "4-6-0"
-            },
-            "rk": {
-              "ppg": 4,
-              "oppg": 21,
-              "fg_pct": 2,
-              "opp_fg_pct": 16,
-              "fg3_pct": 16,
-              "fg3m": 25,
-              "fg3a": 28,
-              "opp_fg3_pct": 19,
-              "ft_pct": 2,
-              "fta": 7,
-              "ts_pct": 3,
-              "ast": 6,
-              "stl": 7,
-              "reb": 25,
-              "oreb": 30,
-              "dreb": 12,
-              "tov": 5,
-              "blk": 19,
-              "pf": 7,
-              "pace": 8,
-              "net": 14
-            },
-            "pace": 101.8,
-            "allow100": {
-              "PTS": 111.9,
-              "REB": 43.1,
-              "AST": 27.0,
+              "PTS": 110.6,
+              "REB": 41.3,
+              "AST": 26.4,
               "3PM": 13.6
             },
             "allow_rk": {
-              "PTS": 15,
-              "REB": 12,
-              "AST": 5,
-              "3PM": 9
-            },
-            "out": []
-          },
-          "GSW": {
-            "v": {
-              "gp": 30,
-              "rec": "15-15",
-              "home": "10-3",
-              "away": "5-12",
-              "l10": "4-6",
-              "ppg": 113.2,
-              "oppg": 113.7,
-              "fg_pct": 45.5,
-              "opp_fg_pct": 46.9,
-              "fg3_pct": 36.0,
-              "fg3m": 15.0,
-              "fg3a": 41.7,
-              "opp_fg3_pct": 35.7,
-              "ft_pct": 79.6,
-              "fta": 23.5,
-              "ts_pct": 58.0,
-              "ast": 28.4,
-              "stl": 8.1,
-              "reb": 43.7,
-              "oreb": 13.0,
-              "dreb": 30.7,
-              "tov": 16.6,
-              "blk": 5.1,
-              "pf": 20.8,
-              "pace": 101.2,
-              "net": -0.5,
-              "ats": "13-17-0",
-              "ats_home": "8-5-0",
-              "ats_away": "5-12-0",
-              "ats_l10": "3-7-0",
-              "ou": "14-16-0",
-              "ou_l10": "6-4-0"
-            },
-            "rk": {
-              "ppg": 13,
-              "oppg": 19,
-              "fg_pct": 19,
-              "opp_fg_pct": 21,
-              "fg3_pct": 13,
-              "fg3m": 4,
-              "fg3a": 6,
-              "opp_fg3_pct": 14,
-              "ft_pct": 6,
-              "fta": 17,
-              "ts_pct": 11,
-              "ast": 4,
-              "stl": 13,
-              "reb": 13,
-              "oreb": 6,
-              "dreb": 21,
-              "tov": 27,
-              "blk": 11,
-              "pf": 12,
-              "pace": 15,
-              "net": 17
-            },
-            "pace": 101.2,
-            "allow100": {
-              "PTS": 112.0,
-              "REB": 42.1,
-              "AST": 27.6,
-              "3PM": 13.5
-            },
-            "allow_rk": {
-              "PTS": 13,
-              "REB": 23,
-              "AST": 2,
-              "3PM": 10
+              "PTS": 21,
+              "REB": 29,
+              "AST": 9,
+              "3PM": 7
             },
             "out": []
           }
         },
-        "exp_pace": 101.9,
+        "exp_pace": 98.3,
         "home_spread": null,
         "lg": {
-          "pace": 101.2,
-          "PTS": 111.3,
+          "pace": 101.1,
+          "PTS": 111.2,
           "REB": 42.9,
           "AST": 26.0,
           "3PM": 13.2
         },
         "seed": {
-          "DEN": {
-            "conf": "W",
-            "seed": 7,
-            "rec": "16-12"
+          "TOR": {
+            "conf": "E",
+            "seed": 11,
+            "rec": "12-18"
           },
-          "GSW": {
-            "conf": "W",
-            "seed": 10,
-            "rec": "15-15"
+          "ORL": {
+            "conf": "E",
+            "seed": 6,
+            "rec": "15-14"
           }
         },
         "win": {
-          "home": 52.4,
-          "away": 47.6,
+          "home": 59.6,
+          "away": 40.4,
           "src": "model"
         }
       },
       "inj": {
-        "DEN": [
+        "TOR": [
           {
-            "name": "DeMar DeRozan",
+            "name": "Jakob Poeltl",
             "status": "Out"
           },
           {
-            "name": "Spencer Jones",
+            "name": "Jamison Battle",
+            "status": "Day-To-Day"
+          },
+          {
+            "name": "Kawhi Leonard",
             "status": "Out"
           },
           {
-            "name": "Trevon Brazile",
+            "name": "Scottie Barnes",
+            "status": "Out"
+          },
+          {
+            "name": "Trayce Jackson-Davis",
             "status": "Out"
           }
         ],
-        "GSW": [
+        "ORL": [
           {
-            "name": "De'Anthony Melton",
+            "name": "Franz Wagner",
             "status": "Out"
           },
           {
-            "name": "Draymond Green",
+            "name": "Goga Bitadze",
             "status": "Out"
           },
           {
-            "name": "Jimmy Butler III",
+            "name": "Izaiyah Nelson",
             "status": "Out"
           },
           {
-            "name": "Kristaps Porzingis",
-            "status": "Out"
-          },
-          {
-            "name": "Moses Moody",
-            "status": "Out"
-          },
-          {
-            "name": "Stephen Curry",
+            "name": "Jase Richardson",
             "status": "Day-To-Day"
+          },
+          {
+            "name": "Jonathan Isaac",
+            "status": "Out"
+          },
+          {
+            "name": "Noah Penda",
+            "status": "Out"
+          },
+          {
+            "name": "Paolo Banchero",
+            "status": "Out"
+          }
+        ]
+      }
+    },
+    {
+      "away": "Detroit Pistons",
+      "home": "Chicago Bulls",
+      "tip_utc": "2026-12-27T01:00:00Z",
+      "mx": {
+        "teams": {
+          "DET": {
+            "v": {
+              "gp": 30,
+              "rec": "17-13",
+              "home": "7-7",
+              "away": "10-6",
+              "l10": "4-6",
+              "ppg": 111.3,
+              "oppg": 108.3,
+              "fg_pct": 46.4,
+              "opp_fg_pct": 45.6,
+              "fg3_pct": 36.9,
+              "fg3m": 13.6,
+              "fg3a": 36.8,
+              "opp_fg3_pct": 34.5,
+              "ft_pct": 78.0,
+              "fta": 22.8,
+              "ts_pct": 57.9,
+              "ast": 27.9,
+              "stl": 9.3,
+              "reb": 40.5,
+              "oreb": 11.0,
+              "dreb": 29.5,
+              "tov": 14.0,
+              "blk": 5.4,
+              "pf": 21.9,
+              "pace": 99.4,
+              "net": 2.9,
+              "ats": "17-13-0",
+              "ats_home": "7-7-0",
+              "ats_away": "10-6-0",
+              "ats_l10": "5-5-0",
+              "ou": "17-13-0",
+              "ou_l10": "8-2-0"
+            },
+            "rk": {
+              "ppg": 20,
+              "oppg": 4,
+              "fg_pct": 12,
+              "opp_fg_pct": 10,
+              "fg3_pct": 6,
+              "fg3m": 17,
+              "fg3a": 17,
+              "opp_fg3_pct": 8,
+              "ft_pct": 19,
+              "fta": 19,
+              "ts_pct": 11,
+              "ast": 8,
+              "stl": 5,
+              "reb": 29,
+              "oreb": 23,
+              "dreb": 29,
+              "tov": 8,
+              "blk": 5,
+              "pf": 21,
+              "pace": 27,
+              "net": 7
+            },
+            "pace": 99.9,
+            "allow100": {
+              "PTS": 109.5,
+              "REB": 44.7,
+              "AST": 24.8,
+              "3PM": 12.3
+            },
+            "allow_rk": {
+              "PTS": 24,
+              "REB": 4,
+              "AST": 28,
+              "3PM": 29
+            },
+            "out": []
+          },
+          "CHI": {
+            "v": {
+              "gp": 30,
+              "rec": "13-17",
+              "home": "6-9",
+              "away": "7-8",
+              "l10": "5-5",
+              "ppg": 115.9,
+              "oppg": 118.9,
+              "fg_pct": 46.4,
+              "opp_fg_pct": 47.4,
+              "fg3_pct": 35.7,
+              "fg3m": 14.4,
+              "fg3a": 40.2,
+              "opp_fg3_pct": 35.5,
+              "ft_pct": 78.8,
+              "fta": 24.1,
+              "ts_pct": 58.2,
+              "ast": 28.4,
+              "stl": 8.1,
+              "reb": 42.7,
+              "oreb": 11.6,
+              "dreb": 31.1,
+              "tov": 16.0,
+              "blk": 5.3,
+              "pf": 22.3,
+              "pace": 104.3,
+              "net": -3.0,
+              "ats": "20-10-0",
+              "ats_home": "11-4-0",
+              "ats_away": "9-6-0",
+              "ats_l10": "7-3-0",
+              "ou": "12-18-0",
+              "ou_l10": "4-6-0"
+            },
+            "rk": {
+              "ppg": 5,
+              "oppg": 29,
+              "fg_pct": 12,
+              "opp_fg_pct": 26,
+              "fg3_pct": 15,
+              "fg3m": 8,
+              "fg3a": 9,
+              "opp_fg3_pct": 13,
+              "ft_pct": 11,
+              "fta": 16,
+              "ts_pct": 8,
+              "ast": 4,
+              "stl": 12,
+              "reb": 18,
+              "oreb": 17,
+              "dreb": 18,
+              "tov": 21,
+              "blk": 8,
+              "pf": 24,
+              "pace": 1,
+              "net": 22
+            },
+            "pace": 103.5,
+            "allow100": {
+              "PTS": 112.8,
+              "REB": 42.7,
+              "AST": 26.3,
+              "3PM": 12.4
+            },
+            "allow_rk": {
+              "PTS": 9,
+              "REB": 18,
+              "AST": 14,
+              "3PM": 28
+            },
+            "out": []
+          }
+        },
+        "exp_pace": 102.2,
+        "home_spread": null,
+        "lg": {
+          "pace": 101.1,
+          "PTS": 111.2,
+          "REB": 42.9,
+          "AST": 26.0,
+          "3PM": 13.2
+        },
+        "seed": {
+          "DET": {
+            "conf": "E",
+            "seed": 5,
+            "rec": "17-13"
+          },
+          "CHI": {
+            "conf": "E",
+            "seed": 10,
+            "rec": "13-17"
+          }
+        },
+        "win": {
+          "home": 42.3,
+          "away": 57.7,
+          "src": "model"
+        }
+      },
+      "inj": {
+        "DET": [
+          {
+            "name": "Cade Cunningham",
+            "status": "Out"
+          },
+          {
+            "name": "Jalen Duren",
+            "status": "Out"
+          },
+          {
+            "name": "Taurean Prince",
+            "status": "Out"
+          }
+        ],
+        "CHI": [
+          {
+            "name": "Caleb Wilson",
+            "status": "Out"
+          },
+          {
+            "name": "Jalen Smith",
+            "status": "Out"
+          },
+          {
+            "name": "Noa Essengue",
+            "status": "Day-To-Day"
+          },
+          {
+            "name": "Patrick Williams",
+            "status": "Day-To-Day"
+          }
+        ]
+      }
+    },
+    {
+      "away": "Phoenix Suns",
+      "home": "Dallas Mavericks",
+      "tip_utc": "2026-12-27T01:00:00Z",
+      "mx": {
+        "teams": {
+          "PHX": {
+            "v": {
+              "gp": 30,
+              "rec": "15-15",
+              "home": "7-9",
+              "away": "8-6",
+              "l10": "6-4",
+              "ppg": 112.0,
+              "oppg": 113.6,
+              "fg_pct": 46.9,
+              "opp_fg_pct": 46.8,
+              "fg3_pct": 36.1,
+              "fg3m": 12.4,
+              "fg3a": 34.3,
+              "opp_fg3_pct": 37.4,
+              "ft_pct": 78.2,
+              "fta": 22.4,
+              "ts_pct": 57.5,
+              "ast": 25.2,
+              "stl": 7.8,
+              "reb": 41.2,
+              "oreb": 11.5,
+              "dreb": 29.7,
+              "tov": 14.2,
+              "blk": 3.7,
+              "pf": 20.9,
+              "pace": 100.3,
+              "net": -1.6,
+              "ats": "12-18-0",
+              "ats_home": "5-11-0",
+              "ats_away": "7-7-0",
+              "ats_l10": "5-5-0",
+              "ou": "16-14-0",
+              "ou_l10": "7-3-0"
+            },
+            "rk": {
+              "ppg": 18,
+              "oppg": 18,
+              "fg_pct": 9,
+              "opp_fg_pct": 18,
+              "fg3_pct": 10,
+              "fg3m": 21,
+              "fg3a": 22,
+              "opp_fg3_pct": 26,
+              "ft_pct": 16,
+              "fta": 22,
+              "ts_pct": 16,
+              "ast": 22,
+              "stl": 17,
+              "reb": 26,
+              "oreb": 18,
+              "dreb": 28,
+              "tov": 9,
+              "blk": 29,
+              "pf": 13,
+              "pace": 21,
+              "net": 21
+            },
+            "pace": 100.5,
+            "allow100": {
+              "PTS": 112.4,
+              "REB": 43.5,
+              "AST": 25.9,
+              "3PM": 13.2
+            },
+            "allow_rk": {
+              "PTS": 11,
+              "REB": 8,
+              "AST": 19,
+              "3PM": 16
+            },
+            "out": []
+          },
+          "DAL": {
+            "v": {
+              "gp": 29,
+              "rec": "18-11",
+              "home": "10-5",
+              "away": "8-6",
+              "l10": "6-4",
+              "ppg": 114.3,
+              "oppg": 111.9,
+              "fg_pct": 47.4,
+              "opp_fg_pct": 46.2,
+              "fg3_pct": 33.9,
+              "fg3m": 12.2,
+              "fg3a": 35.9,
+              "opp_fg3_pct": 35.1,
+              "ft_pct": 79.5,
+              "fta": 24.2,
+              "ts_pct": 58.3,
+              "ast": 27.0,
+              "stl": 9.6,
+              "reb": 43.4,
+              "oreb": 12.8,
+              "dreb": 30.7,
+              "tov": 15.3,
+              "blk": 5.7,
+              "pf": 20.6,
+              "pace": 100.8,
+              "net": 2.5,
+              "ats": "18-11-0",
+              "ats_home": "10-5-0",
+              "ats_away": "8-6-0",
+              "ats_l10": "7-3-0",
+              "ou": "12-17-0",
+              "ou_l10": "5-5-0"
+            },
+            "rk": {
+              "ppg": 9,
+              "oppg": 13,
+              "fg_pct": 6,
+              "opp_fg_pct": 14,
+              "fg3_pct": 26,
+              "fg3m": 23,
+              "fg3a": 19,
+              "opp_fg3_pct": 11,
+              "ft_pct": 6,
+              "fta": 15,
+              "ts_pct": 7,
+              "ast": 12,
+              "stl": 2,
+              "reb": 15,
+              "oreb": 9,
+              "dreb": 21,
+              "tov": 17,
+              "blk": 4,
+              "pf": 9,
+              "pace": 16,
+              "net": 9
+            },
+            "pace": 100.9,
+            "allow100": {
+              "PTS": 110.9,
+              "REB": 42.2,
+              "AST": 26.4,
+              "3PM": 13.4
+            },
+            "allow_rk": {
+              "PTS": 18,
+              "REB": 23,
+              "AST": 10,
+              "3PM": 13
+            },
+            "out": []
+          }
+        },
+        "exp_pace": 100.3,
+        "home_spread": null,
+        "lg": {
+          "pace": 101.1,
+          "PTS": 111.2,
+          "REB": 42.9,
+          "AST": 26.0,
+          "3PM": 13.2
+        },
+        "seed": {
+          "PHX": {
+            "conf": "W",
+            "seed": 10,
+            "rec": "15-15"
+          },
+          "DAL": {
+            "conf": "W",
+            "seed": 6,
+            "rec": "18-11"
+          }
+        },
+        "win": {
+          "home": 65.7,
+          "away": 34.3,
+          "src": "model"
+        }
+      },
+      "inj": {
+        "PHX": [
+          {
+            "name": "Collin Gillespie",
+            "status": "Out"
+          },
+          {
+            "name": "Dillon Brooks",
+            "status": "Out"
+          },
+          {
+            "name": "Koa Peat",
+            "status": "Out"
+          },
+          {
+            "name": "Mark Williams",
+            "status": "Out"
+          }
+        ],
+        "DAL": [
+          {
+            "name": "Dereck Lively II",
+            "status": "Out"
+          },
+          {
+            "name": "Jett Howard",
+            "status": "Out"
+          },
+          {
+            "name": "Kyrie Irving",
+            "status": "Out"
+          },
+          {
+            "name": "Naji Marshall",
+            "status": "Day-To-Day"
+          },
+          {
+            "name": "P.J. Washington",
+            "status": "Out"
+          },
+          {
+            "name": "Tarik Biberovic",
+            "status": "Out"
+          },
+          {
+            "name": "Tobi Lawal",
+            "status": "Day-To-Day"
+          }
+        ]
+      }
+    },
+    {
+      "away": "Memphis Grizzlies",
+      "home": "Los Angeles Clippers",
+      "tip_utc": "2026-12-27T03:30:00Z",
+      "mx": {
+        "teams": {
+          "MEM": {
+            "v": {
+              "gp": 32,
+              "rec": "21-11",
+              "home": "9-8",
+              "away": "12-3",
+              "l10": "6-4",
+              "ppg": 115.5,
+              "oppg": 108.8,
+              "fg_pct": 47.1,
+              "opp_fg_pct": 44.8,
+              "fg3_pct": 37.4,
+              "fg3m": 14.5,
+              "fg3a": 38.7,
+              "opp_fg3_pct": 33.9,
+              "ft_pct": 83.4,
+              "fta": 22.4,
+              "ts_pct": 59.3,
+              "ast": 26.5,
+              "stl": 7.6,
+              "reb": 45.4,
+              "oreb": 12.4,
+              "dreb": 32.9,
+              "tov": 16.3,
+              "blk": 5.0,
+              "pf": 22.6,
+              "pace": 100.6,
+              "net": 6.8,
+              "ats": "21-11-0",
+              "ats_home": "9-8-0",
+              "ats_away": "12-3-0",
+              "ats_l10": "6-4-0",
+              "ou": "15-17-0",
+              "ou_l10": "4-6-0"
+            },
+            "rk": {
+              "ppg": 6,
+              "oppg": 7,
+              "fg_pct": 7,
+              "opp_fg_pct": 7,
+              "fg3_pct": 3,
+              "fg3m": 7,
+              "fg3a": 13,
+              "opp_fg3_pct": 4,
+              "ft_pct": 1,
+              "fta": 22,
+              "ts_pct": 4,
+              "ast": 15,
+              "stl": 22,
+              "reb": 6,
+              "oreb": 11,
+              "dreb": 4,
+              "tov": 22,
+              "blk": 13,
+              "pf": 25,
+              "pace": 19,
+              "net": 4
+            },
+            "pace": 100.7,
+            "allow100": {
+              "PTS": 109.6,
+              "REB": 41.5,
+              "AST": 24.9,
+              "3PM": 12.7
+            },
+            "allow_rk": {
+              "PTS": 23,
+              "REB": 26,
+              "AST": 27,
+              "3PM": 23
+            },
+            "out": []
+          },
+          "LAC": {
+            "v": {
+              "gp": 29,
+              "rec": "6-23",
+              "home": "5-9",
+              "away": "1-14",
+              "l10": "2-8",
+              "ppg": 108.3,
+              "oppg": 115.8,
+              "fg_pct": 44.9,
+              "opp_fg_pct": 47.9,
+              "fg3_pct": 37.1,
+              "fg3m": 13.7,
+              "fg3a": 36.8,
+              "opp_fg3_pct": 36.4,
+              "ft_pct": 79.4,
+              "fta": 22.6,
+              "ts_pct": 56.8,
+              "ast": 25.8,
+              "stl": 8.4,
+              "reb": 40.8,
+              "oreb": 10.2,
+              "dreb": 30.6,
+              "tov": 16.3,
+              "blk": 4.4,
+              "pf": 21.4,
+              "pace": 101.7,
+              "net": -7.5,
+              "ats": "15-14-0",
+              "ats_home": "7-7-0",
+              "ats_away": "8-7-0",
+              "ats_l10": "5-5-0",
+              "ou": "13-16-0",
+              "ou_l10": "3-7-0"
+            },
+            "rk": {
+              "ppg": 28,
+              "oppg": 23,
+              "fg_pct": 23,
+              "opp_fg_pct": 28,
+              "fg3_pct": 5,
+              "fg3m": 16,
+              "fg3a": 17,
+              "opp_fg3_pct": 22,
+              "ft_pct": 8,
+              "fta": 20,
+              "ts_pct": 20,
+              "ast": 18,
+              "stl": 8,
+              "reb": 27,
+              "oreb": 27,
+              "dreb": 22,
+              "tov": 22,
+              "blk": 20,
+              "pf": 15,
+              "pace": 11,
+              "net": 28
+            },
+            "pace": 101.5,
+            "allow100": {
+              "PTS": 112.8,
+              "REB": 44.3,
+              "AST": 26.6,
+              "3PM": 13.1
+            },
+            "allow_rk": {
+              "PTS": 8,
+              "REB": 5,
+              "AST": 8,
+              "3PM": 19
+            },
+            "out": []
+          }
+        },
+        "exp_pace": 101.1,
+        "home_spread": null,
+        "lg": {
+          "pace": 101.1,
+          "PTS": 111.2,
+          "REB": 42.9,
+          "AST": 26.0,
+          "3PM": 13.2
+        },
+        "seed": {
+          "MEM": {
+            "conf": "W",
+            "seed": 4,
+            "rec": "21-11"
+          },
+          "LAC": {
+            "conf": "W",
+            "seed": 14,
+            "rec": "6-23"
+          }
+        },
+        "win": {
+          "home": 24.2,
+          "away": 75.8,
+          "src": "model"
+        }
+      },
+      "inj": {
+        "MEM": [
+          {
+            "name": "GG Jackson",
+            "status": "Out"
+          },
+          {
+            "name": "Karim Lopez",
+            "status": "Out"
+          },
+          {
+            "name": "Lawson Lovering",
+            "status": "Day-To-Day"
+          },
+          {
+            "name": "Quinten Post",
+            "status": "Out"
+          },
+          {
+            "name": "Richie Saunders",
+            "status": "Out"
+          },
+          {
+            "name": "Ty Jerome",
+            "status": "Out"
+          }
+        ],
+        "LAC": [
+          {
+            "name": "Bradley Beal",
+            "status": "Out"
+          },
+          {
+            "name": "Darius Garland",
+            "status": "Out"
+          },
+          {
+            "name": "Isaiah Jackson",
+            "status": "Out"
+          },
+          {
+            "name": "Jordan Miller",
+            "status": "Out"
           }
         ]
       }
