@@ -1765,16 +1765,17 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   }
   var CPN=0,DOPEN={},GHOST=.7;
   /* Tile colour (critique 23 Nov, Mitch chose neutral to green): no warm colours on a shown tile. */
-  function tband(){return {c:'var(--est)',dk:1}}   /* step 4: the estimate is never green; green is for results */
+  /* Mitch 26 Dec: the green shades are back on the game cards (Games tab). The Leans and Hot lists stay neutral. */
+  function tband(r){var p=r===null?0:Math.round(r*100);return p>=85?'#17733F':p>=80?'#5FAE45':p>=75?'#9CC77E':'var(--est)'}   /* by the % shown */
   function tileFace(g,b){
-    var r=hitP(b),x=resFor(b),cl=callOf(g,b),k=kindTag(b),kl=b.f.indexOf('OUTLIFT')>=0,sx=scrOf(g,b.p),bd=tband(r);
+    var r=hitP(b),x=resFor(b),cl=callOf(g,b),k=kindTag(b),kl=b.f.indexOf('OUTLIFT')>=0,sx=scrOf(g,b.p);
     var av=b.f.indexOf('AVOID')>=0;
     var cls='c3'+((r===null||r<GHOST)&&!cl?' gh':'')+(av?' av':'')+(cl==='TOOK'?' took':cl==='PASS'?' pass':'')+(b.lean?'':' pk')+(kl?' killed':'')+(sx?' scr':'')+(x?' r'+x.result:'')+(!kl&&inSlip(bid(g,b))?' inb':'');
     var rl=x?(x.result==='W'||x.result==='L'?(x.result==='W'?'\u2713':'\u2717')+(x.actual?' '+x.actual:''):({PUSH:'Push',VOID:'Void'}[x.result]||x.result)+(x.actual?' '+x.actual:'')):'';
     var inner=(cl?'<u>'+(cl==='TOOK'?'Your bet':'Passed')+'</u>':'')+
       '<small class="tg">'+(b.lean?(av&&k==='LEAN'?'':esc(k==='LEAN'?'Lean':k)):'<span class="pkt">PICK</span>')+(av?'<span class="avt">Avoid</span>':'')+(kl?' \u00B7 killed':'')+(sx?' \u00B7 scratched':'')+(rl?'<span class="rs">'+esc(rl)+'</span>':'')+'</small>'+
       '<b>'+esc(b.alt)+'</b><i>$'+b.o.toFixed(2)+'</i><span class="bkl2">'+(r!==null?'<span>est. '+Math.round(r*100)+'%</span>':'')+'<span>'+esc(bookTxt(b))+'</span></span>'+(r!==null?ringSvg(r):'');
-    return {cls:cls,add:kl?'':addBtn(g,b),sty:' style="--rc:'+bd.c+'"',inner:inner,
+    return {cls:cls,add:kl?'':addBtn(g,b),sty:' style="--rc:'+tband(r)+'"',inner:inner,
       aria:betLabel(b)+', '+(b.lean?(k==='LEAN'?'lean':k):'pick')+(av?', verdict avoid':'')+(kl?', killed OUTLIFT tier, record only':'')+(sx?', late scratch, ruled out':'')+callAria(cl)+sbAria([b])};
   }
   function tileHtml(g,b,o){var t=tileFace(g,b);
@@ -1980,9 +1981,9 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     return a||ko?'<span class="bcx">'+a+ko+'</span>':''}
   /* Compact lean row (Mitch 5 Dec): photo inside the model-% ring, name, matchup and type, line and price, add button.
      Warnings stay on the row; the Settings switches add the last 5, type record and minutes lines back. */
-  function blRowC(x){var b=x.b,g=x.g,t=tileFace(g,b),r=hitP(b),bd=tband(r),k=kindTag(b),tm=tipIn(g),soon=tm>0&&tm<=SOON,
+  function blRowC(x){var b=x.b,g=x.g,t=tileFace(g,b),r=hitP(b),k=kindTag(b),tm=tipIn(g),soon=tm>0&&tm<=SOON,
       av=b.f.indexOf('AVOID')>=0,kl=b.f.indexOf('OUTLIFT')>=0,sx=scrOf(g,b.p),res=resFor(b),cl=callOf(g,b),pc=r===null?null:Math.round(r*100),C=113.1;
-    var ring='<span class="crg" aria-hidden="true"><svg viewBox="0 0 40 40"><circle class="rb" cx="20" cy="20" r="18"/>'+(pc===null?'':'<circle cx="20" cy="20" r="18" style="stroke:'+bd.c+'" stroke-dasharray="'+(C*pc/100).toFixed(1)+' '+C+'"/>')+'</svg>'+
+    var ring='<span class="crg" aria-hidden="true"><svg viewBox="0 0 40 40"><circle class="rb" cx="20" cy="20" r="18"/>'+(pc===null?'':'<circle cx="20" cy="20" r="18" style="stroke:var(--est)" stroke-dasharray="'+(C*pc/100).toFixed(1)+' '+C+'"/>')+'</svg>'+
       (VIEW.ph?hsHtml(b.p):'<b>'+(pc===null?'\u2013':pc)+'</b>')+'</span>';
     var ids=String(g.id).split('@'),tags=[];
     if(res)tags.push('<span class="cr '+esc(res.result)+'">'+(res.result==='W'?'\u2713':res.result==='L'?'\u2717':esc(cap1(String(res.result).toLowerCase())))+(res.actual?' '+esc(res.actual):'')+'</span>');
