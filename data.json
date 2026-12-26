@@ -5161,6 +5161,48 @@
           "wowy_keys": "",
           "wowy_mu": 8.382
         },
+        "Jakob Poeltl|PTS|6.5|LSR": {
+          "best_book": "ladbrokes",
+          "best_price": 1.24,
+          "mm_min": 30.06,
+          "mm_mu": 15.044,
+          "n_books": 3,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.9618,
+          "p_pin": 0.7958,
+          "p_wowy": 0.9138,
+          "pin_edge_pp": -1.1,
+          "pin_line": 10.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 12.899
+        },
+        "Jamal Shead|AST|3.5|LSR": {
+          "best_book": "tabtouch",
+          "best_price": 1.22,
+          "mm_min": 29.35,
+          "mm_mu": 6.019,
+          "n_books": 12,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.77,
+          "p_pin": 0.7728,
+          "p_wowy": 0.6768,
+          "pin_edge_pp": -6.1,
+          "pin_line": 5.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 5.161
+        },
         "Jamal Shead|PTS|5.5|WIN": {
           "best_book": "tabtouch",
           "best_price": 1.32,
@@ -6206,6 +6248,147 @@
           "std": 4.5,
           "t": "ORL",
           "tier": "B"
+        },
+        {
+          "alt": 6.5,
+          "e": 1.5,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-MM90",
+            "PMM0.96",
+            "[ROLE?]",
+            "MU-3%",
+            "DNP-LAST",
+            "RET-ADJ",
+            "MT-",
+            "C0.48",
+            "Z1.25",
+            "TMO",
+            "PIN-1.1",
+            "BK-ladbrokes",
+            "TIER-B"
+          ],
+          "gs": 2,
+          "h": "90% (9/10)",
+          "l5": [
+            null,
+            null,
+            null,
+            8,
+            24
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-23",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-22",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-20",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-18",
+              "out": [
+                "Scottie Barnes"
+              ]
+            },
+            null
+          ],
+          "o": 1.24,
+          "opp": "ORL 10th fewest PTS allowed · pace -2.8",
+          "p": "Jakob Poeltl",
+          "pmx": 0.9169,
+          "s": "PTS",
+          "st": "5",
+          "std": 10.5,
+          "t": "TOR",
+          "tier": "B"
+        },
+        {
+          "alt": 3.5,
+          "e": -5.4,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-WIN",
+            "WIN:AST|regular starter (gs >= 4)|+",
+            "[ROLE?]",
+            "RET-ADJ",
+            "C0.70",
+            "Z0.58",
+            "TMO",
+            "PIN-6.1",
+            "BK-ladbrokes",
+            "TIER-B"
+          ],
+          "gs": 4,
+          "h": "80% (8/10)",
+          "kout": {
+            "l5": 4,
+            "names": [
+              "Scottie Barnes"
+            ]
+          },
+          "l5": [
+            4,
+            4,
+            5,
+            8,
+            8
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-23",
+              "out": [
+                "Scottie Barnes"
+              ]
+            },
+            {
+              "d": "2026-12-22",
+              "out": [
+                "Scottie Barnes"
+              ]
+            },
+            {
+              "d": "2026-12-20",
+              "out": [
+                "Scottie Barnes"
+              ]
+            },
+            {
+              "d": "2026-12-18",
+              "out": [
+                "Scottie Barnes"
+              ]
+            },
+            null
+          ],
+          "o": 1.2,
+          "opp": "ORL 9th most AST allowed · pace -2.8",
+          "p": "Jamal Shead",
+          "pmx": 0.7259,
+          "s": "AST",
+          "st": "4",
+          "std": 5.5,
+          "t": "TOR",
+          "tier": "B"
+        }
+      ],
+      "lsr": [
+        {
+          "n": 2,
+          "out": [
+            "Jakob Poeltl (back)"
+          ],
+          "run": "20261226T233003Z_lsr_TOR-ORL",
+          "utc": "2026-12-26T23:30:03Z"
         }
       ],
       "mkt": 216.5,
