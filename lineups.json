@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T03:10:03Z",
+ "generated": "2026-12-26T03:15:03Z",
  "date": "2026-12-25",
  "teams": {
   "NYK": {
@@ -91,7 +91,7 @@
    "at": "2026-12-26T00:38:23Z"
   },
   "DEN": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Christian Braun",
     "Cameron Johnson",
@@ -99,7 +99,7 @@
     "Derrick Jones Jr.",
     "Nikola Jokić"
    ],
-   "at": "2026-12-26T02:00:03Z"
+   "at": "2026-12-26T03:15:03Z"
   },
   "GSW": {
    "confirmed": true,
@@ -114,6 +114,8 @@
   }
  },
  "items": {
+  "Jamal Murray|DEN": 1,
+  "Julian Strawther|DEN": 0,
   "Stephen Curry|GSW": 1,
   "Brandon Williams|GSW": 0,
   "Charles Bassey|GSW": 0,
