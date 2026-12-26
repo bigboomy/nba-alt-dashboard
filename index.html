@@ -1792,7 +1792,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   /* Tile colour (critique 23 Nov, Mitch chose neutral to green): no warm colours on a shown tile. */
   /* Mitch 26 Dec: game card rings (Games tab) by estimate: 85+ blue, 80-84 green, 75-79 amber, under 75 grey. Light and
      dark have their own steps (--e85/--e80/--e75), so the top tier stands out most in both and the tiers stay apart for
-     colour-blind readers. The Leans and Hot lists stay neutral. */
+     colour-blind readers. Mitch 27 Dec: the player rings in the Leans and Hot lists use the same bands. */
   function tband(r){var p=r===null?0:Math.round(r*100);return p>=85?'var(--e85)':p>=80?'var(--e80)':p>=75?'var(--e75)':'var(--est)'}   /* by the % shown */
   function tileFace(g,b){
     var r=hitP(b),x=resFor(b),cl=callOf(g,b),k=kindTag(b),kl=b.f.indexOf('OUTLIFT')>=0,sx=scrOf(g,b.p);
@@ -2019,7 +2019,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
      Warnings stay on the row; the Settings switches add the last 5, type record and minutes lines back. */
   function blRowC(x){var b=x.b,g=x.g,t=tileFace(g,b),r=hitP(b),k=kindTag(b),tm=tipIn(g),soon=tm>0&&tm<=SOON,
       av=b.f.indexOf('AVOID')>=0,kl=b.f.indexOf('OUTLIFT')>=0,sx=scrOf(g,b.p),res=resFor(b),cl=callOf(g,b),pc=r===null?null:Math.round(r*100),C=113.1,bl=isBl(b.p);
-    var ring='<span class="crg" aria-hidden="true">'+(bl?'':'<svg viewBox="0 0 40 40"><circle class="rb" cx="20" cy="20" r="18"/>'+(pc===null?'':'<circle cx="20" cy="20" r="18" style="stroke:var(--est)" stroke-dasharray="'+(C*pc/100).toFixed(1)+' '+C+'"/>')+'</svg>')+
+    var ring='<span class="crg" aria-hidden="true">'+(bl?'':'<svg viewBox="0 0 40 40"><circle class="rb" cx="20" cy="20" r="18"/>'+(pc===null?'':'<circle cx="20" cy="20" r="18" style="stroke:'+tband(r)+'" stroke-dasharray="'+(C*pc/100).toFixed(1)+' '+C+'"/>')+'</svg>')+
       (VIEW.ph?hsHtml(b.p):'<b>'+(pc===null?'\u2013':pc)+'</b>'+(bl?'<i class="bkx"></i>':''))+'</span>';
     var ids=String(g.id).split('@'),tags=[];
     if(res)tags.push('<span class="cr '+esc(res.result)+'">'+(res.result==='W'?'\u2713':res.result==='L'?'\u2717':esc(cap1(String(res.result).toLowerCase())))+(res.actual?' '+esc(res.actual):'')+'</span>');
