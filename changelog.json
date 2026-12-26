@@ -5,6 +5,14 @@
    "date": "2026-12-26",
    "version": "v3.56",
    "component": "dashboard",
+   "title": "Games tab: results, key players out and lineups",
+   "change": "Each game card now shows its result once leans are settled (for example 14 of 18 leans hit), key players who are out, and when starting lineups are confirmed; team codes are no longer cut off on narrow phones.",
+   "why": "Mitch 26 Dec: \"Build first three\". The tab only said Started once games were under way. Display only: no pick, lean or betting rule changed."
+  },
+  {
+   "date": "2026-12-26",
+   "version": "v3.56",
+   "component": "dashboard",
    "title": "New ring colours on the game cards",
    "change": "On game cards the ring is blue at 85% or more, green at 80-84%, amber at 75-79% and grey below that, by the estimate shown, with separate shades for dark mode. The compact Leans and Hot rows stay grey.",
    "why": "Mitch 26 Dec: \"lets try blue, light green, amber and grey\", then \"Build adjusted\". Replaces the greens restored earlier the same day, whose top tier was the faintest in dark mode."
