@@ -5,6 +5,14 @@
    "date": "2026-12-26",
    "version": "v3.56",
    "component": "dashboard",
+   "title": "Early results as games end",
+   "change": "The 5-minute check now grades a game's leans once ESPN has it final, and the dashboard shows them as early results until the 18:07 settle, which always wins. The Record, saved bets, tiers and the Sheet still use the 18:07 settle only.",
+   "why": "Mitch 26 Dec: \"is it a big ask that leans are settled as the games end?\", then \"Yes, build it\". Box scores can be corrected after the final whistle, so nothing early is written to the Sheet. Display only: no betting rule changed."
+  },
+  {
+   "date": "2026-12-26",
+   "version": "v3.56",
+   "component": "dashboard",
    "title": "Games tab: results, key players out and lineups",
    "change": "Each game card now shows its result once leans are settled (for example 14 of 18 leans hit), key players who are out, and when starting lineups are confirmed; team codes are no longer cut off on narrow phones.",
    "why": "Mitch 26 Dec: \"Build first three\". The tab only said Started once games were under way. Display only: no pick, lean or betting rule changed."

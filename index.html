@@ -840,7 +840,7 @@ h1,h2,h3,h4,.stat b{font-family:var(--disp);letter-spacing:-.01em}
 .tab{color:var(--text)}#diagRec{margin-top:8px}#guide{margin-top:28px}.multi .mnote{margin:8px 0 0}
 .seg .tab[aria-pressed=true]{color:#fff}
 .bemp .addb{width:26px;height:26px}.bemp .addb::before{left:0;top:0;box-shadow:none}
-.tns .fin{color:var(--text);font-weight:600}.tnr{color:var(--text)}.tno{white-space:normal;overflow-wrap:anywhere}.tnu{padding:2px 8px;border-radius:999px;background:var(--chip);color:var(--text);font-weight:600}
+.tne{margin:0 0 10px}.tns .fin{color:var(--text);font-weight:600}.tnr{color:var(--text)}.tno{white-space:normal;overflow-wrap:anywhere}.tnu{padding:2px 8px;border-radius:999px;background:var(--chip);color:var(--text);font-weight:600}
 @media(max-width:374px){.tnt .mup{gap:3px;font-size:.875rem}.tnt .mup .mt{gap:3px}.tnt .mup .tlg{width:18px;height:18px}}
 </style>
 <script>
@@ -1393,7 +1393,20 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     if(!m||!MONI[m[2]]) return null;
     return m[3]+'-'+('0'+MONI[m[2]]).slice(-2)+'-'+('0'+m[1]).slice(-2);
   }
-  function resFor(p){
+  /* Early results (Mitch 26 Dec, "Yes, build it"): early.json is written by the 5-minute check once ESPN has a game final.
+     Shown until the evening settle, which always wins; the Record, saved bets and tiers read the Sheet only. */
+  var EARLY=null;
+  function resFor(p){return offRes(p)||earlyRes(p)}
+  function earlyRes(p){return D&&EARLY&&EARLY.date===D.date?EARLY.m[rkey(p.p,p.s,p.alt)]||null:null}
+  function loadEarly(){
+    return getx('early.json?v='+Date.now()).then(function(j){var m={},g=j&&j.games;if(!g||typeof g!=='object')return;
+      Object.keys(g).forEach(function(id){var it=g[id]&&g[id].items||{};Object.keys(it).forEach(function(k){var q=k.split('|'),v=it[k];
+        if(q.length===3&&v&&/^(W|L|PUSH|VOID)$/.test(v[0]))m[rkey(q[0],q[1],+q[2])]={result:v[0],actual:v[1]===null||v[1]===undefined?'':String(v[1]),early:true}})});
+      var sig=JSON.stringify([j.date,g]);if(EARLY&&EARLY.sig===sig)return;EARLY={date:j.date,m:m,sig:sig};if(D){games();runStatus()}}).catch(function(){})}
+  /* while a started game has no result yet, look for a new one every 5 minutes (the small results file only) */
+  setInterval(function(){if(document.hidden||!D||slateIso()!==melNow().iso)return;var n=melNow().min;
+    if(G.some(function(g){return tipMin(g)+115<=n&&g.picks.concat(g.leans).some(function(b){return !resFor(b)})}))loadEarly()},300000);
+  function offRes(p){
     if(!D||(p.lean?!LALL:!ROWS)) return null;
     var iso=slateIso(),k=rkey(p.p,p.s,p.alt),hit=null;
     if(!iso) return null;
@@ -2013,7 +2026,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
      entry, so the phone's back button closes the sheet instead of leaving the page. */
   var LSH=null,LSFROM=null,LSBACK=false;
   function leanStatus(g,b){var x=resFor(b),sx=scrOf(g,b.p),tm=tipIn(g),L=[],k=b.kout;
-    if(x)L.push('<b class="'+(x.result==='W'?'W':x.result==='L'?'L':'')+'">'+({W:'\u2713 Won',L:'\u2717 Lost',PUSH:'Push',VOID:'Void'}[x.result]||esc(x.result))+'</b>'+(x.actual?' with '+esc(x.actual):''));
+    if(x)L.push('<b class="'+(x.result==='W'?'W':x.result==='L'?'L':'')+'">'+({W:'\u2713 Won',L:'\u2717 Lost',PUSH:'Push',VOID:'Void'}[x.result]||esc(x.result))+'</b>'+(x.actual?' with '+esc(x.actual):'')+(x.early?' (early result, confirmed around '+hm(RUNS.resolve+3)+')':''));
     else if(hasTipped(g))L.push('<b>Started.</b> This price is no longer available.');
     else L.push((tm>0&&tm<=SOON?'<b class="w">Tips soon</b>, ':'Not started. Tips ')+(tipMin(g)<1e9?hm(tipMin(g)):esc(g.tip)));
     if(sx)L.push('<b class="w">Scratched:</b> ruled '+esc(String(sx.status||'out').toLowerCase()));
@@ -2163,7 +2176,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   function tngRender(){
     var el=$('tnGames');if(!el) return;var L=tngList(),nn=$('tnNone');if(nn){var sf=DST.sched==='fail';nn.hidden=!!L.length||!(SCHED||sf)||(DST.slate==='load'&&!D);nn.textContent=sf?'Could not load today\u2019s games. Use Retry at the top of the page.':'No NBA games today.'}if(!L.length){el.hidden=true;el.innerHTML='';return}
     var n=melNow();
-    el.innerHTML='<h2 class="sec">Today\u2019s games <small>'+L.length+' game'+(L.length===1?'':'s')+' \u00b7 tap a game for its matchup</small></h2><div class="tngl">'+L.map(function(x){
+    el.innerHTML='<h2 class="sec">Today\u2019s games <small>'+L.length+' game'+(L.length===1?'':'s')+' \u00b7 tap a game for its matchup</small></h2>'+(L.some(function(x){return x.g&&x.g.picks.concat(x.g.leans).some(function(b){var r=resFor(b);return r&&r.early})})?'<p class="cap tne">Early results from ESPN. They\u2019re confirmed around '+hm(RUNS.resolve+3)+'.</p>':'')+'<div class="tngl">'+L.map(function(x){
       var t=String(x.id).split('@'),sty=' style="--ta:'+(TCOL[t[0]]||'#12233F')+';--th:'+(TCOL[t[1]]||'#12233F')+'"',ok=x.min<1e9,tip=ok&&n.min>=x.min,st='',w=x.mx&&x.mx.win;
       var res=tip&&x.g?gameRes(x.g):null,outs=x.g&&!res?keyOuts(x.g):[],lu=ok&&!tip?lupTxt(x.id):'';
       if(tip) st=res?'<span class="fin">Finished</span>':'<span class="st">Started</span>';
@@ -2428,18 +2441,19 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     } else if(!ng&&ts&&ts.length){
       cls='';msg='<b>No games were analysed today.</b> '+ts.length+' game'+(ts.length===1?' was':'s were')+' on, so a slate run may have had a problem.';
     } else {
-      var R=resTally();cls='info done';
+      var R=resTally(offRes),RE=resTally();cls='info done';
       var lead=np?ng+' game'+(ng===1?'':'s')+' analysed, '+np+' pick'+(np===1?'':'s')+'.':'No picks: staking is off. '+nl+' lean'+(nl===1?'':'s')+' from '+ng+' game'+(ng===1?'':'s')+', tracked at 0u.';
       if(R.n&&R.done===R.n){msg='<b>Tonight\'s results are in.</b> '+lead+(np?' Picks '+R.pw+'-'+R.pl+'.':'')}
       else if(R.done){cls='info live';msg='<b>Results coming in.</b> '+lead+' '+R.done+' of '+R.n+' settled so far.'}
+      else if(RE.done){cls='info live';msg='<b>Early results are showing.</b> '+lead+' '+RE.done+' of '+RE.n+' in. They\'re confirmed around '+hm(RUNS.resolve+3)+'.'}
       else msg='<b>Tonight\'s '+W+' are set.</b> '+lead+' Results settle around '+hm(RUNS.resolve+3)+'.';
     }
     box.className='stale '+cls;box.innerHTML='<span class="dot" aria-hidden="true"></span>'+msg;box.hidden=false;placeStatus();
     schedule(n,nx,today,inWindow);
     nextLine();
   }
-  function resTally(){var t={n:0,done:0,pw:0,pl:0,lw:0,ll:0};
-    G.forEach(function(g){g.picks.concat(g.leans).forEach(function(b){if(b.f.indexOf('OUTLIFT')>=0)return;t.n++;var x=resFor(b);if(!x)return;t.done++;
+  function resTally(f){f=f||resFor;var t={n:0,done:0,pw:0,pl:0,lw:0,ll:0};
+    G.forEach(function(g){g.picks.concat(g.leans).forEach(function(b){if(b.f.indexOf('OUTLIFT')>=0)return;t.n++;var x=f(b);if(!x)return;t.done++;
       if(x.result==='W'){if(b.lean)t.lw++;else t.pw++}else if(x.result==='L'){if(b.lean)t.ll++;else t.pl++}})});return t}
   function schedule(n,nx,today,inWindow){
     if(REFRESH&&REFRESH_AT>Date.now()) return;      // a reload is already booked; don't push it back
@@ -2496,10 +2510,10 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   function reloadData(){
     REFRESH=null;REFRESH_AT=0;
     loadSched();loadHealth();
-    loadAbs();loadScr();loadLup();
+    loadAbs();loadScr();loadLup();loadEarly();
     loadSlate();loadSheet();
     /* the leans tab is only worth re-reading when it is missing or once tonight's results are due */
-    if(DST.leans!=='ok'||(melNow().min>=RUNS.resolve&&resTally().done<resTally().n))loadLeans();
+    if(DST.leans!=='ok'||(melNow().min>=RUNS.resolve&&resTally(offRes).done<resTally(offRes).n))loadLeans();
   }
   function loadSlate(){
     return getx('data.json?v='+Date.now()).then(function(j){if(!j||typeof j!=='object'||Array.isArray(j))throw new Error('bad data');return j}).then(function(j){
@@ -3882,7 +3896,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     .then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json()})
     .then(function(j){LOG=j;renderVer()}).catch(function(){});
   loadSlate();
-  loadSched();loadHealth();loadAbs();loadScr();loadLup();loadAut();loadRev();loadWin();loadTiers();loadCombos();loadHeads();
+  loadSched();loadHealth();loadAbs();loadScr();loadLup();loadEarly();loadAut();loadRev();loadWin();loadTiers();loadCombos();loadHeads();
   renderTotals();loadTotals();
   renderLeans();renderHr();renderPin();renderOl();renderLs();loadLeans();
   alertUI();clearBadge();moveOld();
