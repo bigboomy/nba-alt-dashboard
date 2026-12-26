@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T22:30:03Z",
+ "generated": "2026-12-26T22:40:03Z",
  "date": "2026-12-26",
  "teams": {
   "POR": {
@@ -69,26 +69,26 @@
    "at": "2026-12-26T21:40:03Z"
   },
   "BKN": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Trey Murphy III",
     "Danny Wolf",
+    "Trey Murphy III",
     "Mikel Brown Jr.",
     "Julius Randle",
     "Day'Ron Sharpe"
    ],
-   "at": "2026-12-26T21:30:03Z"
+   "at": "2026-12-26T22:40:03Z"
   },
   "NOP": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Jalen Green",
     "Michael Porter Jr.",
     "Jeremiah Fears",
     "Zion Williamson",
-    "Yves Missi"
+    "DeAndre Jordan"
    ],
-   "at": "2026-12-26T21:30:03Z"
+   "at": "2026-12-26T22:40:03Z"
   },
   "ORL": {
    "confirmed": false,
@@ -121,6 +121,12 @@
   "Obi Toppin|IND": 0,
   "Keyonte George|UTA": 1,
   "Ace Bailey|UTA": 1,
+  "Julius Randle|BKN": 1,
+  "Mikel Brown Jr.|BKN": 1,
+  "Danny Wolf|BKN": 1,
+  "Egor Demin|BKN": 0,
+  "Derik Queen|NOP": 0,
+  "Jeremiah Fears|NOP": 1,
   "Jrue Holiday|POR": 0,
   "Toumani Camara|POR": 1,
   "Deni Avdija|POR": 1,
