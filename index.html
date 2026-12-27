@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>bigboomy's NBA piggy bank</title>
 <meta name="description" content="Alt-over picks, results by odds band, calibration and today's slate.">
+<meta name="build" content="f664f31f207b">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" type="image/svg+xml" href="icon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png"><link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png"><link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -358,7 +359,7 @@ details.cds>summary::before,.scn>summary::before,details.cds[open]>summary::befo
 
 .jb{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:30;min-height:44px;padding:0 18px;border-radius:999px;border:0;background:var(--accent);color:var(--bg);font:600 14px/1 var(--body);box-shadow:0 4px 14px rgba(18,35,63,.25);cursor:pointer}
 #mmSec tr.sh td{font-weight:600;color:var(--muted);padding-top:10px;text-align:left}
-.jb:focus-visible{outline:3px solid var(--good);outline-offset:2px}
+.updb{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(84px + env(safe-area-inset-bottom,0px));z-index:49;min-height:48px;padding:0 20px;border:0;border-radius:999px;background:var(--accent);color:var(--card);font:600 15px/1 var(--body);white-space:nowrap;box-shadow:0 4px 14px rgba(18,35,63,.3);cursor:pointer}.updb[hidden]{display:none}.updb:focus-visible{outline:3px solid var(--good);outline-offset:2px}.jb:focus-visible{outline:3px solid var(--good);outline-offset:2px}
 
 /* 20 Nov round 3: settled rings grey, killed rows dimmed, L10 label, dark contrast, lighter view toggle */
 .l10{white-space:nowrap}.l10 i{font-style:normal;font-size:10.5px;letter-spacing:.02em;opacity:.85}
@@ -1077,6 +1078,7 @@ h1,h2,h3,h4,.stat b{font-family:var(--disp);letter-spacing:-.01em}
   <div id="rsTop"><div class="stale" id="stale" role="status" hidden></div></div>
   </div>
   </section>
+<button type="button" class="updb" id="upd" hidden>New version ready. Tap to update</button>
   <div class="shbg" id="shbg" hidden></div>
   <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="shT" hidden></div>
   <p class="foot"><b>Not betting advice.</b> Hit rate is not profit; prices move and players sit. Past results do not predict future ones. Only bet what you can afford to lose. If gambling is a problem for you or someone you know, contact your local support service (Australia: 1800 858 858, gamblinghelponline.org.au).</p>
@@ -2726,6 +2728,24 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
       /* 26 Dec: a fault while drawing is not a Sheet failure (a name clash hid the picks record from 2 Dec, blamed on the Sheet) */
       .catch(function(e){if(window.console)console.error(e);var b=$('rec');if(b)b.innerHTML='<div class="msg">The record loaded, but this page hit an error showing it. The Sheet is fine.</div>'})}
   setInterval(function(){if(D){runStatus();if(tipSig()!==TIPSIG){tabs();games()}}healthBanner()},60000);
+  /* Self-update (Mitch 28 Dec: the home-screen app stayed on an old page for days, because only the data was ever reloaded).
+     version.txt changes only when index.html is released. Coming back to the app moves to the new page; while he is using it, or
+     has a sheet open, a button offers it instead. The new page is fetched and checked first, so it can never reload in a loop. */
+  var BUILD=(document.querySelector('meta[name="build"]')||{}).content||'',UPBUSY=false;
+  function updBtn(v){var b=$('upd');if(b){b.hidden=false;b.onclick=function(){toBuild(v,true)}}}
+  function toBuild(v,tap){if(UPBUSY)return;UPBUSY=true;var seen=null;try{seen=sessionStorage.getItem('nba_upd')}catch(e){}
+    if(!tap&&seen===v){UPBUSY=false;updBtn(v);return}
+    fetch(location.pathname,{cache:'reload'}).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(t){UPBUSY=false;
+      if(t.indexOf('name="build" content="'+v+'"')<0)return;   /* the new page isn't out everywhere yet: next check */
+      if(!tap&&!updSafe()){updBtn(v);return}
+      try{sessionStorage.setItem('nba_upd',v)}catch(e){}location.reload()}).catch(function(){UPBUSY=false})}
+  function updSafe(){var s=$('sheet'),a=document.activeElement;return !document.hidden&&(!s||s.hidden)&&!(a&&/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName))}
+  function checkBuild(back){if(!BUILD||BUILD==='0')return;
+    fetch('version.txt?v='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(t){var v=t.trim();
+      if(!/^[0-9a-f]{12}$/.test(v)||v===BUILD)return;if(back&&updSafe())toBuild(v);else updBtn(v)}).catch(function(){})}
+  checkBuild(true);setInterval(function(){if(!document.hidden)checkBuild(false)},600000);
+  document.addEventListener('visibilitychange',function(){if(!document.hidden)checkBuild(true)});
+  window.addEventListener('pageshow',function(e){if(e.persisted)checkBuild(true)});
   document.addEventListener('visibilitychange',function(){if(!document.hidden&&D){var n=melNow();if(n.min>=RUNS.first)reloadData()}});
   /* ---------- next slate line ----------
      P4 server (ENGINE_DECISIONS D9): every game is analysed by the first 5-min tick (02:00–15:00) with tip−90 ≤ tick ≤ tip−30,

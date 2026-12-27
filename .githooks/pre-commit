@@ -1,0 +1,8 @@
+#!/bin/sh
+# When index.html is released, stamp its build id into the page and version.txt, so open phones know to update
+# themselves (Mitch, 28 Dec 2026). Does nothing for the jobs' data commits, and never blocks a commit.
+git diff --cached --name-only 2>/dev/null | grep -qx index.html || exit 0
+v=$(sed 's/^<meta name="build" content="[^"]*">/<meta name="build">/' index.html | git hash-object --stdin | cut -c1-12)
+[ -n "$v" ] || exit 0
+sed -i "s/^<meta name=\"build\" content=\"[^\"]*\">/<meta name=\"build\" content=\"$v\">/" index.html && printf '%s\n' "$v" > version.txt && git add index.html version.txt
+exit 0
