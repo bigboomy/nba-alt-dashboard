@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T23:30:03Z",
+ "generated": "2026-12-27T23:40:03Z",
  "date": "2026-12-27",
  "teams": {
   "HOU": {
@@ -135,7 +135,7 @@
    "at": "2026-12-27T22:40:03Z"
   },
   "ATL": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Nickeil Alexander-Walker",
     "Dyson Daniels",
@@ -143,7 +143,7 @@
     "Luguentz Dort",
     "Onyeka Okongwu"
    ],
-   "at": "2026-12-27T22:30:03Z"
+   "at": "2026-12-27T23:40:03Z"
   },
   "SAS": {
    "confirmed": true,
@@ -157,26 +157,26 @@
    "at": "2026-12-27T23:30:03Z"
   },
   "DET": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Isaiah Joe",
-    "Duncan Robinson",
-    "Daniss Jenkins",
     "Ausar Thompson",
+    "Daniss Jenkins",
+    "Duncan Robinson",
     "Paul Reed"
    ],
-   "at": "2026-12-27T22:30:03Z"
+   "at": "2026-12-27T23:40:03Z"
   },
   "POR": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Jayson Kent",
+    "Deni Avdija",
     "Toumani Camara",
     "Ja Morant",
-    "Deni Avdija",
+    "Jayson Kent",
     "Donovan Clingan"
    ],
-   "at": "2026-12-27T22:30:03Z"
+   "at": "2026-12-27T23:40:03Z"
   },
   "DEN": {
    "confirmed": false,
@@ -202,6 +202,12 @@
   }
  },
  "items": {
+  "Nickeil Alexander-Walker|ATL": 1,
+  "Luguentz Dort|ATL": 1,
+  "Onyeka Okongwu|ATL": 1,
+  "Dyson Daniels|ATL": 1,
+  "Zuby Ejiofor|ATL": 0,
+  "Kingston Flemings|ATL": 1,
   "Julius Randle|BKN": 1,
   "Trey Murphy III|BKN": 1,
   "Day'Ron Sharpe|BKN": 1,
@@ -227,6 +233,14 @@
   "Alperen Sengun|HOU": 1,
   "Jared McCain|OKC": 1,
   "Nikola Topic|OKC": 0,
+  "Duncan Robinson|DET": 1,
+  "Kevin Huerter|DET": 0,
+  "Paul Reed|DET": 1,
+  "Ausar Thompson|DET": 1,
+  "Daniss Jenkins|DET": 1,
+  "Jrue Holiday|POR": 0,
+  "Toumani Camara|POR": 1,
+  "Scoot Henderson|POR": 0,
   "Darius Acuff Jr.|SAC": 1,
   "Lauri Markkanen|UTA": 1,
   "Jaren Jackson Jr.|UTA": 1,
