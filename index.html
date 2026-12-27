@@ -830,6 +830,14 @@ h1,h2,h3,h4,.stat b{font-family:var(--disp);letter-spacing:-.01em}
 .lss{margin:10px 0 0;padding:0;list-style:none;font-size:15px;line-height:1.5}.lss .W{color:var(--good)}.lss .L{color:var(--bad)}.lss .w{color:var(--amb)}
 #sheet .cpb{display:flex;gap:8px}#sheet .cbtn{min-height:48px}
 .lsw{margin-top:18px;padding-top:4px;border-top:1px solid var(--line);font-size:15px;line-height:1.45}.lsw h3{margin:16px 0 4px;font:600 15px/1.3 var(--body);color:var(--text)}.lsw p{margin:6px 0}.lsw .bfm,.lsw .bcx{display:inline;font-size:15px;color:inherit;white-space:normal}
+/* Why this lean (Mitch 27 Dec) */
+.wup{color:var(--good)!important;font-weight:700;font-style:normal}.wyf .lsc summary{flex-wrap:wrap;gap:0 10px;padding:8px 24px 8px 0;position:relative}.wyf .lsc summary::after{position:absolute;right:0;top:50%;margin-top:-6px}.wyf .lsc summary span{flex:1 1 auto}.wyk{margin:10px 0 0}
+.wyc{display:grid;gap:10px;margin:10px 0}.wy{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:15px;line-height:1.45;color:var(--text)}
+.wy h4{margin:0 0 2px;font:600 13px/1.35 var(--body);color:var(--muted)}.wy p{margin:0 0 6px}.wy .wyt{font:700 18px/1.25 var(--body);margin:0 0 6px;text-wrap:balance}.wy p:last-child{margin-bottom:0}
+.wyb{position:relative;height:8px;border-radius:4px;background:var(--chip);margin:12px 0 6px}.wyb i{position:absolute;left:0;top:0;bottom:0;border-radius:4px;background:var(--est)}.wyb i.up{background:var(--good)}.wyb u{position:absolute;top:-4px;height:16px;width:3px;margin-left:-1px;border-radius:2px;background:var(--text)}
+.wy .wyn{display:flex;justify-content:space-between;gap:10px;font-size:14px;font-variant-numeric:tabular-nums;margin:0 0 2px}.wyn span+span,.wyr{color:var(--muted)}.wyr{font-size:14px}.wyr.up{color:var(--good);font-weight:600}.wyu{color:var(--good);font-style:normal}
+.wya .lsc:last-child{border-bottom:0}.wya .lsc code{flex:none;max-width:50%;text-align:right}.wyw ul{margin:0;padding:0;list-style:none}.wyw li+li{margin-top:6px}.wyw li b{color:var(--warn)}
+.wyf>summary{font-size:15px;color:var(--text)}.wyf>div{padding:0 0 12px;font-size:15px}.wyf>div p{margin:6px 0;color:var(--text)}.wyf h3{margin:12px 0 2px;font:600 14px/1.3 var(--body)}
 .lsf{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
 .lsc{border-bottom:1px solid var(--line)}.lsc summary{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:44px;cursor:pointer;list-style:none}.lsc summary::-webkit-details-marker{display:none}
 .lsc summary::after{content:'';flex:none;width:7px;height:7px;margin:0 4px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg)}.lsc[open]>summary::after{transform:rotate(-135deg)}
@@ -993,6 +1001,7 @@ h1,h2,h3,h4,.stat b{font-family:var(--disp);letter-spacing:-.01em}
   <tr data-re="^RU-BLK$"><td class="lgc">RU-BLK</td><td>Would have been a pick, but his minutes just jumped (RU), so it drops to a 0u lean (v3.37).</td><td class="lge">0u</td></tr>
   <tr data-re="^WIN$"><td class="lgc">WIN</td><td>WIN tier (from v3.38): an item inside a condition window the engine adds at 0u, such as points overs against a tough defence. Outside the lean cap.</td><td class="lge">0u test</td></tr>
   <tr data-re="^WIN:"><td class="lgc">WIN:PTS-TOUGH</td><td>Which condition window the item sits in. Each one is listed in the Windows scorecard.</td><td class="lge">Info</td></tr>
+  <tr><td class="lgc">▲</td><td>The reason this lean is listed has hit at or above what its prices needed, over 30 or more results. It says the reason has worked so far, not that this lean will win.</td><td class="lge">Display</td></tr>
   <tr data-re="^WIN-BLK$"><td class="lgc">WIN-BLK</td><td>Would have been a pick, but a blocking condition window applies, so it drops to a 0u lean (v3.38).</td><td class="lge">0u</td></tr>
   <tr data-re="^BK-"><td class="lgc">BK-ladbrokes</td><td>The book whose price is taken and settled, when it isn't Pointsbet. Every item takes the best price across Pointsbet, Ladbrokes and Sportsbet (from 22 Nov).</td><td class="lge">Info</td></tr>
   <tr data-re="^OUTLIFT$"><td class="lgc">OUTLIFT</td><td>Teammate-out tier: a key player with a key teammate freshly out; highest-priced rung at $1.20-1.59, at or under the main line. Killed 20 Nov (48 settled, −11.43u); no new items.</td><td class="lge">Closed</td></tr>
@@ -1647,9 +1656,11 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
       if(a.length)hr+='<li><b>'+esc(STW[x.s]||x.s)+' last 5:</b> '+esc(a.join(' · '))+'</li>'});
     if(hr) hr='<ul class="b5h">'+hr+'</ul>';
     if(!body&&b&&b.tg&&!b.n) body='<p class="b5n">Didn\'t play in any of his team\'s last '+b.tg+' games.</p>';
-    if(!body&&!sn&&!hr) return '';
-    return '<details class="scn b5"><summary>'+(body?'Last '+(b.tg||b.n)+' games':hr?'Recent form':'Scout note')+'</summary>'+body+hr+
-      (sn?'<div class="b5s">'+(body?'<h4>Scout note</h4>':'')+'<p>'+esc(sn)+'</p></div>':'')+'</details>';
+    var wy='';try{wy=whyPlayer(g,P)}catch(e){}
+    if(!body&&!sn&&!hr&&!wy) return '';
+    return '<details class="scn b5"><summary>'+(body?'Last '+(b.tg||b.n)+' games':hr?'Recent form':sn?'Scout note':'Why')+'</summary>'+(wy?'<div class="wyc">'+wy+'</div>':'')+
+      (body||hr||sn?'<details class="lsc wyf"><summary><span>Recent form and scout note</span></summary><div>'+body+hr+
+      (sn?'<div class="b5s">'+(body?'<h4>Scout note</h4>':'')+'<p>'+esc(sn)+'</p></div>':'')+'</div></details>':'')+'</details>';
   }
   /* Scout note (Mitch 20 Nov: "a scout report style", facts only): 2-3 plain sentences per player built from data
      already in the card (outs, what the opponent allows, form against the line, minutes, fatigue, Pinnacle).
@@ -1799,16 +1810,147 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   function tileFace(g,b){
     var r=hitP(b),x=resFor(b),cl=callOf(g,b),k=kindTag(b),kl=b.f.indexOf('OUTLIFT')>=0,sx=scrOf(g,b.p);
     var av=b.f.indexOf('AVOID')>=0;
-    var cls='c3'+((r===null||r<GHOST)&&!cl?' gh':'')+(av?' av':'')+(cl==='TOOK'?' took':cl==='PASS'?' pass':'')+(b.lean?'':' pk')+(kl?' killed':'')+(sx?' scr':'')+(x?' r'+x.result:'')+(!kl&&inSlip(bid(g,b))?' inb':'');
+    var up=whyUp(b),cls='c3'+((r===null||r<GHOST)&&!cl?' gh':'')+(av?' av':'')+(cl==='TOOK'?' took':cl==='PASS'?' pass':'')+(b.lean?'':' pk')+(kl?' killed':'')+(sx?' scr':'')+(x?' r'+x.result:'')+(!kl&&inSlip(bid(g,b))?' inb':'');
     var rl=x?(x.result==='W'||x.result==='L'?(x.result==='W'?'\u2713':'\u2717')+(x.actual?' '+x.actual:''):({PUSH:'Push',VOID:'Void'}[x.result]||x.result)+(x.actual?' '+x.actual:'')):'';
     var inner=(cl?'<u>'+(cl==='TOOK'?'Your bet':'Passed')+'</u>':'')+
-      '<small class="tg">'+(b.lean?(av&&k==='LEAN'?'':esc(k==='LEAN'?'Lean':k)):'<span class="pkt">PICK</span>')+(av?'<span class="avt">Avoid</span>':'')+(kl?' \u00B7 killed':'')+(sx?' \u00B7 scratched':'')+(rl?'<span class="rs">'+esc(rl)+'</span>':'')+'</small>'+
+      '<small class="tg">'+(b.lean?(av&&k==='LEAN'?'':esc(k==='LEAN'?'Lean':k)+(up&&!x?' <span class="wup">\u25B2</span>':'')):'<span class="pkt">PICK</span>')+(av?'<span class="avt">Avoid</span>':'')+(kl?' \u00B7 killed':'')+(sx?' \u00B7 scratched':'')+(rl?'<span class="rs">'+esc(rl)+'</span>':'')+'</small>'+
       '<b>'+esc(b.alt)+'</b><i>$'+b.o.toFixed(2)+'</i><span class="bkl2">'+(r!==null?'<span>est. '+Math.round(r*100)+'%</span>':'')+'<span>'+esc(bookTxt(b))+'</span></span>'+(r!==null?ringSvg(r):'');
     return {cls:cls,add:kl?'':addBtn(g,b),sty:' style="--rc:'+tband(r)+'"',inner:inner,
-      aria:betLabel(b)+', '+(b.lean?(k==='LEAN'?'lean':k):'pick')+(av?', verdict avoid':'')+(kl?', killed OUTLIFT tier, record only':'')+(sx?', late scratch, ruled out':'')+callAria(cl)+sbAria([b])+(isBl(b.p)?', blacklisted':'')};
+      aria:betLabel(b)+', '+(b.lean?(k==='LEAN'?'lean':k):'pick')+(up?', its reason is beating break-even':'')+(av?', verdict avoid':'')+(kl?', killed OUTLIFT tier, record only':'')+(sx?', late scratch, ruled out':'')+callAria(cl)+sbAria([b])+(isBl(b.p)?', blacklisted':'')};
   }
   function tileHtml(g,b,o){var t=tileFace(g,b);
     return '<span class="c3w"><button type="button" class="'+t.cls+(o.on?' sel':'')+'"'+t.sty+' aria-label="'+t.aria+'" aria-expanded="'+(o.on?'true':'false')+'" aria-controls="'+o.id+'" data-tk="'+esc(o.key)+'" data-tj="'+o.j+'" data-bid="'+esc(bid(g,b))+'" data-g="'+esc(g.id)+'">'+t.inner+'</button>'+t.add+'</span>'}
+  /* ---------- Why this lean (Mitch 27 Dec: "the detailed explanation is more important to me than simply claiming it as
+     window"; the list keeps its look, plus an up arrow). Each lean's deciding reason in plain English, with its own record.
+     Window records = windows.json (every short line that fitted, not only the shown leans); other types = every settled
+     lean of that type in the Sheet. Display only: no lean, order, estimate or stake changes. The key of WHYC is the
+     engine's condition name, so a window the nightly sweep adds later is explained as soon as it appears; a condition
+     missing here falls back to its own name. */
+  var WHYN=30;
+  function whyNeed(b){return Math.round(100/b.o)}
+  var WHYC={
+    'L10 rate >= 90%':['Keeps clearing this line',function(b,s,kn){return kn?'He\u2019s cleared it in '+kn[0]+' of his last '+kn[1]+' games.':'He\u2019s cleared it in at least 9 of his last 10 games.'},'Bookies are slow to raise a low line he keeps clearing.'],
+    'perfect L10 (10/10)':['Perfect recent run','He\u2019s cleared this line in every recent game we count.','Bookies are slow to raise a low line he keeps clearing.'],
+    'L10 rate <= 70%':['Misses this line too often','He\u2019s missed it at least 3 times in his last 10.','The price expects a bounce back, but a fading role tends to carry on.'],
+    'underdog by 7+':['Big underdog','His team is a 7+ point underdog.',function(s){return s==='REB'?'Trailing teams keep their starters on, and the other side takes more shots, so there are more rebounds to collect.':'Trailing teams keep their starters on the floor.'}],
+    'favourite by 10+':['Big favourite','His team is favoured by 10 or more.','Blowouts cut the starters\u2019 minutes.'],
+    'tough matchup (env <= 0.97)':['Tough defence, line cut too far',function(b,s){return 'He\u2019s up against a defence that\u2019s tough on '+s+'.'},'Bookies tend to cut the line too far for a good defence.'],
+    'soft matchup (env >= 1.03)':['Soft matchup',function(b,s){return 'He\u2019s up against a defence that gives up a lot of '+s+'.'},'The bookies haven\u2019t fully priced in the easier matchup.'],
+    'opponent on B2B':['Tired opponent','The other team played last night.','Tired teams defend less well.'],
+    'opponent key player out':['Opponent missing a key player','A key player on the other team is out.','The bookies haven\u2019t fully priced in the weaker opponent.'],
+    'teammate out (minutes bump)':['Teammate out, more minutes','A teammate is out, so he should play more.','Bookies are slow to react to rotation news.'],
+    'WOWY lift >= 1.10':['Does more without a teammate',function(b,s){return 'His '+s+' run at least 10% higher when tonight\u2019s missing teammate is out.'},'Bookies add a standard bump, and his own is bigger.'],
+    'Pinnacle agrees (p_pin >= break-even)':['Pinnacle agrees','Pinnacle, the sharpest bookie, rates this at least as likely as our price does.','When Pinnacle is on the same side, the price is usually fair or better.'],
+    'Pinnacle disagrees (5pp+)':['Low line Pinnacle underrates','Pinnacle, the sharpest bookie, rates this at least 5 points lower than our price does.','On low rebound lines it tends to be too low.'],
+    'minutes model >= 90%':['Secure minutes',function(b){return 'Our minutes model gives him a 90% chance or better. The $'+b.o.toFixed(2)+' price needs '+whyNeed(b)+'%.'},'His minutes look safe, and the line doesn\u2019t reflect that.'],
+    'minutes model 10pp+ over price':['Rated well above the price',function(b){return 'Our minutes model puts his chance at '+Math.min(99,Math.round(100/b.o+10))+'% or better. The $'+b.o.toFixed(2)+' price needs '+whyNeed(b)+'%.'},'He\u2019s getting minutes the bookie hasn\u2019t priced in yet.'],
+    'minutes mixture >= 90%':['Safe even in a blowout',function(b){return 'Our stricter minutes model gives him a '+(b.pmx!==null&&b.pmx>=.9?Math.round(b.pmx*100)+'% chance':'90% chance or better')+'. The $'+b.o.toFixed(2)+' price needs '+whyNeed(b)+'%.'},'That model allows for blowouts and early foul trouble. Bookies price off average minutes.'],
+    'regular starter (gs >= 4)':['Regular starter','He\u2019s started at least 4 of his team\u2019s last 5 games.',function(s){return s==='AST'?'Assists depend on a steady role and minutes, and starters keep both.':'Starters keep their role and minutes.'}],
+    'bench player (gs <= 1)':['Low line off the bench','He\u2019s started no more than 1 of his team\u2019s last 5 games.','Low bench lines are priced off average minutes and miss the nights he plays more.'],
+    'FG% cold L5 (-4pp v L10)':['Cold shooting, line cut','His shooting is down over his last 5 games.','WHYSHOT'],
+    'FG% cold L5, FGA held (fga_r >= 1.0)':['Cold shooting, same role','His shooting is down over his last 5 games, but he\u2019s still taking his usual shots.','WHYSHOT'],
+    'FG% cold L5, bench (gs <= 1)':['Cold shooting, same bench role','He comes off the bench and his shooting is down over his last 5 games.','WHYSHOT'],
+    'FG% cold L5, starter (gs >= 4)':['Cold shooting, still starting','He\u2019s still starting, but his shooting is down over his last 5 games.','WHYSHOT'],
+    'FG% hot L5 (+4pp v L10)':['Hot shooting run','His shooting is up over his last 5 games.','Bookies can be slow to catch up, or can raise the line too far.'],
+    'FG% hot L5, starter (gs >= 4)':['Hot shooting starter','He\u2019s starting, and his shooting is up over his last 5 games.','Bookies are slow to catch up with a starter in form.'],
+    'FG% hot L5, bench (gs <= 1)':['Hot shooting off the bench','He comes off the bench and his shooting is up over his last 5 games.','Bookies are slow to raise a bench player\u2019s line.'],
+    'fewer shots, hot (FGA -10%, FG% +4pp)':['Fewer shots, shooting well','He\u2019s taking fewer shots lately but making more of them.','Bookies cut the line for the fewer shots, but the shots tend to come back.'],
+    'more shots L5 (FGA +10%)':['Taking more shots','He\u2019s taken at least 10% more shots over his last 5 games.','A player hunting his own shot passes less.'],
+    'minutes up L5 (+5%)':['Minutes on the rise','His minutes are up at least 5% over his last 5 games.','Bookies price off his longer average.'],
+    'minutes down L5 (-5%)':['Minutes falling','His minutes are down at least 5% over his last 5 games.','Bookies price off his longer average.'],
+    'bench, team favoured by 9.5+':['Bench minutes in a blowout','He comes off the bench for a team favoured by 9.5 or more.','Big favourites rest their starters, so the bench plays more.'],
+    'starter, team favoured by 10+':['Starter on a big favourite','He starts for a team favoured by 10 or more.','Blowouts cut the starters\u2019 minutes.'],
+    'bench, close game (spread within 5)':['Bench player in a close game','He comes off the bench, and the game is expected to be close.','Bench players keep their normal minutes when the game stays close.'],
+    'creator back tonight (top-2 usage teammate)':['Top scorer back tonight','One of his team\u2019s two main scorers is back tonight.',function(s){return s==='AST'?'A returning scorer gives him someone to pass to.':'A returning scorer takes shots back.'}],
+    'key teammate out, no FGA bump when he sat before':['Teammate out, line too low','A key teammate is out. He hasn\u2019t taken more shots when that\u2019s happened before.','The bookies underrate the extra minutes he still gets.'],
+    'key teammate out, FGA bump when he sat before (+10%)':['More shots with a teammate out','A key teammate is out, and he\u2019s taken at least 10% more shots when that\u2019s happened before.','The bookies haven\u2019t fully priced in the extra shots.'],
+    'same-position teammate minutes up (L5 +15%), own flat or down, spread under 10':['Line cut for a busier teammate','A teammate in his position is playing more, so his line has been cut.','He still collects rebounds at the same rate.'],
+    'star big back, night 3+':['Star big man is back','A star big man returned at least 3 games ago.','He takes points away from his teammates.'],
+    'flag RET1':['Key teammate back tonight','A regular teammate is back after missing the last game.',function(s){return s==='PTS'?'The returning player takes shots back.':'Bookies cut everyone\u2019s line when a teammate returns, often too far.'}],
+    'flag RET1, starter (gs >= 4)':['Starter with a teammate back','A regular teammate is back tonight, and he\u2019s still a regular starter.',function(s){return s==='AST'?'A returning scorer gives him someone to pass to, but bookies cut his line anyway.':'Bookies cut everyone\u2019s line when a teammate returns, but starters keep their minutes.'}],
+    'flag RET2':['Teammate only just back','A regular teammate came back 1 to 3 games ago.','Bookies keep his line low after the rotation has settled.'],
+    'flag RU':['Minutes on the rise','He\u2019s played at least 4 more minutes a game over his last 3.','Bookies price off his longer average.'],
+    'flag FO':['First night without a teammate','A regular teammate is out for the first time tonight.','Bookies are slow to move the line on the first night.']
+  };
+  var WHYB={'PTS-TOUGH':['PTS','tough matchup (env <= 0.97)','+'],'REB-OPPOUT':['REB','opponent key player out','+'],'PTS-FG-COLD':['PTS','FG% cold L5 (-4pp v L10)','-']};
+  var WHYK={
+    MM90:['Model Favourite',function(b){var p=null;b.f.forEach(function(f){var m=f.match(/^PMM(\d(?:\.\d+)?)$/);if(m)p=Math.round(+m[1]*100)});return 'Our minutes model gives him a '+(p?p+'% chance':'90% chance or better')+'. The $'+b.o.toFixed(2)+' price needs '+whyNeed(b)+'%.'},'His expected minutes make this line look low.'],
+    HR80:['Perfect Form',function(b,s,kn){return 'He\u2019s cleared it in '+(kn&&kn[0]===kn[1]?'all '+kn[1]+' of his recent games':'every recent game')+', after adjusting for matchup.'},'The line also sits well under his average.'],
+    PIN:['Better price than Pinnacle','Pinnacle, the sharpest bookie, thinks this should pay less than we\u2019re being offered.','The extra price is the edge.'],
+    FO:WHYC['flag FO'],
+    LSR:['Late team news','A teammate was ruled out late, so this game was checked again.','Bookies can be slow to move on late news.'],
+    normal:['Nearly a pick','It passed our looser test, but not the full pick test.','Tracked to see whether our pick rules are too strict.'],
+    MISS:['Nearly a pick: one miss','It would have been a pick, but he missed this line in at least one recent game.','Picks need a perfect recent run.'],
+    THIN:['Nearly a pick: small edge','He\u2019s cleared it in every recent game we count, but our edge over the price is small.','Picks need a bigger edge.'],
+    CUSH:['Nearly a pick: line is close','It passed on form and edge, but the line sits too close to his average.','Picks need more room under his average.'],
+    CAP:['Nearly a pick: long price','It passed our tests, but it pays more than $1.85.','Long prices have lost for us, so they aren\u2019t picks.'],
+    STAT0U:['Rebounds and assists on trial','It passed our pick tests, but we aren\u2019t staking rebounds or assists.','They\u2019ve lost against their prices so far.'],
+    QUIET:['Quiet-night lean','There are fewer than 4 games, so a looser test applies.','Tracked only.']
+  };
+  function whyParts(id){var m=WHYB[id];if(m)return m;m=String(id).match(/^([A-Z0-9]+)\|(.+)\|([+-])$/);return m?[m[1],m[2],m[3]]:null}
+  function whyText(R,b){var s=STW[b.s]||b.s,t=typeof R[1]==='function'?R[1](b,s,hitKN(b.h)):R[1],i=typeof R[2]==='function'?R[2](b.s):R[2];
+    if(i==='WHYSHOT')i=b.s==='PTS'?'Bookies cut the line after a cold run, but shooting tends to bounce back.':'Bookies cut every line after a cold run, but his shooting barely affects his '+s+'.';
+    return {t:R[0],say:t,idea:i}}
+  function whyRec(w,l,be){var n=w+l;return {n:n,w:w,l:l,hit:n?100*w/n:null,be:be,up:n>=WHYN&&be!==null&&100*w/n>=be}}
+  var WHYR=null,WHYSRC=null;
+  function whyKind(k){var LS=LALL;if(!LS)return null;if(WHYSRC!==LS){WHYR={};LS.forEach(function(r){if((r.result!=='W'&&r.result!=='L')||r.av||!(r.odds>1))return;
+      var x=WHYR[r.kind]||(WHYR[r.kind]={w:0,l:0,q:0});x[r.result==='W'?'w':'l']++;x.q+=100/r.odds});WHYSRC=LS}
+    var y=WHYR[k];return y?whyRec(y.w,y.l,y.q/(y.w+y.l)):whyRec(0,0,null)}
+  /* every reason this lean is listed, the deciding one first: a type with its own rule leads; among windows, the one
+     furthest above break-even over 30+ results, and newer ones only when nothing else applies */
+  function whyOf(b){
+    var k=kindOf(b.f),W=[],lead=null;
+    b.f.forEach(function(f){var m=f.match(/^WIN:(.+)$/),p=m&&whyParts(m[1]);if(!p||p[2]!=='+')return;
+      var x=whyText(WHYC[p[1]]||['A pattern from our nightly scan','He fits this pattern: '+p[1]+'.','The scan found lines like this have been beating their price.'],b),w=WJ&&(WJ.windows[m[1]]||WJ.windows[f]),r=w&&w.rec;
+      x.rec=w?whyRec(+(r&&r.w)||0,+(r&&r.l)||0,r&&isFinite(r.be)&&r.be!==null?+r.be:null):null;W.push(x)});
+    if(b.f.indexOf('MM90-ALSO')>=0){var y=whyText(WHYK.MM90,b);y.rec=whyKind('MM90');W.push(y)}
+    W.sort(function(a,c){var A=a.rec&&a.rec.n>=WHYN?a.rec.hit-a.rec.be:-99,C=c.rec&&c.rec.n>=WHYN?c.rec.hit-c.rec.be:-99;return C-A||((c.rec&&c.rec.n)||0)-((a.rec&&a.rec.n)||0)});
+    if(!b.lean){lead={t:'Passed every pick test',say:'He cleared our form, edge and price checks.',idea:'',rec:null,pick:true}}
+    else if(k==='LSR'){   /* late re-run: the rule it met leads, the late news sits under "Also fits" */
+      var lk=['HR80','MM90','PIN'].filter(function(q){return b.f.indexOf('LSR-'+q)>=0||b.f.indexOf(q)>=0})[0],ln=whyText(WHYK.LSR,b);ln.rec=whyKind('LSR');
+      if(lk){lead=whyText(WHYK[lk],b);lead.rec=whyKind(lk);W.push(ln)}else if(W.length)W.push(ln);else lead=ln}
+    else if(k!=='WIN'){lead=whyText(WHYK[k]||WHYK.normal,b);lead.rec=whyKind(k)}
+    return lead?[lead].concat(W):W.length?W:[{t:'Fits a pattern we track',say:'',idea:'',rec:whyKind('WIN')}]}
+  function whyUp(b){try{if(b.f.indexOf('AVOID')>=0||b.f.indexOf('OUTLIFT')>=0||!b.lean)return false;var x=whyOf(b)[0];if(kindOf(b.f)==='LSR'){var q=whyKind('LSR');if(!q||!q.up)return false}return !!(x.rec&&x.rec.up)}catch(e){return false}}
+  function whyRecHtml(x){var r=x.rec;if(x.pick)return '';
+    if(!r)return '<p class="wyr">'+(WINFAIL||LEANFAIL?'Its record didn\u2019t load.':'Loading its record\u2026')+'</p>';
+    if(!r.n)return '<p class="wyr">Brand new: no results yet.</p>';
+    if(r.n<WHYN)return '<p class="wyr"><b>Early days: '+r.w+'-'+r.l+'.</b> Too few results to judge.</p>';
+    return '<div class="wyb" aria-hidden="true"><i class="'+(r.up?'up':'')+'" style="width:'+r.hit.toFixed(1)+'%"></i><u style="left:'+r.be.toFixed(1)+'%"></u></div>'+
+      '<p class="wyn"><span><b>'+r.hit.toFixed(1)+'%</b> hit ('+r.w+' of '+r.n+')</span><span>needs '+r.be.toFixed(1)+'%</span></p>'+
+      '<p class="wyr'+(r.up?' up':'')+'">'+(r.up?'\u25B2 This reason is beating break-even':'Not beating break-even so far')+'</p>'}
+  function whyShort(x){var r=x.rec;return !r||!r.n?'new':r.n<WHYN?'early: '+r.w+'-'+r.l:r.hit.toFixed(0)+'%, needs '+r.be.toFixed(0)+'%'}
+  function whyWarn(g,b){
+    var L=[],h=function(f){return b.f.indexOf(f)>=0},s=STW[b.s]||b.s,ids=b.f.join(' '),m;
+    if(h('AVOID')){var bl=[];b.f.forEach(function(f){var q=f.match(/^WIN:(.+)$/),p=q&&whyParts(q[1]);if(p&&p[2]==='-'){var R=WHYC[p[1]];bl.push(R?whyText(R,b).say:'He fits a losing pattern: '+p[1]+'.')}});
+      L.push(['The engine says avoid this one.',bl.join(' ')||'Lines like this have been losing.'])}
+    if(tmFlag(b)){var nm=g?tmNames(g,b):[];L.push([nm.length?andList(nm)+(nm.length>1?' are out.':' is out.'):'A key teammate is out.','His role could shift tonight.'])}
+    if(h('TMO-Q'))L.push(['A key teammate is in doubt.','His role could change if he sits.']);
+    b.f.forEach(function(f){
+      if((m=f.match(/^RET1:(.+)$/)))L.push([andList(m[1].split('/'))+(m[1].indexOf('/')>0?' are':' is')+' back tonight.','That could take some '+s+' away from him.']);
+      else if((m=f.match(/^RET2:(.+)$/)))L.push([andList(m[1].split('/'))+' only just came back.','The rotation may still be settling.']);
+      else if(/^B2B/.test(f))L.push(['Second game in two nights.','He may be rested or play less.']);
+      else if((m=f.match(/^PIN-(\d+(?:\.\d+)?)$/))&&+m[1]>=5&&ids.indexOf('Pinnacle disagrees')<0)L.push(['Pinnacle disagrees.','The sharpest bookie rates this '+Math.round(+m[1])+' points lower than our price does.']);
+      else if((m=f.match(/^C(\d+(?:\.\d+)?)$/))&&+m[1]>.75)L.push(['The line is close to his average.','There isn\u2019t much room for a quiet night.'])});
+    if(h('RET')&&!/RET1:/.test(ids))L.push(['A key teammate is back.','He may take some '+s+' back.']);
+    if(h('DNP-LAST'))L.push(['He missed a recent game.','Check that he\u2019s fit to play his normal minutes.']);
+    if(h('MT-'))L.push(['His minutes are going down.','']);
+    if(h('DOG7')&&ids.indexOf('underdog by 7+')<0)L.push(['His team is a big underdog.','A blowout could cut his minutes.']);
+    if(h('REB-OPP')&&ids.indexOf('opponent key player out')<0&&!h('WIN:REB-OPPOUT'))L.push(['The other team\u2019s top rebounder is out.','Bookies often overreact to that.']);
+    if(h('BIGEDGE?'))L.push(['We disagree with the price by a lot.','Big gaps like that have usually been our mistake.']);
+    return L}
+  function warnHtml(L){return L.length?'<div class="wy wyw"><h4>Check first</h4><ul>'+L.map(function(x){return '<li><b>'+esc(x[0])+'</b>'+(x[1]?' '+esc(x[1]):'')+'</li>'}).join('')+'</ul></div>':''}
+  function whyHtml(g,b){var R=whyOf(b),x=R[0];
+    return '<div class="wy"><h4>'+(b.lean?'Why this lean':'Why this pick')+'</h4><p class="wyt">'+esc(x.t)+'</p>'+(x.say?'<p>'+esc(x.say)+'</p>':'')+(x.idea?'<p>'+(b.lean&&x.t.indexOf('Nearly')!==0?'<b>The idea:</b> ':'')+esc(x.idea)+'</p>':'')+whyRecHtml(x)+'</div>'+
+      (R.length>1?'<div class="wy wya"><h4>Also fits</h4>'+R.slice(1).map(function(y){return '<details class="lsc"><summary><span>'+esc(y.t)+(y.rec&&y.rec.up?' <i class="wyu" aria-label="beating break-even">\u25B2</i>':'')+'</span><code>'+esc(whyShort(y))+'</code></summary><p>'+esc(y.say+' '+y.idea)+'</p></details>'}).join('')+'</div>':'')+warnHtml(whyWarn(g,b))}
+  /* the Details button on a player: one short block per different reason, longest list of lines first */
+  function whyPlayer(g,P){
+    var G=[],by={},w=[],seen={};
+    P.bs.slice().sort(function(a,c){return (hitP(c)||0)-(hitP(a)||0)}).forEach(function(b){if(b.f.indexOf('OUTLIFT')>=0)return;var x=whyOf(b)[0],key=x.t+'|'+b.s;
+      if(!by[key]){by[key]={x:x,l:[]};G.push(by[key])}by[key].l.push(b);
+      whyWarn(g,b).forEach(function(q){if(!seen[q[0]]){seen[q[0]]=1;w.push(q)}})});
+    if(!G.length)return '';
+    return G.map(function(q){var x=q.x;return '<div class="wy"><h4>'+q.l.map(function(b){return esc(cap1(STW[b.s]||b.s)+' over '+b.alt)}).join(', ')+'</h4><p class="wyt">'+esc(x.t)+'</p>'+(x.say?'<p>'+esc(x.say)+'</p>':'')+(x.idea?'<p>'+esc(x.idea)+'</p>':'')+whyRecHtml(x)+'</div>'}).join('')+warnHtml(w)}
   /* A plain verdict for tonight's value of each code (critique 23 Nov): the legend says what a code is, this says what it means here. */
   var CAUT=['TMO','TMO-Q','[ROLE?]','[Std?]','[OUT]','CUSH','CAP','B2B','DEPLETED','DNP-LAST','MISS','THIN','DOG7','REB-OPP','BIGEDGE?'];
   function codeVerdict(f){var m;
@@ -1820,25 +1962,27 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     if(f==='MT+') return ['Minutes going up','g'];if(f==='MT-') return ['Minutes going down','w'];
     if(f==='MM90-ALSO') return ['Also meets MM90','g'];
     if(f==='AVOID') return ['Avoid','w'];if(f==='RU-BLK') return ['Dropped from a pick to a lean: his minutes just jumped','w'];if(f==='WIN-BLK') return ['Dropped from a pick to a lean: a blocking window applies','w'];if(f==='RET2-BLK') return ['Dropped from a pick to a lean: assists while a teammate is just back','w'];
-    if((m=f.match(/^WIN:(.+)$/))){var ww=WJ&&WJ.windows?(WJ.windows[f]||WJ.windows[m[1]]):null;return [ww&&ww.text?ww.text:'Condition window '+m[1],ww&&ww.direction==='block'?'w':'g']}if(f==='RET1') return ['Dropped from a pick to a lean','w'];if(f==='RU') return ['Minutes going up lately','g'];
+    if((m=f.match(/^WIN:(.+)$/))){var wp=whyParts(m[1]),wc=wp&&WHYC[wp[1]];return [wc?wc[0]:'Condition window '+m[1],wp&&wp[2]==='-'?'w':'g']}if(f==='RET1') return ['Dropped from a pick to a lean','w'];if(f==='RU') return ['Minutes going up lately','g'];
     if((m=f.match(/^RET1:(.+)$/))) return ['First night back for '+m[1].split('/').join(' and '),'w'];
     if((m=f.match(/^RET2:(.+)$/))) return ['Back for 1-3 games: '+m[1].split('/').join(' and '),'w'];
     if((m=f.match(/^FO:(.+)$/))) return ['First night without '+m[1].split('/').join(' and '),'g'];
     if(CAUT.indexOf(f)>=0) return ['Check this','w'];
     return null}
   function panelHtml(g,b){
-    var r=hitP(b),x=resFor(b),k=kindTag(b),u='';b.f.forEach(function(f){if(/^U\d/.test(f))u=f.slice(1)});
-    var codes=b.f.filter(function(f){return f!=='LEAN'&&!/^U\d/.test(f)&&f!==k}).map(function(f){var mm='';try{mm=codeMeaning(f)}catch(e){}var v=codeVerdict(f);
-      return '<dt>'+esc(f)+'</dt><dd>'+(v?'<b class="v '+v[1]+'">'+esc(v[0])+'.</b> ':'')+esc(mm||'Not in the legend yet.')+(/^PMM/.test(f)&&b.pmx!==null?' Minutes-mixture model: '+Math.round(b.pmx*100)+'%.':'')+'</dd>'}).join('');
-    var cx='';try{cx=g?cxLine(g,b):''}catch(e){}
-    return '<p class="cph"><b>'+esc(b.p)+', '+esc(STW[b.s]||b.s)+' over '+esc(b.alt)+'</b>'+(r!==null?' \u00B7 '+(r*10).toFixed(1)+' out of 10':'')+
+    var x=resFor(b),cx='';try{cx=g?cxLine(g,b):''}catch(e){}
+    return '<p class="cph"><b>'+esc(cap1(STW[b.s]||b.s))+' over '+esc(b.alt)+'</b> \u00B7 $'+b.o.toFixed(2)+
       (x?' \u00B7 <span class="res '+({W:'W',L:'L',PUSH:'P',VOID:'V'}[x.result]||'')+'">'+esc(x.result)+(x.actual?' '+esc(x.actual):'')+'</span>':'')+'</p>'+
-      '<p class="kt"><span class="k'+(b.lean?'':' pk')+'">'+esc(k)+'</span> '+esc(KGLOSS[k]||'')+'</p>'+knLine(b)+
-      (codes?'<dl class="cdl">'+codes+'</dl>':'')+
-      '<div class="row1"><span>Edge <b>'+(b.e>0?'+':'')+b.e.toFixed(1)+'</b></span><span>Hit <b>'+esc(b.h)+'</b></span><span>'+stars(b.stN)+'</span><span>Stake <b>'+(b.lean?'0u':(u?esc(u)+'u':'\u2014'))+'</b></span></div>'+
-      (/[0-9]/.test(b.opp)?'<div class="opp">Opp '+esc(b.opp)+'</div>':'')+(b.sa!==null?'<div class="safe">Safer: O'+esc(b.sa)+' @ '+b.so.toFixed(2)+'</div>':'')+
-      (cx?'<details class="cds"><summary>Game context</summary>'+cx+'</details>':'')+callBar(g,b);
+      '<div class="wyc">'+whyHtml(g,b)+'</div>'+foldForm(g,b,cx)+foldCodes(b)+callBar(g,b);
   }
+  function foldForm(g,b,cx){var kn=hitKN(b.h),pe=estPct(b),c=g?ctxLine(g,{p:b.p,s:b.s}):'';
+    return '<details class="lsc wyf"><summary><span>Form and matchup</span></summary><div>'+
+      (b.l5&&b.l5.length?'<p class="lsf"><span>Last 5, newest last</span>'+l5Html(b)+'</p>':'')+
+      (kn?'<p>Cleared '+kn[0]+' of his last '+kn[1]+' games.</p>':'')+(c?'<p>Last 5 average: '+c+'</p>':'')+
+      (/[0-9]/.test(b.opp)?'<p>Opponent: '+esc(b.opp)+'</p>':'')+(b.sa!==null?'<p>Safer line: over '+esc(b.sa)+' at $'+b.so.toFixed(2)+'</p>':'')+
+      (pe===null?'':'<p>'+pe+'% is the engine\u2019s estimate, not a hit rate: the '+Math.round(100/b.o)+'% this price needs '+(b.e>=0?'plus':'minus')+' '+Math.abs(b.e).toFixed(1)+' points of edge.</p>')+
+      '<p>30-day record of its type: '+recLine(b)+'</p>'+(cx||'')+'</div></details>'}
+  function foldCodes(b){var u='';b.f.forEach(function(f){if(/^U\d/.test(f))u=f.slice(1)});
+    return '<details class="lsc wyf" data-c="*"><summary><span>Engine codes</span></summary><div>'+(b.lean?'':'<p>Stake '+(u?esc(u)+'u':'\u2014')+' \u00B7 '+stars(b.stN)+'</p>')+codeRows(b)+'</div></details>'}
   /* The tick is drawn only once the call has been saved on this phone and read back. CNOTE = the last failure, by id. */
   var CNEW={},CNOTE={};
   function tickSvg(nw){return '<svg class="tkd'+(nw?' draw':'')+'" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6.5"/></svg>'}
@@ -2020,7 +2164,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   /* Compact lean row (Mitch 5 Dec): photo inside the model-% ring, name, matchup and type, line and price, add button.
      Warnings stay on the row; the Settings switches add the last 5, type record and minutes lines back. */
   function blRowC(x){var b=x.b,g=x.g,t=tileFace(g,b),r=hitP(b),k=kindTag(b),tm=tipIn(g),soon=tm>0&&tm<=SOON,
-      av=b.f.indexOf('AVOID')>=0,kl=b.f.indexOf('OUTLIFT')>=0,sx=scrOf(g,b.p),res=resFor(b),cl=callOf(g,b),pc=r===null?null:Math.round(r*100),C=113.1,bl=isBl(b.p);
+      av=b.f.indexOf('AVOID')>=0,kl=b.f.indexOf('OUTLIFT')>=0,sx=scrOf(g,b.p),res=resFor(b),cl=callOf(g,b),pc=r===null?null:Math.round(r*100),C=113.1,bl=isBl(b.p),up=whyUp(b);
     var ring='<span class="crg" aria-hidden="true">'+(bl?'':'<svg viewBox="0 0 40 40"><circle class="rb" cx="20" cy="20" r="18"/>'+(pc===null?'':'<circle cx="20" cy="20" r="18" style="stroke:'+tband(r)+'" stroke-dasharray="'+(C*pc/100).toFixed(1)+' '+C+'"/>')+'</svg>')+
       (VIEW.ph?hsHtml(b.p):'<b>'+(pc===null?'\u2013':pc)+'</b>'+(bl?'<i class="bkx"></i>':''))+'</span>';
     var ids=String(g.id).split('@'),tags=[];
@@ -2033,7 +2177,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     return '<div class="blr cpt'+(bl?' blkd':'')+(res?' r'+esc(res.result):'')+(kl?' killed':'')+(sx?' scr':'')+'">'+rowBtn(x,t,soon)+ring+
       '<span class="cmn" aria-hidden="true"><span class="cl1"><strong class="cnn" data-n="'+esc(b.p)+'">'+esc(b.p)+'</strong><b>'+esc(b.s)+' '+esc(b.alt)+'</b></span>'+
       '<span class="cl2"><span class="cmu">'+esc(ids[0]+' @ '+(ids[1]||''))+'</span><span class="cpr"><b>$'+b.o.toFixed(2)+'</b> '+esc(bookTxt(b))+'</span></span>'+
-      '<span class="cl2"><span class="cst"><span class="'+(bl?'ckb">Blacklisted':'cm">'+esc(k==='LEAN'?'Lean':k))+'</span>'+tags.join('')+'</span><span class="cpr">'+(pc===null?'no estimate':'est. '+pc+'%')+'</span></span></span>'+
+      '<span class="cl2"><span class="cst"><span class="'+(bl?'ckb">Blacklisted':'cm">'+esc(k==='LEAN'?'Lean':k)+(up?' <i class="wup">\u25B2</i>':''))+'</span>'+tags.join('')+'</span><span class="cpr">'+(pc===null?'no estimate':'est. '+pc+'%')+'</span></span></span>'+
       (kl?'<span></span>':addBtn(g,b))+ex+'</div>'}
   /* The row's own button covers the row and sits under the + button, so neither is inside the other. */
   function rowBtn(x,t,soon){return '<button class="brb" type="button" aria-label="'+t.aria+(!resFor(x.b)&&hasTipped(x.g)?', game started':soon?', tips soon':'')+', open details" data-jump="'+esc(bid(x.g,x.b))+'" data-g="'+esc(x.g.id)+'"></button>'}
@@ -2061,16 +2205,10 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
       mm=(mm||'Not in the legend yet.')+(/^PMM/.test(f)&&b.pmx!==null?' Minutes-mixture model: '+Math.round(b.pmx*100)+'%.':'');
       A[v?v[1]:'n'].push(v?'<details class="lsc" data-c="'+esc(f)+'"><summary><span>'+esc(v[0])+'</span><code>'+esc(f)+'</code></summary><p>'+esc(mm)+'</p></details>':'<div class="lsc"><code>'+esc(f)+'</code><p>'+esc(mm)+'</p></div>')});
     return (A.g.length?'<h3>For it</h3>'+A.g.join(''):'')+(A.w.length?'<h3>Check first</h3>'+A.w.join(''):'')+(A.n.length?'<details class="lsc lsn" data-c="*"><summary><span>'+A.n.length+' other code'+(A.n.length===1?'':'s')+'</span></summary>'+A.n.join('')+'</details>':'')}
-  function openLean(id,from){var sh=$('sheet'),x=findBid(id);if(!sh||!x)return;var g=x.g,b=x.b,k=kindTag(b),kn=hitKN(b.h),pe=estPct(b);
-    var why='<p>'+(k==='LEAN'?'':'<b>'+esc(k)+'.</b> ')+esc(KGLOSS[k]||'')+'</p>'+
-      (b.l5&&b.l5.length?'<p class="lsf"><span>Last 5, newest last</span>'+l5Html(b)+'</p>':'')+
-      (kn?'<p>Cleared '+kn[0]+' of his last '+kn[1]+' games.</p>':'')+
-      (pe===null?'':'<p>'+pe+'% is the engine\u2019s estimate, not a hit rate: the '+Math.round(100/b.o)+'% this price needs '+(b.e>=0?'plus':'minus')+' '+Math.abs(b.e).toFixed(1)+' points of edge.</p>')+
-      '<p>30-day record: '+recLine(b)+'</p>'+(ctxLine(g,{p:b.p,s:b.s})?'<p>Last 5 average: '+ctxLine(g,{p:b.p,s:b.s})+'</p>':'')+
-      (/[0-9]/.test(b.opp)?'<p>Opponent: '+esc(b.opp)+'</p>':'')+(b.sa!==null?'<p>Safer line: over '+esc(b.sa)+' at $'+b.so.toFixed(2)+'</p>':'');
+  function openLean(id,from){var sh=$('sheet'),x=findBid(id);if(!sh||!x)return;var g=x.g,b=x.b;
     sh.innerHTML='<div class="shh"><h2 id="shT">'+esc(b.p)+' <small>'+(b.lean?'Lean':'Pick')+'</small></h2><button type="button" class="shx" id="shX">Done</button></div>'+
       '<p class="lsm"><span id="lsP">'+hsHtml(b.p)+'</span><span>'+mupHtml(g.id,'mM')+(sbHtml([b])||'')+'</span></p>'+
-      '<div id="lsH">'+leanHead(g,b)+'</div>'+callBar(g,b)+'<div id="lsB">'+blBtn(b)+'</div><div class="lsw"><h3>Why it\u2019s listed</h3>'+why+codeRows(b)+'</div>'+
+      '<div id="lsH">'+leanHead(g,b)+'</div>'+callBar(g,b)+'<div id="lsB">'+blBtn(b)+'</div><div class="lsw"><div class="wyc" id="lsWy">'+whyHtml(g,b)+'</div>'+foldForm(g,b,'')+foldCodes(b)+'</div>'+
       '<button type="button" class="cmore" id="lsMx">'+esc(String(g.id).replace('@',' @ '))+' matchup</button>';
     LSH=id;LSFROM=from&&from.closest('.pane')?from.closest('.pane').getAttribute('data-pane'):null;SHRET=null;
     $('lsB').onclick=function(e){if(!e.target.closest('#blkGo'))return;var ok=blSet(b.p,!isBl(b.p),b.t);$('lsP').innerHTML=hsHtml(b.p);$('lsB').innerHTML=blBtn(b);if(!ok)$('blkN').textContent='Not saved: this phone wouldn\u2019t keep it.';$('blkGo').focus({preventScroll:true})};
@@ -2080,7 +2218,8 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   /* the list was redrawn behind the sheet (a tip, a result, a scratch): bring the top of the sheet up to date, leave the rest */
   function leanSync(){var h=$('lsH');if(!LSH||!h||$('sheet').hidden)return;var x=findBid(LSH);
     if(!x){h.innerHTML='<p class="lsl">No longer on tonight\u2019s list</p>';return}
-    var t=leanHead(x.g,x.b);if(h._t!==t){h._t=t;h.innerHTML=t}callSync()}
+    var t=leanHead(x.g,x.b);if(h._t!==t){h._t=t;h.innerHTML=t}
+    var wy=$('lsWy');if(wy&&!wy.querySelector('details[open]')){var wt=whyHtml(x.g,x.b);if(wy._t!==wt){wy._t=wt;wy.innerHTML=wt}}callSync()}
   function leanRow(id){var r=null;Array.prototype.forEach.call(document.querySelectorAll((LSFROM?'.pane[data-pane="'+LSFROM+'"] ':'')+'[data-jump]'),function(x){if(!r&&x.getAttribute('data-jump')===id&&x.offsetParent&&!x.closest('details:not([open])'))r=x});
     if(!r){var st=document.querySelector('#stLeans>summary');if(st&&st.offsetParent)r=st}return r}   /* its game tipped while it was open: the row is in Started now */
   window.addEventListener('popstate',function(){if(LSBACK){LSBACK=false;closeSheet()}});
@@ -2145,7 +2284,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
         :'<div class="none">'+(blk.length?'Every '+CN+'lean '+(gone.length?'still to tip':'here')+' is blacklisted.':gone.length?'Every '+CN+'lean posted so far has started.':nf?'No '+CN+'leans match these filters.':'No '+CN+'leans tonight.')+'</div>')+
       (blk.length?'<details class="lf stf" id="blLeans"'+(VIEW.blo?' open':'')+'><summary><span><b>Blacklisted ('+blk.length+')</b> \u00b7 on this phone</span></summary><div class="pls">'+blk.map(blRow).join('')+'</div></details>':'')+
       (gone.length?'<details class="lf stf" id="stLeans"'+(STOPEN?' open':'')+'><summary><span><b>Started ('+gone.length+')</b>'+sofar(gone)+'</span></summary><div class="pls">'+gone.map(blRow).join('')+'</div></details>':'')+
-      '<button type="button" class="cdl-go" id="codesGo">What the codes mean</button>';
+      '<p class="bsub wyk"><b class="wup">\u25B2</b> its reason is beating break-even over 30+ results</p><button type="button" class="cdl-go" id="codesGo">What the codes mean</button>';
     box.innerHTML=h;box.hidden=false;fitWatch(box);
     if(tf!==ti){var pl=box.querySelector('.tgl');pl.getBoundingClientRect();pl.style.setProperty('--i',ti)}GLIDE=null;   /* the list is already the new one; only the pill moves */
     Array.prototype.forEach.call(box.querySelectorAll('[data-band]'),function(b){b.onclick=function(){GLIDE=BANDX.indexOf(LBAND);LBAND=b.getAttribute('data-band');LALLV=false;try{localStorage.setItem('nba_price',LBAND)}catch(e){}bestLeans();var nb=$('best').querySelector('[data-band="'+LBAND+'"]');if(nb)nb.focus()}});
@@ -3040,7 +3179,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   function ringSvg(r){var v=Math.round(r*100);return '<span class="rg" aria-hidden="true"><svg viewBox="0 0 36 36"><circle class="rb" cx="18" cy="18" r="15"/><circle class="rf" cx="18" cy="18" r="15" pathLength="100" stroke-dasharray="'+v+' 100"/></svg></span>'}
   function loadWin(){
     fetch('windows.json?v='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()})
-      .then(function(j){WJ=j&&j.windows?j:null;WINFAIL=!WJ;renderWin()}).catch(function(){WINFAIL=true;renderWin()});
+      .then(function(j){WJ=j&&j.windows?j:null;WINFAIL=!WJ;renderWin();if(D)games()}).catch(function(){WINFAIL=true;renderWin()});
   }
   function renderWin(){
     var box=$('winSec');if(!box) return;
