@@ -838,6 +838,13 @@ h1,h2,h3,h4,.stat b{font-family:var(--disp);letter-spacing:-.01em}
 .wy .wyn{display:flex;justify-content:space-between;gap:10px;font-size:14px;font-variant-numeric:tabular-nums;margin:0 0 2px}.wyn span+span,.wyr{color:var(--muted)}.wyr{font-size:14px}.wyr.up{color:var(--good);font-weight:600}.wyu{color:var(--good);font-style:normal}
 .wya .lsc:last-child{border-bottom:0}.wya .lsc code{flex:none;max-width:50%;text-align:right}.wyw ul{margin:0;padding:0;list-style:none}.wyw li+li{margin-top:6px}.wyw li b{color:var(--warn)}
 .wyf>summary{font-size:15px;color:var(--text)}.wyf>div{padding:0 0 12px;font-size:15px}.wyf>div p{margin:6px 0;color:var(--text)}.wyf h3{margin:12px 0 2px;font:600 14px/1.3 var(--body)}
+.wff{padding:14px}.wff .fch{display:flex;align-items:baseline;flex-wrap:wrap;gap:0 8px;margin:0 0 2px}.wff .fcn{font:700 26px/1.1 var(--disp);letter-spacing:-.01em;font-variant-numeric:tabular-nums}.wff .fcn.g{color:var(--good)}.wff .fcn+span{font-size:15px}
+.fcc{position:relative;display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:8px;height:104px;margin:14px 0 4px;padding:0 44px 0 0}.fcb{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;min-width:0}
+.fcb b{position:relative;z-index:1;padding:0 4px;background:var(--card);font:700 17px/1.2 var(--body);font-variant-numeric:tabular-nums}.fcb i{display:block;width:100%;min-height:3px;border-radius:5px 5px 0 0;background:var(--good);opacity:.8}.fcb.u i{background:var(--bad)}.fcb.m b{color:var(--muted);font-weight:500;font-size:13px}.fcb.m i{background:var(--chip);opacity:1}
+.fcl{position:absolute;left:0;right:0;border-top:2px dashed var(--text);opacity:.75}.fcl span{position:absolute;right:0;top:-9px;padding-left:6px;background:var(--card);font:700 14px/16px var(--body);font-variant-numeric:tabular-nums}
+.fcx{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:8px;padding-right:44px;font-size:12px;line-height:1.25;color:var(--muted);text-align:center}
+.fct{display:flex;gap:8px;margin:14px 0 0;padding:12px 0 0;border-top:1px solid var(--line)}.fct>div{flex:1 1 0;min-width:0}.fct b{display:block;font:700 20px/1.15 var(--disp);font-variant-numeric:tabular-nums}.fct span{display:block;font-size:13px;line-height:1.3;color:var(--muted)}
+.fcm{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px;margin:12px 0 0!important;padding:12px 0 0;border-top:1px solid var(--line)}.fcm b.g{color:var(--good)}.fcm b.w{color:var(--warn)}
 .lsf{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
 .lsc{border-bottom:1px solid var(--line)}.lsc summary{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:44px;cursor:pointer;list-style:none}.lsc summary::-webkit-details-marker{display:none}
 .lsc summary::after{content:'';flex:none;width:7px;height:7px;margin:0 4px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg)}.lsc[open]>summary::after{transform:rotate(-135deg)}
@@ -1972,13 +1979,35 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     var x=resFor(b),cx='';try{cx=g?cxLine(g,b):''}catch(e){}
     return '<p class="cph"><b>'+esc(cap1(STW[b.s]||b.s))+' over '+esc(b.alt)+'</b> \u00B7 $'+b.o.toFixed(2)+
       (x?' \u00B7 <span class="res '+({W:'W',L:'L',PUSH:'P',VOID:'V'}[x.result]||'')+'">'+esc(x.result)+(x.actual?' '+esc(x.actual):'')+'</span>':'')+'</p>'+
-      '<div class="wyc">'+whyHtml(g,b)+'</div>'+foldForm(g,b,cx)+foldCodes(b)+callBar(g,b);
+      '<div class="wyc">'+formCard(g,b)+whyHtml(g,b)+'</div>'+foldForm(g,b,cx)+foldCodes(b)+callBar(g,b);
   }
-  function foldForm(g,b,cx){var kn=hitKN(b.h),pe=estPct(b),c=g?ctxLine(g,{p:b.p,s:b.s}):'';
-    return '<details class="lsc wyf" open><summary><span>Form and matchup</span></summary><div>'+
-      (b.l5&&b.l5.length?'<p class="lsf"><span>Last 5, newest last</span>'+l5Html(b)+'</p>':'')+
-      (kn?'<p>Cleared '+kn[0]+' of his last '+kn[1]+' games.</p>':'')+(c?'<p>Last 5 average: '+c+'</p>':'')+
-      (/[0-9]/.test(b.opp)?'<p>Opponent: '+esc(b.opp)+'</p>':'')+(b.sa!==null?'<p>Safer line: over '+esc(b.sa)+' at $'+b.so.toFixed(2)+'</p>':'')+
+  /* Form and matchup card (Mitch 27 Dec: "important and needs better visibility ... put this above the reason"): the last 5
+     against tonight's line, his last-5 averages and what the opponent gives up. Display only. */
+  function formCard(g,b){
+    var kn=hitKN(b.h),L=b.l5&&b.l5.length?b.l5.slice().reverse():[],X=(b.l5x&&b.l5x.length===L.length?b.l5x:[]).slice().reverse(),h='',st=String(b.s).toUpperCase();
+    if(kn)h+='<p class="fch"><b class="fcn'+(kn[0]/kn[1]>=.8?' g':'')+'">'+kn[0]+' of '+kn[1]+'</b><span>recent games over '+esc(b.alt)+' '+esc(STW[b.s]||b.s)+'</span></p><p class="wyr">Counted after adjusting for tonight\u2019s matchup</p>';   /* k_adj: can differ from the raw bars below */
+    if(L.length){var mx=Math.max.apply(null,L.map(function(v){return +v||0}).concat([+b.alt])),H=80,px=function(v){return Math.round(v/mx*H)},tag=false,
+      T=L.map(function(v,i){var t=X[i],a=[];if(t&&!t.dnp&&v!==null){if(t.out&&t.out.length)a.push('mate out');if(t.ot)a.push('OT')}if(a.length)tag=true;return '<span>'+a.join(', ')+'</span>'});
+      h+='<div class="fcc" role="img" aria-label="Last '+L.length+' games, oldest to newest: '+esc(L.map(function(v,i){var n=l5Note(X[i]);return v===null?'did not play':v+(n?' ('+n+')':'')}).join(', '))+'. Tonight\u2019s line is '+esc(b.alt)+'">'+
+        L.map(function(v){return v===null?'<div class="fcb m"><b>Out</b><i></i></div>':'<div class="fcb'+(v>b.alt?'':' u')+'"><b>'+v+'</b><i style="height:'+px(v)+'px"></i></div>'}).join('')+
+        '<div class="fcl" style="bottom:'+px(+b.alt)+'px"><span>'+esc(b.alt)+'</span></div></div>'+(tag?'<div class="fcx" aria-hidden="true">'+T.join('')+'</div>':'')+
+        '<p class="wyr">Last '+L.length+' games, newest on the right</p>'}
+    var bx=g&&g.box5&&g.box5[b.p],A=bx&&+bx.n>0&&bx.l5,S=(bx&&bx.season)||{},C=[];
+    if(A){var ok=function(v){return v!==null&&v!==undefined&&isFinite(+v)},f1=function(v){return (+v).toFixed(1)},key=B5S[st];
+      if(key&&ok(A[key]))C.push([f1(A[key]),STW[b.s]||b.s,ok(S[key])?f1(S[key]):null]);
+      if(ok(A.min))C.push([Math.round(A.min)+'','minutes',ok(S.min)?Math.round(S.min)+'':null]);
+      if(st==='PTS'&&ok(A.fga))C.push([Math.round(A.fgm)+'/'+Math.round(A.fga),'shots made',ok(S.fga)?Math.round(S.fgm)+'/'+Math.round(S.fga):null]);
+      if((st==='PTS'||st==='3PM')&&Math.round(+A.fg3a))C.push([Math.round(A.fg3)+'/'+Math.round(A.fg3a),'threes',ok(S.fg3a)?Math.round(S.fg3)+'/'+Math.round(S.fg3a):null]);
+      if(C.length)h+='<div class="fct">'+C.map(function(c){return '<div><b>'+esc(c[0])+'</b><span>'+esc(c[1])+'</span>'+(c[2]!==null?'<span>season '+esc(c[2])+'</span>':'')+'</div>'}).join('')+'</div><p class="wyr" style="margin-top:6px">Average over '+(+bx.n===1?'his last game':'the last '+(bx.tg&&bx.n<bx.tg?bx.n+' he played':bx.n+' games'))+'</p>'}
+    var m=String(b.opp).match(/^([A-Z]{2,3}) (?:(\d+)(?:st|nd|rd|th) )?(most|fewest) \S+ allowed(?: \u00b7 pace ([+-]?\d+(?:\.\d+)?))?/);
+    if(m){var rk=m[2]?+m[2]:1,most=m[3]==='most',tone=rk<=10?(most?'g':'w'):'';
+      h+='<p class="fcm"><span><b>'+esc(m[1])+'</b> gives up the <b class="'+tone+'">'+(rk>1?ordn(rk)+' ':'')+m[3]+' '+esc(STW[b.s]||b.s)+'</b></span>'+
+        (m[4]!==undefined?'<span class="wyr">'+(Math.abs(+m[4])<1?'Normal pace':(+m[4]>0?'Faster game than usual':'Slower game than usual')+' ('+esc(m[4])+')')+'</span>':'')+'</p>'}
+    else if(/[0-9]/.test(b.opp))h+='<p class="fcm">Opponent: '+esc(b.opp)+'</p>';
+    return h?'<div class="wy wff"><h4>Form and matchup</h4>'+h+'</div>':''}
+  function foldForm(g,b,cx){var pe=estPct(b);
+    return '<details class="lsc wyf"><summary><span>Estimate and type record</span></summary><div>'+
+      (b.sa!==null?'<p>Safer line: over '+esc(b.sa)+' at $'+b.so.toFixed(2)+'</p>':'')+
       (pe===null?'':'<p>'+pe+'% is the engine\u2019s estimate, not a hit rate: the '+Math.round(100/b.o)+'% this price needs '+(b.e>=0?'plus':'minus')+' '+Math.abs(b.e).toFixed(1)+' points of edge.</p>')+
       '<p>30-day record of its type: '+recLine(b)+'</p>'+(cx||'')+'</div></details>'}
   function foldCodes(b){var u='';b.f.forEach(function(f){if(/^U\d/.test(f))u=f.slice(1)});
@@ -2208,7 +2237,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   function openLean(id,from){var sh=$('sheet'),x=findBid(id);if(!sh||!x)return;var g=x.g,b=x.b;
     sh.innerHTML='<div class="shh"><h2 id="shT">'+esc(b.p)+' <small>'+(b.lean?'Lean':'Pick')+'</small></h2><button type="button" class="shx" id="shX">Done</button></div>'+
       '<p class="lsm"><span id="lsP">'+hsHtml(b.p)+'</span><span>'+mupHtml(g.id,'mM')+(sbHtml([b])||'')+'</span></p>'+
-      '<div id="lsH">'+leanHead(g,b)+'</div>'+callBar(g,b)+'<div id="lsB">'+blBtn(b)+'</div><div class="lsw"><div class="wyc" id="lsWy">'+whyHtml(g,b)+'</div>'+foldForm(g,b,'')+foldCodes(b)+'</div>'+
+      '<div id="lsH">'+leanHead(g,b)+'</div>'+callBar(g,b)+'<div id="lsB">'+blBtn(b)+'</div><div class="lsw"><div class="wyc">'+formCard(g,b)+'</div><div class="wyc" id="lsWy">'+whyHtml(g,b)+'</div>'+foldForm(g,b,'')+foldCodes(b)+'</div>'+
       '<button type="button" class="cmore" id="lsMx">'+esc(String(g.id).replace('@',' @ '))+' matchup</button>';
     LSH=id;LSFROM=from&&from.closest('.pane')?from.closest('.pane').getAttribute('data-pane'):null;SHRET=null;
     $('lsB').onclick=function(e){if(!e.target.closest('#blkGo'))return;var ok=blSet(b.p,!isBl(b.p),b.t);$('lsP').innerHTML=hsHtml(b.p);$('lsB').innerHTML=blBtn(b);if(!ok)$('blkN').textContent='Not saved: this phone wouldn\u2019t keep it.';$('blkGo').focus({preventScroll:true})};
