@@ -1659,7 +1659,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     var wy='';try{wy=whyPlayer(g,P)}catch(e){}
     if(!body&&!sn&&!hr&&!wy) return '';
     return '<details class="scn b5"><summary>'+(body?'Last '+(b.tg||b.n)+' games':hr?'Recent form':sn?'Scout note':'Why')+'</summary>'+(wy?'<div class="wyc">'+wy+'</div>':'')+
-      (body||hr||sn?'<details class="lsc wyf"><summary><span>Recent form and scout note</span></summary><div>'+body+hr+
+      (body||hr||sn?'<details class="lsc wyf" open><summary><span>Recent form and scout note</span></summary><div>'+body+hr+
       (sn?'<div class="b5s">'+(body?'<h4>Scout note</h4>':'')+'<p>'+esc(sn)+'</p></div>':'')+'</div></details>':'')+'</details>';
   }
   /* Scout note (Mitch 20 Nov: "a scout report style", facts only): 2-3 plain sentences per player built from data
@@ -1975,7 +1975,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
       '<div class="wyc">'+whyHtml(g,b)+'</div>'+foldForm(g,b,cx)+foldCodes(b)+callBar(g,b);
   }
   function foldForm(g,b,cx){var kn=hitKN(b.h),pe=estPct(b),c=g?ctxLine(g,{p:b.p,s:b.s}):'';
-    return '<details class="lsc wyf"><summary><span>Form and matchup</span></summary><div>'+
+    return '<details class="lsc wyf" open><summary><span>Form and matchup</span></summary><div>'+
       (b.l5&&b.l5.length?'<p class="lsf"><span>Last 5, newest last</span>'+l5Html(b)+'</p>':'')+
       (kn?'<p>Cleared '+kn[0]+' of his last '+kn[1]+' games.</p>':'')+(c?'<p>Last 5 average: '+c+'</p>':'')+
       (/[0-9]/.test(b.opp)?'<p>Opponent: '+esc(b.opp)+'</p>':'')+(b.sa!==null?'<p>Safer line: over '+esc(b.sa)+' at $'+b.so.toFixed(2)+'</p>':'')+
