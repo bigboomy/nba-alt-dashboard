@@ -11316,6 +11316,27 @@
           "wowy_keys": "",
           "wowy_mu": 6.216
         },
+        "Jamal Murray|PTS|19.5|LSR": {
+          "best_book": "pointsbet",
+          "best_price": 1.21,
+          "mm_min": 37.91,
+          "mm_mu": 31.898,
+          "n_books": 16,
+          "opp_lift": 0.074,
+          "opp_out": "SC1:Pascal Siakam;SC3:Aaron Nesmith",
+          "p_mm": 0.908,
+          "p_pin": 0.8133,
+          "p_wowy": 0.6654,
+          "pin_edge_pp": -1.3,
+          "pin_line": 26.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 0.955,
+          "wowy_keys": "Rui Hachimura",
+          "wowy_mu": 23.805
+        },
         "Julian Strawther|PTS|7.5|WIN": {
           "best_book": "tabtouch",
           "best_price": 1.32,
@@ -11924,6 +11945,53 @@
           "std": 2.5,
           "t": "DEN",
           "tier": "B"
+        },
+        {
+          "alt": 19.5,
+          "e": -4.1,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-MM90",
+            "PMM0.91",
+            "[ROLE?]",
+            "OPP-B2B",
+            "C0.74",
+            "Z0.72",
+            "TMO",
+            "PIN-1.3",
+            "OPP-OUT:SC1/SC3",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "70% (7/10)",
+          "l5": [
+            27,
+            39,
+            15,
+            29,
+            33
+          ],
+          "o": 1.21,
+          "opp": "IND 11th fewest PTS allowed · pace +1.1",
+          "p": "Jamal Murray",
+          "pmx": 0.8753,
+          "s": "PTS",
+          "st": "3",
+          "std": 26.5,
+          "t": "DEN",
+          "tier": "B"
+        }
+      ],
+      "lsr": [
+        {
+          "n": 1,
+          "out": [
+            "Rui Hachimura"
+          ],
+          "run": "20261227T234003Z_lsr_IND-DEN",
+          "utc": "2026-12-27T23:40:03Z"
         }
       ],
       "mkt": 231.5,
