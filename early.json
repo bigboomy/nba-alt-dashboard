@@ -1,371 +1,65 @@
 {
- "date": "Sun 27 Dec 2026",
- "generated": "2026-12-27T03:40:03Z",
+ "date": "Mon 28 Dec 2026",
+ "generated": "2026-12-27T23:00:03Z",
  "games": {
-  "CHA@ATL": {
-   "at": "2026-12-26T23:00:03Z",
+  "OKC@HOU": {
+   "at": "2026-12-27T23:00:03Z",
    "items": {
-    "Grayson Allen|PTS|9.5": [
-     "VOID",
-     null
-    ],
-    "Onyeka Okongwu|PTS|9.5": [
-     "W",
-     29
-    ],
-    "Dyson Daniels|AST|4.5": [
+    "Alperen Sengun|AST|6.5": [
      "L",
      4
     ],
-    "Onyeka Okongwu|AST|1.5": [
+    "Tari Eason|PTS|7.5": [
      "W",
-     3
-    ]
-   }
-  },
-  "DET@CHI": {
-   "at": "2026-12-27T03:40:03Z",
-   "items": {
-    "Tre Jones|PTS|8.5": [
-     "W",
-     15
+     11
     ],
-    "Daniss Jenkins|PTS|13.5": [
-     "L",
-     9
-    ],
-    "Norman Powell|AST|1.5": [
-     "L",
-     0
-    ],
-    "Tre Jones|PTS|6.5": [
-     "W",
-     15
-    ],
-    "Kevin Huerter|PTS|5.5": [
-     "W",
-     7
-    ],
-    "Daniss Jenkins|PTS|11.5": [
-     "L",
-     9
-    ],
-    "Duncan Robinson|PTS|9.5": [
-     "W",
-     16
-    ],
-    "Matas Buzelis|PTS|9.5": [
-     "W",
-     15
-    ],
-    "Ausar Thompson|PTS|8.5": [
-     "W",
-     12
-    ],
-    "Tre Jones|PTS|7.5": [
-     "W",
-     15
-    ],
-    "Kevin Huerter|PTS|6.5": [
-     "W",
-     7
-    ],
-    "Paul Reed|PTS|6.5": [
-     "W",
-     8
-    ],
-    "Josh Giddey|AST|5.5": [
-     "W",
-     9
-    ],
-    "Daniss Jenkins|AST|3.5": [
+    "Jabari Smith Jr.|PTS|11.5": [
      "W",
      13
     ],
-    "Ausar Thompson|AST|3.5": [
-     "W",
-     5
-    ],
-    "Caleb Wilson|REB|3.5": [
-     "W",
-     4
-    ],
-    "Caleb Wilson|PTS|11.5": [
-     "L",
-     8
-    ],
-    "Caleb Wilson|PTS|8.5": [
-     "L",
-     8
-    ],
-    "Caleb Wilson|PTS|9.5": [
-     "L",
-     8
-    ]
-   }
-  },
-  "IND@UTA": {
-   "at": "2026-12-27T00:35:03Z",
-   "items": {
-    "Obi Toppin|PTS|6.5": [
-     "L",
-     6
-    ],
-    "Ace Bailey|PTS|9.5": [
-     "W",
-     13
-    ],
-    "Pascal Siakam|PTS|17.5": [
-     "W",
-     20
-    ],
-    "Obi Toppin|PTS|7.5": [
-     "L",
-     6
-    ],
-    "Keyonte George|AST|5.5": [
-     "W",
-     8
-    ],
-    "Ace Bailey|PTS|13.5": [
-     "L",
-     13
-    ],
-    "Pascal Siakam|PTS|19.5": [
-     "W",
-     20
-    ],
-    "Brice Sensabaugh|PTS|11.5": [
-     "L",
-     7
-    ],
-    "Lauri Markkanen|PTS|13.5": [
-     "W",
-     19
-    ],
-    "Lauri Markkanen|PTS|14.5": [
-     "W",
-     19
-    ]
-   }
-  },
-  "NOP@BKN": {
-   "at": "2026-12-27T01:40:03Z",
-   "items": {
-    "Julius Randle|REB|6.5": [
-     "W",
-     9
-    ],
-    "Mikel Brown Jr.|PTS|18.5": [
-     "W",
-     23
-    ],
-    "Julius Randle|REB|4.5": [
-     "W",
-     9
-    ],
-    "Derik Queen|PTS|6.5": [
-     "W",
-     8
-    ],
-    "Egor Demin|PTS|6.5": [
-     "W",
-     9
-    ],
-    "Danny Wolf|PTS|4.5": [
-     "L",
-     0
-    ],
-    "Jeremiah Fears|AST|3.5": [
-     "W",
-     4
-    ],
-    "Julius Randle|AST|2.5": [
-     "W",
-     3
-    ]
-   }
-  },
-  "PHX@DAL": {
-   "at": "2026-12-27T03:40:03Z",
-   "items": {
-    "Cooper Flagg|REB|5.5": [
-     "W",
-     6
-    ],
-    "Devin Booker|PTS|29.5": [
-     "W",
-     31
-    ],
-    "Cooper Flagg|REB|4.5": [
-     "W",
-     6
-    ],
-    "Cooper Flagg|AST|6.5": [
-     "W",
-     15
-    ],
-    "Devin Booker|AST|3.5": [
-     "W",
-     4
-    ],
-    "Dejounte Murray|AST|2.5": [
-     "L",
-     1
-    ],
-    "Cooper Flagg|REB|6.5": [
-     "L",
-     6
-    ],
-    "Collin Gillespie|AST|2.5": [
-     "W",
-     5
-    ],
-    "Collin Gillespie|REB|2.5": [
-     "W",
-     3
-    ],
-    "Caleb Martin|AST|1.5": [
-     "W",
-     3
-    ]
-   }
-  },
-  "POR@WAS": {
-   "at": "2026-12-26T20:35:03Z",
-   "items": {
-    "Jrue Holiday|AST|4.5": [
-     "L",
-     4
-    ],
-    "Toumani Camara|PTS|11.5": [
-     "W",
-     16
-    ],
-    "Deni Avdija|REB|7.5": [
-     "L",
-     6
-    ],
-    "Toumani Camara|PTS|8.5": [
-     "W",
-     16
-    ],
-    "Toumani Camara|PTS|9.5": [
-     "W",
-     16
-    ],
-    "Anthony Davis|REB|8.5": [
-     "VOID",
-     null
-    ],
-    "Scoot Henderson|PTS|8.5": [
-     "W",
-     9
-    ],
-    "Jrue Holiday|PTS|8.5": [
-     "W",
-     13
-    ],
-    "Trae Young|AST|5.5": [
-     "W",
-     10
-    ],
-    "Deni Avdija|AST|4.5": [
-     "L",
-     4
-    ],
-    "Kyshawn George|AST|2.5": [
-     "VOID",
-     null
-    ],
-    "Deni Avdija|REB|6.5": [
-     "L",
-     6
-    ],
-    "AJ Dybantsa|REB|4.5": [
-     "L",
-     3
-    ],
-    "Trae Young|PTS|13.5": [
-     "L",
-     13
-    ],
-    "AJ Dybantsa|PTS|13.5": [
-     "W",
-     25
-    ],
-    "Sidy Cissoko|REB|1.5": [
-     "W",
-     2
-    ]
-   }
-  },
-  "TOR@ORL": {
-   "at": "2026-12-27T02:30:03Z",
-   "items": {
-    "Immanuel Quickley|AST|5.5": [
-     "W",
-     6
-    ],
-    "Desmond Bane|PTS|17.5": [
-     "W",
-     29
-    ],
-    "Wendell Carter Jr.|REB|6.5": [
-     "W",
-     12
-    ],
-    "Anthony Black|REB|2.5": [
-     "W",
-     7
-    ],
-    "Desmond Bane|PTS|14.5": [
-     "W",
-     29
-    ],
-    "Desmond Bane|PTS|15.5": [
-     "W",
-     29
-    ],
-    "RJ Barrett|PTS|15.5": [
-     "W",
-     28
-    ],
-    "Immanuel Quickley|PTS|14.5": [
-     "W",
-     17
-    ],
-    "Tristan da Silva|PTS|9.5": [
-     "W",
-     17
-    ],
-    "Collin Murray-Boyles|PTS|9.5": [
-     "W",
-     12
-    ],
-    "Anthony Black|PTS|8.5": [
+    "Kevin Durant|PTS|14.5": [
      "W",
      18
     ],
-    "Ja'Kobe Walter|PTS|6.5": [
-     "L",
-     5
-    ],
-    "Jamal Shead|PTS|5.5": [
-     "L",
-     0
-    ],
-    "Anthony Black|AST|2.5": [
+    "Nikola Topic|PTS|8.5": [
      "W",
-     6
+     20
     ],
-    "Jakob Poeltl|PTS|6.5": [
-     "L",
-     5
-    ],
-    "Jamal Shead|AST|3.5": [
+    "Tari Eason|PTS|5.5": [
      "W",
+     11
+    ],
+    "Jared McCain|PTS|14.5": [
+     "W",
+     29
+    ],
+    "Alperen Sengun|PTS|15.5": [
+     "W",
+     36
+    ],
+    "Jared McCain|PTS|15.5": [
+     "W",
+     29
+    ],
+    "Tari Eason|PTS|6.5": [
+     "W",
+     11
+    ],
+    "Nikola Topic|PTS|5.5": [
+     "W",
+     20
+    ],
+    "Alperen Sengun|AST|4.5": [
+     "L",
      4
+    ],
+    "Fred VanVleet|AST|3.5": [
+     "W",
+     5
+    ],
+    "Tari Eason|REB|3.5": [
+     "W",
+     7
     ]
    }
   }
