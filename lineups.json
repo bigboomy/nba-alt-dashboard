@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-27T19:00:03Z",
+ "generated": "2026-12-27T20:10:03Z",
  "date": "2026-12-27",
  "teams": {
   "HOU": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Amen Thompson",
     "Kevin Durant",
@@ -11,19 +11,27 @@
     "Jabari Smith Jr.",
     "Alperen Sengun"
    ],
-   "at": "2026-12-27T19:00:03Z"
+   "at": "2026-12-27T20:10:03Z"
   },
   "OKC": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Jared McCain",
-    "Kenrich Williams",
+    "Nique Clifford",
     "Bennett Stirtz",
     "Micah Peavy",
     "Aday Mara"
    ],
-   "at": "2026-12-27T19:00:03Z"
+   "at": "2026-12-27T20:10:03Z"
   }
  },
- "items": {}
+ "items": {
+  "Fred VanVleet|HOU": 1,
+  "Kevin Durant|HOU": 1,
+  "Jabari Smith Jr.|HOU": 1,
+  "Tari Eason|HOU": 0,
+  "Alperen Sengun|HOU": 1,
+  "Jared McCain|OKC": 1,
+  "Nikola Topic|OKC": 0
+ }
 }
