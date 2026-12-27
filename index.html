@@ -2090,10 +2090,10 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
      needs. Record = W/L only (voids and AVOID rows out), 30 days up to the latest settled slate, type = kindOf (=
      tiers.kinds_of()[0]); under 10 settled it falls back to the whole band. Sort: hit chance high to low (Mitch 26 Dec),
      AVOID last. Display only: tiers still run in the pipeline (Best 3 reads A, AVOID goes to C). */
-  var LEANBANDS=[['X','All','any price'],['S','Short','$1.20-1.35'],['M','Mid','$1.36-1.70'],['L','Long','$1.71+']],BANDX='XSML',LBAND='S',GLIDE=null,BREC=null,BRECSRC=null;
-  try{var lb0=localStorage.getItem('nba_band');if(/^[XSML]$/.test(lb0||''))LBAND=lb0}catch(e){}
+  var LEANBANDS=[['X','All','any price'],['S','Short','$1.20-1.35'],['M','Mid','$1.36-1.70'],['L','Long','$1.71+']],BANDX='XSML',LBAND='X',GLIDE=null,BREC=null,BRECSRC=null;
+  try{var lb0=localStorage.getItem('nba_price');if(/^[XSML]$/.test(lb0||''))LBAND=lb0}catch(e){}
   function pxBand(o){return o<=1.355?'S':o<1.705?'M':'L'}
-  function bandMeta(c){for(var i=0;i<LEANBANDS.length;i++)if(LEANBANDS[i][0]===c)return LEANBANDS[i];return LEANBANDS[1]}
+  function bandMeta(c){for(var i=0;i<LEANBANDS.length;i++)if(LEANBANDS[i][0]===c)return LEANBANDS[i];return LEANBANDS[0]}
   function bandRec(){
     var LS=(typeof LALL!=='undefined'&&LALL)||null;if(!LS)return null;if(BRECSRC===LS&&BREC)return BREC;
     var st=LS.filter(function(r){return (r.result==='W'||r.result==='L')&&!r.av&&r.odds>1}),mx=st.reduce(function(a,r){return r.date>a?r.date:a},''),lo=mx?addDays(mx,-29):'',R={};
@@ -2123,8 +2123,8 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
        The choice lives for this page load only, so a fresh load is always A. */
     /* Critique 25 Nov (Mitch "run them all"): top 5 then Show all; tier names on the buttons; a blunt line on a 0-pick night;
        the tonight record names its tier so it reconciles with the banner's all-leans count. */
-    /* Mitch 27 Dec: "All" = every price in one list, highest est. % first. Short stays the default. */
-    var T={X:L.slice().sort(bandSort),S:by('S'),M:by('M'),L:by('L')},cur=T[LBAND]?LBAND:'S',list=T[cur],CN=cur==='X'?'':bandMeta(cur)[1]+' ';
+    /* Mitch 27 Dec: "All" = every price in one list, highest est. % first, and the default. The choice is saved as nba_price, so a Short saved in nba_band before All existed does not override it. */
+    var T={X:L.slice().sort(bandSort),S:by('S'),M:by('M'),L:by('L')},cur=T[LBAND]?LBAND:'X',list=T[cur],CN=cur==='X'?'':bandMeta(cur)[1]+' ';
     var np=G.reduce(function(a,g){return a+g.picks.length},0),sp=splitOn(),
       left=function(l){return l.filter(function(x){return !(sp&&hasTipped(x.g))&&!isBl(x.b.p)})},live=left(list),
       blk=list.filter(function(x){return isBl(x.b.p)&&!(sp&&hasTipped(x.g))}),
@@ -2148,7 +2148,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
       '<button type="button" class="cdl-go" id="codesGo">What the codes mean</button>';
     box.innerHTML=h;box.hidden=false;fitWatch(box);
     if(tf!==ti){var pl=box.querySelector('.tgl');pl.getBoundingClientRect();pl.style.setProperty('--i',ti)}GLIDE=null;   /* the list is already the new one; only the pill moves */
-    Array.prototype.forEach.call(box.querySelectorAll('[data-band]'),function(b){b.onclick=function(){GLIDE=BANDX.indexOf(LBAND);LBAND=b.getAttribute('data-band');LALLV=false;try{localStorage.setItem('nba_band',LBAND)}catch(e){}bestLeans();var nb=$('best').querySelector('[data-band="'+LBAND+'"]');if(nb)nb.focus()}});
+    Array.prototype.forEach.call(box.querySelectorAll('[data-band]'),function(b){b.onclick=function(){GLIDE=BANDX.indexOf(LBAND);LBAND=b.getAttribute('data-band');LALLV=false;try{localStorage.setItem('nba_price',LBAND)}catch(e){}bestLeans();var nb=$('best').querySelector('[data-band="'+LBAND+'"]');if(nb)nb.focus()}});
     var bd=$('blLeans');if(bd)bd.addEventListener('toggle',function(){if(+this.open!==VIEW.blo){VIEW.blo=+this.open;viewSave()}});
     var sl=$('stLeans');if(sl)sl.addEventListener('toggle',function(){STOPEN=this.open});
     var fo=$('fOpen');if(fo)fo.onclick=openSheet;
@@ -3236,7 +3236,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     Array.prototype.forEach.call(sh.querySelectorAll('[data-act]'),function(b){b.onclick=function(){var a=b.getAttribute('data-act');
       if(a==='clrslip'){var s0=slipGet(),old=s0.legs.slice();s0.legs=[];slipSave();old.forEach(function(l){slipDom(l.id,false)});betsBadge();if(curTab()==='bets')renderBets();renderSettings()}
       else if(a==='reset'){if(!RESETARM){RESETARM=true;renderSettings();setTimeout(function(){if(RESETARM){RESETARM=false;if(!$('sheet').hidden&&$('shT')&&$('shT').textContent==='Settings')renderSettings()}},5000);return}
-        ['nba_ui','nba_band','nba_rcg','nba_last','nba_view','nba_theme'].forEach(function(k){try{localStorage.removeItem(k)}catch(e){}});location.reload()}}});
+        ['nba_ui','nba_band','nba_price','nba_rcg','nba_last','nba_view','nba_theme'].forEach(function(k){try{localStorage.removeItem(k)}catch(e){}});location.reload()}}});
     alertUI()}
   function setDone(k,v){viewSave();viewApply();if(D)bestLeans();if(curTab()==='hot')renderHot();renderSettings();
     var f=$('sheet').querySelector(k==='tg'?'[data-tg="'+v+'"]':'[data-set="'+k+'"][aria-pressed="true"]');if(f)f.focus()}
@@ -3443,7 +3443,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
       '<button type="button" class="fmi" data-fa="top">'+(back?'Back to best leans':'Back to top')+(NEXTTIP?'<small>Next tip '+esc(NEXTTIP)+'</small>':'')+'</button>';
     m.hidden=false;f.setAttribute('aria-expanded','true');
     Array.prototype.forEach.call(m.querySelectorAll('[data-ft]'),function(x){x.onclick=function(){var t=x.getAttribute('data-ft');fabClose(false);
-      LBAND=t;LALLV=false;try{localStorage.setItem('nba_band',t)}catch(e){}bestLeans();var bb=$('best');if(bb)bb.scrollIntoView({block:'start',behavior:'smooth'});
+      LBAND=t;LALLV=false;try{localStorage.setItem('nba_price',t)}catch(e){}bestLeans();var bb=$('best');if(bb)bb.scrollIntoView({block:'start',behavior:'smooth'});
       var tb=bb&&bb.querySelector('[data-band="'+t+'"]');if(tb)tb.focus({preventScroll:true})}});
     Array.prototype.forEach.call(m.querySelectorAll('[data-fa]'),function(x){x.onclick=function(){var a=x.getAttribute('data-fa');fabClose(false);
       if(a==='filter'){SHRET=$('fab');openSheet()}
