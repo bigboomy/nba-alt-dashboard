@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T00:30:03Z",
+ "generated": "2026-12-28T00:40:03Z",
  "date": "2026-12-27",
  "teams": {
   "HOU": {
@@ -179,7 +179,7 @@
    "at": "2026-12-27T23:40:03Z"
   },
   "DEN": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Christian Braun",
     "Cameron Johnson",
@@ -187,18 +187,18 @@
     "Derrick Jones Jr.",
     "Nikola Jokić"
    ],
-   "at": "2026-12-27T23:30:03Z"
+   "at": "2026-12-28T00:40:03Z"
   },
   "IND": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
+    "Blake Wesley",
     "Kelly Oubre Jr.",
-    "Jalen Slawson",
     "Andrew Nembhard",
     "Obi Toppin",
     "Ivica Zubac"
    ],
-   "at": "2026-12-27T23:30:03Z"
+   "at": "2026-12-28T00:40:03Z"
   },
   "GSW": {
    "confirmed": false,
@@ -287,6 +287,11 @@
   "Bobby Portis|MIA": 0,
   "Bam Adebayo|MIA": 1,
   "Davion Mitchell|MIA": 1,
+  "Jamal Murray|DEN": 1,
+  "Julian Strawther|DEN": 0,
+  "T.J. McConnell|IND": 0,
+  "Ivica Zubac|IND": 1,
+  "Andrew Nembhard|IND": 1,
   "Tyler Herro|MIL": 1,
   "Brayden Burries|MIL": 0,
   "Kel'el Ware|MIL": 1,
