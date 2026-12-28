@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T01:15:03Z",
+ "generated": "2026-12-28T01:40:03Z",
  "date": "2026-12-27",
  "teams": {
   "HOU": {
@@ -223,7 +223,7 @@
    "at": "2026-12-28T01:05:03Z"
   },
   "LAL": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Quentin Grimes",
     "Matisse Thybulle",
@@ -231,10 +231,10 @@
     "Jake LaRavia",
     "Walker Kessler"
    ],
-   "at": "2026-12-28T00:30:03Z"
+   "at": "2026-12-28T01:40:03Z"
   },
   "MEM": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Cedric Coward",
     "Jaylen Wells",
@@ -242,7 +242,7 @@
     "Cameron Boozer",
     "Zach Edey"
    ],
-   "at": "2026-12-28T01:15:03Z"
+   "at": "2026-12-28T01:40:03Z"
   },
   "LAC": {
    "confirmed": true,
@@ -256,15 +256,15 @@
    "at": "2026-12-28T00:30:03Z"
   },
   "PHI": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "VJ Edgecombe",
     "Jaylen Brown",
     "Tyrese Maxey",
-    "Dean Wade",
-    "Adem Bona"
+    "Dominick Barlow",
+    "Joel Embiid"
    ],
-   "at": "2026-12-28T00:30:03Z"
+   "at": "2026-12-28T01:40:03Z"
   }
  },
  "items": {
@@ -292,6 +292,13 @@
   "T.J. McConnell|IND": 0,
   "Ivica Zubac|IND": 1,
   "Andrew Nembhard|IND": 1,
+  "Austin Reaves|LAL": 1,
+  "Collin Sexton|LAL": 0,
+  "Isaiah Stewart|MEM": 0,
+  "Cam Spencer|MEM": 1,
+  "Zach Edey|MEM": 1,
+  "Cedric Coward|MEM": 1,
+  "Cameron Boozer|MEM": 1,
   "Tyler Herro|MIL": 1,
   "Brayden Burries|MIL": 0,
   "Kel'el Ware|MIL": 1,
@@ -314,6 +321,7 @@
   "Nikola Topic|OKC": 0,
   "Aaron Gordon|LAC": 1,
   "Max Strus|LAC": 1,
+  "Dean Wade|PHI": 0,
   "Duncan Robinson|DET": 1,
   "Kevin Huerter|DET": 0,
   "Paul Reed|DET": 1,
