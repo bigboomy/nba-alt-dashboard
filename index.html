@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>bigboomy's NBA piggy bank</title>
 <meta name="description" content="Alt-over picks, results by odds band, calibration and today's slate.">
-<meta name="build" content="f664f31f207b">
+<meta name="build" content="bed7fb20082f">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" type="image/svg+xml" href="icon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png"><link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png"><link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -522,6 +522,7 @@ input.stg:checked{background:#34C759}input.stg:checked::after{transform:translat
 .hk2 .hkv{text-align:right;white-space:nowrap}.hk2 .hkv b{display:block;font-size:17px;font-weight:700}.hk2 .hkv small{font-size:12px;font-weight:600;color:var(--muted)}
 .hk2 .hkv small.up{color:var(--good)}.hk2 .hkv small.dn{color:var(--bad)}
 .hkd{display:grid;gap:6px;padding:0 14px 10px 78px}.hk2 .hkl{padding:0 14px 6px}.hk2 .hkl:empty{display:none}
+.hst{margin:0;padding:12px 0 4px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}.hst b{color:var(--text);font-weight:600}.hst:first-child{border-top:0;padding-top:4px}.hsg.dim .crg,.hsg.dim .hs{opacity:.5}.hsg.dim strong{color:var(--muted)}
 .hoff{margin-top:12px}.hoff>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-size:.875rem;color:var(--accent);font-weight:600}
 .hoff .hn b{color:var(--muted)}
 .hcap{margin-top:12px;font-size:12px;color:var(--muted)}
@@ -4051,8 +4052,9 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     h+='<p class="cap hcap">Big number = leans tonight. Right = 7-day hit rate and its change against 30 days. \ud83d\udd25 = 8+ settled in 7 days and 10pp+ above its 30-day rate. Display only: tiers don\u2019t change here.</p>';
     el.innerHTML=h;
     var ho=$('hOff');if(ho)ho.addEventListener('toggle',function(){HEMPTY=ho.open});
-    function fill(d){var k=d.getAttribute('data-hk'),box=d.querySelector('.hkl'),L=(tn[k]||[]).map(function(x){return {g:x.g,b:x.b,h:hitP(x.b)||0}}).sort(function(a,b){return b.h-a.h});
-      box.innerHTML=L.length?'<div class="pls">'+L.map(blRow).join('')+'</div>':'';fitWatch(box);bestJump(box)}
+    function fill(d){var k=d.getAttribute('data-hk'),box=d.querySelector('.hkl'),L=(tn[k]||[]).map(function(x){return {g:x.g,b:x.b,h:hitP(x.b)||0}}).sort(function(a,b){return b.h-a.h}),
+        up=L.filter(function(x){return !hasTipped(x.g)}),gone=L.filter(function(x){return hasTipped(x.g)}),w=0,l=0;gone.forEach(function(x){var r=(resFor(x.b)||{}).result;if(r==='W')w++;else if(r==='L')l++});   /* Mitch 28 Dec: started leans drop under the rest, still highest first */
+      box.innerHTML=L.length?'<div class="pls">'+up.map(blRow).join('')+(gone.length?'<p class="hst"><b>Started ('+gone.length+')</b>'+(w+l?' \u00b7 '+w+'-'+l+(w+l<gone.length?' so far':''):'')+'</p><div class="hsg'+(up.length?' dim':'')+'">'+gone.map(blRow).join('')+'</div>':'')+'</div>':'';fitWatch(box);bestJump(box)}
     Array.prototype.forEach.call(el.querySelectorAll('details.hk2'),function(d){if(d.open)fill(d);d.addEventListener('toggle',function(){HOPEN[d.getAttribute('data-hk')]=d.open;if(d.open)fill(d)})})}
   (function(){var gm=$('games'),tm=null;betsBadge();if(!gm||!window.MutationObserver)return;
     new MutationObserver(function(){clearTimeout(tm);tm=setTimeout(function(){betsBadge();var t=curTab();if(t==='bets')renderBets();else if(t==='hot')renderHot()},80)}).observe(gm,{childList:true})})();
