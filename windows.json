@@ -8,48 +8,48 @@
     "signal-down"
    ],
    "rec": {
-    "n": 986,
-    "tg": 148,
-    "w": 727,
-    "l": 259,
-    "hit": 73.7,
+    "n": 1033,
+    "tg": 154,
+    "w": 755,
+    "l": 278,
+    "hit": 73.1,
     "be": 78.6,
-    "gap": -4.9,
-    "u": -61.06,
-    "p_above": 0.07
+    "gap": -5.5,
+    "u": -72.24,
+    "p_above": 0.044
    },
-   "p_beat": 0.591,
+   "p_beat": 0.653,
    "direction": "block",
    "text": "Rotation teammate back tonight after missing the last game; stat ran 15%+ higher without him (measuring only since 25 Dec)",
    "rest": {
-    "n": 7652,
-    "tg": 430,
-    "w": 5709,
-    "l": 1943,
-    "hit": 74.6,
+    "n": 8064,
+    "tg": 454,
+    "w": 6028,
+    "l": 2036,
+    "hit": 74.8,
     "be": 78.7,
-    "gap": -4.1,
-    "u": -397.21,
-    "p_above": 0.018
+    "gap": -4.0,
+    "u": -403.75,
+    "p_above": 0.02
    },
-   "counterfactual_gap": -0.8
+   "counterfactual_gap": -1.5
   },
   "FO": {
    "mode": "watch",
    "launched": "2026-11-24",
    "notified": [],
    "rec": {
-    "n": 118,
-    "tg": 58,
-    "w": 89,
-    "l": 29,
-    "hit": 75.4,
-    "be": 78.7,
-    "gap": -3.3,
-    "u": -4.55,
-    "p_above": 0.236
+    "n": 128,
+    "tg": 64,
+    "w": 96,
+    "l": 32,
+    "hit": 75.0,
+    "be": 78.6,
+    "gap": -3.6,
+    "u": -5.48,
+    "p_above": 0.209
    },
-   "p_beat": 0.236,
+   "p_beat": 0.209,
    "direction": "add",
    "text": "Rotation teammate (20+ min) out for the first time tonight, assists (measuring only since 25 Dec; no lean added)"
   },
@@ -60,17 +60,17 @@
     "signal-down"
    ],
    "rec": {
-    "n": 1920,
-    "tg": 244,
-    "w": 1435,
-    "l": 485,
-    "hit": 74.7,
+    "n": 1972,
+    "tg": 253,
+    "w": 1480,
+    "l": 492,
+    "hit": 75.1,
     "be": 78.7,
-    "gap": -3.9,
-    "u": -97.15,
-    "p_above": 0.065
+    "gap": -3.6,
+    "u": -91.73,
+    "p_above": 0.073
    },
-   "p_beat": 0.065,
+   "p_beat": 0.073,
    "direction": "watch",
    "text": "Nights 2-4 after a rotation teammate's return (same lift condition)"
   },
@@ -79,49 +79,49 @@
    "launched": "2026-11-24",
    "notified": [],
    "rec": {
-    "n": 215,
-    "tg": 153,
-    "w": 169,
+    "n": 221,
+    "tg": 157,
+    "w": 175,
     "l": 46,
-    "hit": 78.6,
+    "hit": 79.2,
     "be": 78.9,
-    "gap": -0.3,
-    "u": -1.04,
-    "p_above": 0.441
+    "gap": 0.3,
+    "u": 0.63,
+    "p_above": 0.512
    },
-   "p_beat": 0.447,
+   "p_beat": 0.332,
    "direction": "block",
    "text": "Assists, nights 2-4 after a rotation teammate's return (overs blocked)",
    "off_at": "2026-12-19T07:08:34Z",
    "rest": {
-    "n": 699,
-    "tg": 368,
-    "w": 546,
-    "l": 153,
-    "hit": 78.1,
+    "n": 730,
+    "tg": 386,
+    "w": 566,
+    "l": 164,
+    "hit": 77.5,
     "be": 79.0,
-    "gap": -0.9,
-    "u": -6.92,
-    "p_above": 0.314
+    "gap": -1.5,
+    "u": -12.33,
+    "p_above": 0.229
    },
-   "counterfactual_gap": 0.6
+   "counterfactual_gap": 1.8
   },
   "FO-PTS": {
    "mode": "watch",
    "launched": "2026-11-24",
    "notified": [],
    "rec": {
-    "n": 300,
-    "tg": 69,
-    "w": 227,
-    "l": 73,
-    "hit": 75.7,
+    "n": 332,
+    "tg": 76,
+    "w": 253,
+    "l": 79,
+    "hit": 76.2,
     "be": 78.2,
-    "gap": -2.6,
-    "u": -9.38,
-    "p_above": 0.266
+    "gap": -2.0,
+    "u": -7.84,
+    "p_above": 0.3
    },
-   "p_beat": 0.266,
+   "p_beat": 0.3,
    "direction": "watch",
    "text": "First night a rotation teammate is out, points overs"
   },
@@ -133,48 +133,48 @@
     "signal-down"
    ],
    "rec": {
-    "n": 104,
-    "tg": 95,
-    "w": 73,
-    "l": 31,
-    "hit": 70.2,
+    "n": 107,
+    "tg": 98,
+    "w": 74,
+    "l": 33,
+    "hit": 69.2,
     "be": 79.3,
-    "gap": -9.1,
-    "u": -11.77,
-    "p_above": 0.013
+    "gap": -10.1,
+    "u": -13.52,
+    "p_above": 0.008
    },
-   "p_beat": 0.846,
+   "p_beat": 0.899,
    "direction": "block",
    "text": "Role up: last-3 minutes at least 4 above his L10 average (rebounds; measuring only since 25 Dec)",
    "rest": {
-    "n": 1387,
-    "tg": 418,
-    "w": 1039,
-    "l": 348,
-    "hit": 74.9,
+    "n": 1452,
+    "tg": 441,
+    "w": 1090,
+    "l": 362,
+    "hit": 75.1,
     "be": 79.2,
-    "gap": -4.3,
-    "u": -74.64,
-    "p_above": 0.016
+    "gap": -4.1,
+    "u": -75.87,
+    "p_above": 0.015
    },
-   "counterfactual_gap": -4.8
+   "counterfactual_gap": -6.0
   },
   "REB-ANC": {
    "mode": "watch",
    "launched": "2026-11-24",
    "notified": [],
    "rec": {
-    "n": 408,
-    "tg": 120,
-    "w": 317,
-    "l": 91,
-    "hit": 77.7,
+    "n": 434,
+    "tg": 128,
+    "w": 337,
+    "l": 97,
+    "hit": 77.6,
     "be": 79.4,
-    "gap": -1.7,
-    "u": -8.67,
-    "p_above": 0.287
+    "gap": -1.8,
+    "u": -9.63,
+    "p_above": 0.283
    },
-   "p_beat": 0.287,
+   "p_beat": 0.283,
    "direction": "watch",
    "text": "Elite opposing rebounder (top quarter REB per 48)"
   },
@@ -185,17 +185,17 @@
     "signal-down"
    ],
    "rec": {
-    "n": 1931,
-    "tg": 95,
-    "w": 1380,
-    "l": 551,
-    "hit": 71.5,
+    "n": 2126,
+    "tg": 104,
+    "w": 1539,
+    "l": 587,
+    "hit": 72.4,
     "be": 78.8,
-    "gap": -7.3,
-    "u": -178.37,
-    "p_above": 0.037
+    "gap": -6.4,
+    "u": -171.81,
+    "p_above": 0.05
    },
-   "p_beat": 0.037,
+   "p_beat": 0.05,
    "direction": "watch",
    "text": "Opponent missing a key player (fresh absence)"
   },
@@ -206,36 +206,38 @@
     "signal-down"
    ],
    "rec": {
-    "n": 1138,
-    "tg": 57,
-    "w": 815,
-    "l": 323,
-    "hit": 71.6,
+    "n": 1355,
+    "tg": 68,
+    "w": 986,
+    "l": 369,
+    "hit": 72.8,
     "be": 78.7,
-    "gap": -7.1,
-    "u": -102.79,
-    "p_above": 0.082
+    "gap": -6.0,
+    "u": -102.73,
+    "p_above": 0.097
    },
-   "p_beat": 0.082,
+   "p_beat": 0.097,
    "direction": "watch",
    "text": "Opponent on a back-to-back"
   },
   "DOG7": {
    "mode": "watch",
    "launched": "2026-11-24",
-   "notified": [],
+   "notified": [
+    "signal-down"
+   ],
    "rec": {
-    "n": 1251,
-    "tg": 67,
-    "w": 943,
-    "l": 308,
-    "hit": 75.4,
+    "n": 1356,
+    "tg": 74,
+    "w": 1012,
+    "l": 344,
+    "hit": 74.6,
     "be": 78.8,
-    "gap": -3.4,
-    "u": -54.13,
-    "p_above": 0.214
+    "gap": -4.1,
+    "u": -70.86,
+    "p_above": 0.157
    },
-   "p_beat": 0.214,
+   "p_beat": 0.157,
    "direction": "watch",
    "text": "His team a 7+ point underdog"
   },
@@ -246,17 +248,17 @@
     "signal-down"
    ],
    "rec": {
-    "n": 60,
-    "tg": 53,
-    "w": 42,
+    "n": 61,
+    "tg": 54,
+    "w": 43,
     "l": 18,
-    "hit": 70.0,
+    "hit": 70.5,
     "be": 78.4,
-    "gap": -8.4,
-    "u": -6.49,
-    "p_above": 0.061
+    "gap": -7.9,
+    "u": -6.21,
+    "p_above": 0.071
    },
-   "p_beat": 0.061,
+   "p_beat": 0.071,
    "direction": "watch",
    "text": "Held-book main-line under beats Pinnacle-fair"
   },
@@ -267,17 +269,17 @@
     "signal-down"
    ],
    "rec": {
-    "n": 5241,
-    "tg": 389,
-    "w": 3907,
-    "l": 1334,
+    "n": 5517,
+    "tg": 413,
+    "w": 4109,
+    "l": 1408,
     "hit": 74.5,
     "be": 78.7,
-    "gap": -4.1,
-    "u": -274.63,
-    "p_above": 0.022
+    "gap": -4.2,
+    "u": -293.84,
+    "p_above": 0.019
    },
-   "p_beat": 0.022,
+   "p_beat": 0.019,
    "direction": "watch",
    "text": "A stat leader missed one of the team's last 5 games"
   },
@@ -288,17 +290,17 @@
     "signal-down"
    ],
    "rec": {
-    "n": 5981,
-    "tg": 430,
-    "w": 4457,
-    "l": 1524,
+    "n": 6328,
+    "tg": 454,
+    "w": 4714,
+    "l": 1614,
     "hit": 74.5,
     "be": 78.7,
     "gap": -4.2,
-    "u": -319.1,
-    "p_above": 0.016
+    "u": -339.56,
+    "p_above": 0.014
    },
-   "p_beat": 0.016,
+   "p_beat": 0.014,
    "direction": "watch",
    "text": "Started 4+ of the team's last 5"
   },
@@ -309,17 +311,17 @@
     "signal-down"
    ],
    "rec": {
-    "n": 1702,
-    "tg": 390,
-    "w": 1249,
-    "l": 453,
-    "hit": 73.4,
+    "n": 1776,
+    "tg": 410,
+    "w": 1308,
+    "l": 468,
+    "hit": 73.6,
     "be": 78.6,
-    "gap": -5.2,
-    "u": -112.13,
-    "p_above": 0.006
+    "gap": -5.0,
+    "u": -110.81,
+    "p_above": 0.007
    },
-   "p_beat": 0.006,
+   "p_beat": 0.007,
    "direction": "watch",
    "text": "Confirmed lineup: not starting tonight"
   },
@@ -330,17 +332,17 @@
     "signal-down"
    ],
    "rec": {
-    "n": 640,
-    "tg": 327,
-    "w": 495,
-    "l": 145,
-    "hit": 77.3,
+    "n": 667,
+    "tg": 341,
+    "w": 518,
+    "l": 149,
+    "hit": 77.7,
     "be": 78.3,
-    "gap": -1.0,
-    "u": -7.76,
-    "p_above": 0.317
+    "gap": -0.7,
+    "u": -5.51,
+    "p_above": 0.36
    },
-   "p_beat": 0.317,
+   "p_beat": 0.36,
    "direction": "watch",
    "text": "Pinnacle-fair P(over) at or above this price's break-even"
   },
@@ -351,17 +353,17 @@
     "signal-down"
    ],
    "rec": {
-    "n": 1260,
-    "tg": 410,
-    "w": 951,
-    "l": 309,
-    "hit": 75.5,
+    "n": 1313,
+    "tg": 431,
+    "w": 992,
+    "l": 321,
+    "hit": 75.6,
     "be": 79.3,
     "gap": -3.8,
-    "u": -59.85,
-    "p_above": 0.026
+    "u": -61.55,
+    "p_above": 0.025
    },
-   "p_beat": 0.026,
+   "p_beat": 0.025,
    "direction": "watch",
    "text": "Pinnacle-fair P(over) 5pp+ under break-even (tested as a block: not shipped)"
   },
@@ -372,17 +374,17 @@
     "signal-up"
    ],
    "rec": {
-    "n": 278,
-    "tg": 136,
-    "w": 228,
-    "l": 50,
-    "hit": 82.0,
+    "n": 287,
+    "tg": 140,
+    "w": 236,
+    "l": 51,
+    "hit": 82.2,
     "be": 80.0,
-    "gap": 2.0,
-    "u": 6.71,
-    "p_above": 0.684
+    "gap": 2.2,
+    "u": 7.68,
+    "p_above": 0.71
    },
-   "p_beat": 0.684,
+   "p_beat": 0.71,
    "direction": "watch",
    "text": "Minutes-mixture P(over) (p_mm_mix) at .90 or more"
   },
@@ -393,17 +395,17 @@
     "signal-down"
    ],
    "rec": {
-    "n": 3460,
-    "tg": 394,
-    "w": 2586,
-    "l": 874,
-    "hit": 74.7,
+    "n": 3621,
+    "tg": 417,
+    "w": 2707,
+    "l": 914,
+    "hit": 74.8,
     "be": 78.6,
     "gap": -3.8,
-    "u": -168.69,
-    "p_above": 0.029
+    "u": -175.57,
+    "p_above": 0.028
    },
-   "p_beat": 0.029,
+   "p_beat": 0.028,
    "direction": "watch",
    "text": "Best held price is at Pointsbet"
   },
@@ -414,14 +416,14 @@
     "signal-down"
    ],
    "rec": {
-    "n": 4885,
-    "tg": 424,
-    "w": 3635,
-    "l": 1250,
-    "hit": 74.4,
+    "n": 5167,
+    "tg": 448,
+    "w": 3850,
+    "l": 1317,
+    "hit": 74.5,
     "be": 78.8,
-    "gap": -4.4,
-    "u": -271.59,
+    "gap": -4.3,
+    "u": -280.45,
     "p_above": 0.013
    },
    "p_beat": 0.013,
@@ -435,17 +437,17 @@
     "signal-down"
    ],
    "rec": {
-    "n": 293,
-    "tg": 198,
-    "w": 215,
-    "l": 78,
-    "hit": 73.4,
+    "n": 309,
+    "tg": 211,
+    "w": 226,
+    "l": 83,
+    "hit": 73.1,
     "be": 78.3,
-    "gap": -4.9,
-    "u": -17.99,
-    "p_above": 0.048
+    "gap": -5.1,
+    "u": -19.97,
+    "p_above": 0.035
    },
-   "p_beat": 0.048,
+   "p_beat": 0.035,
    "direction": "watch",
    "text": "Best held price is at Sportsbet"
   },
@@ -454,35 +456,35 @@
    "notified": [],
    "mode": "action",
    "rec": {
-    "n": 359,
-    "tg": 69,
-    "w": 278,
-    "l": 81,
-    "hit": 77.4,
-    "be": 78.2,
-    "gap": -0.7,
-    "u": -3.25,
-    "p_above": 0.399
+    "n": 369,
+    "tg": 71,
+    "w": 285,
+    "l": 84,
+    "hit": 77.2,
+    "be": 78.1,
+    "gap": -0.9,
+    "u": -4.21,
+    "p_above": 0.383
    },
    "rest": {
-    "n": 1948,
-    "tg": 361,
-    "w": 1460,
-    "l": 488,
-    "hit": 74.9,
+    "n": 2057,
+    "tg": 382,
+    "w": 1546,
+    "l": 511,
+    "hit": 75.2,
     "be": 78.1,
-    "gap": -3.1,
-    "u": -77.48,
-    "p_above": 0.071
+    "gap": -2.9,
+    "u": -76.09,
+    "p_above": 0.077
    },
-   "p_beat": 0.399,
+   "p_beat": 0.383,
    "direction": "add",
    "text": "Points overs v a tough matchup (env <= 0.97): the market over-penalises tough defence",
    "stat": "PTS",
    "cond": "tough matchup (env <= 0.97)",
    "sign": "+",
    "sweep": false,
-   "counterfactual_gap": 2.4,
+   "counterfactual_gap": 2.0,
    "overlap": {
     "ALL|minutes mixture >= 90%|+": {
      "n": 20,
@@ -490,14 +492,14 @@
      "l": 2
     },
     "PTS|L10 rate >= 90%|+": {
-     "n": 45,
+     "n": 46,
      "w": 38,
-     "l": 7
+     "l": 8
     },
     "PTS|minutes model 10pp+ over price|+": {
-     "n": 19,
-     "w": 16,
-     "l": 3
+     "n": 21,
+     "w": 17,
+     "l": 4
     },
     "PTS|FG% cold L5, bench (gs <= 1)|+": {
      "n": 3,
@@ -505,18 +507,28 @@
      "l": 0
     },
     "PTS|opponent key player out|-": {
-     "n": 6,
-     "w": 6,
-     "l": 0
+     "n": 12,
+     "w": 10,
+     "l": 2
+    },
+    "PTS|minutes model >= 90%|+": {
+     "n": 2,
+     "w": 1,
+     "l": 1
+    },
+    "PTS|minutes up L5 (+5%)|-": {
+     "n": 2,
+     "w": 1,
+     "l": 1
     }
    },
    "alone": {
-    "n": 289,
-    "w": 219,
+    "n": 291,
+    "w": 221,
     "l": 70,
-    "tg": 68,
+    "tg": 69,
     "be": 78.1,
-    "p_beat": 0.286
+    "p_beat": 0.296
    }
   },
   "REB-OPPOUT": {
@@ -524,35 +536,35 @@
    "notified": [],
    "mode": "off",
    "rec": {
-    "n": 309,
-    "tg": 93,
-    "w": 222,
-    "l": 87,
-    "hit": 71.8,
-    "be": 79.3,
-    "gap": -7.4,
-    "u": -28.71,
-    "p_above": 0.035
+    "n": 341,
+    "tg": 102,
+    "w": 249,
+    "l": 92,
+    "hit": 73.0,
+    "be": 79.4,
+    "gap": -6.4,
+    "u": -27.22,
+    "p_above": 0.049
    },
    "rest": {
-    "n": 1182,
-    "tg": 331,
-    "w": 890,
-    "l": 292,
-    "hit": 75.3,
+    "n": 1218,
+    "tg": 345,
+    "w": 915,
+    "l": 303,
+    "hit": 75.1,
     "be": 79.2,
-    "gap": -3.9,
-    "u": -57.7,
-    "p_above": 0.042
+    "gap": -4.0,
+    "u": -62.17,
+    "p_above": 0.03
    },
-   "p_beat": 0.035,
+   "p_beat": 0.049,
    "direction": "add",
    "text": "Rebound overs when an opposing key player is out (exempt from STAT0U)",
    "stat": "REB",
    "cond": "opponent key player out",
    "sign": "+",
    "sweep": false,
-   "counterfactual_gap": -3.5,
+   "counterfactual_gap": -2.4,
    "overlap": {
     "REB|underdog by 7+|+": {
      "n": 28,
@@ -610,35 +622,35 @@
    "notified": [],
    "mode": "action",
    "rec": {
-    "n": 204,
-    "tg": 67,
-    "w": 156,
-    "l": 48,
-    "hit": 76.5,
+    "n": 220,
+    "tg": 74,
+    "w": 167,
+    "l": 53,
+    "hit": 75.9,
     "be": 79.3,
-    "gap": -2.8,
-    "u": -7.32,
-    "p_above": 0.247
+    "gap": -3.4,
+    "u": -9.62,
+    "p_above": 0.201
    },
    "rest": {
-    "n": 1287,
-    "tg": 360,
-    "w": 956,
-    "l": 331,
-    "hit": 74.3,
+    "n": 1339,
+    "tg": 376,
+    "w": 997,
+    "l": 342,
+    "hit": 74.5,
     "be": 79.2,
-    "gap": -4.9,
-    "u": -79.09,
-    "p_above": 0.011
+    "gap": -4.7,
+    "u": -79.77,
+    "p_above": 0.013
    },
-   "p_beat": 0.247,
+   "p_beat": 0.201,
    "direction": "add",
    "text": "All rungs +6.7 (CI +1.2..+11.8; last 7 +9.6 on 247); short picks agree +4.9 (last 7 +6.9). Our own autopsy agrees: team dog by 10+ hits 72% v 57%. Trailing teams keep their starters on the floor, and the opponent takes more shots, so more boards to collect.",
    "stat": "REB",
    "cond": "underdog by 7+",
    "sign": "+",
    "sweep": true,
-   "counterfactual_gap": 2.1,
+   "counterfactual_gap": 1.3,
    "overlap": {
     "ALL|minutes mixture >= 90%|+": {
      "n": 6,
@@ -646,38 +658,38 @@
      "l": 0
     },
     "REB|L10 rate <= 70%|-": {
-     "n": 100,
-     "w": 75,
-     "l": 25
+     "n": 110,
+     "w": 81,
+     "l": 29
     },
     "REB|flag RET1, starter (gs >= 4)|+": {
-     "n": 14,
-     "w": 12,
-     "l": 2
+     "n": 17,
+     "w": 14,
+     "l": 3
     },
     "REB|FG% hot L5 (+4pp v L10)|-": {
-     "n": 19,
-     "w": 11,
-     "l": 8
+     "n": 22,
+     "w": 12,
+     "l": 10
     },
     "REB|opponent key player out|-": {
-     "n": 2,
-     "w": 1,
+     "n": 5,
+     "w": 4,
      "l": 1
     },
-    "REB|same-position teammate minutes up (L5 +15%), own flat or down, spread under 10|+": {
-     "n": 3,
+    "REB|minutes model >= 90%|+": {
+     "n": 1,
      "w": 1,
-     "l": 2
+     "l": 0
     }
    },
    "alone": {
-    "n": 87,
-    "w": 68,
-    "l": 19,
-    "tg": 51,
-    "be": 79.5,
-    "p_beat": 0.349
+    "n": 90,
+    "w": 70,
+    "l": 20,
+    "tg": 54,
+    "be": 79.6,
+    "p_beat": 0.321
    }
   },
   "ALL|minutes mixture >= 90%|+": {
@@ -685,35 +697,35 @@
    "notified": [],
    "mode": "action",
    "rec": {
-    "n": 151,
-    "tg": 102,
-    "w": 124,
-    "l": 27,
-    "hit": 82.1,
+    "n": 157,
+    "tg": 105,
+    "w": 129,
+    "l": 28,
+    "hit": 82.2,
     "be": 80.0,
-    "gap": 2.1,
-    "u": 3.87,
-    "p_above": 0.657
+    "gap": 2.2,
+    "u": 4.1,
+    "p_above": 0.668
    },
    "rest": {
-    "n": 4339,
-    "tg": 410,
-    "w": 3270,
-    "l": 1069,
+    "n": 4557,
+    "tg": 433,
+    "w": 3436,
+    "l": 1121,
     "hit": 75.4,
     "be": 78.6,
     "gap": -3.2,
-    "u": -174.58,
-    "p_above": 0.054
+    "u": -181.1,
+    "p_above": 0.051
    },
-   "p_beat": 0.657,
+   "p_beat": 0.668,
    "direction": "add",
    "text": "All rungs 89.1 v 80.7 needed, diff +11.5 [+3.5..+18.0], last 7 +12.0 (46/12 tg); short picks agree +16.2 (12/6); MIX90 watch row 21-1, gap +15.8, P(beat) 0.71. The market prices off average minutes and the mixture models blowout and foul exits, so this is a live forward test of p_mm_mix.",
    "stat": "ALL",
    "cond": "minutes mixture >= 90%",
    "sign": "+",
    "sweep": true,
-   "counterfactual_gap": 5.3,
+   "counterfactual_gap": 5.4,
    "overlap": {
     "PTS-TOUGH": {
      "n": 20,
@@ -731,8 +743,8 @@
      "l": 0
     },
     "AST|minutes model >= 90%|+": {
-     "n": 20,
-     "w": 19,
+     "n": 21,
+     "w": 20,
      "l": 1
     },
     "AST|flag RET1, starter (gs >= 4)|+": {
@@ -741,34 +753,44 @@
      "l": 0
     },
     "AST|Pinnacle disagrees (5pp+)|-": {
-     "n": 9,
-     "w": 8,
+     "n": 10,
+     "w": 9,
      "l": 1
     },
     "AST|bench player (gs <= 1)|-": {
-     "n": 1,
-     "w": 0,
+     "n": 2,
+     "w": 1,
      "l": 1
     },
     "PTS|L10 rate >= 90%|+": {
-     "n": 39,
-     "w": 31,
+     "n": 42,
+     "w": 34,
      "l": 8
     },
     "PTS|minutes model 10pp+ over price|+": {
-     "n": 27,
-     "w": 21,
-     "l": 6
-    },
-    "AST|FG% cold L5, FGA held (fga_r >= 1.0)|+": {
-     "n": 2,
-     "w": 2,
-     "l": 0
+     "n": 32,
+     "w": 25,
+     "l": 7
     },
     "PTS|opponent key player out|-": {
      "n": 5,
      "w": 4,
      "l": 1
+    },
+    "AST|FG% cold L5, bench (gs <= 1)|+": {
+     "n": 1,
+     "w": 1,
+     "l": 0
+    },
+    "PTS|minutes model >= 90%|+": {
+     "n": 5,
+     "w": 4,
+     "l": 1
+    },
+    "PTS|minutes up L5 (+5%)|-": {
+     "n": 2,
+     "w": 2,
+     "l": 0
     }
    },
    "alone": {
@@ -980,69 +1002,69 @@
    ],
    "mode": "action",
    "rec": {
-    "n": 665,
-    "tg": 350,
-    "w": 482,
-    "l": 183,
-    "hit": 72.5,
+    "n": 704,
+    "tg": 370,
+    "w": 510,
+    "l": 194,
+    "hit": 72.4,
     "be": 78.8,
-    "gap": -6.3,
-    "u": -52.77,
-    "p_above": 0.002
+    "gap": -6.4,
+    "u": -56.85,
+    "p_above": 0.001
    },
    "rest": {
-    "n": 739,
-    "tg": 348,
-    "w": 563,
-    "l": 176,
-    "hit": 76.2,
+    "n": 768,
+    "tg": 365,
+    "w": 587,
+    "l": 181,
+    "hit": 76.4,
     "be": 79.6,
-    "gap": -3.4,
-    "u": -31.49,
-    "p_above": 0.054
+    "gap": -3.2,
+    "u": -30.39,
+    "p_above": 0.063
    },
-   "p_beat": 0.817,
+   "p_beat": 0.838,
    "direction": "block",
    "text": "Short 71.5 v 78.7 needed, diff -5.6 [-9.8..-1.5], last 7 -8.9 on 173; all rungs agree -3.0 [-6.2..-0.2], last 7 -5.4 on 1166 (both WINDOW-). A short price on a player missing the line 3+ times in 10 assumes he bounces back, but a fading role persists.",
    "stat": "REB",
    "cond": "L10 rate <= 70%",
    "sign": "-",
    "sweep": true,
-   "counterfactual_gap": -2.9,
+   "counterfactual_gap": -3.2,
    "overlap": {
     "REB|underdog by 7+|+": {
-     "n": 100,
-     "w": 75,
-     "l": 25
+     "n": 110,
+     "w": 81,
+     "l": 29
     },
     "REB|flag RET1, starter (gs >= 4)|+": {
-     "n": 40,
-     "w": 31,
-     "l": 9
+     "n": 44,
+     "w": 32,
+     "l": 12
     },
     "REB|FG% hot L5 (+4pp v L10)|-": {
-     "n": 59,
-     "w": 44,
-     "l": 15
-    },
-    "REB|opponent key player out|-": {
      "n": 67,
      "w": 47,
      "l": 20
     },
-    "REB|same-position teammate minutes up (L5 +15%), own flat or down, spread under 10|+": {
-     "n": 4,
-     "w": 2,
-     "l": 2
+    "REB|opponent key player out|-": {
+     "n": 85,
+     "w": 61,
+     "l": 24
+    },
+    "REB|bench, team favoured by 9.5+|+": {
+     "n": 1,
+     "w": 0,
+     "l": 1
     }
    },
    "alone": {
-    "n": 445,
-    "w": 319,
-    "l": 126,
-    "tg": 248,
+    "n": 455,
+    "w": 328,
+    "l": 127,
+    "tg": 254,
     "be": 78.8,
-    "p_beat": 0.852
+    "p_beat": 0.849
    },
    "promote": "ready"
   },
@@ -1053,35 +1075,35 @@
    ],
    "mode": "action",
    "rec": {
-    "n": 643,
-    "tg": 358,
-    "w": 511,
-    "l": 132,
-    "hit": 79.5,
-    "be": 79.0,
-    "gap": 0.5,
-    "u": 4.49,
-    "p_above": 0.565
+    "n": 673,
+    "tg": 376,
+    "w": 531,
+    "l": 142,
+    "hit": 78.9,
+    "be": 78.9,
+    "gap": -0.0,
+    "u": 0.18,
+    "p_above": 0.468
    },
    "rest": {
-    "n": 215,
-    "tg": 181,
-    "w": 160,
-    "l": 55,
-    "hit": 74.4,
+    "n": 222,
+    "tg": 187,
+    "w": 166,
+    "l": 56,
+    "hit": 74.8,
     "be": 79.1,
-    "gap": -4.6,
-    "u": -12.27,
-    "p_above": 0.058
+    "gap": -4.3,
+    "u": -11.7,
+    "p_above": 0.069
    },
-   "p_beat": 0.565,
+   "p_beat": 0.468,
    "direction": "add",
    "text": "Swap for the [late] confirmed-starting window (Mitch 25 Nov): same starter mechanism, known at run time. All rungs 72.5 v 66.7, diff +7.6 [+2.5..+14.3], last 7 +7.4 on 182 (WINDOW+); short picks agree +4.0 [-3.4..+13.2] on 47.",
    "stat": "AST",
    "cond": "regular starter (gs >= 4)",
    "sign": "+",
    "sweep": true,
-   "counterfactual_gap": 5.1,
+   "counterfactual_gap": 4.3,
    "overlap": {
     "ALL|minutes mixture >= 90%|+": {
      "n": 21,
@@ -1089,38 +1111,43 @@
      "l": 0
     },
     "AST|minutes model >= 90%|+": {
-     "n": 33,
-     "w": 29,
+     "n": 34,
+     "w": 30,
      "l": 4
     },
     "AST|flag RET1, starter (gs >= 4)|+": {
-     "n": 66,
-     "w": 58,
-     "l": 8
+     "n": 68,
+     "w": 59,
+     "l": 9
     },
     "AST|Pinnacle disagrees (5pp+)|-": {
-     "n": 344,
-     "w": 276,
-     "l": 68
+     "n": 362,
+     "w": 289,
+     "l": 73
     },
-    "AST|FG% cold L5, FGA held (fga_r >= 1.0)|+": {
-     "n": 13,
-     "w": 10,
-     "l": 3
+    "AST|favourite by 10+|-": {
+     "n": 4,
+     "w": 2,
+     "l": 2
     },
     "AST|more shots L5 (FGA +10%)|-": {
-     "n": 3,
-     "w": 1,
+     "n": 12,
+     "w": 7,
+     "l": 5
+    },
+    "AST|uneven shot volume (FGA CV L10 >= 0.38)|-": {
+     "n": 5,
+     "w": 3,
      "l": 2
     }
    },
    "alone": {
-    "n": 264,
-    "w": 205,
-    "l": 59,
-    "tg": 179,
-    "be": 78.7,
-    "p_beat": 0.351
+    "n": 274,
+    "w": 212,
+    "l": 62,
+    "tg": 184,
+    "be": 78.6,
+    "p_beat": 0.319
    }
   },
   "AST|minutes model >= 90%|+": {
@@ -1128,44 +1155,44 @@
    "notified": [],
    "mode": "action",
    "rec": {
-    "n": 37,
-    "tg": 30,
-    "w": 32,
+    "n": 40,
+    "tg": 33,
+    "w": 35,
     "l": 5,
-    "hit": 86.5,
+    "hit": 87.5,
     "be": 80.1,
-    "gap": 6.3,
-    "u": 3.08,
-    "p_above": 0.75
+    "gap": 7.4,
+    "u": 3.86,
+    "p_above": 0.812
    },
    "rest": {
-    "n": 788,
-    "tg": 361,
-    "w": 609,
-    "l": 179,
-    "hit": 77.3,
-    "be": 79.0,
-    "gap": -1.7,
-    "u": -16.12,
-    "p_above": 0.202
+    "n": 822,
+    "tg": 381,
+    "w": 632,
+    "l": 190,
+    "hit": 76.9,
+    "be": 78.9,
+    "gap": -2.0,
+    "u": -20.64,
+    "p_above": 0.15
    },
-   "p_beat": 0.75,
+   "p_beat": 0.812,
    "direction": "add",
    "text": "Short 90.5 v 80.2, diff +11.9 [+2.5..+19.8], last 7 +18.1 (21/20 tg); all rungs agree +9.6 [+4.0..+15.3], last 7 +10.6 (46/38 tg). Assists track role and minutes more than shot variance, and the market prices off averages. It's only AST: PTS -2.0 and REB -10.6 (steady-).",
    "stat": "AST",
    "cond": "minutes model >= 90%",
    "sign": "+",
    "sweep": true,
-   "counterfactual_gap": 8.0,
+   "counterfactual_gap": 9.4,
    "overlap": {
     "ALL|minutes mixture >= 90%|+": {
-     "n": 20,
-     "w": 19,
+     "n": 21,
+     "w": 20,
      "l": 1
     },
     "AST|regular starter (gs >= 4)|+": {
-     "n": 33,
-     "w": 29,
+     "n": 34,
+     "w": 30,
      "l": 4
     },
     "AST|flag RET1, starter (gs >= 4)|+": {
@@ -1174,18 +1201,23 @@
      "l": 0
     },
     "AST|Pinnacle disagrees (5pp+)|-": {
-     "n": 18,
-     "w": 15,
+     "n": 20,
+     "w": 17,
      "l": 3
     },
     "AST|bench player (gs <= 1)|-": {
-     "n": 1,
-     "w": 0,
+     "n": 3,
+     "w": 2,
      "l": 1
     },
-    "AST|FG% cold L5, FGA held (fga_r >= 1.0)|+": {
-     "n": 2,
-     "w": 2,
+    "AST|FG% cold L5, bench (gs <= 1)|+": {
+     "n": 1,
+     "w": 1,
+     "l": 0
+    },
+    "AST|more shots L5 (FGA +10%)|-": {
+     "n": 1,
+     "w": 1,
      "l": 0
     }
    },
@@ -1196,7 +1228,8 @@
     "tg": 3,
     "be": 81.1,
     "p_beat": 0.582
-   }
+   },
+   "promote": "waiting on alone sample"
   },
   "ALL|bench player (gs <= 1)|-": {
    "launched": "2026-11-26",
@@ -1999,35 +2032,35 @@
    "notified": [],
    "mode": "action",
    "rec": {
-    "n": 66,
-    "tg": 57,
-    "w": 58,
-    "l": 8,
-    "hit": 87.9,
+    "n": 68,
+    "tg": 59,
+    "w": 59,
+    "l": 9,
+    "hit": 86.8,
     "be": 79.3,
-    "gap": 8.6,
-    "u": 7.1,
-    "p_above": 0.938
+    "gap": 7.5,
+    "u": 6.43,
+    "p_above": 0.912
    },
    "rest": {
-    "n": 604,
-    "tg": 287,
-    "w": 470,
-    "l": 134,
-    "hit": 77.8,
-    "be": 79.0,
-    "gap": -1.2,
-    "u": -8.3,
-    "p_above": 0.298
+    "n": 639,
+    "tg": 307,
+    "w": 495,
+    "l": 144,
+    "hit": 77.5,
+    "be": 78.9,
+    "gap": -1.5,
+    "u": -11.37,
+    "p_above": 0.243
    },
-   "p_beat": 0.938,
+   "p_beat": 0.912,
    "direction": "add",
    "text": "Short 14/14, 100 v 78.9 needed, diff +23.6 [+21.2..+25.9]; all rungs agree +14.7 [+6.8..+22.7] on 58/20 tg (WINDOW+ in both). REB RET1 starter is -6.8, so this is AST-only: a returning scorer gives a starting passer another finisher, and the market applies a blanket usage-down haircut. Allowed under Mitch's 1 Dec rule; today's two RET1 AST misses were both bench players.",
    "stat": "AST",
    "cond": "flag RET1, starter (gs >= 4)",
    "sign": "+",
    "sweep": true,
-   "counterfactual_gap": 9.8,
+   "counterfactual_gap": 9.0,
    "overlap": {
     "ALL|minutes mixture >= 90%|+": {
      "n": 2,
@@ -2035,9 +2068,9 @@
      "l": 0
     },
     "AST|regular starter (gs >= 4)|+": {
-     "n": 66,
-     "w": 58,
-     "l": 8
+     "n": 68,
+     "w": 59,
+     "l": 9
     },
     "AST|minutes model >= 90%|+": {
      "n": 2,
@@ -2045,11 +2078,16 @@
      "l": 0
     },
     "AST|Pinnacle disagrees (5pp+)|-": {
-     "n": 52,
-     "w": 47,
+     "n": 53,
+     "w": 48,
      "l": 5
     },
-    "AST|FG% cold L5, FGA held (fga_r >= 1.0)|+": {
+    "AST|favourite by 10+|-": {
+     "n": 1,
+     "w": 1,
+     "l": 0
+    },
+    "AST|more shots L5 (FGA +10%)|-": {
      "n": 1,
      "w": 0,
      "l": 1
@@ -2070,84 +2108,89 @@
    ],
    "mode": "measuring",
    "rec": {
-    "n": 399,
-    "tg": 253,
-    "w": 315,
-    "l": 84,
-    "hit": 78.9,
+    "n": 420,
+    "tg": 267,
+    "w": 331,
+    "l": 89,
+    "hit": 78.8,
     "be": 79.2,
-    "gap": -0.3,
-    "u": -1.11,
-    "p_above": 0.448
+    "gap": -0.4,
+    "u": -1.72,
+    "p_above": 0.423
    },
    "rest": {
-    "n": 271,
-    "tg": 194,
-    "w": 213,
-    "l": 58,
-    "hit": 78.6,
+    "n": 287,
+    "tg": 207,
+    "w": 223,
+    "l": 64,
+    "hit": 77.7,
     "be": 78.7,
-    "gap": -0.1,
-    "u": -0.09,
-    "p_above": 0.465
+    "gap": -1.0,
+    "u": -3.22,
+    "p_above": 0.351
    },
-   "p_beat": 0.516,
+   "p_beat": 0.428,
    "direction": "block",
    "text": "Short 72.3 v 79.3 needed, diff -7.6 [-12.2..-2.3], last 7 -13.3 on 110; all rungs agree -4.4 [-7.3..-0.8], last 7 -7.4 on 311 (WINDOW- in both). The PIN- watch row is gap -4.6, P 0.105. This is the same \"believe Pinnacle's under\" logic as the PTS block; REB stays the exception (+ window live, 59-14).",
    "stat": "AST",
    "cond": "Pinnacle disagrees (5pp+)",
    "sign": "-",
    "sweep": true,
-   "counterfactual_gap": -0.2,
+   "counterfactual_gap": 0.6,
    "overlap": {
     "ALL|minutes mixture >= 90%|+": {
-     "n": 9,
-     "w": 8,
+     "n": 10,
+     "w": 9,
      "l": 1
     },
     "AST|regular starter (gs >= 4)|+": {
-     "n": 344,
-     "w": 276,
-     "l": 68
+     "n": 362,
+     "w": 289,
+     "l": 73
     },
     "AST|minutes model >= 90%|+": {
-     "n": 18,
-     "w": 15,
+     "n": 20,
+     "w": 17,
      "l": 3
     },
     "AST|flag RET1, starter (gs >= 4)|+": {
-     "n": 52,
-     "w": 47,
+     "n": 53,
+     "w": 48,
      "l": 5
     },
     "AST|bench player (gs <= 1)|-": {
-     "n": 18,
-     "w": 14,
+     "n": 20,
+     "w": 16,
      "l": 4
     },
-    "AST|FG% cold L5, FGA held (fga_r >= 1.0)|+": {
-     "n": 10,
-     "w": 7,
-     "l": 3
+    "AST|favourite by 10+|-": {
+     "n": 3,
+     "w": 2,
+     "l": 1
     },
     "AST|FG% cold L5, bench (gs <= 1)|+": {
-     "n": 1,
-     "w": 1,
+     "n": 2,
+     "w": 2,
      "l": 0
     },
     "AST|more shots L5 (FGA +10%)|-": {
-     "n": 3,
-     "w": 1,
+     "n": 10,
+     "w": 6,
+     "l": 4
+    },
+    "AST|uneven shot volume (FGA CV L10 >= 0.38)|-": {
+     "n": 5,
+     "w": 3,
      "l": 2
     }
    },
    "alone": {
-    "n": 36,
+    "n": 37,
     "w": 25,
-    "l": 11,
-    "tg": 36,
-    "be": 79.2,
-    "p_beat": 0.906
+    "l": 12,
+    "tg": 37,
+    "be": 79.3,
+    "p_beat": 0.93
    }
   },
   "REB|opponent on B2B|-": {
@@ -2309,69 +2352,74 @@
    ],
    "mode": "measuring",
    "rec": {
-    "n": 93,
-    "tg": 83,
-    "w": 74,
-    "l": 19,
-    "hit": 79.6,
+    "n": 99,
+    "tg": 88,
+    "w": 79,
+    "l": 20,
+    "hit": 79.8,
     "be": 78.6,
-    "gap": 1.0,
-    "u": 1.3,
-    "p_above": 0.543
+    "gap": 1.2,
+    "u": 1.61,
+    "p_above": 0.565
    },
    "rest": {
-    "n": 535,
-    "tg": 277,
-    "w": 422,
-    "l": 113,
-    "hit": 78.9,
+    "n": 566,
+    "tg": 295,
+    "w": 443,
+    "l": 123,
+    "hit": 78.3,
     "be": 79.0,
-    "gap": -0.2,
-    "u": -0.85,
-    "p_above": 0.448
+    "gap": -0.7,
+    "u": -4.9,
+    "p_above": 0.355
    },
-   "p_beat": 0.445,
+   "p_beat": 0.371,
    "direction": "block",
    "text": "Short 69.2 v 79.5 needed, diff -8.9, last 7 -15.0 on 31 (WINDOW-); all rungs agree -1.0, last 7 -0.9. Live: non-starter AST outside the AST starter window went 39-18 (68.4 v 79.1, P 0.031). Dunn, Goodwin and Sheppard (bench AST) all missed today. Low AST rungs on bench minutes come down to one or two passes",
    "stat": "AST",
    "cond": "bench player (gs <= 1)",
    "sign": "-",
    "sweep": true,
-   "counterfactual_gap": 1.2,
+   "counterfactual_gap": 1.9,
    "overlap": {
     "ALL|minutes mixture >= 90%|+": {
-     "n": 1,
-     "w": 0,
+     "n": 2,
+     "w": 1,
      "l": 1
     },
     "AST|minutes model >= 90%|+": {
-     "n": 1,
-     "w": 0,
+     "n": 3,
+     "w": 2,
      "l": 1
     },
     "AST|Pinnacle disagrees (5pp+)|-": {
-     "n": 18,
-     "w": 14,
+     "n": 20,
+     "w": 16,
      "l": 4
     },
-    "AST|FG% cold L5, FGA held (fga_r >= 1.0)|+": {
-     "n": 1,
-     "w": 1,
-     "l": 0
-    },
     "AST|FG% cold L5, bench (gs <= 1)|+": {
-     "n": 1,
+     "n": 4,
+     "w": 3,
+     "l": 1
+    },
+    "AST|more shots L5 (FGA +10%)|-": {
+     "n": 2,
      "w": 1,
-     "l": 0
+     "l": 1
+    },
+    "AST|uneven shot volume (FGA CV L10 >= 0.38)|-": {
+     "n": 3,
+     "w": 2,
+     "l": 1
     }
    },
    "alone": {
-    "n": 75,
-    "w": 60,
+    "n": 76,
+    "w": 61,
     "l": 15,
-    "tg": 68,
+    "tg": 69,
     "be": 78.2,
-    "p_beat": 0.396
+    "p_beat": 0.336
    }
   },
   "REB|tough matchup (env <= 0.97)|-": {
@@ -2638,35 +2686,35 @@
    "notified": [],
    "mode": "off",
    "rec": {
-    "n": 310,
-    "tg": 193,
-    "w": 241,
-    "l": 69,
-    "hit": 77.7,
+    "n": 335,
+    "tg": 210,
+    "w": 261,
+    "l": 74,
+    "hit": 77.9,
     "be": 77.9,
-    "gap": -0.2,
-    "u": -0.83,
-    "p_above": 0.46
+    "gap": 0.0,
+    "u": 0.08,
+    "p_above": 0.487
    },
    "rest": {
-    "n": 1143,
-    "tg": 271,
-    "w": 853,
-    "l": 290,
-    "hit": 74.6,
+    "n": 1237,
+    "tg": 294,
+    "w": 926,
+    "l": 311,
+    "hit": 74.9,
     "be": 78.0,
-    "gap": -3.4,
-    "u": -48.56,
-    "p_above": 0.079
+    "gap": -3.1,
+    "u": -49.04,
+    "p_above": 0.086
    },
-   "p_beat": 0.209,
+   "p_beat": 0.206,
    "direction": "block",
    "text": "Points overs blocked when last-5 FG% is 4+ points below last-10",
    "stat": "PTS",
    "cond": "FG% cold L5 (-4pp v L10)",
    "sign": "-",
    "sweep": false,
-   "counterfactual_gap": 3.2,
+   "counterfactual_gap": 3.1,
    "overlap": {
     "PTS-TOUGH": {
      "n": 6,
@@ -3059,45 +3107,45 @@
    "notified": [],
    "mode": "action",
    "rec": {
-    "n": 81,
-    "tg": 59,
-    "w": 65,
-    "l": 16,
-    "hit": 80.2,
+    "n": 86,
+    "tg": 63,
+    "w": 67,
+    "l": 19,
+    "hit": 77.9,
     "be": 79.4,
-    "gap": 0.8,
-    "u": 1.15,
-    "p_above": 0.509
+    "gap": -1.5,
+    "u": -1.39,
+    "p_above": 0.339
    },
    "rest": {
-    "n": 892,
-    "tg": 275,
-    "w": 654,
-    "l": 238,
-    "hit": 73.3,
+    "n": 955,
+    "tg": 297,
+    "w": 704,
+    "l": 251,
+    "hit": 73.7,
     "be": 79.2,
-    "gap": -5.8,
-    "u": -65.92,
-    "p_above": 0.009
+    "gap": -5.5,
+    "u": -66.36,
+    "p_above": 0.01
    },
-   "p_beat": 0.509,
+   "p_beat": 0.339,
    "direction": "add",
    "text": "Mitch 6 Dec (nba review): the ALL window narrowed to REB (AST keeps its own window, PTS dropped). REB inside it 28-7 80.0% v rest 75.4% at 78.8% needed (35 short rungs, 24 tg).",
    "stat": "REB",
    "cond": "flag RET1, starter (gs >= 4)",
    "sign": "+",
    "sweep": true,
-   "counterfactual_gap": 6.6,
+   "counterfactual_gap": 4.0,
    "overlap": {
     "REB|underdog by 7+|+": {
-     "n": 14,
-     "w": 12,
-     "l": 2
+     "n": 17,
+     "w": 14,
+     "l": 3
     },
     "REB|L10 rate <= 70%|-": {
-     "n": 40,
-     "w": 31,
-     "l": 9
+     "n": 44,
+     "w": 32,
+     "l": 12
     },
     "REB|FG% hot L5 (+4pp v L10)|-": {
      "n": 14,
@@ -3105,9 +3153,9 @@
      "l": 5
     },
     "REB|opponent key player out|-": {
-     "n": 9,
+     "n": 11,
      "w": 8,
-     "l": 1
+     "l": 3
     }
    },
    "alone": {
@@ -3278,54 +3326,54 @@
    ],
    "mode": "action",
    "rec": {
-    "n": 278,
-    "tg": 166,
-    "w": 216,
-    "l": 62,
-    "hit": 77.7,
+    "n": 294,
+    "tg": 177,
+    "w": 231,
+    "l": 63,
+    "hit": 78.6,
     "be": 78.4,
-    "gap": -0.7,
-    "u": -2.66,
-    "p_above": 0.388
+    "gap": 0.2,
+    "u": 0.59,
+    "p_above": 0.497
    },
    "rest": {
-    "n": 1033,
-    "tg": 246,
-    "w": 771,
-    "l": 262,
-    "hit": 74.6,
+    "n": 1136,
+    "tg": 269,
+    "w": 849,
+    "l": 287,
+    "hit": 74.7,
     "be": 77.8,
-    "gap": -3.2,
-    "u": -41.85,
-    "p_above": 0.101
+    "gap": -3.1,
+    "u": -44.67,
+    "p_above": 0.096
    },
-   "p_beat": 0.388,
+   "p_beat": 0.497,
    "direction": "add",
    "text": "Short 78.5 v 78.8 needed, diff +3.2 [-0.1..+6.3], last 7 +8.6 on 108 (WINDOW+); all rungs agree +1.7, last 7 +4.8 on 358; books are slow to raise a low PTS rung for a player who has cleared it 9 of the last 10 nights.",
    "stat": "PTS",
    "cond": "L10 rate >= 90%",
    "sign": "+",
    "sweep": true,
-   "counterfactual_gap": 2.5,
+   "counterfactual_gap": 3.3,
    "overlap": {
     "PTS-TOUGH": {
-     "n": 45,
+     "n": 46,
      "w": 38,
-     "l": 7
+     "l": 8
     },
     "ALL|minutes mixture >= 90%|+": {
-     "n": 39,
-     "w": 31,
+     "n": 42,
+     "w": 34,
      "l": 8
     },
     "PTS|minutes model 10pp+ over price|+": {
-     "n": 52,
-     "w": 40,
-     "l": 12
+     "n": 60,
+     "w": 47,
+     "l": 13
     },
     "PTS|star big back, night 3+|-": {
-     "n": 1,
-     "w": 0,
+     "n": 2,
+     "w": 1,
      "l": 1
     },
     "PTS|FG% cold L5, bench (gs <= 1)|+": {
@@ -3334,18 +3382,33 @@
      "l": 0
     },
     "PTS|opponent key player out|-": {
-     "n": 12,
-     "w": 10,
+     "n": 18,
+     "w": 16,
      "l": 2
+    },
+    "PTS|bench, team favoured by 9.5+|+": {
+     "n": 1,
+     "w": 1,
+     "l": 0
+    },
+    "PTS|minutes model >= 90%|+": {
+     "n": 7,
+     "w": 6,
+     "l": 1
+    },
+    "PTS|minutes up L5 (+5%)|-": {
+     "n": 2,
+     "w": 2,
+     "l": 0
     }
    },
    "alone": {
-    "n": 167,
-    "w": 127,
+    "n": 169,
+    "w": 129,
     "l": 40,
-    "tg": 105,
-    "be": 78.3,
-    "p_beat": 0.256
+    "tg": 107,
+    "be": 78.4,
+    "p_beat": 0.28
    }
   },
   "PTS|flag RET2|+": {
@@ -3663,45 +3726,45 @@
    ],
    "mode": "measuring",
    "rec": {
-    "n": 125,
-    "tg": 96,
-    "w": 92,
-    "l": 33,
-    "hit": 73.6,
-    "be": 79.1,
-    "gap": -5.5,
-    "u": -8.56,
-    "p_above": 0.079
+    "n": 138,
+    "tg": 107,
+    "w": 100,
+    "l": 38,
+    "hit": 72.5,
+    "be": 79.2,
+    "gap": -6.7,
+    "u": -11.54,
+    "p_above": 0.041
    },
    "rest": {
-    "n": 525,
-    "tg": 189,
-    "w": 384,
-    "l": 141,
-    "hit": 73.1,
-    "be": 79.2,
-    "gap": -6.1,
+    "n": 580,
+    "tg": 211,
+    "w": 428,
+    "l": 152,
+    "hit": 73.8,
+    "be": 79.3,
+    "gap": -5.5,
     "u": -40.41,
-    "p_above": 0.019
+    "p_above": 0.024
    },
-   "p_beat": 0.467,
+   "p_beat": 0.598,
    "direction": "block",
    "text": "All rungs 62.6 v 67.4 needed, diff -2.0 [-4.6..+0.4], last 7 -11.0 on 246 (WINDOW-). Short agrees at -0.3, last 7 -8.8 on 51. It mirrors the live REB FG% cold + window (13-2, gap +6.7 v rest -13.6): the market lifts a player's REB line off his hot shooting, which doesn't move his rebounds.",
    "stat": "REB",
    "cond": "FG% hot L5 (+4pp v L10)",
    "sign": "-",
    "sweep": true,
-   "counterfactual_gap": 0.6,
+   "counterfactual_gap": -1.2,
    "overlap": {
     "REB|underdog by 7+|+": {
-     "n": 19,
-     "w": 11,
-     "l": 8
+     "n": 22,
+     "w": 12,
+     "l": 10
     },
     "REB|L10 rate <= 70%|-": {
-     "n": 59,
-     "w": 44,
-     "l": 15
+     "n": 67,
+     "w": 47,
+     "l": 20
     },
     "REB|flag RET1, starter (gs >= 4)|+": {
      "n": 14,
@@ -3709,14 +3772,9 @@
      "l": 5
     },
     "REB|opponent key player out|-": {
-     "n": 23,
-     "w": 16,
-     "l": 7
-    },
-    "REB|same-position teammate minutes up (L5 +15%), own flat or down, spread under 10|+": {
-     "n": 2,
-     "w": 1,
-     "l": 1
+     "n": 29,
+     "w": 21,
+     "l": 8
     },
     "REB|minutes model >= 90%|+": {
      "n": 2,
@@ -3725,12 +3783,12 @@
     }
    },
    "alone": {
-    "n": 41,
-    "w": 32,
+    "n": 44,
+    "w": 35,
     "l": 9,
-    "tg": 36,
+    "tg": 39,
     "be": 79.4,
-    "p_beat": 0.307
+    "p_beat": 0.26
    },
    "promote": "ready"
   },
@@ -3894,64 +3952,79 @@
    "notified": [],
    "mode": "action",
    "rec": {
-    "n": 126,
-    "tg": 70,
-    "w": 102,
-    "l": 24,
-    "hit": 81.0,
-    "be": 77.7,
-    "gap": 3.2,
-    "u": 5.34,
-    "p_above": 0.702
+    "n": 145,
+    "tg": 80,
+    "w": 115,
+    "l": 30,
+    "hit": 79.3,
+    "be": 77.6,
+    "gap": 1.7,
+    "u": 3.11,
+    "p_above": 0.598
    },
    "rest": {
-    "n": 571,
-    "tg": 133,
-    "w": 423,
-    "l": 148,
-    "hit": 74.1,
+    "n": 671,
+    "tg": 156,
+    "w": 503,
+    "l": 168,
+    "hit": 75.0,
     "be": 78.0,
-    "gap": -3.9,
-    "u": -29.04,
-    "p_above": 0.126
+    "gap": -3.1,
+    "u": -26.38,
+    "p_above": 0.16
    },
-   "p_beat": 0.702,
+   "p_beat": 0.598,
    "direction": "add",
    "text": "Short 76.9 v 78.0 needed, diff +2.2 [-0.6..+4.8], last 7 +6.9 on 144 (WINDOW+); all rungs agree +1.3, last 7 +3.7 on 894. The minutes model sees rotation minutes the book hasn't priced yet. The old block on this condition was stopped because it blocked winners (65-20 v the rest at 77.5).",
    "stat": "PTS",
    "cond": "minutes model 10pp+ over price",
    "sign": "+",
    "sweep": true,
-   "counterfactual_gap": 7.1,
+   "counterfactual_gap": 4.8,
    "overlap": {
     "PTS-TOUGH": {
-     "n": 19,
-     "w": 16,
-     "l": 3
+     "n": 21,
+     "w": 17,
+     "l": 4
     },
     "ALL|minutes mixture >= 90%|+": {
-     "n": 27,
-     "w": 21,
-     "l": 6
+     "n": 32,
+     "w": 25,
+     "l": 7
     },
     "PTS|L10 rate >= 90%|+": {
-     "n": 52,
-     "w": 40,
-     "l": 12
+     "n": 60,
+     "w": 47,
+     "l": 13
+    },
+    "PTS|FG% cold L5, bench (gs <= 1)|+": {
+     "n": 2,
+     "w": 1,
+     "l": 1
     },
     "PTS|opponent key player out|-": {
-     "n": 14,
-     "w": 12,
+     "n": 15,
+     "w": 13,
      "l": 2
+    },
+    "PTS|minutes model >= 90%|+": {
+     "n": 12,
+     "w": 9,
+     "l": 3
+    },
+    "PTS|minutes up L5 (+5%)|-": {
+     "n": 2,
+     "w": 2,
+     "l": 0
     }
    },
    "alone": {
-    "n": 51,
-    "w": 43,
-    "l": 8,
-    "tg": 35,
-    "be": 77.1,
-    "p_beat": 0.812
+    "n": 57,
+    "w": 46,
+    "l": 11,
+    "tg": 39,
+    "be": 77.0,
+    "p_beat": 0.652
    }
   },
   "REB|opponent key player out|-": {
@@ -3961,69 +4034,69 @@
    ],
    "mode": "measuring",
    "rec": {
-    "n": 113,
-    "tg": 33,
-    "w": 79,
-    "l": 34,
-    "hit": 69.9,
-    "be": 79.1,
-    "gap": -9.2,
-    "u": -12.88,
-    "p_above": 0.081
+    "n": 145,
+    "tg": 42,
+    "w": 106,
+    "l": 39,
+    "hit": 73.1,
+    "be": 79.4,
+    "gap": -6.3,
+    "u": -11.39,
+    "p_above": 0.13
    },
    "rest": {
-    "n": 245,
-    "tg": 75,
-    "w": 182,
-    "l": 63,
-    "hit": 74.3,
+    "n": 281,
+    "tg": 89,
+    "w": 207,
+    "l": 74,
+    "hit": 73.7,
     "be": 79.1,
-    "gap": -4.8,
-    "u": -15.04,
-    "p_above": 0.124
+    "gap": -5.5,
+    "u": -19.51,
+    "p_above": 0.087
    },
-   "p_beat": 0.688,
+   "p_beat": 0.57,
    "direction": "block",
    "text": "Short last 7 -11.8 on 89 (WINDOW-); all rungs agree -1.6 full, -6.7 last 7 on 408. The built-in REB-OPPOUT + was switched off today (cf -3.5) and the OPP-OUT watch row is P 0.059. Books raise REB lines against a weakened opponent more than the boards justify.",
    "stat": "REB",
    "cond": "opponent key player out",
    "sign": "-",
    "sweep": true,
-   "counterfactual_gap": -4.4,
+   "counterfactual_gap": -0.8,
    "overlap": {
     "REB|underdog by 7+|+": {
-     "n": 2,
-     "w": 1,
+     "n": 5,
+     "w": 4,
      "l": 1
     },
     "REB|L10 rate <= 70%|-": {
-     "n": 67,
-     "w": 47,
-     "l": 20
+     "n": 85,
+     "w": 61,
+     "l": 24
     },
     "REB|flag RET1, starter (gs >= 4)|+": {
-     "n": 9,
+     "n": 11,
      "w": 8,
-     "l": 1
+     "l": 3
     },
     "REB|FG% hot L5 (+4pp v L10)|-": {
-     "n": 23,
-     "w": 16,
-     "l": 7
+     "n": 29,
+     "w": 21,
+     "l": 8
     },
-    "REB|same-position teammate minutes up (L5 +15%), own flat or down, spread under 10|+": {
-     "n": 1,
-     "w": 1,
-     "l": 0
+    "REB|bench, team favoured by 9.5+|+": {
+     "n": 4,
+     "w": 3,
+     "l": 1
     }
    },
    "alone": {
-    "n": 35,
-    "w": 24,
-    "l": 11,
-    "tg": 22,
-    "be": 79.4,
-    "p_beat": 0.735
+    "n": 42,
+    "w": 30,
+    "l": 12,
+    "tg": 27,
+    "be": 79.7,
+    "p_beat": 0.638
    },
    "promote": "ready"
   },
@@ -4032,44 +4105,44 @@
    "notified": [],
    "mode": "measuring",
    "rec": {
-    "n": 7,
-    "tg": 3,
-    "w": 4,
+    "n": 12,
+    "tg": 4,
+    "w": 9,
     "l": 3,
-    "hit": 57.1,
-    "be": 76.9,
-    "gap": -19.7,
-    "u": -1.84,
-    "p_above": 0.15
+    "hit": 75.0,
+    "be": 77.3,
+    "gap": -2.3,
+    "u": -0.41,
+    "p_above": 0.318
    },
    "rest": {
-    "n": 562,
-    "tg": 110,
-    "w": 420,
-    "l": 142,
-    "hit": 74.7,
+    "n": 676,
+    "tg": 133,
+    "w": 508,
+    "l": 168,
+    "hit": 75.1,
     "be": 77.9,
-    "gap": -3.2,
-    "u": -23.03,
-    "p_above": 0.182
+    "gap": -2.8,
+    "u": -24.03,
+    "p_above": 0.2
    },
-   "p_beat": 0.801,
+   "p_beat": 0.618,
    "direction": "block",
    "text": "Mitch 19 Dec nba review: PTS short picks 68.8% v 75.7% rest at the same prices (93 legs, 29 tg) since 1 Oct; Dec 57.9% on 19. REB flat, so PTS only.",
    "stat": "PTS",
    "cond": "star big back, night 3+",
    "sign": "-",
    "sweep": true,
-   "counterfactual_gap": -16.5,
+   "counterfactual_gap": 0.5,
    "overlap": {
     "PTS|L10 rate >= 90%|+": {
-     "n": 1,
-     "w": 0,
+     "n": 2,
+     "w": 1,
      "l": 1
     },
     "PTS|opponent key player out|-": {
-     "n": 5,
-     "w": 2,
+     "n": 10,
+     "w": 7,
      "l": 3
     }
    },
@@ -4079,7 +4152,7 @@
     "l": 0,
     "tg": 2,
     "be": 76.7,
-    "p_beat": 0.383
+    "p_beat": 0.396
    }
   },
   "PTS|flag RET1|-": {
@@ -4162,37 +4235,37 @@
   "AST|FG% cold L5, FGA held (fga_r >= 1.0)|+": {
    "launched": "2026-12-20",
    "notified": [],
-   "mode": "action",
+   "mode": "off",
    "rec": {
-    "n": 15,
-    "tg": 14,
-    "w": 11,
-    "l": 4,
-    "hit": 73.3,
-    "be": 79.2,
-    "gap": -5.9,
-    "u": -1.08,
-    "p_above": 0.228
+    "n": 18,
+    "tg": 17,
+    "w": 13,
+    "l": 5,
+    "hit": 72.2,
+    "be": 79.4,
+    "gap": -7.2,
+    "u": -1.61,
+    "p_above": 0.186
    },
    "rest": {
-    "n": 191,
-    "tg": 93,
-    "w": 135,
-    "l": 56,
+    "n": 225,
+    "tg": 111,
+    "w": 159,
+    "l": 66,
     "hit": 70.7,
     "be": 78.7,
-    "gap": -8.1,
-    "u": -19.68,
-    "p_above": 0.025
+    "gap": -8.0,
+    "u": -22.89,
+    "p_above": 0.017
    },
-   "p_beat": 0.228,
+   "p_beat": 0.186,
    "direction": "add",
    "text": "Short 83.8 v 78.6 needed, diff +5.8 [-0.2..+11.9], last 7 +11.7 on 16 (WINDOW+); all rungs agree +1.8, last 7 +9.0 on 63. Books cut the line for a cold shooter, but he's still taking his usual shots, so his role is intact, and a player's own shooting barely moves his assists.",
    "stat": "AST",
    "cond": "FG% cold L5, FGA held (fga_r >= 1.0)",
    "sign": "+",
    "sweep": true,
-   "counterfactual_gap": 2.2,
+   "counterfactual_gap": 0.8,
    "overlap": {
     "ALL|minutes mixture >= 90%|+": {
      "n": 2,
@@ -4234,42 +4307,43 @@
     "n": 0,
     "w": 0,
     "l": 0
-   }
+   },
+   "off_at": "2026-12-28T07:07:52Z"
   },
   "PTS|FG% cold L5, bench (gs <= 1)|+": {
    "launched": "2026-12-22",
    "notified": [],
    "mode": "action",
    "rec": {
-    "n": 13,
-    "tg": 12,
-    "w": 11,
-    "l": 2,
-    "hit": 84.6,
-    "be": 77.8,
-    "gap": 6.8,
-    "u": 1.07,
-    "p_above": 0.615
+    "n": 23,
+    "tg": 22,
+    "w": 20,
+    "l": 3,
+    "hit": 87.0,
+    "be": 77.5,
+    "gap": 9.4,
+    "u": 2.71,
+    "p_above": 0.806
    },
    "rest": {
-    "n": 300,
-    "tg": 62,
-    "w": 220,
-    "l": 80,
-    "hit": 73.3,
+    "n": 409,
+    "tg": 85,
+    "w": 304,
+    "l": 105,
+    "hit": 74.3,
     "be": 77.9,
-    "gap": -4.6,
-    "u": -17.39,
-    "p_above": 0.162
+    "gap": -3.6,
+    "u": -18.6,
+    "p_above": 0.181
    },
-   "p_beat": 0.615,
+   "p_beat": 0.806,
    "direction": "add",
    "text": "Short 82.6 v 77.6 needed (gap +5.0), diff +7.9 [+2.1..+12.8], last 7 +13.2 on 33 (WINDOW+); all rungs agree +3.6 [-1.6..+8.1], last 7 +3.8 on 208. Books cut a bench scorer's line after a cold shooting run, but his FG% tends to bounce back while his role stays the same.",
    "stat": "PTS",
    "cond": "FG% cold L5, bench (gs <= 1)",
    "sign": "+",
    "sweep": true,
-   "counterfactual_gap": 11.4,
+   "counterfactual_gap": 13.0,
    "overlap": {
     "PTS-TOUGH": {
      "n": 3,
@@ -4281,25 +4355,45 @@
      "w": 2,
      "l": 0
     },
-    "PTS|opponent key player out|-": {
-     "n": 3,
-     "w": 2,
+    "PTS|minutes model 10pp+ over price|+": {
+     "n": 2,
+     "w": 1,
      "l": 1
+    },
+    "PTS|opponent key player out|-": {
+     "n": 6,
+     "w": 5,
+     "l": 1
+    },
+    "PTS|bench, team favoured by 9.5+|+": {
+     "n": 2,
+     "w": 2,
+     "l": 0
+    },
+    "PTS|minutes model >= 90%|+": {
+     "n": 2,
+     "w": 1,
+     "l": 1
+    },
+    "PTS|minutes up L5 (+5%)|-": {
+     "n": 2,
+     "w": 2,
+     "l": 0
     }
    },
    "alone": {
-    "n": 7,
-    "w": 6,
+    "n": 10,
+    "w": 9,
     "l": 1,
-    "tg": 7,
-    "be": 77.5,
-    "p_beat": 0.571
+    "tg": 10,
+    "be": 77.6,
+    "p_beat": 0.738
    }
   },
   "REB|same-position teammate minutes up (L5 +15%), own flat or down, spread under 10|+": {
    "launched": "2026-12-23",
    "notified": [],
-   "mode": "action",
+   "mode": "stopped",
    "rec": {
     "n": 7,
     "tg": 5,
@@ -4402,40 +4496,40 @@
    "notified": [],
    "mode": "measuring",
    "rec": {
-    "n": 67,
-    "tg": 13,
-    "w": 52,
-    "l": 15,
-    "hit": 77.6,
-    "be": 77.7,
-    "gap": -0.1,
-    "u": -0.1,
-    "p_above": 0.403
+    "n": 117,
+    "tg": 22,
+    "w": 94,
+    "l": 23,
+    "hit": 80.3,
+    "be": 78.0,
+    "gap": 2.4,
+    "u": 3.69,
+    "p_above": 0.525
    },
    "rest": {
-    "n": 211,
-    "tg": 43,
-    "w": 151,
-    "l": 60,
-    "hit": 71.6,
-    "be": 78.0,
-    "gap": -6.4,
-    "u": -17.32,
-    "p_above": 0.133
+    "n": 280,
+    "tg": 57,
+    "w": 202,
+    "l": 78,
+    "hit": 72.1,
+    "be": 77.9,
+    "gap": -5.8,
+    "u": -20.68,
+    "p_above": 0.128
    },
-   "p_beat": 0.374,
+   "p_beat": 0.252,
    "direction": "block",
    "text": "Mitch 23 Dec nba review: December PTS short picks not already blocked 72.5% v 77.6% rest at the same prices (313 legs, 60 tg); since 13 Nov 73.6% v 76.3% (552, 104 tg). Reverses his 2 Dec reject.",
    "stat": "PTS",
    "cond": "opponent key player out",
    "sign": "-",
    "sweep": true,
-   "counterfactual_gap": 6.3,
+   "counterfactual_gap": 8.2,
    "overlap": {
     "PTS-TOUGH": {
-     "n": 6,
-     "w": 6,
-     "l": 0
+     "n": 12,
+     "w": 10,
+     "l": 2
     },
     "ALL|minutes mixture >= 90%|+": {
      "n": 5,
@@ -4443,63 +4537,106 @@
      "l": 1
     },
     "PTS|L10 rate >= 90%|+": {
-     "n": 12,
-     "w": 10,
+     "n": 18,
+     "w": 16,
      "l": 2
     },
     "PTS|minutes model 10pp+ over price|+": {
-     "n": 14,
-     "w": 12,
+     "n": 15,
+     "w": 13,
      "l": 2
     },
     "PTS|star big back, night 3+|-": {
-     "n": 5,
-     "w": 2,
+     "n": 10,
+     "w": 7,
      "l": 3
     },
     "PTS|FG% cold L5, bench (gs <= 1)|+": {
-     "n": 3,
-     "w": 2,
+     "n": 6,
+     "w": 5,
      "l": 1
+    },
+    "PTS|bench, team favoured by 9.5+|+": {
+     "n": 5,
+     "w": 4,
+     "l": 1
+    },
+    "PTS|minutes model >= 90%|+": {
+     "n": 1,
+     "w": 1,
+     "l": 0
+    },
+    "PTS|minutes up L5 (+5%)|-": {
+     "n": 9,
+     "w": 6,
+     "l": 3
     }
    },
    "alone": {
-    "n": 36,
-    "w": 27,
-    "l": 9,
-    "tg": 11,
-    "be": 77.6,
-    "p_beat": 0.45
+    "n": 58,
+    "w": 46,
+    "l": 12,
+    "tg": 18,
+    "be": 78.0,
+    "p_beat": 0.303
    }
   },
   "PTS|bench, team favoured by 9.5+|+": {
    "launched": "2026-12-24",
    "notified": [],
    "rec": {
-    "n": 0,
-    "tg": 0
+    "n": 5,
+    "tg": 4,
+    "w": 4,
+    "l": 1,
+    "hit": 80.0,
+    "be": 76.5,
+    "gap": 3.5,
+    "u": 0.21,
+    "p_above": 0.402
    },
    "rest": {
-    "n": 135,
-    "tg": 26,
-    "w": 97,
-    "l": 38,
-    "hit": 71.9,
-    "be": 77.8,
-    "gap": -6.0,
-    "u": -10.29,
-    "p_above": 0.203
+    "n": 249,
+    "tg": 49,
+    "w": 186,
+    "l": 63,
+    "hit": 74.7,
+    "be": 77.9,
+    "gap": -3.2,
+    "u": -10.07,
+    "p_above": 0.255
    },
-   "p_beat": 0.5,
+   "p_beat": 0.402,
    "direction": "add",
    "text": "Short 89.6 v 77.7 needed, diff +14.7 [+8.9..+20.3], last 7 +14.6 on 20 (WINDOW+). All rungs agree: +8.5 [+2.8..+13.6] steady, ALL short +7.8. Big favourites rest their starters, the bench gets garbage-time minutes, and the book prices bench lines off average minutes. The starter version is the mirror image: PTS starter fav10+ is -5.0 short and -5.9 all rungs.",
    "stat": "PTS",
    "cond": "bench, team favoured by 9.5+",
    "sign": "+",
    "sweep": true,
-   "counterfactual_gap": null,
+   "counterfactual_gap": 6.7,
    "mode": "action",
-   "overlap": {},
+   "overlap": {
+    "PTS|L10 rate >= 90%|+": {
+     "n": 1,
+     "w": 1,
+     "l": 0
+    },
+    "PTS|FG% cold L5, bench (gs <= 1)|+": {
+     "n": 2,
+     "w": 2,
+     "l": 0
+    },
+    "PTS|opponent key player out|-": {
+     "n": 5,
+     "w": 4,
+     "l": 1
+    },
+    "PTS|minutes up L5 (+5%)|-": {
+     "n": 1,
+     "w": 1,
+     "l": 0
+    }
+   },
    "alone": {
     "n": 0,
     "w": 0,
@@ -4510,37 +4647,42 @@
    "launched": "2026-12-24",
    "notified": [],
    "rec": {
-    "n": 5,
-    "tg": 5,
-    "w": 5,
+    "n": 7,
+    "tg": 7,
+    "w": 7,
     "l": 0,
     "hit": 100.0,
-    "be": 81.2,
-    "gap": 18.8,
-    "u": 1.16,
-    "p_above": 0.715
+    "be": 80.7,
+    "gap": 19.3,
+    "u": 1.68,
+    "p_above": 0.821
    },
    "rest": {
-    "n": 77,
-    "tg": 26,
-    "w": 58,
-    "l": 19,
-    "hit": 75.3,
-    "be": 78.5,
-    "gap": -3.2,
-    "u": -3.0,
-    "p_above": 0.294
+    "n": 143,
+    "tg": 49,
+    "w": 108,
+    "l": 35,
+    "hit": 75.5,
+    "be": 79.0,
+    "gap": -3.5,
+    "u": -6.5,
+    "p_above": 0.237
    },
-   "p_beat": 0.715,
+   "p_beat": 0.821,
    "direction": "add",
    "text": "Short 82.8 v 80.7 needed, diff +5.8 [+1.6..+10.3], last 7 +13.0 on 36 (WINDOW+). All rungs agree: +0.6 full, last 7 +6.7 on 93. Same idea as the AST MM90 window (37-5, cf +9.5) and mix90 (159-34): the minutes model sees secure minutes the REB line doesn't price.",
    "stat": "REB",
    "cond": "minutes model >= 90%",
    "sign": "+",
    "sweep": true,
-   "counterfactual_gap": 22.0,
+   "counterfactual_gap": 22.8,
    "mode": "action",
    "overlap": {
+    "REB|underdog by 7+|+": {
+     "n": 1,
+     "w": 1,
+     "l": 0
+    },
     "REB|FG% hot L5 (+4pp v L10)|-": {
      "n": 2,
      "w": 2,
@@ -4548,42 +4690,70 @@
     }
    },
    "alone": {
-    "n": 3,
-    "w": 3,
+    "n": 4,
+    "w": 4,
     "l": 0,
-    "tg": 3,
-    "be": 82.4,
-    "p_beat": 0.553
+    "tg": 4,
+    "be": 81.3,
+    "p_beat": 0.652
    }
   },
   "AST|favourite by 10+|-": {
    "launched": "2026-12-25",
    "notified": [],
    "rec": {
-    "n": 0,
-    "tg": 0
+    "n": 4,
+    "tg": 3,
+    "w": 2,
+    "l": 2,
+    "hit": 50.0,
+    "be": 77.9,
+    "gap": -27.9,
+    "u": -1.38,
+    "p_above": 0.096
    },
    "rest": {
-    "n": 43,
-    "tg": 24,
-    "w": 27,
-    "l": 16,
-    "hit": 62.8,
-    "be": 79.2,
-    "gap": -16.4,
-    "u": -9.11,
-    "p_above": 0.021
+    "n": 76,
+    "tg": 41,
+    "w": 51,
+    "l": 25,
+    "hit": 67.1,
+    "be": 78.9,
+    "gap": -11.8,
+    "u": -11.47,
+    "p_above": 0.029
    },
-   "p_beat": 0.5,
+   "p_beat": 0.743,
    "direction": "block",
    "text": "Short 72.2 v 79.1 needed, diff -7.0 [-12.2..-1.9], last 7 -13.6 on 35 (WINDOW-). Flagged gap -6.9 v rest +0.1 (7pp, well past the 2pp bar). All rungs agree in sign (-0.6, last 7 -2.5) and our autopsy shows team fav 10+ at 62% v 71%. Blowouts cut minutes and late-game creation, which assists depend on.",
    "stat": "AST",
    "cond": "favourite by 10+",
    "sign": "-",
    "sweep": true,
-   "counterfactual_gap": null,
+   "counterfactual_gap": -16.1,
    "mode": "measuring",
-   "overlap": {},
+   "overlap": {
+    "AST|regular starter (gs >= 4)|+": {
+     "n": 4,
+     "w": 2,
+     "l": 2
+    },
+    "AST|flag RET1, starter (gs >= 4)|+": {
+     "n": 1,
+     "w": 1,
+     "l": 0
+    },
+    "AST|Pinnacle disagrees (5pp+)|-": {
+     "n": 3,
+     "w": 2,
+     "l": 1
+    },
+    "AST|more shots L5 (FGA +10%)|-": {
+     "n": 1,
+     "w": 0,
+     "l": 1
+    }
+   },
    "alone": {
     "n": 0,
     "w": 0,
@@ -4594,51 +4764,66 @@
    "launched": "2026-12-25",
    "notified": [],
    "rec": {
-    "n": 1,
-    "tg": 1,
-    "w": 1,
-    "l": 0,
-    "hit": 100.0,
-    "be": 82.0,
-    "gap": 18.0,
-    "u": 0.22,
-    "p_above": 0.343
+    "n": 4,
+    "tg": 4,
+    "w": 3,
+    "l": 1,
+    "hit": 75.0,
+    "be": 81.3,
+    "gap": -6.3,
+    "u": -0.36,
+    "p_above": 0.24
    },
    "rest": {
-    "n": 42,
-    "tg": 23,
-    "w": 26,
-    "l": 16,
-    "hit": 61.9,
-    "be": 79.1,
-    "gap": -17.2,
-    "u": -9.33,
-    "p_above": 0.019
+    "n": 76,
+    "tg": 42,
+    "w": 50,
+    "l": 26,
+    "hit": 65.8,
+    "be": 78.7,
+    "gap": -12.9,
+    "u": -12.49,
+    "p_above": 0.018
    },
-   "p_beat": 0.343,
+   "p_beat": 0.24,
    "direction": "add",
    "text": "All rungs 74.7 v 66.4 needed, diff +10.0 [+1.7..+18.1], last 7 +26.1 on 27 (WINDOW+). Short agrees +16.2 [+7.4..+23.3] on 16 (steady+). Books cut every line after a cold shooting run, but a player's own FG% barely moves his assists. It's the same mechanism as the live PTS cold-bench and AST cold, FGA-held windows.",
    "stat": "AST",
    "cond": "FG% cold L5, bench (gs <= 1)",
    "sign": "+",
    "sweep": true,
-   "counterfactual_gap": 35.2,
+   "counterfactual_gap": 6.6,
    "mode": "action",
    "overlap": {
-    "AST|Pinnacle disagrees (5pp+)|-": {
+    "ALL|minutes mixture >= 90%|+": {
      "n": 1,
      "w": 1,
+     "l": 0
+    },
+    "AST|minutes model >= 90%|+": {
+     "n": 1,
+     "w": 1,
+     "l": 0
+    },
+    "AST|Pinnacle disagrees (5pp+)|-": {
+     "n": 2,
+     "w": 2,
      "l": 0
     },
     "AST|bench player (gs <= 1)|-": {
-     "n": 1,
-     "w": 1,
-     "l": 0
+     "n": 4,
+     "w": 3,
+     "l": 1
     },
-    "AST|FG% cold L5, FGA held (fga_r >= 1.0)|+": {
+    "AST|more shots L5 (FGA +10%)|-": {
      "n": 1,
+     "w": 0,
+     "l": 1
+    },
+    "AST|uneven shot volume (FGA CV L10 >= 0.38)|-": {
+     "n": 2,
      "w": 1,
-     "l": 0
+     "l": 1
     }
    },
    "alone": {
@@ -4651,30 +4836,48 @@
    "launched": "2026-12-25",
    "notified": [],
    "rec": {
-    "n": 0,
-    "tg": 0
+    "n": 4,
+    "tg": 4,
+    "w": 3,
+    "l": 1,
+    "hit": 75.0,
+    "be": 78.2,
+    "gap": -3.2,
+    "u": -0.21,
+    "p_above": 0.298
    },
    "rest": {
-    "n": 82,
-    "tg": 26,
-    "w": 63,
-    "l": 19,
-    "hit": 76.8,
-    "be": 78.7,
-    "gap": -1.8,
-    "u": -1.84,
-    "p_above": 0.346
+    "n": 146,
+    "tg": 49,
+    "w": 112,
+    "l": 34,
+    "hit": 76.7,
+    "be": 79.1,
+    "gap": -2.4,
+    "u": -4.61,
+    "p_above": 0.29
    },
-   "p_beat": 0.5,
+   "p_beat": 0.298,
    "direction": "add",
    "text": "Short 82.1 v 80.0 needed, diff +7.6, last 7 +19.1 on 12 (WINDOW+). All rungs agree +2.4, last 7 +3.3, and the ALL short row is +9.7 [+5.0..+13.7]. Bench players get garbage-time minutes in blowouts and the book prices off their average minutes. This is the REB version of yesterday's PTS window. AST is excluded because its version is -7.5.",
    "stat": "REB",
    "cond": "bench, team favoured by 9.5+",
    "sign": "+",
    "sweep": true,
-   "counterfactual_gap": null,
+   "counterfactual_gap": -0.8,
    "mode": "action",
-   "overlap": {},
+   "overlap": {
+    "REB|L10 rate <= 70%|-": {
+     "n": 1,
+     "w": 0,
+     "l": 1
+    },
+    "REB|opponent key player out|-": {
+     "n": 4,
+     "w": 3,
+     "l": 1
+    }
+   },
    "alone": {
     "n": 0,
     "w": 0,
@@ -4685,45 +4888,304 @@
    "launched": "2026-12-26",
    "notified": [],
    "rec": {
-    "n": 3,
-    "tg": 2,
-    "w": 1,
-    "l": 2,
-    "hit": 33.3,
-    "be": 77.6,
-    "gap": -44.3,
-    "u": -1.68,
-    "p_above": 0.065
+    "n": 15,
+    "tg": 12,
+    "w": 9,
+    "l": 6,
+    "hit": 60.0,
+    "be": 77.8,
+    "gap": -17.8,
+    "u": -3.28,
+    "p_above": 0.061
    },
    "rest": {
-    "n": 16,
-    "tg": 12,
-    "w": 12,
-    "l": 4,
-    "hit": 75.0,
-    "be": 79.6,
-    "gap": -4.6,
-    "u": -1.06,
-    "p_above": 0.27
+    "n": 41,
+    "tg": 29,
+    "w": 30,
+    "l": 11,
+    "hit": 73.2,
+    "be": 79.1,
+    "gap": -5.9,
+    "u": -3.2,
+    "p_above": 0.182
    },
-   "p_beat": 0.853,
+   "p_beat": 0.77,
    "direction": "block",
    "text": "Short picks 75.7% v 79.0% needed, diff -3.2 [-6.5..+0.4], last 7 -14.8 on 57 (WINDOW-); all rungs agree -1.9, last 7 -10.6 on 183 (WINDOW-); flagged gap -3.4 v rest -0.2 (3.2pp, past the ~2pp Mitch rejected). Today's autopsy fits: Wembanyama (41 pts, 22 FTA) and Giannis (15 FGA) missed AST while shooting heavily. A player in scoring mode finishes plays instead of passing, and the AST line doesn't drop to match. Starts as measuring.",
    "stat": "AST",
    "cond": "more shots L5 (FGA +10%)",
    "sign": "-",
    "sweep": true,
-   "counterfactual_gap": -39.7,
+   "counterfactual_gap": -11.9,
    "mode": "measuring",
    "overlap": {
     "AST|regular starter (gs >= 4)|+": {
-     "n": 3,
+     "n": 12,
+     "w": 7,
+     "l": 5
+    },
+    "AST|minutes model >= 90%|+": {
+     "n": 1,
      "w": 1,
+     "l": 0
+    },
+    "AST|flag RET1, starter (gs >= 4)|+": {
+     "n": 1,
+     "w": 0,
+     "l": 1
+    },
+    "AST|Pinnacle disagrees (5pp+)|-": {
+     "n": 10,
+     "w": 6,
+     "l": 4
+    },
+    "AST|bench player (gs <= 1)|-": {
+     "n": 2,
+     "w": 1,
+     "l": 1
+    },
+    "AST|favourite by 10+|-": {
+     "n": 1,
+     "w": 0,
+     "l": 1
+    },
+    "AST|FG% cold L5, bench (gs <= 1)|+": {
+     "n": 1,
+     "w": 0,
+     "l": 1
+    },
+    "AST|uneven shot volume (FGA CV L10 >= 0.38)|-": {
+     "n": 7,
+     "w": 5,
+     "l": 2
+    }
+   },
+   "alone": {
+    "n": 0,
+    "w": 0,
+    "l": 0
+   }
+  },
+  "PTS|minutes model >= 90%|+": {
+   "launched": "2026-12-27",
+   "notified": [],
+   "rec": {
+    "n": 12,
+    "tg": 7,
+    "w": 9,
+    "l": 3,
+    "hit": 75.0,
+    "be": 77.4,
+    "gap": -2.4,
+    "u": -0.41,
+    "p_above": 0.336
+   },
+   "rest": {
+    "n": 107,
+    "tg": 23,
+    "w": 84,
+    "l": 23,
+    "hit": 78.5,
+    "be": 78.0,
+    "gap": 0.5,
+    "u": 0.84,
+    "p_above": 0.446
+   },
+   "p_beat": 0.336,
+   "direction": "add",
+   "text": "Short picks last 7 +14.2 on 64 (WINDOW+), all rungs +1.5 with last 7 +6.1 on 254 (WINDOW+), so the two agree. Same mechanism as the live AST MM90 (32-5, cf +8.0) and REB MM90 (5-0): secure minutes the PTS line doesn't price. Skipped 20 Dec when short evidence was weak; it is now WINDOW+ in both populations.",
+   "stat": "PTS",
+   "cond": "minutes model >= 90%",
+   "sign": "+",
+   "sweep": true,
+   "counterfactual_gap": -2.9,
+   "mode": "action",
+   "overlap": {
+    "PTS-TOUGH": {
+     "n": 2,
+     "w": 1,
+     "l": 1
+    },
+    "ALL|minutes mixture >= 90%|+": {
+     "n": 5,
+     "w": 4,
+     "l": 1
+    },
+    "PTS|L10 rate >= 90%|+": {
+     "n": 7,
+     "w": 6,
+     "l": 1
+    },
+    "PTS|minutes model 10pp+ over price|+": {
+     "n": 12,
+     "w": 9,
+     "l": 3
+    },
+    "PTS|FG% cold L5, bench (gs <= 1)|+": {
+     "n": 2,
+     "w": 1,
+     "l": 1
+    },
+    "PTS|opponent key player out|-": {
+     "n": 1,
+     "w": 1,
+     "l": 0
+    },
+    "PTS|minutes up L5 (+5%)|-": {
+     "n": 2,
+     "w": 2,
+     "l": 0
+    }
+   },
+   "alone": {
+    "n": 0,
+    "w": 0,
+    "l": 0
+   }
+  },
+  "PTS|minutes up L5 (+5%)|-": {
+   "launched": "2026-12-27",
+   "notified": [],
+   "rec": {
+    "n": 27,
+    "tg": 16,
+    "w": 21,
+    "l": 6,
+    "hit": 77.8,
+    "be": 78.4,
+    "gap": -0.6,
+    "u": -0.16,
+    "p_above": 0.387
+   },
+   "rest": {
+    "n": 92,
+    "tg": 23,
+    "w": 72,
+    "l": 20,
+    "hit": 78.3,
+    "be": 77.8,
+    "gap": 0.5,
+    "u": 0.59,
+    "p_above": 0.445
+   },
+   "p_beat": 0.551,
+   "direction": "block",
+   "text": "All rungs -3.3 [-5.2..-1.2], last 7 -9.7 on 776 (WINDOW-). Short agrees -2.2, last 7 -11.7 on 139 (WINDOW-). Flagged gap -6.1 v rest -2.8 (3.3pp) on all rungs. The book chases a visible minutes run that then mean-reverts, which fits today's finding that the teammate-out minutes bump is about 4x too big. Starts as measuring.",
+   "stat": "PTS",
+   "cond": "minutes up L5 (+5%)",
+   "sign": "-",
+   "sweep": true,
+   "counterfactual_gap": -1.1,
+   "mode": "measuring",
+   "overlap": {
+    "PTS-TOUGH": {
+     "n": 2,
+     "w": 1,
+     "l": 1
+    },
+    "ALL|minutes mixture >= 90%|+": {
+     "n": 2,
+     "w": 2,
+     "l": 0
+    },
+    "PTS|L10 rate >= 90%|+": {
+     "n": 2,
+     "w": 2,
+     "l": 0
+    },
+    "PTS|minutes model 10pp+ over price|+": {
+     "n": 2,
+     "w": 2,
+     "l": 0
+    },
+    "PTS|FG% cold L5, bench (gs <= 1)|+": {
+     "n": 2,
+     "w": 2,
+     "l": 0
+    },
+    "PTS|opponent key player out|-": {
+     "n": 9,
+     "w": 6,
+     "l": 3
+    },
+    "PTS|bench, team favoured by 9.5+|+": {
+     "n": 1,
+     "w": 1,
+     "l": 0
+    },
+    "PTS|minutes model >= 90%|+": {
+     "n": 2,
+     "w": 2,
+     "l": 0
+    }
+   },
+   "alone": {
+    "n": 13,
+    "w": 10,
+    "l": 3,
+    "tg": 8,
+    "be": 78.3,
+    "p_beat": 0.608
+   }
+  },
+  "AST|uneven shot volume (FGA CV L10 >= 0.38)|-": {
+   "launched": "2026-12-27",
+   "notified": [],
+   "rec": {
+    "n": 9,
+    "tg": 7,
+    "w": 6,
+    "l": 3,
+    "hit": 66.7,
+    "be": 78.0,
+    "gap": -11.3,
+    "u": -1.27,
+    "p_above": 0.176
+   },
+   "rest": {
+    "n": 28,
+    "tg": 18,
+    "w": 20,
+    "l": 8,
+    "hit": 71.4,
+    "be": 78.6,
+    "gap": -7.2,
+    "u": -2.47,
+    "p_above": 0.185
+   },
+   "p_beat": 0.609,
+   "direction": "block",
+   "text": "All rungs -5.5 [-8.2..-2.4], last 7 -8.7 on 159 (WINDOW-). Short agrees and is stronger: -8.5 [-12.9..-4.5] steady-, flagged gap -8.1 v rest +0.4 (8.5pp, far past the 2pp bar). An erratic role means erratic on-ball time, and the AST line prices off the average. Starts as measuring.",
+   "stat": "AST",
+   "cond": "uneven shot volume (FGA CV L10 >= 0.38)",
+   "sign": "-",
+   "sweep": true,
+   "counterfactual_gap": -4.1,
+   "mode": "measuring",
+   "overlap": {
+    "AST|regular starter (gs >= 4)|+": {
+     "n": 5,
+     "w": 3,
      "l": 2
     },
     "AST|Pinnacle disagrees (5pp+)|-": {
+     "n": 5,
+     "w": 3,
+     "l": 2
+    },
+    "AST|bench player (gs <= 1)|-": {
      "n": 3,
+     "w": 2,
+     "l": 1
+    },
+    "AST|FG% cold L5, bench (gs <= 1)|+": {
+     "n": 2,
      "w": 1,
+     "l": 1
+    },
+    "AST|more shots L5 (FGA +10%)|-": {
+     "n": 7,
+     "w": 5,
      "l": 2
     }
    },
@@ -4734,6 +5196,6 @@
    }
   }
  },
- "updated": "2026-12-27T07:08:20Z",
+ "updated": "2026-12-28T07:07:52Z",
  "since": "2026-11-24"
 }
