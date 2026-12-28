@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T00:05:03Z",
+ "generated": "2026-12-28T00:30:03Z",
  "date": "2026-12-27",
  "teams": {
   "HOU": {
@@ -221,6 +221,50 @@
     "Rudy Gobert"
    ],
    "at": "2026-12-28T00:05:03Z"
+  },
+  "LAL": {
+   "confirmed": false,
+   "starters": [
+    "Quentin Grimes",
+    "Matisse Thybulle",
+    "Austin Reaves",
+    "Jake LaRavia",
+    "Walker Kessler"
+   ],
+   "at": "2026-12-28T00:30:03Z"
+  },
+  "MEM": {
+   "confirmed": false,
+   "starters": [
+    "Cedric Coward",
+    "Jaylen Wells",
+    "Cam Spencer",
+    "Kris Murray",
+    "Zach Edey"
+   ],
+   "at": "2026-12-28T00:30:03Z"
+  },
+  "LAC": {
+   "confirmed": true,
+   "starters": [
+    "Kobe Sanders",
+    "Max Strus",
+    "Keaton Wagler",
+    "Aaron Gordon",
+    "Brook Lopez"
+   ],
+   "at": "2026-12-28T00:30:03Z"
+  },
+  "PHI": {
+   "confirmed": false,
+   "starters": [
+    "VJ Edgecombe",
+    "Jaylen Brown",
+    "Tyrese Maxey",
+    "Dean Wade",
+    "Adem Bona"
+   ],
+   "at": "2026-12-28T00:30:03Z"
   }
  },
  "items": {
@@ -255,6 +299,8 @@
   "Alperen Sengun|HOU": 1,
   "Jared McCain|OKC": 1,
   "Nikola Topic|OKC": 0,
+  "Aaron Gordon|LAC": 1,
+  "Max Strus|LAC": 1,
   "Duncan Robinson|DET": 1,
   "Kevin Huerter|DET": 0,
   "Paul Reed|DET": 1,
