@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T00:40:03Z",
+ "generated": "2026-12-28T01:05:03Z",
  "date": "2026-12-27",
  "teams": {
   "HOU": {
@@ -201,7 +201,7 @@
    "at": "2026-12-28T00:40:03Z"
   },
   "GSW": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Brandin Podziemski",
     "Gui Santos",
@@ -209,18 +209,18 @@
     "Yaxel Lendeborg",
     "Draymond Green"
    ],
-   "at": "2026-12-28T00:05:03Z"
+   "at": "2026-12-28T01:05:03Z"
   },
   "MIN": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Ayo Dosunmu",
-    "Jonathan Kuminga",
-    "LaMelo Ball",
     "Jaden McDaniels",
+    "LaMelo Ball",
+    "Jonathan Kuminga",
     "Rudy Gobert"
    ],
-   "at": "2026-12-28T00:05:03Z"
+   "at": "2026-12-28T01:05:03Z"
   },
   "LAL": {
    "confirmed": false,
@@ -297,6 +297,14 @@
   "Kel'el Ware|MIL": 1,
   "Desmond Bane|ORL": 1,
   "Kevin Porter Jr.|ORL": 0,
+  "Stephen Curry|GSW": 1,
+  "Brandon Williams|GSW": 0,
+  "Yaxel Lendeborg|GSW": 1,
+  "Rudy Gobert|MIN": 1,
+  "Ayo Dosunmu|MIN": 1,
+  "Jaden McDaniels|MIN": 1,
+  "LaMelo Ball|MIN": 1,
+  "Jonathan Kuminga|MIN": 1,
   "Fred VanVleet|HOU": 1,
   "Kevin Durant|HOU": 1,
   "Jabari Smith Jr.|HOU": 1,
