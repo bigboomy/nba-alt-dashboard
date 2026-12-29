@@ -2244,6 +2244,27 @@
           "wowy_keys": "",
           "wowy_mu": 12.148
         },
+        "Kevin Porter Jr.|PTS|8.5|LSR": {
+          "best_book": "pointsbet",
+          "best_price": 1.59,
+          "mm_min": 17.72,
+          "mm_mu": 12.148,
+          "n_books": 3,
+          "opp_lift": 0.074,
+          "opp_out": "SC2/AST1:Coby White",
+          "p_mm": 0.7509,
+          "p_pin": 0.6107,
+          "p_wowy": 0.7509,
+          "pin_edge_pp": -1.8,
+          "pin_line": 9.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 12.148
+        },
         "Kevin Porter Jr.|PTS|9.5|lean": {
           "best_book": "playup",
           "best_price": 1.83,
@@ -2264,6 +2285,27 @@
           "wowy_L": 1.0,
           "wowy_keys": "",
           "wowy_mu": 12.148
+        },
+        "Moussa Diabate|PTS|4.5|LSR": {
+          "best_book": "goldbet",
+          "best_price": 1.22,
+          "mm_min": 28.91,
+          "mm_mu": 10.284,
+          "n_books": 5,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.9145,
+          "p_pin": 0.8221,
+          "p_wowy": 0.8657,
+          "pin_edge_pp": 2.2,
+          "pin_line": 8.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.052,
+          "wowy_keys": "Coby White",
+          "wowy_mu": 9.117
         },
         "Naz Reid|PTS|13.5|WIN": {
           "best_book": "ladbrokes",
@@ -2306,6 +2348,27 @@
           "wowy_L": 1.007,
           "wowy_keys": "Coby White",
           "wowy_mu": 9.71
+        },
+        "Naz Reid|REB|6.5|LSR": {
+          "best_book": "tabtouch",
+          "best_price": 1.56,
+          "mm_min": 40.66,
+          "mm_mu": 10.797,
+          "n_books": 8,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.8792,
+          "p_pin": 0.6142,
+          "p_wowy": 0.8061,
+          "pin_edge_pp": -6.1,
+          "pin_line": 8.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.007,
+          "wowy_keys": "Coby White",
+          "wowy_mu": 9.633
         },
         "Nikola Vucevic|PTS|5.5|WIN": {
           "best_book": "tabtouch",
@@ -3470,6 +3533,205 @@
           "std": 9.5,
           "t": "ORL",
           "tier": "B"
+        },
+        {
+          "alt": 8.5,
+          "e": 4.5,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-LEAN",
+            "[Std?]",
+            "[ROLE?]",
+            "MU-4%",
+            "C0.67",
+            "Z0.59",
+            "TMO",
+            "PIN-1.8",
+            "OPP-OUT:SC2/AST1",
+            "TIER-B"
+          ],
+          "gs": 0,
+          "h": "80% (8/10)",
+          "l5": [
+            27,
+            3,
+            10,
+            12,
+            13
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-27",
+              "out": [
+                "Franz Wagner"
+              ]
+            },
+            {
+              "d": "2026-12-26",
+              "out": [
+                "Franz Wagner"
+              ]
+            },
+            {
+              "d": "2026-12-23",
+              "out": [
+                "Franz Wagner"
+              ]
+            },
+            {
+              "d": "2026-12-21",
+              "out": [
+                "Franz Wagner"
+              ]
+            },
+            {
+              "d": "2026-12-19",
+              "out": [
+                "Franz Wagner"
+              ]
+            }
+          ],
+          "o": 1.59,
+          "opp": "CHA 10th most PTS allowed · pace -5.0",
+          "p": "Kevin Porter Jr.",
+          "pmx": 0.7109,
+          "s": "PTS",
+          "st": "4",
+          "std": 8.5,
+          "t": "ORL",
+          "tier": "B"
+        },
+        {
+          "alt": 6.5,
+          "e": 3.4,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-LEAN",
+            "[ROLE?]",
+            "MU-9%",
+            "DNP-LAST",
+            "OT-ADJ",
+            "C0.69",
+            "Z0.96",
+            "TMO",
+            "PIN-6.1",
+            "BK-ladbrokes",
+            "TIER-B"
+          ],
+          "gs": 4,
+          "h": "90% (9/10)",
+          "l5": [
+            null,
+            10,
+            9,
+            16,
+            8
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-27",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-26",
+              "out": [
+                "Moussa Diabate"
+              ]
+            },
+            {
+              "d": "2026-12-23",
+              "out": [
+                "Moussa Diabate"
+              ]
+            },
+            null,
+            {
+              "d": "2026-12-19",
+              "ot": 1
+            }
+          ],
+          "o": 1.48,
+          "opp": "ORL 2nd fewest REB allowed · pace -5.0",
+          "p": "Naz Reid",
+          "pmx": 0.827,
+          "s": "REB",
+          "st": "4",
+          "std": 7.5,
+          "t": "CHA",
+          "tier": "B"
+        },
+        {
+          "alt": 4.5,
+          "e": 1.7,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-MM90",
+            "PMM0.91",
+            "[ROLE?]",
+            "MU-6%",
+            "DNP-LAST",
+            "OT-ADJ",
+            "MT-",
+            "C0.48",
+            "Z1.05",
+            "TMO",
+            "PIN+2.2",
+            "BK-ladbrokes",
+            "TIER-B"
+          ],
+          "gs": 2,
+          "h": "80% (8/10)",
+          "l5": [
+            null,
+            null,
+            null,
+            3,
+            5
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-27",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-26",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-23",
+              "dnp": 1
+            },
+            null,
+            {
+              "d": "2026-12-19",
+              "ot": 1
+            }
+          ],
+          "o": 1.25,
+          "opp": "ORL 8th fewest PTS allowed · pace -5.0",
+          "p": "Moussa Diabate",
+          "pmx": 0.8677,
+          "s": "PTS",
+          "st": "5",
+          "std": 7.5,
+          "t": "CHA",
+          "tier": "B"
+        }
+      ],
+      "lsr": [
+        {
+          "n": 3,
+          "out": [
+            "Moussa Diabate (back)"
+          ],
+          "run": "20261229T230003Z_lsr_ORL-CHA",
+          "utc": "2026-12-29T23:00:03Z"
         }
       ],
       "mkt": 203.5,
