@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T00:40:03Z",
+ "generated": "2026-12-29T01:45:03Z",
  "date": "2026-12-28",
  "teams": {
   "NOP": {
@@ -47,18 +47,18 @@
    "at": "2026-12-29T00:40:03Z"
   },
   "GSW": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Malevy Leons",
-    "Gui Santos",
     "Brandin Podziemski",
+    "Gui Santos",
+    "Will Richard",
     "Yaxel Lendeborg",
     "Charles Bassey"
    ],
-   "at": "2026-12-29T00:35:03Z"
+   "at": "2026-12-29T01:45:03Z"
   },
   "PHX": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Devin Booker",
     "Ryan Dunn",
@@ -66,7 +66,7 @@
     "Miles Bridges",
     "Khaman Maluach"
    ],
-   "at": "2026-12-29T00:35:03Z"
+   "at": "2026-12-29T01:45:03Z"
   }
  },
  "items": {
@@ -83,6 +83,12 @@
   "Evan Mobley|CLE": 1,
   "Peyton Watson|CLE": 0,
   "Meleek Thomas|CLE": 0,
+  "Brandon Williams|GSW": 0,
+  "Brandin Podziemski|GSW": 1,
+  "Yaxel Lendeborg|GSW": 1,
+  "Devin Booker|PHX": 1,
+  "Jordan Goodwin|PHX": 0,
+  "Collin Gillespie|PHX": 0,
   "Saddiq Bey|NOP": 0,
   "Jalen Green|NOP": 1,
   "Yves Missi|NOP": 0,
