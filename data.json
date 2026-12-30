@@ -2782,9 +2782,2286 @@
         ]
       },
       "tip": "11:30"
+    },
+    {
+      "abs": {
+        "BOS": [],
+        "CHI": []
+      },
+      "b2b": [
+        "CHI"
+      ],
+      "box5": {
+        "Buddy Hield": {
+          "gp": 30,
+          "l5": {
+            "ast": 2.4,
+            "blk": 0.6,
+            "fg3": 2.6,
+            "fg3a": 6.4,
+            "fg_pct": 37.5,
+            "fga": 8.0,
+            "fgm": 3.0,
+            "fta": 1.2,
+            "ftm": 1.0,
+            "min": 18.2,
+            "pts": 9.6,
+            "reb": 2.4,
+            "stl": 0.8,
+            "to": 1.0
+          },
+          "n": 5,
+          "season": {
+            "ast": 2.1,
+            "blk": 0.2,
+            "fg3": 2.6,
+            "fg3a": 5.6,
+            "fg_pct": 48.9,
+            "fga": 7.7,
+            "fgm": 3.8,
+            "fta": 0.6,
+            "ftm": 0.5,
+            "min": 19.3,
+            "pts": 10.6,
+            "reb": 3.1,
+            "stl": 0.8,
+            "to": 1.1
+          },
+          "tg": 5
+        },
+        "Caleb Wilson": {
+          "gp": 12,
+          "l5": {
+            "ast": 2.0,
+            "blk": 1.5,
+            "fg3": 1.0,
+            "fg3a": 4.0,
+            "fg_pct": 31.6,
+            "fga": 9.5,
+            "fgm": 3.0,
+            "fta": 3.0,
+            "ftm": 1.0,
+            "min": 20.5,
+            "pts": 8.0,
+            "reb": 4.0,
+            "stl": 0.5,
+            "to": 0.5
+          },
+          "n": 2,
+          "season": {
+            "ast": 1.9,
+            "blk": 1.0,
+            "fg3": 2.1,
+            "fg3a": 6.6,
+            "fg_pct": 40.9,
+            "fga": 15.1,
+            "fgm": 6.2,
+            "fta": 3.9,
+            "ftm": 2.7,
+            "min": 29.0,
+            "pts": 17.1,
+            "reb": 5.8,
+            "stl": 1.6,
+            "to": 2.3
+          },
+          "tg": 5
+        },
+        "Derrick White": {
+          "gp": 31,
+          "l5": {
+            "ast": 5.4,
+            "blk": 1.0,
+            "fg3": 2.2,
+            "fg3a": 5.8,
+            "fg_pct": 43.1,
+            "fga": 11.6,
+            "fgm": 5.0,
+            "fta": 2.8,
+            "ftm": 2.6,
+            "min": 31.4,
+            "pts": 14.8,
+            "reb": 5.8,
+            "stl": 1.2,
+            "to": 1.2
+          },
+          "n": 5,
+          "season": {
+            "ast": 5.1,
+            "blk": 0.6,
+            "fg3": 2.1,
+            "fg3a": 6.0,
+            "fg_pct": 42.1,
+            "fga": 11.8,
+            "fgm": 5.0,
+            "fta": 2.1,
+            "ftm": 1.9,
+            "min": 30.6,
+            "pts": 14.0,
+            "reb": 3.5,
+            "stl": 1.2,
+            "to": 1.5
+          },
+          "tg": 5
+        },
+        "Jayson Tatum": {
+          "gp": 30,
+          "l5": {
+            "ast": 7.0,
+            "blk": 0.8,
+            "fg3": 4.0,
+            "fg3a": 10.0,
+            "fg_pct": 43.4,
+            "fga": 22.6,
+            "fgm": 9.8,
+            "fta": 7.6,
+            "ftm": 6.0,
+            "min": 34.2,
+            "pts": 29.6,
+            "reb": 5.8,
+            "stl": 1.6,
+            "to": 4.2
+          },
+          "n": 5,
+          "season": {
+            "ast": 6.9,
+            "blk": 0.6,
+            "fg3": 3.0,
+            "fg3a": 8.8,
+            "fg_pct": 42.4,
+            "fga": 20.7,
+            "fgm": 8.8,
+            "fta": 7.9,
+            "ftm": 6.5,
+            "min": 35.2,
+            "pts": 27.1,
+            "reb": 7.3,
+            "stl": 1.1,
+            "to": 3.6
+          },
+          "tg": 5
+        },
+        "Josh Giddey": {
+          "gp": 30,
+          "l5": {
+            "ast": 9.6,
+            "blk": 0.4,
+            "fg3": 1.0,
+            "fg3a": 4.4,
+            "fg_pct": 38.5,
+            "fga": 10.4,
+            "fgm": 4.0,
+            "fta": 1.0,
+            "ftm": 0.4,
+            "min": 28.8,
+            "pts": 9.4,
+            "reb": 7.8,
+            "stl": 0.2,
+            "to": 4.0
+          },
+          "n": 5,
+          "season": {
+            "ast": 9.0,
+            "blk": 0.5,
+            "fg3": 1.1,
+            "fg3a": 4.0,
+            "fg_pct": 42.0,
+            "fga": 10.0,
+            "fgm": 4.2,
+            "fta": 1.6,
+            "ftm": 1.0,
+            "min": 28.7,
+            "pts": 10.5,
+            "reb": 6.8,
+            "stl": 0.5,
+            "to": 3.2
+          },
+          "tg": 5
+        },
+        "Matas Buzelis": {
+          "gp": 32,
+          "l5": {
+            "ast": 3.0,
+            "blk": 0.6,
+            "fg3": 1.6,
+            "fg3a": 5.2,
+            "fg_pct": 46.6,
+            "fga": 11.6,
+            "fgm": 5.4,
+            "fta": 2.8,
+            "ftm": 2.4,
+            "min": 27.4,
+            "pts": 14.8,
+            "reb": 6.6,
+            "stl": 1.0,
+            "to": 2.4
+          },
+          "n": 5,
+          "season": {
+            "ast": 2.1,
+            "blk": 1.0,
+            "fg3": 2.0,
+            "fg3a": 5.7,
+            "fg_pct": 46.0,
+            "fga": 11.3,
+            "fgm": 5.2,
+            "fta": 3.6,
+            "ftm": 3.2,
+            "min": 28.1,
+            "pts": 15.6,
+            "reb": 5.0,
+            "stl": 0.5,
+            "to": 2.2
+          },
+          "tg": 5
+        },
+        "Mitchell Robinson": {
+          "gp": 26,
+          "l5": {
+            "ast": 1.0,
+            "blk": 1.2,
+            "fg3": 0.0,
+            "fg3a": 0.0,
+            "fg_pct": 64.3,
+            "fga": 2.8,
+            "fgm": 1.8,
+            "fta": 4.8,
+            "ftm": 2.4,
+            "min": 20.4,
+            "pts": 6.0,
+            "reb": 8.2,
+            "stl": 1.4,
+            "to": 0.4
+          },
+          "n": 5,
+          "season": {
+            "ast": 0.8,
+            "blk": 1.0,
+            "fg3": 0.0,
+            "fg3a": 0.0,
+            "fg_pct": 67.9,
+            "fga": 3.1,
+            "fgm": 2.1,
+            "fta": 2.7,
+            "ftm": 1.2,
+            "min": 19.3,
+            "pts": 5.5,
+            "reb": 6.4,
+            "stl": 0.8,
+            "to": 0.8
+          },
+          "tg": 5
+        },
+        "Neemias Queta": {
+          "gp": 30,
+          "l5": {
+            "ast": 2.2,
+            "blk": 1.2,
+            "fg3": 1.0,
+            "fg3a": 1.0,
+            "fg_pct": 65.6,
+            "fga": 8.0,
+            "fgm": 5.2,
+            "fta": 1.0,
+            "ftm": 1.0,
+            "min": 22.5,
+            "pts": 12.5,
+            "reb": 9.2,
+            "stl": 0.2,
+            "to": 2.0
+          },
+          "n": 4,
+          "season": {
+            "ast": 2.2,
+            "blk": 1.1,
+            "fg3": 0.4,
+            "fg3a": 0.6,
+            "fg_pct": 61.0,
+            "fga": 7.3,
+            "fgm": 4.4,
+            "fta": 2.9,
+            "ftm": 1.8,
+            "min": 23.6,
+            "pts": 11.1,
+            "reb": 7.6,
+            "stl": 0.4,
+            "to": 1.9
+          },
+          "tg": 5
+        },
+        "Nic Claxton": {
+          "gp": 22,
+          "l5": {
+            "ast": 2.6,
+            "blk": 0.6,
+            "fg3": 0.0,
+            "fg3a": 0.2,
+            "fg_pct": 68.6,
+            "fga": 7.0,
+            "fgm": 4.8,
+            "fta": 4.6,
+            "ftm": 2.8,
+            "min": 27.2,
+            "pts": 12.4,
+            "reb": 9.4,
+            "stl": 0.2,
+            "to": 1.2
+          },
+          "n": 5,
+          "season": {
+            "ast": 1.5,
+            "blk": 0.9,
+            "fg3": 0.0,
+            "fg3a": 0.0,
+            "fg_pct": 64.5,
+            "fga": 5.5,
+            "fgm": 3.5,
+            "fta": 2.8,
+            "ftm": 2.0,
+            "min": 22.4,
+            "pts": 9.1,
+            "reb": 5.5,
+            "stl": 0.5,
+            "to": 0.9
+          },
+          "tg": 5
+        },
+        "Tre Jones": {
+          "gp": 32,
+          "l5": {
+            "ast": 4.2,
+            "blk": 0.0,
+            "fg3": 0.6,
+            "fg3a": 1.6,
+            "fg_pct": 55.8,
+            "fga": 10.4,
+            "fgm": 5.8,
+            "fta": 3.8,
+            "ftm": 3.4,
+            "min": 21.6,
+            "pts": 15.6,
+            "reb": 2.8,
+            "stl": 0.6,
+            "to": 1.4
+          },
+          "n": 5,
+          "season": {
+            "ast": 4.5,
+            "blk": 0.2,
+            "fg3": 0.3,
+            "fg3a": 1.4,
+            "fg_pct": 50.9,
+            "fga": 9.0,
+            "fgm": 4.6,
+            "fta": 3.7,
+            "ftm": 3.2,
+            "min": 20.5,
+            "pts": 12.6,
+            "reb": 2.4,
+            "stl": 1.0,
+            "to": 1.4
+          },
+          "tg": 5
+        }
+      },
+      "cov": {
+        "players": [
+          15,
+          15
+        ],
+        "skipped": [],
+        "stats": [
+          29,
+          29
+        ]
+      },
+      "ctx": "Out TOP3: none; Returning: Caleb Wilson; Depleted: none; missed last game: none. Coverage: evaluated 15 of 15 players (29 of 29 player-stats); skipped: none",
+      "cx": {
+        "Buddy Hield|PTS|4.5|WIN": {
+          "best_book": "tab",
+          "best_price": 1.32,
+          "mm_min": 17.58,
+          "mm_mu": 6.538,
+          "n_books": 6,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.6502,
+          "p_pin": "",
+          "p_wowy": 0.6502,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 6.538
+        },
+        "Caleb Wilson|PTS|7.5|WIN": {
+          "best_book": "tabtouch",
+          "best_price": 1.26,
+          "mm_min": 22.24,
+          "mm_mu": 12.492,
+          "n_books": 8,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.8412,
+          "p_pin": "",
+          "p_wowy": 0.8412,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 12.492
+        },
+        "Caleb Wilson|REB|2.5|HR80": {
+          "best_book": "ladbrokes",
+          "best_price": 1.28,
+          "mm_min": 22.24,
+          "mm_mu": 4.536,
+          "n_books": 7,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.8222,
+          "p_pin": "",
+          "p_wowy": 0.8222,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 4.536
+        },
+        "Caleb Wilson|REB|3.5|lean": {
+          "best_book": "palmerbet",
+          "best_price": 1.76,
+          "mm_min": 22.24,
+          "mm_mu": 4.536,
+          "n_books": 13,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.6563,
+          "p_pin": "",
+          "p_wowy": 0.6563,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 4.536
+        },
+        "Derrick White|PTS|11.5|lean": {
+          "best_book": "ladbrokes",
+          "best_price": 1.48,
+          "mm_min": 29.27,
+          "mm_mu": 14.598,
+          "n_books": 8,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.7036,
+          "p_pin": 0.6804,
+          "p_wowy": 0.7036,
+          "pin_edge_pp": 0.5,
+          "pin_line": 13.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 14.598
+        },
+        "Derrick White|PTS|8.5|WIN": {
+          "best_book": "ladbrokes",
+          "best_price": 1.2,
+          "mm_min": 29.27,
+          "mm_mu": 14.598,
+          "n_books": 3,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.8887,
+          "p_pin": 0.8584,
+          "p_wowy": 0.8887,
+          "pin_edge_pp": 2.5,
+          "pin_line": 13.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 14.598
+        },
+        "Derrick White|PTS|9.5|HR80": {
+          "best_book": "ladbrokes",
+          "best_price": 1.28,
+          "mm_min": 29.27,
+          "mm_mu": 14.598,
+          "n_books": 16,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.8366,
+          "p_pin": 0.8054,
+          "p_wowy": 0.8366,
+          "pin_edge_pp": 2.4,
+          "pin_line": 13.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 14.598
+        },
+        "Jayson Tatum|AST|4.5|WIN": {
+          "best_book": "ladbrokes",
+          "best_price": 1.24,
+          "mm_min": 32.22,
+          "mm_mu": 6.099,
+          "n_books": 8,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.6686,
+          "p_pin": 0.742,
+          "p_wowy": 0.6686,
+          "pin_edge_pp": -6.4,
+          "pin_line": 6.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 6.099
+        },
+        "Jayson Tatum|PTS|21.5|WIN": {
+          "best_book": "tabtouch",
+          "best_price": 1.3,
+          "mm_min": 32.22,
+          "mm_mu": 26.269,
+          "n_books": 5,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.7159,
+          "p_pin": 0.7685,
+          "p_wowy": 0.7159,
+          "pin_edge_pp": -2.5,
+          "pin_line": 27.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 26.269
+        },
+        "Josh Giddey|AST|5.5|WIN": {
+          "best_book": "tabtouch",
+          "best_price": 1.33,
+          "mm_min": 26.23,
+          "mm_mu": 7.16,
+          "n_books": 12,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.7039,
+          "p_pin": 0.7105,
+          "p_wowy": 0.7039,
+          "pin_edge_pp": -5.9,
+          "pin_line": 7.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 7.16
+        },
+        "Josh Giddey|REB|4.5|WIN": {
+          "best_book": "ladbrokes",
+          "best_price": 1.26,
+          "mm_min": 26.23,
+          "mm_mu": 5.732,
+          "n_books": 8,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.6614,
+          "p_pin": 0.7316,
+          "p_wowy": 0.6614,
+          "pin_edge_pp": -6.2,
+          "pin_line": 6.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 5.732
+        },
+        "Matas Buzelis|PTS|8.5|HR80": {
+          "best_book": "ladbrokes",
+          "best_price": 1.2,
+          "mm_min": 24.89,
+          "mm_mu": 11.116,
+          "n_books": 3,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.7231,
+          "p_pin": 0.8358,
+          "p_wowy": 0.7231,
+          "pin_edge_pp": 0.2,
+          "pin_line": 13.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 11.116
+        },
+        "Matas Buzelis|PTS|9.5|WIN": {
+          "best_book": "betdeluxe",
+          "best_price": 1.28,
+          "mm_min": 24.89,
+          "mm_mu": 11.116,
+          "n_books": 16,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.6273,
+          "p_pin": 0.778,
+          "p_wowy": 0.6273,
+          "pin_edge_pp": -0.3,
+          "pin_line": 13.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 11.116
+        },
+        "Mitchell Robinson|REB|4.5|HR80": {
+          "best_book": "tabtouch",
+          "best_price": 1.29,
+          "mm_min": 20.64,
+          "mm_mu": 7.426,
+          "n_books": 8,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.8123,
+          "p_pin": 0.7617,
+          "p_wowy": 0.8123,
+          "pin_edge_pp": -4.5,
+          "pin_line": 6.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 7.426
+        },
+        "Neemias Queta|PTS|7.5|WIN": {
+          "best_book": "ladbrokes",
+          "best_price": 1.24,
+          "mm_min": 23.23,
+          "mm_mu": 11.548,
+          "n_books": 8,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.8016,
+          "p_pin": 0.802,
+          "p_wowy": 0.8016,
+          "pin_edge_pp": -0.4,
+          "pin_line": 12.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 11.548
+        },
+        "Nic Claxton|PTS|5.5|HR80": {
+          "best_book": "ladbrokes",
+          "best_price": 1.24,
+          "mm_min": 23.76,
+          "mm_mu": 11.013,
+          "n_books": 5,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.9011,
+          "p_pin": 0.8105,
+          "p_wowy": 0.9011,
+          "pin_edge_pp": 0.4,
+          "pin_line": 9.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 11.013
+        },
+        "Nic Claxton|PTS|6.5|WIN": {
+          "best_book": "ladbrokes",
+          "best_price": 1.33,
+          "mm_min": 23.76,
+          "mm_mu": 11.013,
+          "n_books": 3,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.8411,
+          "p_pin": 0.7326,
+          "p_wowy": 0.8411,
+          "pin_edge_pp": -1.9,
+          "pin_line": 9.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 11.013
+        },
+        "Nic Claxton|REB|4.5|HR80": {
+          "best_book": "ladbrokes",
+          "best_price": 1.24,
+          "mm_min": 23.76,
+          "mm_mu": 8.607,
+          "n_books": 6,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.922,
+          "p_pin": 0.7655,
+          "p_wowy": 0.922,
+          "pin_edge_pp": -4.1,
+          "pin_line": 7.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 8.607
+        },
+        "Nic Claxton|REB|6.5|lean": {
+          "best_book": "sportsbet",
+          "best_price": 1.91,
+          "mm_min": 23.76,
+          "mm_mu": 8.607,
+          "n_books": 8,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.7439,
+          "p_pin": 0.5241,
+          "p_wowy": 0.7439,
+          "pin_edge_pp": 0.1,
+          "pin_line": 7.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 8.607
+        },
+        "Tre Jones|PTS|6.5|HR80": {
+          "best_book": "ladbrokes",
+          "best_price": 1.22,
+          "mm_min": 20.6,
+          "mm_mu": 12.235,
+          "n_books": 3,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.9155,
+          "p_pin": "",
+          "p_wowy": 0.9155,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 12.235
+        },
+        "Tre Jones|PTS|7.5|WIN": {
+          "best_book": "ladbrokes",
+          "best_price": 1.33,
+          "mm_min": 20.6,
+          "mm_mu": 12.235,
+          "n_books": 8,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.862,
+          "p_pin": "",
+          "p_wowy": 0.862,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 12.235
+        }
+      },
+      "engine": "nba-session v3.56-p4",
+      "id": "BOS@CHI",
+      "leans": [
+        {
+          "alt": 6.5,
+          "e": 7.0,
+          "f": [
+            "LEAN",
+            "U0",
+            "CUSH",
+            "CAP",
+            "B2B",
+            "DOG7",
+            "RET-ADJ",
+            "MT+",
+            "C0.73",
+            "Z0.83",
+            "RET",
+            "PIN+0.1",
+            "RET1:Hawkins",
+            "RET2:Williams",
+            "BK-sportsbet",
+            "TIER-C"
+          ],
+          "gs": 5,
+          "h": "80% (8/10)",
+          "kout": {
+            "l5": 5,
+            "names": [
+              "Jalen Smith"
+            ]
+          },
+          "l5": [
+            10,
+            15,
+            9,
+            9,
+            4
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-29",
+              "out": [
+                "Jalen Smith"
+              ]
+            },
+            {
+              "d": "2026-12-26",
+              "out": [
+                "Jalen Smith"
+              ]
+            },
+            {
+              "d": "2026-12-23",
+              "out": [
+                "Jalen Smith"
+              ]
+            },
+            {
+              "d": "2026-12-21",
+              "out": [
+                "Jalen Smith"
+              ]
+            },
+            {
+              "d": "2026-12-19",
+              "out": [
+                "Jalen Smith"
+              ]
+            }
+          ],
+          "o": 1.91,
+          "opp": "BOS 15th fewest REB allowed · pace +1.6",
+          "p": "Nic Claxton",
+          "pmx": 0.6774,
+          "s": "REB",
+          "st": "2.5",
+          "std": 6.5,
+          "t": "CHI",
+          "tier": "C"
+        },
+        {
+          "alt": 3.5,
+          "e": 6.0,
+          "f": [
+            "LEAN",
+            "U0",
+            "STAT0U",
+            "B2B",
+            "DOG7",
+            "MT-",
+            "C0.61",
+            "Z0.83",
+            "RET1:Hawkins",
+            "RET2:Williams",
+            "TIER-C"
+          ],
+          "gs": 0,
+          "h": "100% (10/10)",
+          "kout": {
+            "l5": 2,
+            "names": [
+              "Jalen Smith"
+            ]
+          },
+          "l5": [
+            4,
+            4,
+            null,
+            null,
+            null
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-29",
+              "out": [
+                "Jalen Smith"
+              ]
+            },
+            {
+              "d": "2026-12-26",
+              "out": [
+                "Jalen Smith"
+              ]
+            },
+            {
+              "d": "2026-12-23",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-21",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-19",
+              "dnp": 1
+            }
+          ],
+          "o": 1.74,
+          "opp": "BOS 15th fewest REB allowed · pace +1.6",
+          "p": "Caleb Wilson",
+          "pmx": 0.6127,
+          "s": "REB",
+          "st": "2.5",
+          "std": 3.5,
+          "t": "CHI",
+          "tier": "C"
+        },
+        {
+          "alt": 11.5,
+          "e": 6.0,
+          "f": [
+            "LEAN",
+            "U0",
+            "CUSH",
+            "OPP-B2B",
+            "OT-ADJ",
+            "MT-",
+            "C0.72",
+            "Z1.36",
+            "PIN+0.5",
+            "RET2:Queta",
+            "TIER-C"
+          ],
+          "gs": 5,
+          "h": "90% (9/10)",
+          "l5": [
+            12,
+            20,
+            15,
+            16,
+            11
+          ],
+          "l5x": [
+            null,
+            null,
+            {
+              "d": "2026-12-23",
+              "ot": 1
+            },
+            null,
+            null
+          ],
+          "o": 1.48,
+          "opp": "CHI 9th most PTS allowed · pace +1.6",
+          "p": "Derrick White",
+          "pmx": 0.6974,
+          "s": "PTS",
+          "st": "4",
+          "std": 13.5,
+          "t": "BOS",
+          "tier": "C"
+        },
+        {
+          "alt": 9.5,
+          "e": 7.3,
+          "f": [
+            "LEAN",
+            "U0",
+            "HR80",
+            "OPP-B2B",
+            "OT-ADJ",
+            "MT-",
+            "C0.59",
+            "Z1.95",
+            "PIN+2.4",
+            "RET2:Queta",
+            "BK-ladbrokes",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "100% (10/10)",
+          "l5": [
+            12,
+            20,
+            15,
+            16,
+            11
+          ],
+          "l5x": [
+            null,
+            null,
+            {
+              "d": "2026-12-23",
+              "ot": 1
+            },
+            null,
+            null
+          ],
+          "o": 1.28,
+          "opp": "CHI 9th most PTS allowed · pace +1.6",
+          "p": "Derrick White",
+          "pmx": 0.8181,
+          "s": "PTS",
+          "st": "5",
+          "std": 13.5,
+          "t": "BOS",
+          "tier": "B"
+        },
+        {
+          "alt": 2.5,
+          "e": 5.5,
+          "f": [
+            "LEAN",
+            "U0",
+            "HR80",
+            "B2B",
+            "DOG7",
+            "MT-",
+            "C0.43",
+            "Z1.20",
+            "RET1:Hawkins",
+            "RET2:Williams",
+            "BK-ladbrokes",
+            "TIER-B"
+          ],
+          "gs": 0,
+          "h": "100% (10/10)",
+          "kout": {
+            "l5": 2,
+            "names": [
+              "Jalen Smith"
+            ]
+          },
+          "l5": [
+            4,
+            4,
+            null,
+            null,
+            null
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-29",
+              "out": [
+                "Jalen Smith"
+              ]
+            },
+            {
+              "d": "2026-12-26",
+              "out": [
+                "Jalen Smith"
+              ]
+            },
+            {
+              "d": "2026-12-23",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-21",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-19",
+              "dnp": 1
+            }
+          ],
+          "o": 1.28,
+          "opp": "BOS 15th fewest REB allowed · pace +1.6",
+          "p": "Caleb Wilson",
+          "pmx": 0.778,
+          "s": "REB",
+          "st": "4.5",
+          "std": 3.5,
+          "t": "CHI",
+          "tier": "B"
+        },
+        {
+          "alt": 5.5,
+          "e": 5.1,
+          "f": [
+            "LEAN",
+            "U0",
+            "HR80",
+            "B2B",
+            "DOG7",
+            "RET-ADJ",
+            "MT+",
+            "C0.48",
+            "Z1.14",
+            "RET",
+            "PIN+0.4",
+            "RET2:Williams",
+            "BK-ladbrokes",
+            "MM90-ALSO",
+            "PMM0.90",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "100% (10/10)",
+          "l5": [
+            12,
+            18,
+            9,
+            17,
+            6
+          ],
+          "l5x": [
+            null,
+            null,
+            {
+              "d": "2026-12-23",
+              "out": [
+                "Caleb Wilson"
+              ]
+            },
+            {
+              "d": "2026-12-21",
+              "out": [
+                "Caleb Wilson"
+              ]
+            },
+            {
+              "d": "2026-12-19",
+              "out": [
+                "Caleb Wilson"
+              ]
+            }
+          ],
+          "o": 1.24,
+          "opp": "BOS 2nd fewest PTS allowed · pace +1.6",
+          "p": "Nic Claxton",
+          "pmx": 0.8504,
+          "s": "PTS",
+          "st": "4.5",
+          "std": 9.5,
+          "t": "CHI",
+          "tier": "B"
+        },
+        {
+          "alt": 4.5,
+          "e": 1.5,
+          "f": [
+            "LEAN",
+            "U0",
+            "HR80",
+            "OPP-B2B",
+            "OT-ADJ",
+            "MT-",
+            "C0.58",
+            "Z1.03",
+            "PIN-4.5",
+            "RET2:Queta",
+            "BK-ladbrokes",
+            "TIER-B"
+          ],
+          "gs": 0,
+          "h": "100% (10/10)",
+          "l5": [
+            6,
+            6,
+            11,
+            11,
+            7
+          ],
+          "l5x": [
+            null,
+            null,
+            {
+              "d": "2026-12-23",
+              "ot": 1
+            },
+            {
+              "d": "2026-12-20",
+              "out": [
+                "Neemias Queta"
+              ]
+            },
+            null
+          ],
+          "o": 1.24,
+          "opp": "CHI 10th fewest REB allowed · pace +1.6",
+          "p": "Mitchell Robinson",
+          "pmx": 0.767,
+          "s": "REB",
+          "st": "5",
+          "std": 6.5,
+          "t": "BOS",
+          "tier": "B"
+        },
+        {
+          "alt": 4.5,
+          "e": 1.8,
+          "f": [
+            "LEAN",
+            "U0",
+            "HR80",
+            "B2B",
+            "DOG7",
+            "RET-ADJ",
+            "MT+",
+            "C0.50",
+            "Z1.51",
+            "RET",
+            "PIN-4.1",
+            "RET1:Hawkins",
+            "RET2:Williams",
+            "BK-ladbrokes",
+            "MM90-ALSO",
+            "PMM0.92",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "100% (10/10)",
+          "kout": {
+            "l5": 5,
+            "names": [
+              "Jalen Smith"
+            ]
+          },
+          "l5": [
+            10,
+            15,
+            9,
+            9,
+            4
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-29",
+              "out": [
+                "Jalen Smith"
+              ]
+            },
+            {
+              "d": "2026-12-26",
+              "out": [
+                "Jalen Smith"
+              ]
+            },
+            {
+              "d": "2026-12-23",
+              "out": [
+                "Jalen Smith"
+              ]
+            },
+            {
+              "d": "2026-12-21",
+              "out": [
+                "Jalen Smith"
+              ]
+            },
+            {
+              "d": "2026-12-19",
+              "out": [
+                "Jalen Smith"
+              ]
+            }
+          ],
+          "o": 1.24,
+          "opp": "BOS 15th fewest REB allowed · pace +1.6",
+          "p": "Nic Claxton",
+          "pmx": 0.8671,
+          "s": "REB",
+          "st": "4.5",
+          "std": 6.5,
+          "t": "CHI",
+          "tier": "B"
+        },
+        {
+          "alt": 6.5,
+          "e": 4.5,
+          "f": [
+            "LEAN",
+            "U0",
+            "HR80",
+            "B2B",
+            "DOG7",
+            "RET-ADJ",
+            "C0.53",
+            "Z1.90",
+            "RET",
+            "RET2:Essengue",
+            "BK-ladbrokes",
+            "MM90-ALSO",
+            "PMM0.92",
+            "TIER-B"
+          ],
+          "gs": 0,
+          "h": "100% (10/10)",
+          "l5": [
+            13,
+            15,
+            15,
+            12,
+            23
+          ],
+          "l5x": [
+            null,
+            null,
+            {
+              "d": "2026-12-23",
+              "out": [
+                "Caleb Wilson"
+              ]
+            },
+            {
+              "d": "2026-12-21",
+              "out": [
+                "Caleb Wilson"
+              ]
+            },
+            {
+              "d": "2026-12-19",
+              "out": [
+                "Caleb Wilson"
+              ]
+            }
+          ],
+          "o": 1.22,
+          "opp": "BOS 2nd fewest PTS allowed · pace +1.6",
+          "p": "Tre Jones",
+          "pmx": 0.8578,
+          "s": "PTS",
+          "st": "4.5",
+          "std": 10.5,
+          "t": "CHI",
+          "tier": "B"
+        },
+        {
+          "alt": 8.5,
+          "e": 4.4,
+          "f": [
+            "LEAN",
+            "U0",
+            "HR80",
+            "B2B",
+            "DOG7",
+            "RET-ADJ",
+            "C0.69",
+            "Z1.43",
+            "RET",
+            "PIN+0.2",
+            "BK-ladbrokes",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "100% (10/10)",
+          "l5": [
+            14,
+            15,
+            12,
+            14,
+            19
+          ],
+          "l5x": [
+            null,
+            null,
+            {
+              "d": "2026-12-23",
+              "out": [
+                "Caleb Wilson"
+              ]
+            },
+            {
+              "d": "2026-12-21",
+              "out": [
+                "Caleb Wilson"
+              ]
+            },
+            {
+              "d": "2026-12-19",
+              "out": [
+                "Caleb Wilson"
+              ]
+            }
+          ],
+          "o": 1.2,
+          "opp": "BOS 2nd fewest PTS allowed · pace +1.6",
+          "p": "Matas Buzelis",
+          "pmx": 0.6602,
+          "s": "PTS",
+          "st": "4.5",
+          "std": 13.5,
+          "t": "CHI",
+          "tier": "B"
+        },
+        {
+          "alt": 21.5,
+          "e": 0.8,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:PTS|L10 rate >= 90%|+",
+            "OPP-B2B",
+            "OT-ADJ",
+            "MT-",
+            "C0.73",
+            "Z1.15",
+            "PIN-2.5",
+            "RET2:Queta",
+            "BK-ladbrokes",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "90% (9/10)",
+          "l5": [
+            22,
+            30,
+            26,
+            35,
+            35
+          ],
+          "l5x": [
+            null,
+            null,
+            {
+              "d": "2026-12-23",
+              "ot": 1
+            },
+            null,
+            null
+          ],
+          "o": 1.26,
+          "opp": "CHI 9th most PTS allowed · pace +1.6",
+          "p": "Jayson Tatum",
+          "pmx": 0.705,
+          "s": "PTS",
+          "st": "5",
+          "std": 27.5,
+          "t": "BOS",
+          "tier": "B"
+        },
+        {
+          "alt": 9.5,
+          "e": 2.7,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:PTS|L10 rate >= 90%|+",
+            "B2B",
+            "DOG7",
+            "RET-ADJ",
+            "C0.77",
+            "Z1.05",
+            "RET",
+            "PIN-0.3",
+            "BK-sportsbet",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "90% (9/10)",
+          "l5": [
+            14,
+            15,
+            12,
+            14,
+            19
+          ],
+          "l5x": [
+            null,
+            null,
+            {
+              "d": "2026-12-23",
+              "out": [
+                "Caleb Wilson"
+              ]
+            },
+            {
+              "d": "2026-12-21",
+              "out": [
+                "Caleb Wilson"
+              ]
+            },
+            {
+              "d": "2026-12-19",
+              "out": [
+                "Caleb Wilson"
+              ]
+            }
+          ],
+          "o": 1.28,
+          "opp": "BOS 2nd fewest PTS allowed · pace +1.6",
+          "p": "Matas Buzelis",
+          "pmx": 0.5739,
+          "s": "PTS",
+          "st": "4.5",
+          "std": 13.5,
+          "t": "CHI",
+          "tier": "B"
+        },
+        {
+          "alt": 8.5,
+          "e": 6.0,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:PTS|L10 rate >= 90%|+",
+            "OPP-B2B",
+            "OT-ADJ",
+            "MT-",
+            "C0.53",
+            "Z2.24",
+            "PIN+2.5",
+            "RET2:Queta",
+            "BK-ladbrokes",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "100% (10/10)",
+          "l5": [
+            12,
+            20,
+            15,
+            16,
+            11
+          ],
+          "l5x": [
+            null,
+            null,
+            {
+              "d": "2026-12-23",
+              "ot": 1
+            },
+            null,
+            null
+          ],
+          "o": 1.2,
+          "opp": "CHI 9th most PTS allowed · pace +1.6",
+          "p": "Derrick White",
+          "pmx": 0.8679,
+          "s": "PTS",
+          "st": "5",
+          "std": 13.5,
+          "t": "BOS",
+          "tier": "B"
+        },
+        {
+          "alt": 7.5,
+          "e": 6.2,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:PTS|L10 rate >= 90%|+",
+            "WIN:PTS|minutes model 10pp+ over price|+",
+            "B2B",
+            "DOG7",
+            "RET-ADJ",
+            "C0.61",
+            "Z1.57",
+            "RET",
+            "RET2:Essengue",
+            "BK-ladbrokes",
+            "TIER-B"
+          ],
+          "gs": 0,
+          "h": "100% (10/10)",
+          "l5": [
+            13,
+            15,
+            15,
+            12,
+            23
+          ],
+          "l5x": [
+            null,
+            null,
+            {
+              "d": "2026-12-23",
+              "out": [
+                "Caleb Wilson"
+              ]
+            },
+            {
+              "d": "2026-12-21",
+              "out": [
+                "Caleb Wilson"
+              ]
+            },
+            {
+              "d": "2026-12-19",
+              "out": [
+                "Caleb Wilson"
+              ]
+            }
+          ],
+          "o": 1.33,
+          "opp": "BOS 2nd fewest PTS allowed · pace +1.6",
+          "p": "Tre Jones",
+          "pmx": 0.7966,
+          "s": "PTS",
+          "st": "4.5",
+          "std": 10.5,
+          "t": "CHI",
+          "tier": "B"
+        },
+        {
+          "alt": 7.5,
+          "e": 2.5,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:PTS|L10 rate >= 90%|+",
+            "WIN:PTS|FG% cold L5, bench (gs <= 1)|+",
+            "B2B",
+            "DOG7",
+            "MT-",
+            "C0.47",
+            "Z1.10",
+            "RET2:Williams",
+            "TIER-B"
+          ],
+          "gs": 0,
+          "h": "90% (9/10)",
+          "l5": [
+            8,
+            8,
+            null,
+            null,
+            null
+          ],
+          "l5x": [
+            null,
+            null,
+            {
+              "d": "2026-12-23",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-21",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-19",
+              "dnp": 1
+            }
+          ],
+          "o": 1.25,
+          "opp": "BOS 2nd fewest PTS allowed · pace +1.6",
+          "p": "Caleb Wilson",
+          "pmx": 0.7825,
+          "s": "PTS",
+          "st": "4.5",
+          "std": 11.5,
+          "t": "CHI",
+          "tier": "B"
+        },
+        {
+          "alt": 7.5,
+          "e": 2.0,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:PTS|L10 rate >= 90%|+",
+            "OPP-B2B",
+            "OT-ADJ",
+            "C0.64",
+            "Z0.91",
+            "PIN-0.4",
+            "TIER-B"
+          ],
+          "gs": 4,
+          "h": "90% (9/10)",
+          "l5": [
+            16,
+            15,
+            17,
+            null,
+            2
+          ],
+          "l5x": [
+            null,
+            null,
+            {
+              "d": "2026-12-23",
+              "ot": 1
+            },
+            {
+              "d": "2026-12-20",
+              "dnp": 1
+            },
+            null
+          ],
+          "o": 1.24,
+          "opp": "CHI 9th most PTS allowed · pace +1.6",
+          "p": "Neemias Queta",
+          "pmx": 0.7503,
+          "s": "PTS",
+          "st": "5",
+          "std": 11.5,
+          "t": "BOS",
+          "tier": "B"
+        },
+        {
+          "alt": 6.5,
+          "e": 2.3,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:PTS|L10 rate >= 90%|+",
+            "B2B",
+            "DOG7",
+            "RET-ADJ",
+            "MT+",
+            "C0.57",
+            "Z0.95",
+            "RET",
+            "PIN-1.9",
+            "RET2:Williams",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "90% (9/10)",
+          "l5": [
+            12,
+            18,
+            9,
+            17,
+            6
+          ],
+          "l5x": [
+            null,
+            null,
+            {
+              "d": "2026-12-23",
+              "out": [
+                "Caleb Wilson"
+              ]
+            },
+            {
+              "d": "2026-12-21",
+              "out": [
+                "Caleb Wilson"
+              ]
+            },
+            {
+              "d": "2026-12-19",
+              "out": [
+                "Caleb Wilson"
+              ]
+            }
+          ],
+          "o": 1.33,
+          "opp": "BOS 2nd fewest PTS allowed · pace +1.6",
+          "p": "Nic Claxton",
+          "pmx": 0.7845,
+          "s": "PTS",
+          "st": "3.5",
+          "std": 9.5,
+          "t": "CHI",
+          "tier": "B"
+        },
+        {
+          "alt": 5.5,
+          "e": -1.1,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:AST|regular starter (gs >= 4)|+",
+            "B2B",
+            "DOG7",
+            "RET-ADJ",
+            "C0.69",
+            "Z0.86",
+            "RET",
+            "PIN-5.9",
+            "BK-ladbrokes",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "90% (9/10)",
+          "l5": [
+            12,
+            9,
+            7,
+            14,
+            6
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-29",
+              "out": [
+                "Jalen Smith"
+              ]
+            },
+            {
+              "d": "2026-12-26",
+              "out": [
+                "Jalen Smith"
+              ]
+            },
+            {
+              "d": "2026-12-23",
+              "out": [
+                "Jalen Smith"
+              ]
+            },
+            {
+              "d": "2026-12-21",
+              "out": [
+                "Jalen Smith"
+              ]
+            },
+            {
+              "d": "2026-12-19",
+              "out": [
+                "Jalen Smith"
+              ]
+            }
+          ],
+          "o": 1.3,
+          "opp": "BOS 7th fewest AST allowed · pace +1.6",
+          "p": "Josh Giddey",
+          "pmx": 0.6549,
+          "s": "AST",
+          "st": "3.5",
+          "std": 7.5,
+          "t": "CHI",
+          "tier": "B"
+        },
+        {
+          "alt": 4.5,
+          "e": -4.7,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:PTS|FG% cold L5, bench (gs <= 1)|+",
+            "B2B",
+            "DOG7",
+            "RET-ADJ",
+            "C0.67",
+            "Z0.50",
+            "RET",
+            "RET2:Williams/Essengue",
+            "TIER-B"
+          ],
+          "gs": 0,
+          "h": "60% (6/10)",
+          "l5": [
+            12,
+            8,
+            25,
+            0,
+            3
+          ],
+          "l5x": [
+            null,
+            null,
+            {
+              "d": "2026-12-23",
+              "out": [
+                "Caleb Wilson"
+              ]
+            },
+            {
+              "d": "2026-12-21",
+              "out": [
+                "Caleb Wilson"
+              ]
+            },
+            {
+              "d": "2026-12-19",
+              "out": [
+                "Caleb Wilson"
+              ]
+            }
+          ],
+          "o": 1.27,
+          "opp": "BOS 2nd fewest PTS allowed · pace +1.6",
+          "p": "Buddy Hield",
+          "pmx": 0.6386,
+          "s": "PTS",
+          "st": "3.5",
+          "std": 7.5,
+          "t": "CHI",
+          "tier": "B"
+        },
+        {
+          "alt": 4.5,
+          "e": -4.5,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:REB|flag RET1, starter (gs >= 4)|+",
+            "B2B",
+            "DOG7",
+            "RET-ADJ",
+            "C0.71",
+            "Z0.78",
+            "RET",
+            "PIN-6.2",
+            "RET1:Hawkins",
+            "BK-ladbrokes",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "80% (8/10)",
+          "kout": {
+            "l5": 5,
+            "names": [
+              "Jalen Smith"
+            ]
+          },
+          "l5": [
+            11,
+            7,
+            7,
+            10,
+            4
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-29",
+              "out": [
+                "Jalen Smith"
+              ]
+            },
+            {
+              "d": "2026-12-26",
+              "out": [
+                "Jalen Smith"
+              ]
+            },
+            {
+              "d": "2026-12-23",
+              "out": [
+                "Jalen Smith",
+                "Caleb Wilson"
+              ]
+            },
+            {
+              "d": "2026-12-21",
+              "out": [
+                "Jalen Smith",
+                "Caleb Wilson"
+              ]
+            },
+            {
+              "d": "2026-12-19",
+              "out": [
+                "Jalen Smith",
+                "Caleb Wilson"
+              ]
+            }
+          ],
+          "o": 1.26,
+          "opp": "BOS 15th fewest REB allowed · pace +1.6",
+          "p": "Josh Giddey",
+          "pmx": 0.6186,
+          "s": "REB",
+          "st": "3.5",
+          "std": 6.5,
+          "t": "CHI",
+          "tier": "B"
+        },
+        {
+          "alt": 4.5,
+          "e": -7.5,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:AST|regular starter (gs >= 4)|+",
+            "OPP-B2B",
+            "OT-ADJ",
+            "MT-",
+            "C0.66",
+            "Z0.84",
+            "PIN-6.4",
+            "BK-ladbrokes",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "70% (7/10)",
+          "l5": [
+            7,
+            9,
+            4,
+            4,
+            11
+          ],
+          "l5x": [
+            null,
+            null,
+            {
+              "d": "2026-12-23",
+              "ot": 1
+            },
+            null,
+            null
+          ],
+          "o": 1.24,
+          "opp": "CHI 10th most AST allowed · pace +1.6",
+          "p": "Jayson Tatum",
+          "pmx": 0.6682,
+          "s": "AST",
+          "st": "4",
+          "std": 6.5,
+          "t": "BOS",
+          "tier": "B"
+        }
+      ],
+      "mkt": 226.5,
+      "mkt_o": 1.9,
+      "mkt_u": 1.9,
+      "mx": {
+        "exp_pace": 102.6,
+        "home_spread": 12.5,
+        "lg": {
+          "3PM": 13.2,
+          "AST": 26.0,
+          "PTS": 111.3,
+          "REB": 43.0,
+          "pace": 101.0
+        },
+        "seed": {
+          "BOS": {
+            "conf": "E",
+            "rec": "25-8",
+            "seed": 1
+          },
+          "CHI": {
+            "conf": "E",
+            "rec": "13-19",
+            "seed": 12
+          }
+        },
+        "teams": {
+          "BOS": {
+            "allow100": {
+              "3PM": 13.6,
+              "AST": 25.3,
+              "PTS": 106.5,
+              "REB": 42.7
+            },
+            "allow_rk": {
+              "3PM": 7,
+              "AST": 24,
+              "PTS": 29,
+              "REB": 16
+            },
+            "out": [],
+            "pace": 100.1,
+            "rk": {
+              "ast": 11,
+              "blk": 19,
+              "dreb": 9,
+              "fg3_pct": 2,
+              "fg3a": 1,
+              "fg3m": 1,
+              "fg_pct": 18,
+              "ft_pct": 27,
+              "fta": 25,
+              "net": 1,
+              "opp_fg3_pct": 1,
+              "opp_fg_pct": 1,
+              "oppg": 1,
+              "oreb": 2,
+              "pace": 25,
+              "pf": 13,
+              "ppg": 11,
+              "reb": 4,
+              "stl": 9,
+              "tov": 14,
+              "ts_pct": 11
+            },
+            "v": {
+              "ast": 27.2,
+              "ats": "18-15-0",
+              "ats_away": "10-6-0",
+              "ats_home": "8-9-0",
+              "ats_l10": "7-3-0",
+              "away": "10-6",
+              "blk": 4.5,
+              "dreb": 32.2,
+              "fg3_pct": 37.6,
+              "fg3a": 44.4,
+              "fg3m": 16.7,
+              "fg_pct": 45.3,
+              "ft_pct": 75.7,
+              "fta": 21.6,
+              "gp": 33,
+              "home": "15-2",
+              "l10": "10-0",
+              "net": 10.4,
+              "opp_fg3_pct": 33.1,
+              "opp_fg_pct": 42.6,
+              "oppg": 103.8,
+              "oreb": 13.5,
+              "ou": "15-18-0",
+              "ou_l10": "6-4-0",
+              "pace": 99.8,
+              "pf": 20.8,
+              "ppg": 114.2,
+              "reb": 45.6,
+              "rec": "25-8",
+              "stl": 8.5,
+              "tov": 14.7,
+              "ts_pct": 57.7
+            }
+          },
+          "CHI": {
+            "allow100": {
+              "3PM": 12.5,
+              "AST": 26.3,
+              "PTS": 112.6,
+              "REB": 42.5
+            },
+            "allow_rk": {
+              "3PM": 27,
+              "AST": 10,
+              "PTS": 9,
+              "REB": 21
+            },
+            "out": [],
+            "pace": 103.5,
+            "rk": {
+              "ast": 3,
+              "blk": 7,
+              "dreb": 17,
+              "fg3_pct": 18,
+              "fg3a": 10,
+              "fg3m": 10,
+              "fg_pct": 12,
+              "ft_pct": 17,
+              "fta": 16,
+              "net": 23,
+              "opp_fg3_pct": 13,
+              "opp_fg_pct": 23,
+              "oppg": 28,
+              "oreb": 17,
+              "pace": 1,
+              "pf": 23,
+              "ppg": 6,
+              "reb": 17,
+              "stl": 15,
+              "tov": 22,
+              "ts_pct": 9
+            },
+            "v": {
+              "ast": 28.5,
+              "ats": "21-11-0",
+              "ats_away": "10-6-0",
+              "ats_home": "11-5-0",
+              "ats_l10": "8-2-0",
+              "away": "7-9",
+              "blk": 5.3,
+              "dreb": 31.3,
+              "fg3_pct": 35.4,
+              "fg3a": 39.8,
+              "fg3m": 14.1,
+              "fg_pct": 46.4,
+              "ft_pct": 77.8,
+              "fta": 24.2,
+              "gp": 32,
+              "home": "6-10",
+              "l10": "5-5",
+              "net": -3.1,
+              "opp_fg3_pct": 35.5,
+              "opp_fg_pct": 47.2,
+              "oppg": 118.5,
+              "oreb": 11.7,
+              "ou": "12-20-0",
+              "ou_l10": "4-6-0",
+              "pace": 104.3,
+              "pf": 22.2,
+              "ppg": 115.4,
+              "reb": 43.0,
+              "rec": "13-19",
+              "stl": 7.9,
+              "tov": 16.1,
+              "ts_pct": 58.0
+            }
+          }
+        },
+        "win": {
+          "away": 84.1,
+          "home": 15.9,
+          "src": "market"
+        }
+      },
+      "out": {
+        "BOS": [
+          "Devin Carter (Carter (right wrist sprain) is out for Wednesday's game against Chicago, Taylor Snow of the Celtics' official site reports.)"
+        ],
+        "CHI": [
+          "Jalen Smith (Smith (calf) will be re-evaluated in one week, K.C. Johnson of Chicago Sports Network reports.)"
+        ]
+      },
+      "picks": [],
+      "proj": null,
+      "q": {
+        "BOS": [],
+        "CHI": []
+      },
+      "ret": {
+        "CHI": [
+          "Caleb Wilson"
+        ]
+      },
+      "tip": "12:00"
     }
   ],
-  "generated": "2026-12-30T23:00:11Z",
+  "generated": "2026-12-30T23:30:03Z",
   "totals": [
     [
       "NOP@DET",
@@ -2795,6 +5072,11 @@
       "WAS@TOR",
       null,
       217.5
+    ],
+    [
+      "BOS@CHI",
+      null,
+      226.5
     ]
   ],
   "tz": "Melbourne time (AEDT)"
