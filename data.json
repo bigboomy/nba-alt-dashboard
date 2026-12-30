@@ -1848,6 +1848,27 @@
           "wowy_keys": "",
           "wowy_mu": 2.531
         },
+        "Collin Murray-Boyles|PTS|11.5|LSR": {
+          "best_book": "ladbrokes",
+          "best_price": 1.32,
+          "mm_min": 31.89,
+          "mm_mu": 18.321,
+          "n_books": 8,
+          "opp_lift": 0.074,
+          "opp_out": "SC1:Kyshawn George",
+          "p_mm": 0.8981,
+          "p_pin": 0.7325,
+          "p_wowy": 0.9295,
+          "pin_edge_pp": -2.5,
+          "pin_line": 15.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.296,
+          "wowy_keys": "Immanuel Quickley",
+          "wowy_mu": 19.479
+        },
         "Immanuel Quickley|AST|5.5|WIN": {
           "best_book": "ladbrokes",
           "best_price": 1.32,
@@ -1868,6 +1889,27 @@
           "wowy_L": 1.0,
           "wowy_keys": "",
           "wowy_mu": 7.009
+        },
+        "Jakob Poeltl|PTS|8.5|LSR": {
+          "best_book": "ladbrokes",
+          "best_price": 1.28,
+          "mm_min": 29.42,
+          "mm_mu": 16.371,
+          "n_books": 3,
+          "opp_lift": 0.074,
+          "opp_out": "SC1:Kyshawn George",
+          "p_mm": 0.9263,
+          "p_pin": 0.7869,
+          "p_wowy": 0.9272,
+          "pin_edge_pp": 0.6,
+          "pin_line": 12.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.222,
+          "wowy_keys": "Immanuel Quickley",
+          "wowy_mu": 16.412
         },
         "Jamison Battle|PTS|5.5|WIN": {
           "best_book": "pointsbet",
@@ -2373,6 +2415,155 @@
           "std": 2.5,
           "t": "TOR",
           "tier": "B"
+        },
+        {
+          "alt": 8.5,
+          "e": 0.9,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-MM90",
+            "PMM0.93",
+            "[ROLE?]",
+            "RET-ADJ",
+            "MT-",
+            "C0.59",
+            "Z0.94",
+            "TMO",
+            "PIN+0.6",
+            "OPP-OUT:SC1",
+            "FO:Quickley",
+            "BK-ladbrokes",
+            "TIER-B"
+          ],
+          "gs": 2,
+          "h": "80% (8/10)",
+          "l5": [
+            20,
+            5,
+            null,
+            null,
+            null
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-28",
+              "out": [
+                "Scottie Barnes"
+              ]
+            },
+            {
+              "d": "2026-12-26",
+              "out": [
+                "Scottie Barnes"
+              ]
+            },
+            {
+              "d": "2026-12-23",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-22",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-20",
+              "dnp": 1
+            }
+          ],
+          "o": 1.28,
+          "opp": "WAS 8th most PTS allowed · pace -1.0",
+          "p": "Jakob Poeltl",
+          "pmx": 0.8649,
+          "s": "PTS",
+          "st": "4",
+          "std": 12.5,
+          "t": "TOR",
+          "tier": "B"
+        },
+        {
+          "alt": 11.5,
+          "e": -0.8,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-WIN",
+            "WIN:PTS|minutes model 10pp+ over price|+",
+            "[ROLE?]",
+            "RET-ADJ",
+            "MT+",
+            "C0.79",
+            "Z0.61",
+            "TMO",
+            "PIN-2.5",
+            "OPP-OUT:SC1",
+            "RET2:Poeltl",
+            "FO:Quickley",
+            "BK-ladbrokes",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "80% (8/10)",
+          "l5": [
+            14,
+            12,
+            14,
+            22,
+            20
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-28",
+              "out": [
+                "Scottie Barnes"
+              ]
+            },
+            {
+              "d": "2026-12-26",
+              "out": [
+                "Scottie Barnes"
+              ]
+            },
+            {
+              "d": "2026-12-23",
+              "out": [
+                "Scottie Barnes"
+              ]
+            },
+            {
+              "d": "2026-12-22",
+              "out": [
+                "Scottie Barnes"
+              ]
+            },
+            {
+              "d": "2026-12-20",
+              "out": [
+                "Scottie Barnes"
+              ]
+            }
+          ],
+          "o": 1.32,
+          "opp": "WAS 8th most PTS allowed · pace -1.0",
+          "p": "Collin Murray-Boyles",
+          "pmx": 0.8372,
+          "s": "PTS",
+          "st": "4",
+          "std": 15.5,
+          "t": "TOR",
+          "tier": "B"
+        }
+      ],
+      "lsr": [
+        {
+          "n": 2,
+          "out": [
+            "Immanuel Quickley"
+          ],
+          "run": "20261230T230503Z_lsr_WAS-TOR",
+          "utc": "2026-12-30T23:05:03Z"
         }
       ],
       "mkt": 217.5,
