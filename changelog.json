@@ -2,6 +2,14 @@
  "note": "Newest first. One entry per change to a skill or scheduled task. Written by whoever ships the change (Analyst for strategy, Architect for plumbing). Keep each field to one sentence.",
  "changes": [
   {
+   "date": "2026-12-30",
+   "version": "v3.56",
+   "component": "dashboard",
+   "title": "Comeback and minutes-limit warnings",
+   "change": "A lean or pick now warns you when it's the player's 1st, 2nd or 3rd game back after missing 3 or more, with his last and usual minutes, and when ESPN or FantasyPros has reported a minutes limit, with a link.",
+   "why": "Mitch 30 Dec: Caleb Wilson lost by a point on a minutes limit reported a day earlier. Warning only: no lean, order, estimate or stake changes, and every warning is logged so we can check whether it matters."
+  },
+  {
    "date": "2026-12-26",
    "version": "v3.56",
    "component": "dashboard",

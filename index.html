@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>bigboomy's NBA piggy bank</title>
 <meta name="description" content="Alt-over picks, results by odds band, calibration and today's slate.">
-<meta name="build" content="bed7fb20082f">
+<meta name="build" content="26d09c2ff75b">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" type="image/svg+xml" href="icon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png"><link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png"><link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -484,7 +484,7 @@ input.stg:checked{background:#34C759}input.stg:checked::after{transform:translat
 .cnm{min-width:0}.cnm strong{display:block;font-size:15.5px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .blr:hover .cnm strong{text-decoration:underline;text-underline-offset:3px}
 .cnm small{display:flex;gap:6px;margin-top:1px;font-size:12.5px;color:var(--muted);white-space:nowrap;min-width:0}
-.cmu{overflow:hidden;text-overflow:ellipsis;min-width:2.5em}.cw{flex:none;color:var(--amb);font-weight:600}.cm{flex:none}
+.cmu{overflow:hidden;text-overflow:ellipsis;min-width:2.5em}.cw{flex:none;color:var(--amb);font-weight:600}.nwl{display:inline-flex;flex-wrap:wrap;gap:0 10px;font-size:13px}.blr .nwl{grid-column:2/-1}.wyw a{color:inherit;text-decoration:underline;text-underline-offset:2px;display:inline-block;padding:4px 0}.cm{flex:none}
 .cr{flex:none;font-weight:700;color:var(--text)}.cr.W{color:var(--good)}.cr.L{color:var(--bad)}
 .cpx{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}.cpx b{display:block;font-size:15.5px;font-weight:700}.cpx>span{font-size:12.5px;color:var(--muted)}
 .cpx em{font-style:normal;font-weight:700;color:var(--text)}.cpx em.g{color:var(--good)}
@@ -1808,7 +1808,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
       var b5='';try{b5=box5Html(g,P,sn)}catch(e){}
       if(b5) b5=b5.replace('<details class="scn b5"','<details class="scn b5" data-dd="'+esc(key)+'"'+(DOPEN[key]?' open':''));
       var sx=scrOf(g,P.n);
-      return '<div class="pl'+(sx?' scr':'')+(isBl(P.n)?' blkd':'')+'"><div class="nm">'+hsHtml(P.n)+'<strong>'+esc(P.n)+'</strong>'+(isBl(P.n)?'<span class="ckb">Blacklisted</span>':'')+sbHtml(P.bs)+(sx?'<span class="sx" title="Ruled '+esc(sx.status||'OUT')+(sx.mins_to_tip!=null?', '+esc(sx.mins_to_tip)+' min before tip':'')+'">Late scratch</span>':'')+'<span class="tm">'+esc(b0.t||'')+'</span>'+tm+
+      return '<div class="pl'+(sx?' scr':'')+(isBl(P.n)?' blkd':'')+'"><div class="nm">'+hsHtml(P.n)+'<strong>'+esc(P.n)+'</strong>'+(isBl(P.n)?'<span class="ckb">Blacklisted</span>':'')+sbHtml(P.bs)+(sx?'<span class="sx" title="Ruled '+esc(sx.status||'OUT')+(sx.mins_to_tip!=null?', '+esc(sx.mins_to_tip)+' min before tip':'')+'">Late scratch</span>':'')+'<span class="tm">'+esc(b0.t||'')+'</span>'+tm+(newsOf(g,P.n)?'<span class="nwl">'+newsChips(g,b0)+'</span>':'')+
         (b5?'<button type="button" class="dt" data-dk="'+esc(key)+'" aria-expanded="'+(DOPEN[key]?'true':'false')+'">Details <span aria-hidden="true">\u203A</span></button>':'')+'</div>'+b5+rows+'</div>'}).join('');
   }
   var CPN=0,DOPEN={},GHOST=.7;
@@ -1826,7 +1826,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
       '<small class="tg">'+(b.lean?(av&&k==='LEAN'?'':esc(k==='LEAN'?'Lean':k)+(up&&!x?' <span class="wup">\u25B2</span>':'')):'<span class="pkt">PICK</span>')+(av?'<span class="avt">Avoid</span>':'')+(kl?' \u00B7 killed':'')+(sx?' \u00B7 scratched':'')+(rl?'<span class="rs">'+esc(rl)+'</span>':'')+'</small>'+
       '<b>'+esc(b.alt)+'</b><i>$'+b.o.toFixed(2)+'</i><span class="bkl2">'+(r!==null?'<span>est. '+Math.round(r*100)+'%</span>':'')+'<span>'+esc(bookTxt(b))+'</span></span>'+(r!==null?ringSvg(r):'');
     return {cls:cls,add:kl?'':addBtn(g,b),sty:' style="--rc:'+tband(r)+'"',inner:inner,
-      aria:betLabel(b)+', '+(b.lean?(k==='LEAN'?'lean':k):'pick')+(up?', its reason is beating break-even':'')+(av?', verdict avoid':'')+(kl?', killed OUTLIFT tier, record only':'')+(sx?', late scratch, ruled out':'')+callAria(cl)+sbAria([b])+(isBl(b.p)?', blacklisted':'')};
+      aria:betLabel(b)+', '+(b.lean?(k==='LEAN'?'lean':k):'pick')+(up?', its reason is beating break-even':'')+(av?', verdict avoid':'')+(kl?', killed OUTLIFT tier, record only':'')+(sx?', late scratch, ruled out':'')+callAria(cl)+sbAria([b])+(isBl(b.p)?', blacklisted':'')+(newsTags(g,b).length?', '+newsTags(g,b).join(', ').toLowerCase():'')};
   }
   function tileHtml(g,b,o){var t=tileFace(g,b);
     return '<span class="c3w"><button type="button" class="'+t.cls+(o.on?' sel':'')+'"'+t.sty+' aria-label="'+t.aria+'" aria-expanded="'+(o.on?'true':'false')+'" aria-controls="'+o.id+'" data-tk="'+esc(o.key)+'" data-tj="'+o.j+'" data-bid="'+esc(bid(g,b))+'" data-g="'+esc(g.id)+'">'+t.inner+'</button>'+t.add+'</span>'}
@@ -1931,7 +1931,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
       '<p class="wyr'+(r.up?' up':'')+'">'+(r.up?'\u25B2 This reason is beating break-even':'Not beating break-even so far')+'</p>'}
   function whyShort(x){var r=x.rec;return !r||!r.n?'new':r.n<WHYN?'early: '+r.w+'-'+r.l:r.hit.toFixed(0)+'%, needs '+r.be.toFixed(0)+'%'}
   function whyWarn(g,b){
-    var L=[],h=function(f){return b.f.indexOf(f)>=0},s=STW[b.s]||b.s,ids=b.f.join(' '),m;
+    var L=newsWarn(g,b),h=function(f){return b.f.indexOf(f)>=0},s=STW[b.s]||b.s,ids=b.f.join(' '),m;
     if(h('AVOID')){var bl=[];b.f.forEach(function(f){var q=f.match(/^WIN:(.+)$/),p=q&&whyParts(q[1]);if(p&&p[2]==='-'){var R=WHYC[p[1]];bl.push(R?whyText(R,b).say:'He fits a losing pattern: '+p[1]+'.')}});
       L.push(['The engine says avoid this one.',bl.join(' ')||'Lines like this have been losing.'])}
     if(tmFlag(b)){var nm=g?tmNames(g,b):[];L.push([nm.length?andList(nm)+(nm.length>1?' are out.':' is out.'):'A key teammate is out.','His role could shift tonight.'])}
@@ -1949,7 +1949,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     if(h('REB-OPP')&&ids.indexOf('opponent key player out')<0&&!h('WIN:REB-OPPOUT'))L.push(['The other team\u2019s top rebounder is out.','Bookies often overreact to that.']);
     if(h('BIGEDGE?'))L.push(['We disagree with the price by a lot.','Big gaps like that have usually been our mistake.']);
     return L}
-  function warnHtml(L){return L.length?'<div class="wy wyw"><h4>Check first</h4><ul>'+L.map(function(x){return '<li><b>'+esc(x[0])+'</b>'+(x[1]?' '+esc(x[1]):'')+'</li>'}).join('')+'</ul></div>':''}
+  function warnHtml(L){return L.length?'<div class="wy wyw"><h4>Check first</h4><ul>'+L.map(function(x){return '<li><b>'+esc(x[0])+'</b>'+(x[1]?' '+esc(x[1]):'')+(x[2]?' <a href="'+esc(x[2])+'" target="_blank" rel="noopener noreferrer">Read it</a>':'')+'</li>'}).join('')+'</ul></div>':''}
   function whyHtml(g,b){var R=whyOf(b),x=R[0];
     return '<div class="wy"><h4>'+(b.lean?'Why this lean':'Why this pick')+'</h4><p class="wyt">'+esc(x.t)+'</p>'+(x.say?'<p>'+esc(x.say)+'</p>':'')+(x.idea?'<p>'+(b.lean&&x.t.indexOf('Nearly')!==0?'<b>The idea:</b> ':'')+esc(x.idea)+'</p>':'')+whyRecHtml(x)+'</div>'+
       (R.length>1?'<div class="wy wya"><h4>Also fits</h4>'+R.slice(1).map(function(y){return '<details class="lsc"><summary><span>'+esc(y.t)+(y.rec&&y.rec.up?' <i class="wyu" aria-label="beating break-even">\u25B2</i>':'')+'</span><code>'+esc(whyShort(y))+'</code></summary><p>'+esc(y.say+' '+y.idea)+'</p></details>'}).join('')+'</div>':'')+warnHtml(whyWarn(g,b))}
@@ -2203,6 +2203,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     if(res)tags.push('<span class="cr '+esc(res.result)+'">'+(res.result==='W'?'\u2713':res.result==='L'?'\u2717':esc(cap1(String(res.result).toLowerCase())))+(res.actual?' '+esc(res.actual):'')+'</span>');
     if(av)tags.push('<span class="cw">Avoid</span>');if(sx)tags.push('<span class="cw">scratched</span>');if(kl)tags.push('<span class="cm">killed</span>');
     if(!res&&hasTipped(g))tags.push('<span class="cm">Started</span>');else if(soon&&!res)tags.push('<span class="cw">tips soon</span>');
+    if(!res)newsTags(g,b).forEach(function(t){tags.push('<span class="cw">'+esc(t)+'</span>')});
     if(!VIEW.ctx&&b.kout&&b.kout.names&&b.kout.names.length)tags.push('<span class="cw" title="'+esc(b.kout.names.join(' and ')+' ruled out tonight')+'">\u26a0 '+esc(b.kout.names.map(surname).join('/'))+' out</span>');
     if(cl)tags.push('<span class="cm">'+(cl==='TOOK'?'your bet':'passed')+'</span>');
     var ex=(VIEW.l5&&b.l5&&b.l5.length?'<span class="cx5">'+l5Html(b)+'</span>':'')+(VIEW.rec?recLine(b):'')+(VIEW.ctx?ctxLine(g,b):'');
@@ -2216,7 +2217,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   function blRow(x){if(VIEW.c)return blRowC(x);var b=x.b,t=tileFace(x.g,b),tm=tipIn(x.g),soon=tm>0&&tm<=SOON;
     return '<div class="blr'+(isBl(b.p)?' blkd':'')+'">'+rowBtn(x,t,soon)+
       hsHtml(b.p)+'<span class="bln" aria-hidden="true"><strong>'+esc(b.p)+'</strong>'+(isBl(b.p)?'<span class="ckb">Blacklisted</span>':'')+(stState([b])==='on'?'':sbHtml([b]))+'<span class="bg">'+mupHtml(x.g.id,'mS')+'</span>'+(!resFor(b)&&hasTipped(x.g)?'<span class="tsoon st">Started</span>':soon?'<span class="tsoon">tips soon</span>':'')+'</span>'+
-      '<span class="blk">'+stPill(b.s)+l5Html(b)+'</span><span class="c3w"><span class="'+t.cls+'"'+t.sty+' aria-hidden="true">'+t.inner+'</span>'+t.add+'</span>'+recLine(b)+ctxLine(x.g,b)+'</div>'}
+      '<span class="blk">'+stPill(b.s)+l5Html(b)+'</span><span class="c3w"><span class="'+t.cls+'"'+t.sty+' aria-hidden="true">'+t.inner+'</span>'+t.add+'</span>'+recLine(b)+(resFor(b)||!newsOf(x.g,b.p)?'':'<span class="nwl">'+newsChips(x.g,b)+'</span>')+ctxLine(x.g,b)+'</div>'}
   function bestJump(box){Array.prototype.forEach.call(box.querySelectorAll('[data-jump]'),function(el){el.onclick=function(){openLean(el.getAttribute('data-jump'),el)}})}
   /* Design review step 5 (26 Dec): a lean opens in a bottom sheet over the list. Line, price, book and status first, then
      Took it / Pass, then the reasons with each code explained in place. LSH = the open lean; LSBACK = our own history
@@ -2228,6 +2229,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     else L.push((tm>0&&tm<=SOON?'<b class="w">Tips soon</b>, ':'Not started. Tips ')+(tipMin(g)<1e9?hm(tipMin(g)):esc(g.tip)));
     if(sx)L.push('<b class="w">Scratched:</b> ruled '+esc(String(sx.status||'out').toLowerCase()));
     if(b.f.indexOf('AVOID')>=0)L.push('<b class="w">Avoid:</b> the engine flags this one');
+    newsWarn(g,b).forEach(function(q){L.push('<b class="w">'+esc(q[0])+'</b> '+esc(q[1]))});
     if(k&&k.names&&k.names.length)L.push('<b class="w">\u26a0 '+esc(k.names.join(' and '))+' out tonight</b>'+(k.l5?', '+k.l5+' of the last 5 without '+(k.names.length>1?'them':'him'):''));
     return L.map(function(t){return '<li>'+t+'</li>'}).join('')}
   function leanHead(g,b){var p=estPct(b),bk=bookOf(b);
@@ -2711,7 +2713,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   function reloadData(){
     REFRESH=null;REFRESH_AT=0;
     loadSched();loadHealth();
-    loadAbs();loadScr();loadLup();loadEarly();
+    loadAbs();loadScr();loadLup();loadEarly();loadNews();
     loadSlate();loadSheet();
     /* the leans tab is only worth re-reading when it is missing or once tonight's results are due */
     if(DST.leans!=='ok'||(melNow().min>=RUNS.resolve&&resTally(offRes).done<resTally(offRes).n))loadLeans();
@@ -2806,6 +2808,28 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
         SCR=m;RETS=r;if(D)games()}).catch(function(){});
   }
   function scrOf(g,name){return SCR[g.id+'|'+name]||null}
+  /* Comeback tag + minutes-limit note (Mitch 30 Dec, after Caleb Wilson lost by a point on a reported minutes limit).
+     news.json is written by the 5-minute check: back = his 1st-3rd game after missing 3+ (g, miss, last and usual
+     minutes); note = a limit reported ("limit") or expected by the writer ("maybe"), with time and link. A warning only:
+     no lean, order, estimate or stake reads it. Missing file or another day's file = nothing shown. */
+  var NEWS=null;
+  function loadNews(){return getx('news.json?v='+Date.now()).then(function(j){var ok=j&&j.items&&typeof j.items==='object',sig=ok?JSON.stringify([j.date,j.items]):'';
+      if((NEWS?NEWS.sig:'')===sig)return;NEWS=ok?{date:j.date,m:j.items,sig:sig}:null;if(D)games()}).catch(function(){})}
+  setInterval(function(){if(!document.hidden&&D&&slateIso()===melNow().iso&&G.some(function(g){return !hasTipped(g)}))loadNews()},300000);
+  function newsOf(g,name){return g&&D&&NEWS&&NEWS.date===D.date?NEWS.m[g.id+'|'+name]||null:null}
+  function nwOrd(n){return n===1?'1st':n===2?'2nd':'3rd'}
+  function nwAgo(at){var h=(Date.now()-new Date(at).getTime())/36e5;if(!isFinite(h))return '';return h<1?'under an hour ago':h<24?Math.round(h)+' hour'+(Math.round(h)===1?'':'s')+' ago':Math.round(h/24)+' day'+(Math.round(h/24)===1?'':'s')+' ago'}
+  /* short words for a list row: the reported limit first, it matters more than the comeback itself */
+  function newsTags(g,b){var x=newsOf(g,b.p),L=[];if(!x)return L;
+    if(x.note)L.push(x.note.kind==='limit'?'Minutes limit':'Minutes limit likely');
+    if(x.back)L.push(nwOrd(x.back.g)+' game back');return L}
+  function newsChips(g,b){return newsTags(g,b).map(function(t){return '<span class="cw">'+esc(t)+'</span>'}).join('')}
+  function newsWarn(g,b){var x=newsOf(g,b.p),L=[],k=x&&x.back,n=x&&x.note;
+    if(n){var u=/^https:\/\/www\.(espn|fantasypros)\.com\//.test(n.url||'')?n.url:'',ago=nwAgo(n.at);
+      L.push([n.kind==='limit'?'Minutes limit reported.':'Minutes limit likely.',(n.kind==='limit'?'He may not get his usual time.':'A writer expects one, but it isn\u2019t confirmed.')+(ago?' '+n.src+', '+ago+'.':' '+n.src+'.'),u])}
+    if(k)L.push([(k.g===1?'First game back':nwOrd(k.g)+' game back')+' after missing '+k.miss+'.',
+      k.last!=null?'He played '+k.last+' minutes last game'+(k.usual!=null?', usually '+k.usual:'')+'.':k.usual!=null?'He usually plays '+k.usual+' minutes, but may be eased in.':'He may be eased in.']);
+    return L}
   /* Lean autopsy (Mitch 21 Nov): why last night's leans missed, and which reasons repeat. Analysis only, never a rule. */
   var AUT=null,AUT_OPEN=false;
   function loadAut(){
@@ -4123,7 +4147,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     .then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json()})
     .then(function(j){LOG=j;renderVer()}).catch(function(){});
   loadSlate();
-  loadSched();loadHealth();loadAbs();loadScr();loadLup();loadEarly();loadAut();loadRev();loadWin();loadTiers();loadCombos();loadHeads();
+  loadSched();loadHealth();loadAbs();loadScr();loadLup();loadEarly();loadNews();loadAut();loadRev();loadWin();loadTiers();loadCombos();loadHeads();
   renderTotals();loadTotals();
   renderLeans();renderHr();renderPin();renderOl();renderLs();loadLeans();
   alertUI();clearBadge();moveOld();
