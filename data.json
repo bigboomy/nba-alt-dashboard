@@ -1644,14 +1644,966 @@
         "NOP": []
       },
       "tip": "11:00"
+    },
+    {
+      "abs": {
+        "TOR": [],
+        "WAS": [
+          {
+            "min": 33.6,
+            "name": "Kyshawn George",
+            "roles": [
+              "SC1"
+            ]
+          }
+        ]
+      },
+      "b2b": [],
+      "box5": {
+        "Collin Murray-Boyles": {
+          "gp": 26,
+          "l5": {
+            "ast": 3.6,
+            "blk": 1.8,
+            "fg3": 0.6,
+            "fg3a": 1.4,
+            "fg_pct": 54.8,
+            "fga": 12.4,
+            "fgm": 6.8,
+            "fta": 3.4,
+            "ftm": 2.2,
+            "min": 29.6,
+            "pts": 16.4,
+            "reb": 9.4,
+            "stl": 3.2,
+            "to": 1.8
+          },
+          "n": 5,
+          "season": {
+            "ast": 2.1,
+            "blk": 1.3,
+            "fg3": 0.5,
+            "fg3a": 1.6,
+            "fg_pct": 49.1,
+            "fga": 8.5,
+            "fgm": 4.2,
+            "fta": 3.3,
+            "ftm": 2.7,
+            "min": 24.8,
+            "pts": 11.5,
+            "reb": 6.0,
+            "stl": 1.8,
+            "to": 1.8
+          },
+          "tg": 5
+        },
+        "Immanuel Quickley": {
+          "gp": 29,
+          "l5": {
+            "ast": 6.6,
+            "blk": 0.0,
+            "fg3": 2.6,
+            "fg3a": 8.0,
+            "fg_pct": 42.3,
+            "fga": 15.6,
+            "fgm": 6.6,
+            "fta": 7.2,
+            "ftm": 6.2,
+            "min": 30.0,
+            "pts": 22.0,
+            "reb": 3.4,
+            "stl": 2.0,
+            "to": 2.6
+          },
+          "n": 5,
+          "season": {
+            "ast": 7.1,
+            "blk": 0.0,
+            "fg3": 2.5,
+            "fg3a": 7.5,
+            "fg_pct": 40.8,
+            "fga": 14.4,
+            "fgm": 5.9,
+            "fta": 4.3,
+            "ftm": 3.7,
+            "min": 32.2,
+            "pts": 18.0,
+            "reb": 3.8,
+            "stl": 0.9,
+            "to": 1.7
+          },
+          "tg": 5
+        },
+        "Jamison Battle": {
+          "gp": 28,
+          "l5": {
+            "ast": 0.3,
+            "blk": 0.0,
+            "fg3": 2.0,
+            "fg3a": 5.7,
+            "fg_pct": 37.5,
+            "fga": 8.0,
+            "fgm": 3.0,
+            "fta": 0.7,
+            "ftm": 0.7,
+            "min": 22.7,
+            "pts": 8.7,
+            "reb": 4.7,
+            "stl": 0.3,
+            "to": 0.3
+          },
+          "n": 3,
+          "season": {
+            "ast": 0.5,
+            "blk": 0.0,
+            "fg3": 2.1,
+            "fg3a": 5.0,
+            "fg_pct": 47.7,
+            "fga": 7.1,
+            "fgm": 3.4,
+            "fta": 0.9,
+            "ftm": 0.8,
+            "min": 20.5,
+            "pts": 9.6,
+            "reb": 3.1,
+            "stl": 0.5,
+            "to": 0.5
+          },
+          "tg": 5
+        },
+        "Trae Young": {
+          "gp": 33,
+          "l5": {
+            "ast": 9.8,
+            "blk": 0.0,
+            "fg3": 2.8,
+            "fg3a": 7.6,
+            "fg_pct": 39.1,
+            "fga": 13.8,
+            "fgm": 5.4,
+            "fta": 4.8,
+            "ftm": 4.2,
+            "min": 34.4,
+            "pts": 17.8,
+            "reb": 4.0,
+            "stl": 1.4,
+            "to": 3.6
+          },
+          "n": 5,
+          "season": {
+            "ast": 9.1,
+            "blk": 0.2,
+            "fg3": 2.4,
+            "fg3a": 6.6,
+            "fg_pct": 39.3,
+            "fga": 12.6,
+            "fgm": 4.9,
+            "fta": 6.0,
+            "ftm": 5.2,
+            "min": 34.1,
+            "pts": 17.4,
+            "reb": 2.8,
+            "stl": 1.2,
+            "to": 2.8
+          },
+          "tg": 5
+        }
+      },
+      "cov": {
+        "players": [
+          15,
+          16
+        ],
+        "skipped": [
+          "Carlton Carrington PTS (no ESPN match)",
+          "Carlton Carrington REB (no ESPN match)",
+          "Carlton Carrington AST (no ESPN match)",
+          "RJ Barrett AST (no rung priced 1.40+ at or below std)"
+        ],
+        "stats": [
+          42,
+          46
+        ]
+      },
+      "ctx": "Out TOP3: Kyshawn George (WAS), Scottie Barnes (TOR); Returning: none; Depleted: WAS (3 rotation out); missed last game: none. Coverage: evaluated 15 of 16 players (42 of 46 player-stats); skipped: Carlton Carrington PTS (no ESPN match), Carlton Carrington REB (no ESPN match), Carlton Carrington AST (no ESPN match), RJ Barrett AST (no rung priced 1.40+ at or below std)",
+      "cx": {
+        "Collin Murray-Boyles|AST|1.5|WIN": {
+          "best_book": "pointsbet",
+          "best_price": 1.22,
+          "mm_min": 27.73,
+          "mm_mu": 2.531,
+          "n_books": 12,
+          "opp_lift": 0.0,
+          "opp_out": "SC1:Kyshawn George",
+          "p_mm": 0.6662,
+          "p_pin": "",
+          "p_wowy": 0.6662,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 2.531
+        },
+        "Immanuel Quickley|AST|5.5|WIN": {
+          "best_book": "ladbrokes",
+          "best_price": 1.32,
+          "mm_min": 29.87,
+          "mm_mu": 7.009,
+          "n_books": 12,
+          "opp_lift": 0.0,
+          "opp_out": "SC1:Kyshawn George",
+          "p_mm": 0.6629,
+          "p_pin": 0.6716,
+          "p_wowy": 0.6629,
+          "pin_edge_pp": -8.6,
+          "pin_line": 7.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 7.009
+        },
+        "Jamison Battle|PTS|5.5|WIN": {
+          "best_book": "pointsbet",
+          "best_price": 1.27,
+          "mm_min": 23.32,
+          "mm_mu": 9.474,
+          "n_books": 3,
+          "opp_lift": 0.074,
+          "opp_out": "SC1:Kyshawn George",
+          "p_mm": 0.7491,
+          "p_pin": "",
+          "p_wowy": 0.7491,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 9.474
+        },
+        "Trae Young|AST|6.5|MM90": {
+          "best_book": "betr",
+          "best_price": 1.3,
+          "mm_min": 39.19,
+          "mm_mu": 11.608,
+          "n_books": 8,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.9157,
+          "p_pin": 0.7108,
+          "p_wowy": 0.8229,
+          "pin_edge_pp": -7.0,
+          "pin_line": 8.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.098,
+          "wowy_keys": "Kyshawn George",
+          "wowy_mu": 9.857
+        },
+        "Trae Young|AST|8.5|lean": {
+          "best_book": "pointsbet",
+          "best_price": 2.0,
+          "mm_min": 39.19,
+          "mm_mu": 11.608,
+          "n_books": 9,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.7793,
+          "p_pin": 0.4938,
+          "p_wowy": 0.6214,
+          "pin_edge_pp": -0.6,
+          "pin_line": 8.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.098,
+          "wowy_keys": "Kyshawn George",
+          "wowy_mu": 9.857
+        },
+        "Trae Young|PTS|14.5|MM90": {
+          "best_book": "tab",
+          "best_price": 1.3,
+          "mm_min": 39.19,
+          "mm_mu": 22.722,
+          "n_books": 14,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.9038,
+          "p_pin": 0.7795,
+          "p_wowy": 0.7307,
+          "pin_edge_pp": -2.0,
+          "pin_line": 19.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.048,
+          "wowy_keys": "Kyshawn George",
+          "wowy_mu": 18.417
+        },
+        "Trae Young|PTS|15.5|WIN": {
+          "best_book": "tabtouch",
+          "best_price": 1.38,
+          "mm_min": 39.19,
+          "mm_mu": 22.722,
+          "n_books": 5,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.8684,
+          "p_pin": 0.7279,
+          "p_wowy": 0.6662,
+          "pin_edge_pp": -2.4,
+          "pin_line": 19.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.048,
+          "wowy_keys": "Kyshawn George",
+          "wowy_mu": 18.417
+        }
+      },
+      "engine": "nba-session v3.56-p4",
+      "id": "WAS@TOR",
+      "leans": [
+        {
+          "alt": 8.5,
+          "e": 4.5,
+          "f": [
+            "LEAN",
+            "U0",
+            "CUSH",
+            "CAP",
+            "[ROLE?]",
+            "MU-3%",
+            "DOG7",
+            "C0.93",
+            "Z0.21",
+            "TMO",
+            "PIN-0.6",
+            "FO:Riley",
+            "TIER-C"
+          ],
+          "gs": 5,
+          "h": "70% (7/10)",
+          "l5": [
+            13,
+            10,
+            6,
+            11,
+            9
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-27",
+              "out": [
+                "Kyshawn George"
+              ]
+            },
+            {
+              "d": "2026-12-26",
+              "out": [
+                "Kyshawn George"
+              ]
+            },
+            null,
+            null,
+            null
+          ],
+          "o": 2.0,
+          "opp": "TOR 9th fewest AST allowed · pace -1.0",
+          "p": "Trae Young",
+          "pmx": 0.7149,
+          "s": "AST",
+          "st": "1",
+          "std": 8.5,
+          "t": "WAS",
+          "tier": "C"
+        },
+        {
+          "alt": 6.5,
+          "e": -7.3,
+          "f": [
+            "LEAN",
+            "U0",
+            "MM90",
+            "PMM0.92",
+            "[ROLE?]",
+            "MU-3%",
+            "DOG7",
+            "C0.71",
+            "Z0.89",
+            "TMO",
+            "PIN-7.0",
+            "FO:Riley",
+            "BK-ladbrokes",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "70% (7/10)",
+          "l5": [
+            13,
+            10,
+            6,
+            11,
+            9
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-27",
+              "out": [
+                "Kyshawn George"
+              ]
+            },
+            {
+              "d": "2026-12-26",
+              "out": [
+                "Kyshawn George"
+              ]
+            },
+            null,
+            null,
+            null
+          ],
+          "o": 1.28,
+          "opp": "TOR 9th fewest AST allowed · pace -1.0",
+          "p": "Trae Young",
+          "pmx": 0.8679,
+          "s": "AST",
+          "st": "3",
+          "std": 8.5,
+          "t": "WAS",
+          "tier": "B"
+        },
+        {
+          "alt": 14.5,
+          "e": -4.0,
+          "f": [
+            "LEAN",
+            "U0",
+            "MM90",
+            "PMM0.90",
+            "[ROLE?]",
+            "DOG7",
+            "C0.81",
+            "Z0.75",
+            "TMO",
+            "PIN-2.0",
+            "FO:Riley",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "70% (7/10)",
+          "l5": [
+            24,
+            13,
+            19,
+            12,
+            21
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-27",
+              "out": [
+                "Kyshawn George"
+              ]
+            },
+            {
+              "d": "2026-12-26",
+              "out": [
+                "Kyshawn George"
+              ]
+            },
+            null,
+            null,
+            null
+          ],
+          "o": 1.25,
+          "opp": "TOR 13th most PTS allowed · pace -1.0",
+          "p": "Trae Young",
+          "pmx": 0.8392,
+          "s": "PTS",
+          "st": "3",
+          "std": 19.5,
+          "t": "WAS",
+          "tier": "B"
+        },
+        {
+          "alt": 15.5,
+          "e": -3.1,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:PTS|minutes model 10pp+ over price|+",
+            "[ROLE?]",
+            "DOG7",
+            "C0.87",
+            "Z0.53",
+            "TMO",
+            "PIN-2.4",
+            "FO:Riley",
+            "BK-ladbrokes",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "70% (7/10)",
+          "l5": [
+            24,
+            13,
+            19,
+            12,
+            21
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-27",
+              "out": [
+                "Kyshawn George"
+              ]
+            },
+            {
+              "d": "2026-12-26",
+              "out": [
+                "Kyshawn George"
+              ]
+            },
+            null,
+            null,
+            null
+          ],
+          "o": 1.33,
+          "opp": "TOR 13th most PTS allowed · pace -1.0",
+          "p": "Trae Young",
+          "pmx": 0.7976,
+          "s": "PTS",
+          "st": "3",
+          "std": 19.5,
+          "t": "WAS",
+          "tier": "B"
+        },
+        {
+          "alt": 5.5,
+          "e": -5.4,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:AST|regular starter (gs >= 4)|+",
+            "[Std?]",
+            "[ROLE?]",
+            "MU+5%",
+            "RET-ADJ",
+            "MT-",
+            "C0.74",
+            "Z0.63",
+            "TMO",
+            "PIN-8.6",
+            "OPP-OUT:SC1",
+            "BK-ladbrokes",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "80% (8/10)",
+          "kout": {
+            "l5": 5,
+            "names": [
+              "Scottie Barnes"
+            ]
+          },
+          "l5": [
+            10,
+            6,
+            4,
+            6,
+            7
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-28",
+              "out": [
+                "Scottie Barnes"
+              ]
+            },
+            {
+              "d": "2026-12-26",
+              "out": [
+                "Scottie Barnes"
+              ]
+            },
+            {
+              "d": "2026-12-23",
+              "out": [
+                "Scottie Barnes"
+              ]
+            },
+            {
+              "d": "2026-12-22",
+              "out": [
+                "Scottie Barnes"
+              ]
+            },
+            {
+              "d": "2026-12-20",
+              "out": [
+                "Scottie Barnes"
+              ]
+            }
+          ],
+          "o": 1.32,
+          "opp": "WAS 1st most AST allowed · pace -1.0",
+          "p": "Immanuel Quickley",
+          "pmx": 0.6134,
+          "s": "AST",
+          "st": "4",
+          "std": 7.5,
+          "t": "TOR",
+          "tier": "B"
+        },
+        {
+          "alt": 5.5,
+          "e": -2.2,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:PTS|FG% cold L5, bench (gs <= 1)|+",
+            "[ROLE?]",
+            "RET-ADJ",
+            "C0.57",
+            "Z0.72",
+            "TMO",
+            "OPP-OUT:SC1",
+            "TIER-B"
+          ],
+          "gs": 0,
+          "h": "70% (7/10)",
+          "l5": [
+            5,
+            null,
+            null,
+            11,
+            10
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-28",
+              "out": [
+                "Scottie Barnes"
+              ]
+            },
+            {
+              "d": "2026-12-26",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-23",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-22",
+              "out": [
+                "Scottie Barnes"
+              ]
+            },
+            {
+              "d": "2026-12-20",
+              "out": [
+                "Scottie Barnes"
+              ]
+            }
+          ],
+          "o": 1.27,
+          "opp": "WAS 8th most PTS allowed · pace -1.0",
+          "p": "Jamison Battle",
+          "pmx": 0.7043,
+          "s": "PTS",
+          "st": "4",
+          "std": 9.5,
+          "t": "TOR",
+          "tier": "B"
+        },
+        {
+          "alt": 1.5,
+          "e": -3.0,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:AST|regular starter (gs >= 4)|+",
+            "[Std?]",
+            "[ROLE?]",
+            "MU+5%",
+            "RET-ADJ",
+            "MT+",
+            "C0.62",
+            "Z0.54",
+            "TMO",
+            "OPP-OUT:SC1",
+            "RET2:Poeltl/Battle",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "70% (7/10)",
+          "l5": [
+            2,
+            2,
+            4,
+            4,
+            6
+          ],
+          "o": 1.22,
+          "opp": "WAS 1st most AST allowed · pace -1.0",
+          "p": "Collin Murray-Boyles",
+          "pmx": 0.637,
+          "s": "AST",
+          "st": "4",
+          "std": 2.5,
+          "t": "TOR",
+          "tier": "B"
+        }
+      ],
+      "mkt": 217.5,
+      "mkt_o": 1.9,
+      "mkt_u": 1.9,
+      "mx": {
+        "exp_pace": 100.1,
+        "home_spread": -8.5,
+        "lg": {
+          "3PM": 13.2,
+          "AST": 26.0,
+          "PTS": 111.3,
+          "REB": 43.0,
+          "pace": 101.0
+        },
+        "seed": {
+          "TOR": {
+            "conf": "E",
+            "rec": "13-19",
+            "seed": 11
+          },
+          "WAS": {
+            "conf": "E",
+            "rec": "12-21",
+            "seed": 14
+          }
+        },
+        "teams": {
+          "TOR": {
+            "allow100": {
+              "3PM": 12.8,
+              "AST": 25.4,
+              "PTS": 111.9,
+              "REB": 42.6
+            },
+            "allow_rk": {
+              "3PM": 24,
+              "AST": 22,
+              "PTS": 13,
+              "REB": 19
+            },
+            "out": [],
+            "pace": 100.1,
+            "rk": {
+              "ast": 10,
+              "blk": 23,
+              "dreb": 30,
+              "fg3_pct": 29,
+              "fg3a": 26,
+              "fg3m": 29,
+              "fg_pct": 18,
+              "ft_pct": 28,
+              "fta": 6,
+              "net": 19,
+              "opp_fg3_pct": 26,
+              "opp_fg_pct": 28,
+              "oppg": 12,
+              "oreb": 3,
+              "pace": 25,
+              "pf": 29,
+              "ppg": 22,
+              "reb": 27,
+              "stl": 7,
+              "tov": 5,
+              "ts_pct": 29
+            },
+            "v": {
+              "ast": 27.4,
+              "ats": "16-16-0",
+              "ats_away": "7-9-0",
+              "ats_home": "9-7-0",
+              "ats_l10": "4-6-0",
+              "away": "5-11",
+              "blk": 4.3,
+              "dreb": 27.8,
+              "fg3_pct": 33.0,
+              "fg3a": 33.4,
+              "fg3m": 11.0,
+              "fg_pct": 45.3,
+              "ft_pct": 74.4,
+              "fta": 25.4,
+              "gp": 32,
+              "home": "8-8",
+              "l10": "4-6",
+              "net": -0.9,
+              "opp_fg3_pct": 37.4,
+              "opp_fg_pct": 48.0,
+              "oppg": 111.3,
+              "oreb": 13.3,
+              "ou": "15-17-0",
+              "ou_l10": "3-7-0",
+              "pace": 99.8,
+              "pf": 23.5,
+              "ppg": 110.3,
+              "reb": 41.1,
+              "rec": "13-19",
+              "stl": 9.4,
+              "tov": 13.8,
+              "ts_pct": 55.2
+            }
+          },
+          "WAS": {
+            "allow100": {
+              "3PM": 13.5,
+              "AST": 27.6,
+              "PTS": 112.9,
+              "REB": 45.0
+            },
+            "allow_rk": {
+              "3PM": 10,
+              "AST": 1,
+              "PTS": 8,
+              "REB": 2
+            },
+            "out": [
+              {
+                "min": 33.6,
+                "name": "Kyshawn George",
+                "roles": [
+                  "SC1"
+                ]
+              }
+            ],
+            "pace": 101.1,
+            "rk": {
+              "ast": 25,
+              "blk": 2,
+              "dreb": 6,
+              "fg3_pct": 17,
+              "fg3a": 26,
+              "fg3m": 24,
+              "fg_pct": 17,
+              "ft_pct": 13,
+              "fta": 14,
+              "net": 26,
+              "opp_fg3_pct": 21,
+              "opp_fg_pct": 11,
+              "oppg": 22,
+              "oreb": 28,
+              "pace": 16,
+              "pf": 12,
+              "ppg": 24,
+              "reb": 20,
+              "stl": 22,
+              "tov": 12,
+              "ts_pct": 21
+            },
+            "v": {
+              "ast": 24.8,
+              "ats": "16-17-0",
+              "ats_away": "8-9-0",
+              "ats_home": "8-8-0",
+              "ats_l10": "5-5-0",
+              "away": "5-12",
+              "blk": 6.2,
+              "dreb": 32.3,
+              "fg3_pct": 35.5,
+              "fg3a": 33.4,
+              "fg3m": 11.8,
+              "fg_pct": 45.7,
+              "ft_pct": 78.5,
+              "fta": 24.4,
+              "gp": 33,
+              "home": "7-9",
+              "l10": "4-6",
+              "net": -6.1,
+              "opp_fg3_pct": 36.1,
+              "opp_fg_pct": 46.0,
+              "oppg": 115.2,
+              "oreb": 10.1,
+              "ou": "14-19-0",
+              "ou_l10": "4-6-0",
+              "pace": 101.1,
+              "pf": 20.6,
+              "ppg": 109.2,
+              "reb": 42.4,
+              "rec": "12-21",
+              "stl": 7.5,
+              "tov": 14.6,
+              "ts_pct": 56.8
+            }
+          }
+        },
+        "win": {
+          "away": 24.8,
+          "home": 75.2,
+          "src": "market"
+        }
+      },
+      "out": {
+        "TOR": [
+          "Kawhi Leonard (Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter Marc Stein reports.)",
+          "Scottie Barnes (Barnes (right knee strain) has resumed on-court activities as part of his return-to-play progression and will be re-evaluated in one week, per Marc J. Spears of ESPN.com.)",
+          "Trayce Jackson-Davis (Jackson-Davis (ankle) has been ruled out for Monday's game against New Orleans, Vivek Jacob of the Raptors' official site reports.)"
+        ],
+        "WAS": [
+          "Draymond Green (Green was traded to the Wizards on Tuesday as part of a deal that sends Anthony Davis to the Warriors, per Shams Charania of ESPN.)",
+          "Jamir Watkins (The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL.)",
+          "Justin Champagnie (Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic.)",
+          "Kristaps Porzingis (Porzingis (illness) was traded to the Wizards as part of Washington's deal with the Warriors centered around Anthony Davis, per Josh Robbins of The Athletic.)",
+          "Kyshawn George (George (groin) has been ruled out for Wednesday's game against Toronto.)",
+          "Moses Moody (Moody was traded by the Warriors to Washington as part of the deal for Anthony Davis, per Brett Siegel of ClutchPoints.com.)",
+          "Tristan Vukcevic (Vukcevic (hip) has been ruled out for Sunday's game at Cleveland.)",
+          "Will Riley (Riley (migraine) has been ruled out for Wednesday's game at Toronto.)"
+        ]
+      },
+      "picks": [],
+      "proj": null,
+      "q": {
+        "TOR": [
+          "Immanuel Quickley (Quickley (finger sprain) is questionable for Wednesday's game against the Wizards, per Blake Murphy of Sportsnet.ca.)",
+          "Nate Bittle (Bittle (shin) is listed as questionable for Wednesday's game against the Wizards.)"
+        ],
+        "WAS": [
+          "Felix Okpara (Okpara (illness) is available for Friday's game against Toronto.)"
+        ]
+      },
+      "tip": "11:30"
     }
   ],
-  "generated": "2026-12-30T22:30:03Z",
+  "generated": "2026-12-30T23:00:11Z",
   "totals": [
     [
       "NOP@DET",
       null,
       216.5
+    ],
+    [
+      "WAS@TOR",
+      null,
+      217.5
     ]
   ],
   "tz": "Melbourne time (AEDT)"
