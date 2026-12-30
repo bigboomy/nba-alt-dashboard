@@ -1,18 +1,6 @@
 {
- "generated": "2026-12-30T02:20:02Z",
+ "generated": "2026-12-30T22:40:02Z",
  "out": [
-  {
-   "kind": "out",
-   "date": "2026-12-28",
-   "game": "MIN@DEN",
-   "id": "4066648",
-   "player": "Rui Hachimura",
-   "espn_name": "Rui Hachimura",
-   "team": "DEN",
-   "status": "Out",
-   "utc": "2026-12-29T02:15:03Z",
-   "mins_to_tip": 74
-  },
   {
    "kind": "out",
    "date": "2026-12-29",
@@ -70,6 +58,17 @@
    "status": "Out",
    "utc": "2026-12-30T00:30:03Z",
    "mins_to_tip": 29
+  },
+  {
+   "kind": "in",
+   "date": "2026-12-30",
+   "game": "NOP@DET",
+   "id": "4433621",
+   "player": "Jalen Duren",
+   "team": "DET",
+   "status": "",
+   "utc": "2026-12-30T22:40:02Z",
+   "mins_to_tip": 79
   }
  ]
 }
