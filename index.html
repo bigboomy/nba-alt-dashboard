@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>bigboomy's NBA piggy bank</title>
 <meta name="description" content="Alt-over picks, results by odds band, calibration and today's slate.">
-<meta name="build" content="26d09c2ff75b">
+<meta name="build" content="156d77806ced">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" type="image/svg+xml" href="icon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png"><link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png"><link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -468,7 +468,9 @@ details.cds>summary::before,.scn>summary::before,details.cds[open]>summary::befo
 label.srow{cursor:pointer}
 input.stg{flex:none;appearance:none;-webkit-appearance:none;width:51px;height:31px;margin:0;border-radius:999px;background:var(--line);position:relative;cursor:pointer;transition:background .15s}
 input.stg::after{content:"";position:absolute;top:2px;left:2px;width:27px;height:27px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.25);transition:transform .15s}
-input.stg:checked{background:#34C759}input.stg:checked::after{transform:translateX(20px)}
+input.stg:checked{background:#34C759}
+.focr{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;margin:0 0 12px;cursor:pointer}.focr b{display:block;font-size:.9375rem;font-weight:600}.focr small{display:block;font-size:.8125rem;color:var(--muted)}.wrap.foc .nofoc{display:none!important}
+input.stg:checked::after{transform:translateX(20px)}
 .slk{flex:none;min-height:44px;padding:0 4px;border:0;background:none;color:var(--accent);font:600 .9375rem var(--body);cursor:pointer;white-space:nowrap}.slk:disabled{color:var(--muted);opacity:.6;cursor:default}.slk.arm{color:var(--bad)}
 .sbox{padding:12px 14px;font-size:.875rem;line-height:1.45}.sbox p{margin:0 0 8px}.sbox p:last-child{margin-bottom:0}.sbox .cap{color:var(--muted);font-size:.8125rem}
 .sdet{border-top:1px solid var(--line)}.sdet:first-child{border-top:0}.sdet>summary{list-style:none;cursor:pointer;padding:10px 14px;min-height:52px;display:flex;align-items:center}.sdet>summary::-webkit-details-marker{display:none}
@@ -902,6 +904,7 @@ h1,h2,h3,h4,.stat b{font-family:var(--disp);letter-spacing:-.01em}
   <div class="hrow"><div class="brand"><img class="mascot" src="icon.svg" alt="" width="40" height="40"><h1>bigboomy's NBA piggy bank</h1></div><button class="thm" type="button" id="setBtn" aria-label="Settings" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button></div>
   <p class="sub" id="sub"></p>
   <div class="dst load" id="dstat" role="status"><span class="dot" aria-hidden="true"></span><span>Loading today’s leans…</span></div>
+  <label class="focr"><span><b>HR80 and MM90 only</b><small id="focN"></small></span><input type="checkbox" class="stg" id="focT" role="switch" aria-describedby="focN"></label>
   <nav class="tbar" id="tbar" aria-label="Sections"><button type="button" id="tbGames" data-tab="games" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1.2"/><circle cx="4.5" cy="12" r="1.2"/><circle cx="4.5" cy="18" r="1.2"/></svg><span>Games</span></button><button type="button" data-tab="tonight"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.5"/></svg><span>Leans</span></button><button type="button" data-tab="hot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21c-3.9 0-7-2.8-7-6.6 0-3.1 2.1-5.2 3.6-7 .4 1.6 1.3 2.7 2.4 3.2C11 7 12.6 4.6 15 3c-.3 2.6.9 4.4 2.3 6.1 1 1.3 1.7 2.8 1.7 4.8C19 18 15.9 21 12 21z"/></svg><span>Hot</span></button><button type="button" data-tab="bets" id="tbBets"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v2.5a2.5 2.5 0 0 0 0 5V17a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.5a2.5 2.5 0 0 0 0-5z"/><path d="M14.5 6v2M14.5 11v2M14.5 16v2"/></svg><span>My bets</span><b class="tbb" id="betsN" hidden></b></button><button type="button" data-tab="record"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V11M12 20V4M19 20v-7"/></svg><span>Record</span></button></nav>
   <div class="btoast" id="btoast" role="status" aria-live="polite" hidden></div><div class="asbg" id="asbg" hidden></div><div class="asht" id="asht" role="dialog" aria-modal="true" aria-label="Clear My bets" hidden></div>
   <section class="pane" data-pane="games" id="paneGames" aria-label="Games">
@@ -917,7 +920,7 @@ h1,h2,h3,h4,.stat b{font-family:var(--disp);letter-spacing:-.01em}
     <div id="tnTop"></div>
     <div class="tabs" id="tabs" role="group" aria-label="Filter by game" hidden></div>
     <section class="best" id="best" aria-label="Tonight's leans" hidden></section>
-    <section class="cbx" id="cbX" aria-label="Best 3 across games" hidden></section>
+    <section class="cbx nofoc" id="cbX" aria-label="Best 3 across games" hidden></section>
     <section class="glist" id="gamesFold" aria-label="Games"><h2 class="sec" id="gfS">Games</h2>
     <div id="games"></div>
     </section>
@@ -940,18 +943,18 @@ h1,h2,h3,h4,.stat b{font-family:var(--disp);letter-spacing:-.01em}
 
   <section class="pane" data-pane="record" id="paneRecord" aria-label="Record">
     <h2 class="sec">Record</h2>
-    <div class="stats today" id="today" hidden></div>
-    <div class="stats" id="stats"></div>
+    <div class="stats today nofoc" id="today" hidden></div>
+    <div class="stats nofoc" id="stats"></div>
   <div id="recCharts" aria-label="Last 7 game nights" hidden></div>
   <section class="tcard" id="myLedger" aria-label="Your betting" hidden></section>
   <div id="moreRec">
   <h3 class="rgh" id="reportsSec">Reports</h3>
   <p class="rpw" id="rpWait" hidden></p>
   <div id="autopsySec"></div>
-  <div id="reviewSec"></div>
-  <h3 class="rgh">Picks</h3>
-  <section id="rec" aria-label="Picks record"><p class="load">Loading record…</p></section>
-  <div id="results"></div>
+  <div id="reviewSec" class="nofoc"></div>
+  <h3 class="rgh nofoc">Picks</h3>
+  <section id="rec" class="nofoc" aria-label="Picks record"><p class="load">Loading record…</p></section>
+  <div id="results" class="nofoc"></div>
   <section class="board" id="board" aria-label="Scoreboard"><h2>Scoreboard</h2><p class="load">Loading…</p></section>
   <section class="tcard" id="tierCard" aria-label="Tiers on test"></section>
   <div id="tierDet">
@@ -965,7 +968,7 @@ h1,h2,h3,h4,.stat b{font-family:var(--disp);letter-spacing:-.01em}
   <div id="lsSec" data-tsec hidden></div>
   <div id="olSec" data-tsec hidden></div>
   </div>
-  <section id="cbRec" aria-label="Best 3 combos record" hidden></section>
+  <section id="cbRec" class="nofoc" aria-label="Best 3 combos record" hidden></section>
   </div>
 
   <details class="fold" id="guide"><summary><span>Guide <span class="meta">codes, how to read it, what changed</span></span></summary>
@@ -1068,11 +1071,11 @@ h1,h2,h3,h4,.stat b{font-family:var(--disp);letter-spacing:-.01em}
   </details>
   </details>
   <div id="diagRec">
-  <h3 class="rgh">Diagnostics</h3>
-  <div id="codeSec"></div>
-  <div id="winSec"></div>
-  <div id="totalsSec"></div>
-  <details class="fold" id="projFold"><summary><span>Projected totals <span class="meta">interest only, not a bet</span></span></summary>
+  <h3 class="rgh nofoc">Diagnostics</h3>
+  <div id="codeSec" class="nofoc"></div>
+  <div id="winSec" class="nofoc"></div>
+  <div id="totalsSec" class="nofoc"></div>
+  <details class="fold nofoc" id="projFold"><summary><span>Projected totals <span class="meta">interest only, not a bet</span></span></summary>
     <div class="ts"><table id="totals" style="min-width:0;border:0"><thead><tr><th>Game</th><th>Proj</th><th>Mkt</th><th>Gap</th></tr></thead><tbody></tbody></table></div>
     </details>
   <h3 class="rgh">Status</h3>
@@ -1436,12 +1439,12 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
       var sig=JSON.stringify([j.date,g]);if(EARLY&&EARLY.sig===sig)return;EARLY={date:j.date,m:m,sig:sig};if(D){games();runStatus()}}).catch(function(){})}
   /* while a started game has no result yet, look for a new one every 5 minutes (the small results file only) */
   setInterval(function(){if(document.hidden||!D||slateIso()!==melNow().iso)return;var n=melNow().min;
-    if(G.some(function(g){return tipMin(g)+115<=n&&g.picks.concat(g.leans).some(function(b){return !resFor(b)})}))loadEarly()},300000);
+    if(G.some(function(g){return tipMin(g)+115<=n&&allB(g).some(function(b){return !resFor(b)})}))loadEarly()},300000);
   function offRes(p){
-    if(!D||(p.lean?!LALL:!ROWS)) return null;
+    if(!D||(p.lean?!LRAW:!ROWS)) return null;
     var iso=slateIso(),k=rkey(p.p,p.s,p.alt),hit=null;
     if(!iso) return null;
-    if(p.lean){(LALL||[]).forEach(function(r){if(r.date===iso&&r.alt!==null&&(!r.game||!p.g||r.game===p.g)&&rkey(r.player,r.stat,r.alt)===k&&r.result)hit=r});return hit}
+    if(p.lean){(LRAW||[]).forEach(function(r){if(r.date===iso&&r.alt!==null&&(!r.game||!p.g||r.game===p.g)&&rkey(r.player,r.stat,r.alt)===k&&r.result)hit=r});return hit}
     ROWS.forEach(function(r){if(r.date===iso&&r.alt!==null&&rkey(r.player,r.stat,r.alt)===k&&r.result)hit=r});
     return hit;
   }
@@ -1612,7 +1615,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     return tmNames(g,p).length?'':'<span class="tmo">⚠ Key teammate out</span>';
   }
   function gameAbs(g){var ab={},ord=[];
-    g.picks.concat(g.leans).forEach(function(p){if(!tmFlag(p))return;tmNames(g,p).forEach(function(n){if(!ab[p.t]){ab[p.t]=[];ord.push(p.t)}if(ab[p.t].indexOf(n)<0)ab[p.t].push(n)})});
+    allB(g).forEach(function(p){if(!tmFlag(p))return;tmNames(g,p).forEach(function(n){if(!ab[p.t]){ab[p.t]=[];ord.push(p.t)}if(ab[p.t].indexOf(n)<0)ab[p.t].push(n)})});
     return ord.length?'<p class="gab"><span aria-hidden="true">⚠</span> '+ord.map(function(t){return '<b>'+esc(t)+'</b> without '+esc(ab[t].join(', '))}).join(' \u00b7 ')+'</p>':''}
   /* Back tonight (Mitch 21 Nov): a top-3 teammate who missed 70%+ of his sample games plays tonight (RET), so the
      usage he soaked up may go back. Names from data.json game.ret[team] (from 21 Nov runs). */
@@ -1731,7 +1734,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   function estPct(b){var r=hitP(b);return r===null?null:Math.round(r*100)}
   function nPicks(){return G.reduce(function(a,g){return a+g.picks.length},0)}
   function nLeans(){return G.reduce(function(a,g){return a+g.leans.filter(function(b){return b.f.indexOf('OUTLIFT')<0}).length},0)}
-  function pWord(){return nPicks()?'picks':'leans'}
+  function pWord(){return G.some(function(g){return allB(g).some(function(b){return !b.lean})})?'picks':'leans'}
   /* "Derrick White" becomes "D. White" only when the full name doesn't fit its row. */
   function shortName(n){var w=String(n).trim().split(/\s+/);if(w.length<2)return n;return (/\./.test(w[0])?w[0]:w[0].charAt(0)+'.')+' '+w.slice(1).join(' ')}
   function fitNames(box){Array.prototype.forEach.call(box.querySelectorAll('.cnn[data-n]'),function(s){if(!s.clientWidth)return;var n=s.getAttribute('data-n');
@@ -2071,7 +2074,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     var vis=[],more=[];rk.forEach(function(x,j){if(j<LV&&x.h>=0)vis.push(x.p);else more.push(x.p)});
     var body='',lv='',lm='';try{body=playerBlocks(g,gi,top)}catch(e){}try{lv=playerBlocks(g,gi,vis)}catch(e){}try{lm=playerBlocks(g,gi,more)}catch(e){}
     var nk=more.filter(function(p){return p.f.indexOf('OUTLIFT')>=0}).length,nm=more.length-nk;
-    var tbl=body?'<div class="pls">'+body+'</div>':(lv?'':'<div class="none">No pick or lean for this game.</div>');
+    var tbl=body?'<div class="pls">'+body+'</div>':(lv?'':'<div class="none">'+(VIEW.foc?'No HR80 or MM90 leans for this game.':'No pick or lean for this game.')+'</div>');
     if(lv) tbl+='<div class="lvh"><b>Leans</b> \u00b7 top '+vis.length+' of '+(rest.length-rest.filter(function(p){return p.f.indexOf('OUTLIFT')>=0}).length)+' \u00b7 0u, not bet</div><div class="pls">'+(body?'':ringKey(vis))+lv+'</div>';
     var lf=lm?'<details class="lf lmore" data-g="'+esc(g.id)+'"'+(LOPEN[g.id]?' open':'')+'><summary><span>'+(nm?nm+' more lean'+(nm===1?'':'s'):'')+(nk?(nm?' + ':'')+nk+' killed':'')+'</span></summary>'+
       '<div class="pls">'+lm+'</div></details>':'';
@@ -2148,7 +2151,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   var TJ=null,LTIER='A',LALLV=false,LCAP=5,STOPEN=false,STGOPEN=false,TIPSIG='',SOON=30;
   /* View settings (Mitch 5 Dec, Settings sheet): card style, what each lean card shows, how many before Show all and the
      page a new day opens on. Per phone (localStorage nba_view). Warnings (teammate out, Avoid, tips soon, scratched) always show. */
-  var VIEW=(function(){var v={c:1,cap:5,ph:1,l5:0,rec:0,ctx:0,open:'games',hs:[],blo:1};try{var o=JSON.parse(localStorage.getItem('nba_view')||'null');if(o&&typeof o==='object')for(var k in v)if(k in o)v[k]=o[k]}catch(e){}
+  var VIEW=(function(){var v={c:1,cap:5,ph:1,l5:0,rec:0,ctx:0,open:'games',hs:[],blo:1,foc:0};try{var o=JSON.parse(localStorage.getItem('nba_view')||'null');if(o&&typeof o==='object')for(var k in v)if(k in o)v[k]=o[k]}catch(e){}
     if([5,10,999].indexOf(+v.cap)<0)v.cap=5;if(['games','tonight','last'].indexOf(v.open)<0)v.open='games';v.hs=Array.isArray(v.hs)?v.hs.filter(function(x){return ['PTS','REB','AST','3PM'].indexOf(x)>=0}):[];if(v.hs.length>=4)v.hs=[];return v})();
   /* Blacklist (Mitch 26 Dec): players he doesn't want to back, by name, on this phone only (nba_black: name -> {t team, at ms}).
      Display only: his leans still settle and count in the Record. Phone and Telegram alerts can't know about it. */
@@ -2161,6 +2164,21 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   blRead();
   function statOn(st){return VIEW.hs.indexOf(st)<0}
   LCAP=+VIEW.cap;
+  /* HR80 and MM90 only (Mitch 31 Dec): one switch at the top of every page. g.leans / g.picks and LALL hold what is on show;
+     g.lA / g.pA and LRAW always hold everything, so saved bets, the multi builder and early results never depend on it. A lean
+     counts as its own type (kindOf), exactly as the two tiers' records do, so late re-runs and MM90-ALSO rows stay out of MM90.
+     Per phone (nba_view.foc). Display only. */
+  function focK(k){return k==='HR80'||k==='MM90'}
+  function focG(){G.forEach(function(g){if(!g.lA){g.lA=g.leans;g.pA=g.picks}g.leans=VIEW.foc?g.lA.filter(function(b){return focK(kindOf(b.f))}):g.lA;g.picks=VIEW.foc?[]:g.pA});focNote()}
+  function allB(g){return (g.pA||g.picks).concat(g.lA||g.leans)}
+  function focNote(){var t=$('focT'),n=$('focN'),w=document.querySelector('.wrap');if(w)w.classList.toggle('foc',!!VIEW.foc);if(!t||!n)return;t.checked=!!VIEW.foc;
+    var hl=0,hp=0;G.forEach(function(g){if(!g.lA)return;var f=function(b){return b.f.indexOf('OUTLIFT')<0};hl+=g.lA.filter(f).length-g.leans.filter(f).length;hp+=g.pA.length-g.picks.length});
+    var x=[];if(hp)x.push(hp+' pick'+(hp===1?'':'s'));if(hl)x.push(hl+' other lean'+(hl===1?'':'s'));
+    n.textContent=!VIEW.foc?'Showing every type':x.length?'Hiding '+x.join(' and '):'Other types are hidden'}
+  function focSet(on){VIEW.foc=on?1:0;viewSave();LALLV=false;if(on&&FL.k&&!focK(FL.k)){FL.k='';uiSave()}
+    focG();if(LRAW){leanSplit();leanDraw()}else renderBoard();
+    if(D){tabs();games();runStatus()}if(AUT)renderAut();var t=curTab();if(t==='hot')renderHot();fabSync()}
+  (function(){var t=$('focT');if(t)t.onchange=function(){focSet(this.checked)};document.querySelector('.wrap').classList.toggle('foc',!!VIEW.foc);if(t)t.checked=!!VIEW.foc;var n=$('focN');if(n)n.textContent=VIEW.foc?'Other types are hidden':'Showing every type'})();
   function viewSave(){try{localStorage.setItem('nba_view',JSON.stringify(VIEW))}catch(e){}}
   function viewApply(){var w=document.querySelector('.wrap');if(!w)return;['ph','l5','rec','ctx'].forEach(function(k){w.classList.toggle('no-'+k,!VIEW[k])});w.classList.toggle('v-compact',!!VIEW.c)}
   function loadTiers(){fetch('tiers.json?v='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()})
@@ -2288,7 +2306,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     var ra=leanRec(a.b),rb=leanRec(b.b),ma=ra&&ra.mg!==null?ra.mg:-1e9,mb=rb&&rb.mg!==null?rb.mg:-1e9;return mb-ma}
   function bandHead(c){var R=bandRec(),x=R&&R[c+'|*'],B=bandMeta(c);
     if(c==='X'&&R){x={w:0,n:0,ne:0};['S','M','L'].forEach(function(k){var y=R[k+'|*'];if(y){x.w+=y.w;x.n+=y.n;x.ne+=y.ne}})}
-    return '<b>'+(c==='X'?'All prices':esc(B[1])+' '+B[2])+':</b> '+(x&&x.n?x.w+' of '+x.n+' ('+Math.round(100*x.w/x.n)+'%) \u00b7 needs '+Math.round(x.ne/x.n)+'% on average \u00b7 last 30 days':R?'none settled in the last 30 days':DST.leans==='fail'?'30-day record not available, the Sheet could not be read':'loading the 30-day record\u2026')}
+    return '<b>'+(VIEW.foc?'HR80 and MM90':c==='X'?'All prices':esc(B[1])+' '+B[2])+':</b> '+(x&&x.n?x.w+' of '+x.n+' ('+Math.round(100*x.w/x.n)+'%) \u00b7 needs '+Math.round(x.ne/x.n)+'% on average \u00b7 last 30 days':R?'none settled in the last 30 days':DST.leans==='fail'?'30-day record not available, the Sheet could not be read':'loading the 30-day record\u2026')}
   function coreLeans(box,L){
     L=L.filter(fpass);var nf=fCount();
     function by(t){return L.filter(function(x){return pxBand(x.b.o)===t}).sort(bandSort)}
@@ -2297,7 +2315,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     /* Critique 25 Nov (Mitch "run them all"): top 5 then Show all; tier names on the buttons; a blunt line on a 0-pick night;
        the tonight record names its tier so it reconciles with the banner's all-leans count. */
     /* Mitch 27 Dec: "All" = every price in one list, highest est. % first, and the default. The choice is saved as nba_price, so a Short saved in nba_band before All existed does not override it. */
-    var T={X:L.slice().sort(bandSort),S:by('S'),M:by('M'),L:by('L')},cur=T[LBAND]?LBAND:'X',list=T[cur],CN=cur==='X'?'':bandMeta(cur)[1]+' ';
+    var T={X:L.slice().sort(bandSort),S:by('S'),M:by('M'),L:by('L')},cur=T[LBAND]&&!VIEW.foc?LBAND:'X',list=T[cur],CN=VIEW.foc?'HR80 or MM90 ':cur==='X'?'':bandMeta(cur)[1]+' ';
     var np=G.reduce(function(a,g){return a+g.picks.length},0),sp=splitOn(),
       left=function(l){return l.filter(function(x){return !(sp&&hasTipped(x.g))&&!isBl(x.b.p)})},live=left(list),
       blk=list.filter(function(x){return isBl(x.b.p)&&!(sp&&hasTipped(x.g))}),
@@ -2309,10 +2327,10 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     var ti=BANDX.indexOf(cur),tf=GLIDE===null?ti:GLIDE,seg='<div class="tseg gl" role="group" aria-label="Lean price"><i class="tgl" style="--i:'+tf+'" aria-hidden="true"></i>'+LEANBANDS.map(function(B){var t=B[0],n=left(T[t]).length;
       return '<button type="button" class="tab" data-band="'+t+'" aria-pressed="'+(cur===t)+'" aria-label="'+B[1]+', '+B[2]+', '+n+(sp?' leans still to tip':' leans')+'"><span class="tnm"><b>'+B[1]+'</b> '+n+'</span><span class="tsh">'+B[2]+'</span></button>'}).join('')+'</div>';
     var nlt=nLeans();
-    var h=(np?'':'<p class="nob1"><b>No picks: staking is off.</b> '+nlt+' lean'+(nlt===1?'':'s')+', tracked at 0u</p>')+
+    var h=(np?'':VIEW.foc?'<p class="nob1">'+nlt+' HR80 and MM90 lean'+(nlt===1?'':'s')+', tracked at 0u</p>':'<p class="nob1"><b>No picks: staking is off.</b> '+nlt+' lean'+(nlt===1?'':'s')+', tracked at 0u</p>')+
       (VIEW.hs.length?'<p class="nob1 hsn">Hiding '+VIEW.hs.map(function(x){return STW[x]||x}).join(', ')+' leans \u00b7 <button type="button" class="slk" data-opset>Change</button></p>':'')+
       '<div class="lhd"><h2>Leans</h2>'+frow()+'</div>'+
-      (sp?'<p class="ntip">Next tip <b>'+esc(NEXTTIP)+'</b> \u00b7 '+(ng?G.filter(hasTipped).length+' of '+Math.max(G.length,(todaySched()||[]).length)+' games started':'leans for it aren\u2019t posted yet')+'</p>':'')+seg+'<p class="bsub bhd">'+bandHead(cur)+'</p>'+
+      (sp?'<p class="ntip">Next tip <b>'+esc(NEXTTIP)+'</b> \u00b7 '+(ng?G.filter(hasTipped).length+' of '+Math.max(G.length,(todaySched()||[]).length)+' games started':'leans for it aren\u2019t posted yet')+'</p>':'')+(VIEW.foc?'':seg)+'<p class="bsub bhd">'+bandHead(cur)+'</p>'+
       (live.length?'<div class="pls">'+(VIEW.c||!VIEW.l5?'':ringKey(list.map(function(x){return x.b})))+shown.map(blRow).join('')+'</div>'+
         (live.length>LCAP?'<button type="button" class="cmore" id="lAll" aria-expanded="'+LALLV+'">'+(LALLV?'Show top '+LCAP:'Show all '+live.length+' '+CN+'leans'+(sp?' still to tip':''))+'</button>':'')
         :'<div class="none">'+(blk.length?'Every '+CN+'lean '+(gone.length?'still to tip':'here')+' is blacklisted.':gone.length?'Every '+CN+'lean posted so far has started.':nf?'No '+CN+'leans match these filters.':'No '+CN+'leans tonight.')+'</div>')+
@@ -2320,7 +2338,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
       (gone.length?'<details class="lf stf" id="stLeans"'+(STOPEN?' open':'')+'><summary><span><b>Started ('+gone.length+')</b>'+sofar(gone)+'</span></summary><div class="pls">'+gone.map(blRow).join('')+'</div></details>':'')+
       '<p class="bsub wyk"><b class="wup">\u25B2</b> its reason is beating break-even over 30+ results</p><button type="button" class="cdl-go" id="codesGo">What the codes mean</button>';
     box.innerHTML=h;box.hidden=false;fitWatch(box);
-    if(tf!==ti){var pl=box.querySelector('.tgl');pl.getBoundingClientRect();pl.style.setProperty('--i',ti)}GLIDE=null;   /* the list is already the new one; only the pill moves */
+    if(tf!==ti&&!VIEW.foc){var pl=box.querySelector('.tgl');pl.getBoundingClientRect();pl.style.setProperty('--i',ti)}GLIDE=null;   /* the list is already the new one; only the pill moves */
     Array.prototype.forEach.call(box.querySelectorAll('[data-band]'),function(b){b.onclick=function(){GLIDE=BANDX.indexOf(LBAND);LBAND=b.getAttribute('data-band');LALLV=false;try{localStorage.setItem('nba_price',LBAND)}catch(e){}bestLeans();var nb=$('best').querySelector('[data-band="'+LBAND+'"]');if(nb)nb.focus()}});
     var bd=$('blLeans');if(bd)bd.addEventListener('toggle',function(){if(+this.open!==VIEW.blo){VIEW.blo=+this.open;viewSave()}});
     var sl=$('stLeans');if(sl)sl.addEventListener('toggle',function(){STOPEN=this.open});
@@ -2333,7 +2351,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   function bestLeans(){
     var box=$('best');if(!box) return;
     var TL=[];G.forEach(function(g){g.leans.forEach(function(b){if(b.tier&&b.f.indexOf('OUTLIFT')<0)TL.push({g:g,b:b,h:hitP(b)||0})})});
-    if(TL.length){coreLeans(box,TL);return}
+    if(TL.length||(VIEW.foc&&G.some(function(g){return g.lA.length}))){coreLeans(box,TL);return}
     var np=G.reduce(function(a,g){return a+g.picks.length},0),L=[];
     G.forEach(function(g){g.leans.forEach(function(b){var h=hitP(b);if(h!==null&&b.f.indexOf('OUTLIFT')<0)L.push({g:g,b:b,h:h})})});
     if(np||sel!=='ALL'||!L.length){box.hidden=true;box.innerHTML='';return}
@@ -2365,7 +2383,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     var ok=t.filter(function(x){return LUP.teams[x]&&LUP.teams[x].confirmed===true});return ok.length===2?'Lineups in':ok.length===1?ok[0]+' lineup in':''}
   /* key players out: each team's top three when the leans were posted, plus late scratches who have a lean; minus anyone ruled back in */
   function keyOuts(g){var o=[],t=String(g.id).split('@');t.forEach(function(x){top3Out(g,x,null).forEach(function(n){if(o.indexOf(n)<0)o.push(n)})});
-    g.picks.concat(g.leans).forEach(function(b){if(scrOf(g,b.p)&&o.indexOf(b.p)<0)o.push(b.p)});
+    allB(g).forEach(function(b){if(scrOf(g,b.p)&&o.indexOf(b.p)<0)o.push(b.p)});
     var back=(RETS[g.id]||[]).map(function(r){return r.player});o=o.filter(function(n){return back.indexOf(n)<0});
     var ln=o.map(function(n){return String(n).trim().split(/\s+/).slice(1).join(' ')||n});
     return ln.map(function(x,i){return ln.indexOf(x)===ln.lastIndexOf(x)?x:shortName(o[i])})}
@@ -2493,7 +2511,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
       D.date=melOf(new Date()).wd+' '+(+pp[2])+' '+mo[+pp[1]-1]+' '+pp[0];D.cleared=true;data={games:[],totals:[]};
     }
     (Array.isArray(data.games)?data.games:[]).forEach(function(g){var e=g&&typeof g.engine==='string'&&g.engine?g.engine:'';if(e)D.engines[e]=(D.engines[e]||0)+1});
-    G=[];(Array.isArray(data.games)?data.games:[]).forEach(function(g){try{var n=normGame(g);if(n)G.push(n)}catch(e){}});
+    G=[];(Array.isArray(data.games)?data.games:[]).forEach(function(g){try{var n=normGame(g);if(n)G.push(n)}catch(e){}});focG();
     T=[];(Array.isArray(data.totals)?data.totals:[]).forEach(function(t){try{var n=normTotal(t);if(n)T.push(n)}catch(e){}});
     var all=G.reduce(function(a,g){return a.concat(g.picks)},[]);
     var avg=all.length?(all.reduce(function(a,p){return a+Number(p.e)},0)/all.length).toFixed(1):'0.0';
@@ -2507,7 +2525,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     runStatus();
     var gtxt=G.length+(todaySched()&&slateIso()===melNow().iso?'/'+Math.max(todaySched().length,G.length):'');
     /* 0-pick day (critique 20 Nov): one line instead of three tiles of zeros, so tonight's best leans sit higher. */
-    $('stats').className='stats';$('stats').hidden=!all.length;   /* 0 picks: the status line already says it */
+    $('stats').className='stats nofoc';$('stats').hidden=!all.length;   /* 0 picks: the status line already says it */
     $('stats').innerHTML=all.length?tile(all.length,'picks','Picks that cleared every gate today')+
       tile((avg>=0?'+':'')+esc(avg)+'pp','avg edge','Model hit % minus the price\'s implied %, averaged')+
       tile(gtxt,'games','Games analysed so far, of today\'s games')
@@ -2542,7 +2560,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
        counted back from the latest settled day across the picks and all 0u tiers. Season totals, direction tags and
        verdict progress bars stay in each section's own breakdown (tap a row). Display only. */
     var rows=[],L=typeof LALL!=='undefined'&&LALL?LALL:(LEANS||[]),end=null;
-    [ROWS||[],L].forEach(function(a){var d=CORE.asOfDate(a);if(d&&(end===null||d>end))end=d});
+    [ROWS||[],LRAW||L].forEach(function(a){var d=CORE.asOfDate(a);if(d&&(end===null||d>end))end=d});
     function win(a,days){var rg=end?CORE.windowRange(end,days):null;return rg?a.filter(function(r){return r.date>=rg.from&&r.date<=rg.to}):[]}
     function line(lab,a){return '<div class="w"><i>'+lab+'</i><span>'+(a.n?a.w+'-'+a.l+' · '+pct(a.hit)+(a.impl!=null?' v '+pct(a.impl):'')+' · <span class="'+(a.u>=0?'pos':'neg')+'">'+u(a.u)+'</span>':'none settled')+'</span></div>'}
     /* Critique 27 Nov: one line when both windows hold the same bets (a tier under 3 days old), one muted line when neither has any. */
@@ -2552,23 +2570,24 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     /* Mitch 24 Nov: "an all scorecard, then have it broken down ... leans above the picks, because they just simply happen
        more often". All = picks plus every 0u item: hits only (no break-even, pp or ROI). Rolling 3 days = the last 3 slate
        days with results, pooled. */
-    var allR=(ROWS||[]).concat(L).filter(function(r){return r.result==='W'||r.result==='L'});
+    var allR=(VIEW.foc?[]:ROWS||[]).concat(L).filter(function(r){return r.result==='W'||r.result==='L'});
     if(allR.length){
       var ds=[];allR.forEach(function(r){if(ds.indexOf(r.date)<0)ds.push(r.date)});ds.sort().reverse();
       var d0=ds[0],d3=ds.slice(0,3);
       function hx(a){var w=a.filter(function(r){return r.result==='W'}).length;return w+'-'+(a.length-w)+' \u00B7 '+(a.length?Math.round(100*w/a.length):0)+'%'}
       var t0=allR.filter(function(r){return r.date===d0}),t3=allR.filter(function(r){return d3.indexOf(r.date)>=0});
       REC3=hx(t3);rec3Render();
-      rows.push({k:'',all:1,t:'All picks and leans',h:'<div class="w ba"><i>'+esc(fdate(d0))+'</i><span>'+hx(t0)+'</span></div><div class="w ba"><i>Last 3 slate days</i><span>'+hx(t3)+'</span></div>'});
+      rows.push({k:'',all:1,t:VIEW.foc?'HR80 and MM90':'All picks and leans',h:'<div class="w ba"><i>'+esc(fdate(d0))+'</i><span>'+hx(t0)+'</span></div><div class="w ba"><i>Last 3 slate days</i><span>'+hx(t3)+'</span></div>'});
     }
-    function tier(k,label,arr){if(!arr) return;var a3=leanSum(win(arr,3)),a7=leanSum(win(arr,7));add(k,label,a3,a7)}
-    if(L&&L.length) tier('','All leans (0u)',L);
-    if(ROWS) add('rec','Picks (staked)',pk(win(ROWS,3)),pk(win(ROWS,7)));
+    function tier(k,label,arr){if(!arr||(VIEW.foc&&k&&k!=='hrSec'&&k!=='mmSec')) return;var a3=leanSum(win(arr,3)),a7=leanSum(win(arr,7));add(k,label,a3,a7)}
+    if(L&&L.length) tier('',VIEW.foc?'Both types (0u)':'All leans (0u)',L);
+    if(VIEW.foc){}
+    else if(ROWS) add('rec','Picks (staked)',pk(win(ROWS,3)),pk(win(ROWS,7)));
     else if(CSVFAIL) rows.push({k:'rec',t:'Picks',h:'<div class="m">The Google Sheet could not be read, so the picks record is missing.</div>'});
     rows.push({hd:'Leans by type, all 0u'});
     /* v3.54 (Mitch 25 Dec, Fable review): hit v break-even everywhere a tier is judged; A must reach break-even. */
     var tr=['A','B','C'].map(function(t){var x=tierBe(t);return x?'<div class="w"><i>Tier '+t+'</i><span>'+x.n+' settled · '+pct(x.hit)+' v '+pct(x.be)+'</span></div>':''}).join('');
-    if(tr) rows.push({k:'',t:'Tiers, 30 days',h:tr+'<div class="m">Second number = the hit rate the prices need. Tier A must reach it.</div>'});
+    if(tr&&!VIEW.foc) rows.push({k:'',t:'Tiers, 30 days',h:tr+'<div class="m">Second number = the hit rate the prices need. Tier A must reach it.</div>'});
     tier('leansSec','Plain leans',LEANS);
     tier('hrSec','HR80',typeof HRS!=='undefined'?HRS:null);
     tier('mmSec','MM90',typeof MMS!=='undefined'?MMS:null);
@@ -2645,7 +2664,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
       cls='';msg='<b>No games were analysed today.</b> '+ts.length+' game'+(ts.length===1?' was':'s were')+' on, so a slate run may have had a problem.';
     } else {
       var R=resTally(offRes),RE=resTally();cls='info done';
-      var lead=np?ng+' game'+(ng===1?'':'s')+' analysed, '+np+' pick'+(np===1?'':'s')+'.':'No picks: staking is off. '+nl+' lean'+(nl===1?'':'s')+' from '+ng+' game'+(ng===1?'':'s')+', tracked at 0u.';
+      var lead=np?ng+' game'+(ng===1?'':'s')+' analysed, '+np+' pick'+(np===1?'':'s')+'.':(VIEW.foc?'':'No picks: staking is off. ')+nl+(VIEW.foc?' HR80 and MM90':'')+' lean'+(nl===1?'':'s')+' from '+ng+' game'+(ng===1?'':'s')+', tracked at 0u.';
       if(R.n&&R.done===R.n){msg='<b>Tonight\'s results are in.</b> '+lead+(np?' Picks '+R.pw+'-'+R.pl+'.':'')}
       else if(R.done){cls='info live';msg='<b>Results coming in.</b> '+lead+' '+R.done+' of '+R.n+' settled so far.'}
       else if(RE.done){cls='info live';msg='<b>Early results are showing.</b> '+lead+' '+RE.done+' of '+RE.n+' in. They\'re confirmed around '+hm(RUNS.resolve+3)+'.'}
@@ -2716,7 +2735,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     loadAbs();loadScr();loadLup();loadEarly();loadNews();
     loadSlate();loadSheet();
     /* the leans tab is only worth re-reading when it is missing or once tonight's results are due */
-    if(DST.leans!=='ok'||(melNow().min>=RUNS.resolve&&resTally(offRes).done<resTally(offRes).n))loadLeans();
+    if(DST.leans!=='ok'||(melNow().min>=RUNS.resolve&&G.some(function(g){return allB(g).some(function(b){return b.f.indexOf('OUTLIFT')<0&&!offRes(b)})})))loadLeans();
   }
   function loadSlate(){
     return getx('data.json?v='+Date.now()).then(function(j){if(!j||typeof j!=='object'||Array.isArray(j))throw new Error('bad data');return j}).then(function(j){
@@ -2836,14 +2855,18 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     fetch('autopsy.json?v='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()})
       .then(function(j){AUT=j&&j.date?j:null;renderAut()}).catch(function(){});
   }
-  function autOld(s){var i=D&&slateIso();return i&&s&&s<i&&(ROWS||[]).concat((typeof LALL!=='undefined'&&LALL)||LEANS||[]).some(function(r){return r.date===i&&(r.result==='W'||r.result==='L')})?' (tonight\u2019s not in yet)':''}
+  function autOld(s){var i=D&&slateIso();return i&&s&&s<i&&(ROWS||[]).concat(LRAW||[]).some(function(r){return r.date===i&&(r.result==='W'||r.result==='L')})?' (tonight\u2019s not in yet)':''}
   function autDate(s){var d=new Date(s+'T12:00:00');return isNaN(d)?s:d.toLocaleDateString('en-AU',{weekday:'short',day:'numeric',month:'short'})}
   var AUT_TAG={'MIN-BLOWOUT':'Sat in a blowout','MIN-FOULS':'Foul trouble','MIN-INJURY':'Injury (probable)','MIN-COACH':'Minutes cut',
     'ROLE-RETURN':'Teammate back','USAGE-SHIFT':'Teammate took the shots','SHOOTING-COLD':'Cold shooting','PACE-SLOW':'Slow game',
     'NEAR-MISS':'Near miss','NO-CLEAR-CAUSE':'No clear cause','DID-ITS-JOB':'Did its job'};
   function renderAut(){
     var box=$('autopsySec');if(!box||!AUT) return;
-    var a=AUT,h='<details class="fold" id="autFold"'+(AUT_OPEN||location.hash==='#autopsySec'?' open':'')+'><summary><span>Lean autopsy <span class="meta">'+
+    var a=AUT;
+    if(VIEW.foc){if(!LRAW){box.innerHTML='';renderWait();return}
+      var dl=LALL.filter(function(r){return r.date===a.date}),ix={};dl.forEach(function(r){ix[rkey(r.player,r.stat,r.alt)]=1});
+      a={date:a.date,record:{all:dl.filter(function(r){return r.result==='W'}).length+'-'+dl.filter(function(r){return r.result==='L'}).length},misses:a.misses.filter(function(m){return ix[rkey(m.player,m.stat,m.alt)]}),foc:true}}
+    var h='<details class="fold" id="autFold"'+(AUT_OPEN||location.hash==='#autopsySec'?' open':'')+'><summary><span>Lean autopsy <span class="meta">'+
       esc(autDate(a.date))+autOld(a.date)+' · '+esc(a.record.all)+' · why they missed</span></span></summary><div class="aut">';
     if(a.headline&&a.headline.length) h+='<p class="aut-h">'+a.headline.map(esc).join('<br>')+'</p>';
     if(a.misses.length){
@@ -2856,7 +2879,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     } else h+='<p class="none">No misses.</p>';
     if(a.adds&&a.adds.length) h+='<h3>What it adds</h3><ul class="aut-l">'+a.adds.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>';
     if(a.hits_note&&a.hits_note.length) h+='<h3>Hits worth noting</h3><ul class="aut-l">'+a.hits_note.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>';
-    var pre=(a.conditions||[]).filter(function(c){return !c.post&&c.status!=='watching'}).sort(function(x,y){return Math.abs(y.gap||0)-Math.abs(x.gap||0)});
+    if(!a.foc){var pre=(a.conditions||[]).filter(function(c){return !c.post&&c.status!=='watching'}).sort(function(x,y){return Math.abs(y.gap||0)-Math.abs(x.gap||0)});
     var post=(a.conditions||[]).filter(function(c){return c.post&&c.status!=='watching'});
     function ct(rows){return '<div class="ts"><table style="min-width:0"><thead><tr><th></th><th>With</th><th>Without</th><th>Gap</th><th>Status</th></tr></thead><tbody>'+
       rows.map(function(c){return '<tr><td>'+esc(c.name.replace('[post] ','').replace(/>=/g,'≥').replace(/<=/g,'≤'))+' <span class="mu">'+c.n+' / '+c.tg+' tg</span></td><td>'+c.hit.toFixed(0)+'%</td><td>'+
@@ -2866,7 +2889,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
       '<p class="aut-n">Hit rate with vs without each condition. Gap shows what the condition does to the hit rate. Reliable means 30+ team-games, a gap of 10pp or more and a confidence interval clear of zero. Tracking only: rules change only when you decide.</p>';
     h+=pre.length?'<p class="aut-s">Known before tip</p>'+ct(pre):'';
     h+=post.length?'<p class="aut-s">Only known after the game</p>'+ct(post):'';
-    if(a.causes&&a.causes.length) h+='<p class="aut-s">Main reason for each miss so far</p><div class="aut-cs">'+a.causes.map(function(c){return '<span class="chip">'+esc(AUT_TAG[c[0]]||c[0])+' '+c[1]+'</span>'}).join(' ')+'</div>';
+    if(a.causes&&a.causes.length) h+='<p class="aut-s">Main reason for each miss so far</p><div class="aut-cs">'+a.causes.map(function(c){return '<span class="chip">'+esc(AUT_TAG[c[0]]||c[0])+' '+c[1]+'</span>'}).join(' ')+'</div>'}
     box.innerHTML=h+'</div></details>';
     var f=$('autFold');if(f) f.addEventListener('toggle',function(){AUT_OPEN=f.open});
     if(location.hash==='#autopsySec'&&f){$('moreRec').open=true;f.scrollIntoView({block:'start'})}
@@ -3037,7 +3060,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
      Source: the Sheet's `leans` tab, written only by tools/nba_leans_io.py in the resolve task.
      Never mixed into the record, units or hit rate above. Notional 1u at the lean's Pointsbet price. */
   var LEAN_URL="https://docs.google.com/spreadsheets/d/e/2PACX-1vRk37gFqBJkXc1gzISmNg3mHtoYKWgw1976R-8Pe3Imo66e5r09-2aC5M5jvHBjlAbqpzATPX4HCaRL/pub?gid=517300811&single=true&output=csv";
-  var LALL=null,LEANS=null,LEANFAIL=false,LEAN_OPEN=false,LEAN_N=30;
+  var LRAW=null,LALL=null,LEANS=null,LEANFAIL=false,LEAN_OPEN=false,LEAN_N=30;
   function leanSum(rows){
     var s={w:0,l:0,v:0,p:0,u:0,imp:0};
     rows.forEach(function(r){if(r.result==='W'){s.w++;s.u+=r.odds-1;s.imp+=1/r.odds}else if(r.result==='L'){s.l++;s.u-=1;s.imp+=1/r.odds}else if(r.result==='VOID')s.v++;else if(r.result==='PUSH')s.p++});
@@ -3086,7 +3109,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
       all.gap<0?'<b>Not confirmed: '+all.hit.toFixed(1)+'% over '+all.n+', the prices need '+all.impl.toFixed(1)+'%.</b> ':
       (all.hit>=80?(ntg>=30?'<b>CONFIRM: 80%+ over '+all.n+'. Mitch decides on staking.</b> ':'<b>80%+ but only '+ntg+' of 30 team-games: keep collecting.</b> '):'<b>Between 76% and 80% over '+all.n+': keep collecting.</b> '));
     box.innerHTML=head+tbl(row('7d',leanSum(win(7)))+row('Since 21 Nov',all)+oldRow)+
-      '<p class="cap">'+verdict+'Best-priced rung at $1.20-1.29 (best of Pointsbet, Ladbrokes and Sportsbet from 22 Nov; Pointsbet only before) where every game of the matchup-adjusted sample (8+ games) cleared the line, line at most 70% of the average. Break-even at $1.25 is 80%. ROI is shown, not judged. Units are notional, flat 1u; nothing is staked. '+note+' As of '+fdate(asOf)+(all.v?' · '+all.v+' void':'')+(pend?' · '+pend+' pending':'')+'.</p></details>';
+      '<p class="cap">'+verdict+'Best-priced rung at $1.20-1.29 (best of Pointsbet, Ladbrokes and Sportsbet from 22 Nov; Pointsbet only before) where every game of the matchup-adjusted sample (8+ games) cleared the line, line at most 70% of the average. Break-even at $1.25 is 80%. ROI is shown, not judged. Units are notional, flat 1u; nothing is staked. '+(VIEW.foc?'':note)+' As of '+fdate(asOf)+(all.v?' · '+all.v+' void':'')+(pend?' · '+pend+' pending':'')+'.</p></details>';
     bindHr();
   }
   function bindHr(){var f=$('hrFold');if(f)f.addEventListener('toggle',function(){HR_OPEN=this.open})}
@@ -3120,7 +3143,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
       (ntg<120?'<b>Unclear at 60, extended to 120: '+ntg+' of 120 team-games (gap '+sg(all.gap,1)+'pp, 80% CI floor '+sg(lo80,1)+'pp).</b> ':
       '<b>Still unclear at '+ntg+' team-games (gap '+sg(all.gap,1)+'pp, 80% CI floor '+sg(lo80,1)+'pp): Mitch decides.</b> ')));
     box.innerHTML=head+'<div class="ts"><table style="min-width:0"><thead><tr><th></th><th>n</th><th>W-L</th><th>Hit</th><th>Break-even</th><th>Gap</th><th>Units</th></tr></thead><tbody>'+
-      row('7d',leanSum(win(7)))+row('Since 22 Nov',all)+byStat(MMS,'By stat (tier)')+byStat(MMA||[],'Also met MM90 (recorded in HR80 / PIN / leans, not here)')+'</tbody></table></div>'+
+      row('7d',leanSum(win(7)))+row('Since 22 Nov',all)+byStat(MMS,'By stat (tier)')+byStat(MMA||[],VIEW.foc?'Also met MM90 (counted in HR80, not here)':'Also met MM90 (recorded in HR80 / PIN / leans, not here)')+'</tbody></table></div>'+
       '<p class="cap">'+verdict+'By-stat rows are display only; the verdict is on the whole tier. The also-met rows are rungs another tier already holds; they count in that tier’s record, never in MM90’s. Best price across Pointsbet, Ladbrokes and Sportsbet at $1.20-1.29 where the minutes model puts P(over) at 90% or more. Break-even is the mean 1 ÷ odds. CONFIRM needs 60+ team-games, hit at or above break-even and the 80% CI floor of the gap above −2pp; REJECT is 3pp+ under break-even at 60 team-games; anything in between is judged again at 120. Units are notional, flat 1u; nothing is staked. As of '+fdate(asOf)+(all.v?' · '+all.v+' void':'')+(pend?' · '+pend+' pending':'')+'.</p></details>';
     bindMm();
   }
@@ -3219,7 +3242,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
       return '<li><span class="cbp"><b>'+esc(l.p||'')+'</b> '+cbAlt(l.alt)+' '+esc(STW[l.s]||String(l.s||'').toLowerCase())+
         (x?'<small>'+esc(l.game||'')+(l.tip?' \u00b7 '+esc(l.tip):'')+'</small>':'')+'</span><span class="cbo">'+(isFinite(+l.o)?'$'+(+l.o).toFixed(2):'')+mk+'</span></li>'}).join('');
     return '<ol class="cbl">'+legs+'</ol><div class="cbf"><span>Combined</span><b>'+cbPrice(t)+'</b></div>'}
-  function cbGame(g){if(!cbToday()||!CB.sgm)return '';var t=CB.sgm[g.id];if(!t)return '';
+  function cbGame(g){if(VIEW.foc||!cbToday()||!CB.sgm)return '';var t=CB.sgm[g.id];if(!t)return '';
     return '<div class="cbk"><div class="cbh"><span><b>Best 3</b> same game \u00b7 0u, tracked only</span>'+cbState(t)+'</div>'+cbTicket(t,false)+'</div>'}
   function cbRender(){
     var bx=$('cbX');if(bx){var t=cbToday()?CB.xgame:null;
@@ -3354,14 +3377,17 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     bindLs();
   }
   function bindLs(){var f=$('lsFold');if(f)f.addEventListener('toggle',function(){LS_OPEN=this.open})}
+  function leanSplit(){LEANS=VIEW.foc?LRAW.filter(function(r){return focK(r.kind)}):LRAW;
+      LALL=LEANS.slice();
+      HRS=LEANS.filter(function(r){return r.hr});HR85S=LEANS.filter(function(r){return r.hr85});PINS=LEANS.filter(function(r){return r.pin});MMS=LEANS.filter(function(r){return r.mm&&!r.ls});MMA=LEANS.filter(function(r){return r.mma&&!r.mm&&!r.ls});OLS=LEANS.filter(function(r){return r.ol});LSS=LEANS.filter(function(r){return r.ls});L5S=LEANS.filter(function(r){return r.l5&&!r.ls});FOS=LEANS.filter(function(r){return r.fo&&!r.l5&&!r.mm&&!r.hr&&!r.ls});WTS=LEANS.filter(function(r){return r.wt&&!r.fo&&!r.l5&&!r.mm&&!r.hr&&!r.ls});LEANS=LEANS.filter(function(r){return !r.hr&&!r.hr85&&!r.pin&&!r.mm&&!r.l5&&!r.fo&&!r.wt&&!r.ol&&!r.ls});}
+  function leanDraw(){renderHr();renderPin();renderMm();renderL5();renderFo();renderWt();renderOl();renderLs();renderLeans();renderBoard();renderCharts();renderCard()}
   function loadLeans(){
     return getx(LEAN_URL,'text').then(function(t){
       if(/^\s*</.test(t))throw 0;
       var objs=CORE.parseCSV(t);if(objs.length&&!('lean_id' in objs[0]))throw 0;
-      LEANS=objs.filter(function(o){return String(o.lean_id||'').trim()&&/^\d{4}-\d{2}-\d{2}$/.test(String(o.date||'').trim())}).map(function(o){
+      LRAW=objs.filter(function(o){return String(o.lean_id||'').trim()&&/^\d{4}-\d{2}-\d{2}$/.test(String(o.date||'').trim())}).map(function(o){
         return {kind:kindOf(String(o.flags||'').split(/\s+/)),tier:(String(o.flags||'').match(/(^|\s)TIER-([ABC])(\s|$)/)||[])[2]||'',id:String(o.lean_id||'').trim(),date:String(o.date).trim(),game:String(o.game||'').trim(),player:String(o.player||''),stat:String(o.stat||'').trim().toUpperCase(),alt:numOrNull(o.alt),actual:String(o.actual||'').trim(),odds:numOrNull(o.odds),result:String(o.result||'').trim().toUpperCase(),team:String(o.team||'').trim(),hr:/(^|\s)HR80(\s|$)/.test(String(o.flags||'')),hr85:/(^|\s)HR85(\s|$)/.test(String(o.flags||'')),pin:/(^|\s)PIN(\s|$)/.test(String(o.flags||'')),mm:/(^|\s)MM90(\s|$)/.test(String(o.flags||'')),mma:/(^|\s)MM90-ALSO(\s|$)/.test(String(o.flags||'')),l5:/(^|\s)L5P(\s|$)/.test(String(o.flags||'')),fo:/(^|\s)FO(\s|$)/.test(String(o.flags||'')),wt:/(^|\s)WIN(\s|$)/.test(String(o.flags||'')),wid:(String(o.flags||'').match(/(^|\s)WIN:(\S+)/)||[])[2]||'',ol:/(^|\s)OUTLIFT(\s|$)/.test(String(o.flags||'')),ls:/(^|\s)LSR(\s|$)/.test(String(o.flags||'')),av:/(^|\s)AVOID(\s|$)/.test(String(o.flags||'')),lk:(String(o.flags||'').match(/(^|\s)LSR-([A-Z0-9]+)/)||[])[2]||''}}).filter(function(r){return r.odds!==null&&r.odds>1});
-      LALL=LEANS.slice();
-      HRS=LEANS.filter(function(r){return r.hr});HR85S=LEANS.filter(function(r){return r.hr85});PINS=LEANS.filter(function(r){return r.pin});MMS=LEANS.filter(function(r){return r.mm&&!r.ls});MMA=LEANS.filter(function(r){return r.mma&&!r.mm&&!r.ls});OLS=LEANS.filter(function(r){return r.ol});LSS=LEANS.filter(function(r){return r.ls});L5S=LEANS.filter(function(r){return r.l5&&!r.ls});FOS=LEANS.filter(function(r){return r.fo&&!r.l5&&!r.mm&&!r.hr&&!r.ls});WTS=LEANS.filter(function(r){return r.wt&&!r.fo&&!r.l5&&!r.mm&&!r.hr&&!r.ls});LEANS=LEANS.filter(function(r){return !r.hr&&!r.hr85&&!r.pin&&!r.mm&&!r.l5&&!r.fo&&!r.wt&&!r.ol&&!r.ls});
+      leanSplit();
     }).then(function(){
       LEANFAIL=false;DST.leans='ok';DST.sat=Date.now();delete DST.draw.leans;renderHr();renderPin();renderMm();renderL5();renderFo();renderWt();renderOl();renderLs();
       dsSet('leans','ok');renderLeans();renderBoard();renderCharts();if(D){games();runStatus()}if(AUT)renderAut();
@@ -3478,7 +3504,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   /* Mitch 23 Nov: tap the ring to cycle a call on a pick or a lean: taken -> passed -> no call. The ring itself never
      changes; a bar down the left and a Taken / Passed pill show the call. Same choices tab as Took it / Pass. */
   function lidFor(g,p){
-    var iso=slateIso(),L=typeof LALL!=='undefined'&&LALL?LALL:null;if(!L||!iso)return null;var k=rkey(p.p,p.s,p.alt),id=null;
+    var iso=slateIso(),L=LRAW;if(!L||!iso)return null;var k=rkey(p.p,p.s,p.alt),id=null;
     L.forEach(function(r){if(r.date===iso&&r.game===g.id&&rkey(r.player,r.stat,r.alt)===k&&r.id)id=r.id});
     return id;
   }
@@ -3615,13 +3641,14 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   function tierRows(){return [['leansSec','Plain leans',typeof LEANS!=='undefined'?LEANS:null],['hrSec','HR80',typeof HRS!=='undefined'?HRS:null],
     ['mmSec','MM90',typeof MMS!=='undefined'?MMS:null],['l5Sec','L5P',typeof L5S!=='undefined'?L5S:null],['foSec','FO',typeof FOS!=='undefined'?FOS:null],
     ['wtSec','WIN',typeof WTS!=='undefined'?WTS:null],['pinSec','PIN',typeof PINS!=='undefined'?PINS:null],['lsSec','Late-scratch re-run',typeof LSS!=='undefined'?LSS:null],
-    ['olSec','OUTLIFT',typeof OLS!=='undefined'?OLS:null]]}
+    ['olSec','OUTLIFT',typeof OLS!=='undefined'?OLS:null]].filter(function(x){return !VIEW.foc||x[0]==='hrSec'||x[0]==='mmSec'})}
   function showTier(id,tog){var on=tog&&TCUR===id?null:id;TCUR=on;
     Array.prototype.forEach.call(document.querySelectorAll('#tierDet>[data-tsec]'),function(x){x.hidden=x.id!==on;var f=x.querySelector('details.fold');if(f&&x.id===on)f.open=true});
     Array.prototype.forEach.call(document.querySelectorAll('#tierCard [data-tc]'),function(b){b.setAttribute('aria-expanded',String(b.getAttribute('data-tc')===on))})}
   function renderCard(){
     var box=$('tierCard');if(!box)return;
     var rs=tierRows().filter(function(r){return r[2]&&$(r[0])&&$(r[0]).innerHTML});
+    if(VIEW.foc&&TCUR&&TCUR!=='hrSec'&&TCUR!=='mmSec')showTier(null);
     if(!rs.length){box.innerHTML='<h3 class="rgh">Tiers on test</h3>'+(LEANFAIL?'<p class="none">The Sheet could not be read, so tier records are missing.</p>':'<p class="load">Loading\u2026</p>');return}
     box.innerHTML='<h3 class="rgh">Tiers on test</h3><p class="cap tcap">All tracked at 0u. Tap a tier for its full breakdown.</p><div class="tcl">'+rs.map(function(r){
       var s=leanSum(r[2]),cp=$(r[0]).querySelector('.cap'),cb=cp&&cp.querySelector('b'),v=cb?cb.textContent.replace(/\s+$/,''):'';
@@ -3644,13 +3671,13 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
      Filter, what the codes mean, back to top. Replaces the old floating "Back to best leans" button (its logic stays
      on #jb, which the Back item clicks). Display only. */
   var TCOUNT={X:0,S:0,M:0,L:0},NEXTTIP='',SHRET=null,FABRAF=0;
-  function fabSync(){var f=$('fab'),b=$('best');if(!f)return;var sg=b&&!b.hidden&&b.querySelector('.tseg'),jb=$('jb');
+  function fabSync(){var f=$('fab'),b=$('best');if(!f)return;var sg=b&&!b.hidden&&b.querySelector(VIEW.foc?'.lhd':'.tseg'),jb=$('jb');
     var on=curTab()==='tonight'&&!!sg&&(sg.getBoundingClientRect().bottom<0||(jb&&!jb.hidden));
     if(!on&&!f.hidden)fabClose(false);f.hidden=!on}
   window.addEventListener('scroll',function(){if(FABRAF)return;FABRAF=requestAnimationFrame(function(){FABRAF=0;fabSync()})},{passive:true});
   function fabOpen(){var m=$('fabM'),f=$('fab');if(!m||!f)return;var jb=$('jb'),back=jb&&!jb.hidden,nf=fCount();
-    m.innerHTML='<div class="fmt" role="group" aria-label="Lean price">'+LEANBANDS.map(function(B){var t=B[0];
-        return '<button type="button" data-ft="'+t+'" aria-pressed="'+(LBAND===t)+'" aria-label="'+B[1]+', '+B[2]+', '+TCOUNT[t]+' leans"><b>'+B[1]+'</b><small>'+TCOUNT[t]+'</small></button>'}).join('')+'</div>'+
+    m.innerHTML=(VIEW.foc?'':'<div class="fmt" role="group" aria-label="Lean price">'+LEANBANDS.map(function(B){var t=B[0];
+        return '<button type="button" data-ft="'+t+'" aria-pressed="'+(LBAND===t)+'" aria-label="'+B[1]+', '+B[2]+', '+TCOUNT[t]+' leans"><b>'+B[1]+'</b><small>'+TCOUNT[t]+'</small></button>'}).join('')+'</div>')+
       '<button type="button" class="fmi" data-fa="filter">Filter'+(nf?' <b class="fmn">'+nf+'</b>':'')+'<small>Game, stat, lean type, Only \ud83d\udd25</small></button>'+
       '<button type="button" class="fmi" data-fa="codes">What the codes mean<small>Opens over this page</small></button>'+
       '<button type="button" class="fmi" data-fa="top">'+(back?'Back to best leans':'Back to top')+(NEXTTIP?'<small>Next tip '+esc(NEXTTIP)+'</small>':'')+'</button>';
@@ -3710,7 +3737,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     if(!s||typeof s!=='object'||!Array.isArray(s.legs))s={d:iso,legs:[]};
     if(iso&&s.d!==iso){s={d:iso,legs:[]};SLIP=s;slipSave()}
     SLIP=s;return s}
-  function findBid(id){var r=null;(G||[]).forEach(function(g){(g.picks||[]).concat(g.leans||[]).forEach(function(b){if(!r&&bid(g,b)===id)r={g:g,b:b}})});return r}
+  function findBid(id){var r=null;(G||[]).forEach(function(g){allB(g).forEach(function(b){if(!r&&bid(g,b)===id)r={g:g,b:b}})});return r}
   function inSlip(id){return slipGet().legs.some(function(l){return l.id===id})}
   function legDesc(b){return cap1(STW[b.s]||b.s)+' '+b.alt+'+'}
   function addBtn(g,b){var id=bid(g,b),on=inSlip(id),off=on?'':addOff(g,b);if(!on&&isBl(b.p)||off&&resFor(b))return '<span class="addn"></span>';
@@ -3751,7 +3778,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   function locGet(){var a=[];try{a=JSON.parse(localStorage.getItem(MB_KEY)||'[]')}catch(e){}if(!Array.isArray(a))a=[];
     return a.filter(function(b){return b&&Array.isArray(b.legs)})}
   function locSave(a){return keep(MB_KEY,a)}
-  function legResOf(l,slate){var A=ROWS,B=(typeof LALL!=='undefined'&&LALL)||null;
+  function legResOf(l,slate){var A=ROWS,B=LRAW;
     if(!LRIX||!LRSRC||LRSRC[0]!==A||LRSRC[1]!==B){LRIX={};(A||[]).concat(B||[]).forEach(function(r){if(r.id)LRIX[r.id]=r});LRSRC=[A,B]}
     var r=l.id?LRIX[l.id]:null;
     if(!r){var k=rkey(l.p,l.s,l.alt);(A||[]).concat(B||[]).forEach(function(x){if(!r&&x.date===slate&&x.game===l.g&&rkey(x.player,x.stat,x.alt)===k)r=x})}
@@ -3767,8 +3794,8 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     if(bt.slate<iso)return true;if(bt.slate>iso)return false;
     return bt.legs.some(function(l){var g=(G||[]).filter(function(x){return x.id===l.g})[0];return g?hasTipped(g):false})}
   function byPlaced(a,b){return a.placed_at<b.placed_at?-1:a.placed_at>b.placed_at?1:0}
-  function legTeam(l){var t='';(G||[]).forEach(function(g){if(t||g.id!==l.g)return;(g.leans||[]).concat(g.picks||[]).forEach(function(b){if(!t&&b.p===l.p&&b.t)t=b.t})});
-    if(!t&&typeof LALL!=='undefined'&&LALL)LALL.forEach(function(r){if(!t&&r.team&&(r.id===l.id||r.player===l.p))t=r.team});
+  function legTeam(l){var t='';(G||[]).forEach(function(g){if(t||g.id!==l.g)return;allB(g).forEach(function(b){if(!t&&b.p===l.p&&b.t)t=b.t})});
+    if(!t&&LRAW)LRAW.forEach(function(r){if(!t&&r.team&&(r.id===l.id||r.player===l.p))t=r.team});
     if(!t){var gt=String(l.g||'').split('@');if(gt.length===2&&l.t&&gt.indexOf(l.t)>=0)t=l.t}return t}
   function betGames(bt){var o=[];bt.legs.forEach(function(l){if(l.g&&o.indexOf(l.g)<0)o.push(l.g)});return o}
   function betStLab(bt,S){return {open:betTipped(bt)?'In play':'Not started',won:'Won',lost:'Lost',void:'Void',cash:'Cashed out'}[S.st]}
@@ -3954,7 +3981,7 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     var D3=DAYS.slice(-3),s7=st.filter(function(r){return r.date>=DAYS[0]}),s3=st.filter(function(r){return r.date>=D3[0]}),a7=rxAgg(s7),a3=rxAgg(s3);
     var segs=[['type','Type'],['price','Price'],['stat','Stat']];
     box.innerHTML=
-      '<section class="rxc"><h3>Last '+DAYS.length+' game nights</h3><p class="rxs">Every lean, each night ('+fdate(DAYS[0])+' to '+fdate(DAYS[DAYS.length-1])+')</p>'+
+      '<section class="rxc"><h3>Last '+DAYS.length+' game nights</h3><p class="rxs">'+(VIEW.foc?'HR80 and MM90 leans':'Every lean')+', each night ('+fdate(DAYS[0])+' to '+fdate(DAYS[DAYS.length-1])+')</p>'+
       '<div class="rxk"><div><small>'+DAYS.length+' nights</small><b>'+rxPct(a7.hit)+'</b> <small>needs '+rxPct(a7.need)+'</small></div><div><small>'+D3.length+' nights</small><b>'+rxPct(a3.hit)+'</b> <small>needs '+rxPct(a3.need)+'</small></div><div><small>Units, '+DAYS.length+' nights</small><b class="'+(a7.u>=0?'pos':'neg')+'">'+rxU(a7.u)+'</b> <small>1u each</small></div></div>'+
       rxBars(DAYS,st)+'<div class="rxkey"><span><i class="k4"></i>hit % that night</span><span><i class="k3"></i>what the prices needed</span></div></section>'+
       '<section class="rxc"><h3>Lean types by night</h3><p class="rxs">Wins out of settled leans. Colour shows over or under what the prices needed.</p>'+rxGrid(DAYS,s7)+

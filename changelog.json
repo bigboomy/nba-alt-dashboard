@@ -2,6 +2,15 @@
  "note": "Newest first. One entry per change to a skill or scheduled task. Written by whoever ships the change (Analyst for strategy, Architect for plumbing). Keep each field to one sentence.",
  "changes": [
   {
+   "date": "2026-12-31",
+   "version": "v3.56",
+   "component": "dashboard",
+   "title": "HR80 and MM90 only switch",
+   "change": "One switch at the top of every page shows only HR80 and MM90: games, leans, Hot and the Record. It is remembered on each phone.",
+   "why": "Mitch 31 Dec: a mode where everything only shows those two types, including the record. Display only: no lean, tier, estimate or stake changes, and saved bets still settle.",
+   "aim": "See the two high hit-rate types, and how they are doing, without the rest in the way."
+  },
+  {
    "date": "2026-12-30",
    "version": "v3.56",
    "component": "dashboard",
