@@ -7869,9 +7869,986 @@
         ]
       },
       "tip": "13:00"
+    },
+    {
+      "abs": {
+        "GSW": [
+          {
+            "min": 31.6,
+            "name": "Stephen Curry",
+            "roles": [
+              "SC1"
+            ]
+          }
+        ],
+        "HOU": [
+          {
+            "min": 32.6,
+            "name": "Kevin Durant",
+            "roles": [
+              "SC2"
+            ]
+          }
+        ]
+      },
+      "b2b": [
+        "HOU"
+      ],
+      "box5": {
+        "Alperen Sengun": {
+          "gp": 29,
+          "l5": {
+            "ast": 6.2,
+            "blk": 0.8,
+            "fg3": 1.2,
+            "fg3a": 2.8,
+            "fg_pct": 53.8,
+            "fga": 18.2,
+            "fgm": 9.8,
+            "fta": 8.8,
+            "ftm": 7.6,
+            "min": 36.0,
+            "pts": 28.4,
+            "reb": 10.4,
+            "stl": 1.0,
+            "to": 3.4
+          },
+          "n": 5,
+          "season": {
+            "ast": 7.2,
+            "blk": 0.8,
+            "fg3": 0.9,
+            "fg3a": 2.3,
+            "fg_pct": 56.0,
+            "fga": 15.5,
+            "fgm": 8.7,
+            "fta": 6.5,
+            "ftm": 4.9,
+            "min": 33.6,
+            "pts": 23.2,
+            "reb": 9.2,
+            "stl": 0.9,
+            "to": 3.0
+          },
+          "tg": 5
+        },
+        "Brandin Podziemski": {
+          "gp": 31,
+          "l5": {
+            "ast": 4.0,
+            "blk": 0.0,
+            "fg3": 4.0,
+            "fg3a": 8.8,
+            "fg_pct": 45.8,
+            "fga": 14.4,
+            "fgm": 6.6,
+            "fta": 2.4,
+            "ftm": 2.0,
+            "min": 34.2,
+            "pts": 19.2,
+            "reb": 3.4,
+            "stl": 1.4,
+            "to": 0.4
+          },
+          "n": 5,
+          "season": {
+            "ast": 3.9,
+            "blk": 0.3,
+            "fg3": 2.9,
+            "fg3a": 7.1,
+            "fg_pct": 47.6,
+            "fga": 12.3,
+            "fgm": 5.9,
+            "fta": 3.3,
+            "ftm": 2.4,
+            "min": 33.3,
+            "pts": 17.0,
+            "reb": 4.6,
+            "stl": 1.1,
+            "to": 1.7
+          },
+          "tg": 5
+        },
+        "Tari Eason": {
+          "gp": 31,
+          "l5": {
+            "ast": 1.5,
+            "blk": 1.5,
+            "fg3": 2.2,
+            "fg3a": 3.8,
+            "fg_pct": 59.4,
+            "fga": 8.0,
+            "fgm": 4.8,
+            "fta": 1.2,
+            "ftm": 1.0,
+            "min": 26.8,
+            "pts": 12.8,
+            "reb": 6.0,
+            "stl": 2.2,
+            "to": 1.8
+          },
+          "n": 4,
+          "season": {
+            "ast": 1.6,
+            "blk": 1.0,
+            "fg3": 1.3,
+            "fg3a": 3.3,
+            "fg_pct": 50.6,
+            "fga": 8.4,
+            "fgm": 4.2,
+            "fta": 1.3,
+            "ftm": 1.1,
+            "min": 24.3,
+            "pts": 10.8,
+            "reb": 5.8,
+            "stl": 1.1,
+            "to": 1.5
+          },
+          "tg": 5
+        },
+        "Yaxel Lendeborg": {
+          "gp": 33,
+          "l5": {
+            "ast": 6.0,
+            "blk": 0.4,
+            "fg3": 1.6,
+            "fg3a": 5.4,
+            "fg_pct": 39.2,
+            "fga": 15.8,
+            "fgm": 6.2,
+            "fta": 2.8,
+            "ftm": 2.2,
+            "min": 33.8,
+            "pts": 16.2,
+            "reb": 7.2,
+            "stl": 1.0,
+            "to": 2.4
+          },
+          "n": 5,
+          "season": {
+            "ast": 4.3,
+            "blk": 0.7,
+            "fg3": 1.7,
+            "fg3a": 5.2,
+            "fg_pct": 45.5,
+            "fga": 14.7,
+            "fgm": 6.7,
+            "fta": 4.5,
+            "ftm": 3.4,
+            "min": 32.2,
+            "pts": 18.4,
+            "reb": 7.2,
+            "stl": 0.9,
+            "to": 2.9
+          },
+          "tg": 5
+        }
+      },
+      "cov": {
+        "players": [
+          11,
+          11
+        ],
+        "skipped": [],
+        "stats": [
+          28,
+          28
+        ]
+      },
+      "ctx": "Out TOP3: Kevin Durant (HOU), Stephen Curry (GSW), Anthony Davis (GSW); Returning: none; Depleted: GSW (3 rotation out); missed last game: Tari Eason. Coverage: evaluated 11 of 11 players (28 of 28 player-stats); skipped: none",
+      "cx": {
+        "Alperen Sengun|AST|5.5|WIN": {
+          "best_book": "ladbrokes",
+          "best_price": 1.33,
+          "mm_min": 40.27,
+          "mm_mu": 9.954,
+          "n_books": 12,
+          "opp_lift": 0.0,
+          "opp_out": "SC1:Stephen Curry",
+          "p_mm": 0.9071,
+          "p_pin": 0.6849,
+          "p_wowy": 0.767,
+          "pin_edge_pp": -6.7,
+          "pin_line": 7.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.02,
+          "wowy_keys": "Kevin Durant",
+          "wowy_mu": 7.896
+        },
+        "Alperen Sengun|PTS|17.5|MM90": {
+          "best_book": "ladbrokes",
+          "best_price": 1.28,
+          "mm_min": 40.27,
+          "mm_mu": 31.961,
+          "n_books": 8,
+          "opp_lift": 0.074,
+          "opp_out": "SC1:Stephen Curry",
+          "p_mm": 0.978,
+          "p_pin": 0.7474,
+          "p_wowy": 0.886,
+          "pin_edge_pp": -3.4,
+          "pin_line": 22.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.04,
+          "wowy_keys": "Kevin Durant",
+          "wowy_mu": 25.851
+        },
+        "Alperen Sengun|REB|6.5|MM90": {
+          "best_book": "bet365",
+          "best_price": 1.22,
+          "mm_min": 40.27,
+          "mm_mu": 11.1,
+          "n_books": 8,
+          "opp_lift": 0.0,
+          "opp_out": "SC1:Stephen Curry",
+          "p_mm": 0.9003,
+          "p_pin": 0.7459,
+          "p_wowy": 0.8175,
+          "pin_edge_pp": -7.4,
+          "pin_line": 9.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.02,
+          "wowy_keys": "Kevin Durant",
+          "wowy_mu": 9.686
+        },
+        "Brandin Podziemski|PTS|11.5|MM90": {
+          "best_book": "tabtouch",
+          "best_price": 1.28,
+          "mm_min": 40.12,
+          "mm_mu": 20.849,
+          "n_books": 8,
+          "opp_lift": 0.074,
+          "opp_out": "SC2:Kevin Durant",
+          "p_mm": 0.9015,
+          "p_pin": 0.7996,
+          "p_wowy": 0.7714,
+          "pin_edge_pp": -2.0,
+          "pin_line": 16.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.046,
+          "wowy_keys": "Stephen Curry",
+          "wowy_mu": 16.953
+        },
+        "Tari Eason|PTS|7.5|HR80": {
+          "best_book": "ladbrokes",
+          "best_price": 1.24,
+          "mm_min": 30.5,
+          "mm_mu": 16.269,
+          "n_books": 5,
+          "opp_lift": 0.074,
+          "opp_out": "SC1:Stephen Curry",
+          "p_mm": 0.975,
+          "p_pin": 0.8127,
+          "p_wowy": 0.9658,
+          "pin_edge_pp": 0.6,
+          "pin_line": 11.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.3,
+          "wowy_keys": "Kevin Durant",
+          "wowy_mu": 15.558
+        },
+        "Tari Eason|PTS|8.5|WIN": {
+          "best_book": "ladbrokes",
+          "best_price": 1.33,
+          "mm_min": 30.5,
+          "mm_mu": 16.269,
+          "n_books": 3,
+          "opp_lift": 0.074,
+          "opp_out": "SC1:Stephen Curry",
+          "p_mm": 0.9546,
+          "p_pin": 0.7464,
+          "p_wowy": 0.9396,
+          "pin_edge_pp": -0.6,
+          "pin_line": 11.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.3,
+          "wowy_keys": "Kevin Durant",
+          "wowy_mu": 15.558
+        },
+        "Tari Eason|PTS|9.5|lean": {
+          "best_book": "tabtouch",
+          "best_price": 1.47,
+          "mm_min": 30.5,
+          "mm_mu": 16.269,
+          "n_books": 12,
+          "opp_lift": 0.074,
+          "opp_out": "SC1:Stephen Curry",
+          "p_mm": 0.9242,
+          "p_pin": 0.6742,
+          "p_wowy": 0.9021,
+          "pin_edge_pp": -1.5,
+          "pin_line": 11.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.3,
+          "wowy_keys": "Kevin Durant",
+          "wowy_mu": 15.558
+        },
+        "Yaxel Lendeborg|AST|3.5|WIN": {
+          "best_book": "betdeluxe",
+          "best_price": 1.33,
+          "mm_min": 39.48,
+          "mm_mu": 6.947,
+          "n_books": 12,
+          "opp_lift": 0.0,
+          "opp_out": "SC2:Kevin Durant",
+          "p_mm": 0.9027,
+          "p_pin": 0.6963,
+          "p_wowy": 0.7062,
+          "pin_edge_pp": -5.6,
+          "pin_line": 4.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 0.912,
+          "wowy_keys": "Stephen Curry",
+          "wowy_mu": 4.911
+        }
+      },
+      "engine": "nba-session v3.56-p4",
+      "id": "HOU@GSW",
+      "leans": [
+        {
+          "alt": 9.5,
+          "e": 4.1,
+          "f": [
+            "LEAN",
+            "U0",
+            "CUSH",
+            "[ROLE?]",
+            "B2B",
+            "DNP-LAST",
+            "C0.77",
+            "Z1.16",
+            "TMO",
+            "PIN-1.5",
+            "OPP-OUT:SC1",
+            "FO:Durant",
+            "BK-sportsbet",
+            "TIER-C"
+          ],
+          "gs": 0,
+          "h": "90% (9/10)",
+          "l5": [
+            null,
+            11,
+            12,
+            13,
+            15
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-29",
+              "dnp": 1
+            },
+            null,
+            null,
+            null,
+            null
+          ],
+          "o": 1.45,
+          "opp": "GSW 14th most PTS allowed · pace -0.7",
+          "p": "Tari Eason",
+          "pmx": 0.8748,
+          "s": "PTS",
+          "st": "3.5",
+          "std": 11.5,
+          "t": "HOU",
+          "tier": "C"
+        },
+        {
+          "alt": 7.5,
+          "e": 5.3,
+          "f": [
+            "LEAN",
+            "U0",
+            "HR80",
+            "[ROLE?]",
+            "B2B",
+            "DNP-LAST",
+            "C0.61",
+            "Z1.97",
+            "TMO",
+            "PIN+0.6",
+            "OPP-OUT:SC1",
+            "FO:Durant",
+            "MM90-ALSO",
+            "PMM0.97",
+            "TIER-B"
+          ],
+          "gs": 0,
+          "h": "100% (10/10)",
+          "l5": [
+            null,
+            11,
+            12,
+            13,
+            15
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-29",
+              "dnp": 1
+            },
+            null,
+            null,
+            null,
+            null
+          ],
+          "o": 1.24,
+          "opp": "GSW 14th most PTS allowed · pace -0.7",
+          "p": "Tari Eason",
+          "pmx": 0.9403,
+          "s": "PTS",
+          "st": "4.5",
+          "std": 11.5,
+          "t": "HOU",
+          "tier": "B"
+        },
+        {
+          "alt": 17.5,
+          "e": -2.1,
+          "f": [
+            "LEAN",
+            "U0",
+            "MM90",
+            "PMM0.98",
+            "[ROLE?]",
+            "B2B",
+            "C0.70",
+            "Z1.05",
+            "TMO",
+            "PIN-3.4",
+            "OPP-OUT:SC1",
+            "FO:VanVleet/Durant",
+            "BK-ladbrokes",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "80% (8/10)",
+          "l5": [
+            28,
+            36,
+            27,
+            26,
+            25
+          ],
+          "o": 1.28,
+          "opp": "GSW 14th most PTS allowed · pace -0.7",
+          "p": "Alperen Sengun",
+          "pmx": 0.9355,
+          "s": "PTS",
+          "st": "3.5",
+          "std": 22.5,
+          "t": "HOU",
+          "tier": "B"
+        },
+        {
+          "alt": 11.5,
+          "e": 0.1,
+          "f": [
+            "LEAN",
+            "U0",
+            "MM90",
+            "PMM0.90",
+            "[OUT]",
+            "[ROLE?]",
+            "OPP-B2B",
+            "C0.71",
+            "Z0.70",
+            "TMO",
+            "PIN-2.0",
+            "OPP-OUT:SC2",
+            "RET1:Horford",
+            "BK-ladbrokes",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "89% (8/9)",
+          "l5": [
+            15,
+            12,
+            16,
+            24,
+            29
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-28",
+              "out": [
+                "Stephen Curry"
+              ]
+            },
+            null,
+            null,
+            null,
+            {
+              "d": "2026-12-22",
+              "out": [
+                "Stephen Curry"
+              ]
+            }
+          ],
+          "o": 1.22,
+          "opp": "HOU 10th fewest PTS allowed · pace -0.7",
+          "p": "Brandin Podziemski",
+          "pmx": 0.8536,
+          "s": "PTS",
+          "st": "4",
+          "std": 16.5,
+          "t": "GSW",
+          "tier": "B"
+        },
+        {
+          "alt": 6.5,
+          "e": -6.0,
+          "f": [
+            "LEAN",
+            "U0",
+            "MM90",
+            "PMM0.90",
+            "[ROLE?]",
+            "B2B",
+            "C0.68",
+            "Z0.88",
+            "TMO",
+            "PIN-7.4",
+            "OPP-OUT:SC1",
+            "FO:VanVleet/Durant",
+            "BK-ladbrokes",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "80% (8/10)",
+          "l5": [
+            8,
+            18,
+            11,
+            10,
+            5
+          ],
+          "l5x": [
+            null,
+            null,
+            {
+              "d": "2026-12-23",
+              "out": [
+                "Jabari Smith Jr."
+              ]
+            },
+            null,
+            null
+          ],
+          "o": 1.22,
+          "opp": "GSW 9th fewest REB allowed · pace -0.7",
+          "p": "Alperen Sengun",
+          "pmx": 0.856,
+          "s": "REB",
+          "st": "3.5",
+          "std": 9.5,
+          "t": "HOU",
+          "tier": "B"
+        },
+        {
+          "alt": 8.5,
+          "e": 3.3,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:ALL|minutes mixture >= 90%|+",
+            "WIN:PTS|L10 rate >= 90%|+",
+            "WIN:PTS|minutes model 10pp+ over price|+",
+            "WIN:PTS|minutes model >= 90%|+",
+            "[ROLE?]",
+            "B2B",
+            "DNP-LAST",
+            "C0.69",
+            "Z1.56",
+            "TMO",
+            "PIN-0.6",
+            "OPP-OUT:SC1",
+            "FO:Durant",
+            "TIER-B"
+          ],
+          "gs": 0,
+          "h": "90% (9/10)",
+          "l5": [
+            null,
+            11,
+            12,
+            13,
+            15
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-29",
+              "dnp": 1
+            },
+            null,
+            null,
+            null,
+            null
+          ],
+          "o": 1.33,
+          "opp": "GSW 14th most PTS allowed · pace -0.7",
+          "p": "Tari Eason",
+          "pmx": 0.9111,
+          "s": "PTS",
+          "st": "3.5",
+          "std": 11.5,
+          "t": "HOU",
+          "tier": "B"
+        },
+        {
+          "alt": 5.5,
+          "e": -3.8,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:AST|regular starter (gs >= 4)|+",
+            "WIN:AST|minutes model >= 90%|+",
+            "[ROLE?]",
+            "B2B",
+            "MU+5%",
+            "C0.70",
+            "Z1.00",
+            "TMO",
+            "PIN-6.7",
+            "OPP-OUT:SC1",
+            "FO:VanVleet/Durant",
+            "BK-ladbrokes",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "80% (8/10)",
+          "kout": {
+            "l5": 0,
+            "names": [
+              "Fred VanVleet"
+            ]
+          },
+          "l5": [
+            6,
+            4,
+            7,
+            7,
+            7
+          ],
+          "o": 1.33,
+          "opp": "GSW 2nd most AST allowed · pace -0.7",
+          "p": "Alperen Sengun",
+          "pmx": 0.8674,
+          "s": "AST",
+          "st": "3.5",
+          "std": 7.5,
+          "t": "HOU",
+          "tier": "B"
+        },
+        {
+          "alt": 3.5,
+          "e": -0.5,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:AST|regular starter (gs >= 4)|+",
+            "WIN:AST|minutes model >= 90%|+",
+            "[Std?]",
+            "[ROLE?]",
+            "OPP-B2B",
+            "MU-4%",
+            "C0.66",
+            "Z0.97",
+            "TMO",
+            "PIN-5.6",
+            "OPP-OUT:SC2",
+            "BK-sportsbet",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "90% (9/10)",
+          "l5": [
+            4,
+            4,
+            8,
+            8,
+            6
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-28",
+              "out": [
+                "Stephen Curry"
+              ]
+            },
+            null,
+            null,
+            null,
+            {
+              "d": "2026-12-22",
+              "out": [
+                "Stephen Curry"
+              ]
+            }
+          ],
+          "o": 1.33,
+          "opp": "HOU 6th fewest AST allowed · pace -0.7",
+          "p": "Yaxel Lendeborg",
+          "pmx": 0.8644,
+          "s": "AST",
+          "st": "3",
+          "std": 4.5,
+          "t": "GSW",
+          "tier": "B"
+        }
+      ],
+      "mkt": 219.5,
+      "mkt_o": 1.9,
+      "mkt_u": 1.9,
+      "mx": {
+        "exp_pace": 100.3,
+        "home_spread": 4.5,
+        "lg": {
+          "3PM": 13.2,
+          "AST": 26.0,
+          "PTS": 111.3,
+          "REB": 43.0,
+          "pace": 101.0
+        },
+        "seed": {
+          "GSW": {
+            "conf": "W",
+            "rec": "16-17",
+            "seed": 11
+          },
+          "HOU": {
+            "conf": "W",
+            "rec": "22-10",
+            "seed": 3
+          }
+        },
+        "teams": {
+          "GSW": {
+            "allow100": {
+              "3PM": 13.4,
+              "AST": 27.5,
+              "PTS": 111.8,
+              "REB": 42.3
+            },
+            "allow_rk": {
+              "3PM": 12,
+              "AST": 2,
+              "PTS": 14,
+              "REB": 22
+            },
+            "out": [
+              {
+                "min": 31.6,
+                "name": "Stephen Curry",
+                "roles": [
+                  "SC1"
+                ]
+              }
+            ],
+            "pace": 101.2,
+            "rk": {
+              "ast": 4,
+              "blk": 9,
+              "dreb": 23,
+              "fg3_pct": 13,
+              "fg3a": 7,
+              "fg3m": 4,
+              "fg_pct": 21,
+              "ft_pct": 6,
+              "fta": 17,
+              "net": 18,
+              "opp_fg3_pct": 10,
+              "opp_fg_pct": 21,
+              "oppg": 18,
+              "oreb": 5,
+              "pace": 15,
+              "pf": 8,
+              "ppg": 16,
+              "reb": 12,
+              "stl": 10,
+              "tov": 27,
+              "ts_pct": 15
+            },
+            "v": {
+              "ast": 28.4,
+              "ats": "14-19-0",
+              "ats_away": "6-12-0",
+              "ats_home": "8-7-0",
+              "ats_l10": "3-7-0",
+              "away": "5-13",
+              "blk": 5.2,
+              "dreb": 30.7,
+              "fg3_pct": 35.8,
+              "fg3a": 41.5,
+              "fg3m": 14.8,
+              "fg_pct": 45.2,
+              "ft_pct": 79.7,
+              "fta": 23.5,
+              "gp": 33,
+              "home": "11-4",
+              "l10": "3-7",
+              "net": -0.8,
+              "opp_fg3_pct": 35.2,
+              "opp_fg_pct": 46.9,
+              "oppg": 113.4,
+              "oreb": 13.2,
+              "ou": "14-19-0",
+              "ou_l10": "3-7-0",
+              "pace": 101.2,
+              "pf": 20.4,
+              "ppg": 112.6,
+              "reb": 43.8,
+              "rec": "16-17",
+              "stl": 8.3,
+              "tov": 16.6,
+              "ts_pct": 57.6
+            }
+          },
+          "HOU": {
+            "allow100": {
+              "3PM": 12.8,
+              "AST": 25.2,
+              "PTS": 110.2,
+              "REB": 40.4
+            },
+            "allow_rk": {
+              "3PM": 23,
+              "AST": 25,
+              "PTS": 21,
+              "REB": 30
+            },
+            "out": [
+              {
+                "min": 32.6,
+                "name": "Kevin Durant",
+                "roles": [
+                  "SC2"
+                ]
+              }
+            ],
+            "pace": 100.2,
+            "rk": {
+              "ast": 5,
+              "blk": 7,
+              "dreb": 14,
+              "fg3_pct": 4,
+              "fg3a": 25,
+              "fg3m": 21,
+              "fg_pct": 1,
+              "ft_pct": 11,
+              "fta": 4,
+              "net": 3,
+              "opp_fg3_pct": 2,
+              "opp_fg_pct": 10,
+              "oppg": 9,
+              "oreb": 7,
+              "pace": 22,
+              "pf": 5,
+              "ppg": 1,
+              "reb": 8,
+              "stl": 17,
+              "tov": 14,
+              "ts_pct": 2
+            },
+            "v": {
+              "ast": 28.3,
+              "ats": "17-15-0",
+              "ats_away": "8-7-0",
+              "ats_home": "9-8-0",
+              "ats_l10": "4-6-0",
+              "away": "8-7",
+              "blk": 5.3,
+              "dreb": 31.9,
+              "fg3_pct": 37.2,
+              "fg3a": 33.5,
+              "fg3m": 12.4,
+              "fg_pct": 49.0,
+              "ft_pct": 78.7,
+              "fta": 26.1,
+              "gp": 32,
+              "home": "14-3",
+              "l10": "5-5",
+              "net": 7.5,
+              "opp_fg3_pct": 33.6,
+              "opp_fg_pct": 45.9,
+              "oppg": 110.0,
+              "oreb": 12.9,
+              "ou": "20-12-0",
+              "ou_l10": "7-3-0",
+              "pace": 100.0,
+              "pf": 19.9,
+              "ppg": 117.6,
+              "reb": 44.8,
+              "rec": "22-10",
+              "stl": 7.8,
+              "tov": 14.7,
+              "ts_pct": 60.1
+            }
+          }
+        },
+        "win": {
+          "away": 64.1,
+          "home": 35.9,
+          "src": "market"
+        }
+      },
+      "out": {
+        "GSW": [
+          "Anthony Davis (Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports.)",
+          "De'Anthony Melton (Melton (knee) has been ruled out for Wednesday's game against the Rockets.)",
+          "Gary Payton II (Payton (knee) is out for Wednesday's game against the Rockets.)",
+          "Jimmy Butler III (Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks.)",
+          "Stephen Curry (Curry (knee) has been ruled out for Wednesday's game against Houston.)"
+        ],
+        "HOU": [
+          "Fred VanVleet (VanVleet (right knee injury management) is out for Wednesday's game against the Warriors.)",
+          "Kevin Durant (Durant (rest) is out for Wednesday's game against the Warriors.)"
+        ]
+      },
+      "picks": [],
+      "proj": null,
+      "q": {
+        "GSW": [
+          "Will Richard (Richard (back) is listed as questionable for Wednesday's game against the Rockets.)"
+        ],
+        "HOU": [
+          "Alperen Sengun (Sengun (right hand sprain) is questionable for Wednesday's game against the Warriors.)",
+          "Julian Phillips (Phillips was recalled from the G League's Rio Grande Valley Vipers on Wednesday, Varun Shankar of the Houston Chronicle reports.)",
+          "Tari Eason (Eason (thigh) is questionable to play Wednesday against the Warriors.)"
+        ]
+      },
+      "tip": "14:00"
     }
   ],
-  "generated": "2026-12-31T00:30:03Z",
+  "generated": "2026-12-31T01:30:03Z",
   "totals": [
     [
       "NOP@DET",
@@ -7897,6 +8874,11 @@
       "NYK@UTA",
       null,
       224.5
+    ],
+    [
+      "HOU@GSW",
+      null,
+      219.5
     ]
   ],
   "tz": "Melbourne time (AEDT)"
