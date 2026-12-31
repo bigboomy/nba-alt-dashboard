@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T01:30:03Z",
+ "generated": "2026-12-31T01:40:02Z",
  "date": "2026-12-30",
  "teams": {
   "DET": {
@@ -69,18 +69,18 @@
    "at": "2026-12-31T00:35:02Z"
   },
   "NYK": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Josh Hart",
     "Mikal Bridges",
-    "Jalen Brunson",
     "OG Anunoby",
+    "Jalen Brunson",
+    "Josh Hart",
     "Karl-Anthony Towns"
    ],
-   "at": "2026-12-31T00:30:03Z"
+   "at": "2026-12-31T01:40:02Z"
   },
   "UTA": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Svi Mykhailiuk",
     "Ace Bailey",
@@ -88,10 +88,10 @@
     "Lauri Markkanen",
     "Jaren Jackson Jr."
    ],
-   "at": "2026-12-31T00:30:03Z"
+   "at": "2026-12-31T01:40:02Z"
   },
   "PHI": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "VJ Edgecombe",
     "Jaylen Brown",
@@ -99,10 +99,10 @@
     "Dominick Barlow",
     "Adem Bona"
    ],
-   "at": "2026-12-31T00:30:03Z"
+   "at": "2026-12-31T01:40:02Z"
   },
   "PHX": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Devin Booker",
     "Ryan Dunn",
@@ -110,7 +110,7 @@
     "Miles Bridges",
     "Khaman Maluach"
    ],
-   "at": "2026-12-31T00:30:03Z"
+   "at": "2026-12-31T01:40:02Z"
   },
   "GSW": {
    "confirmed": false,
@@ -154,6 +154,19 @@
   "Zion Williamson|NOP": 1,
   "Jalen Green|NOP": 1,
   "Derik Queen|NOP": 0,
+  "Karl-Anthony Towns|NYK": 1,
+  "Landry Shamet|NYK": 0,
+  "Jalen Brunson|NYK": 1,
+  "Lauri Markkanen|UTA": 1,
+  "Jaren Jackson Jr.|UTA": 1,
+  "Jaxson Hayes|UTA": 0,
+  "Cam Thomas|UTA": 0,
+  "Keyonte George|UTA": 1,
+  "Ace Bailey|UTA": 1,
+  "Dean Wade|PHI": 0,
+  "Dominick Barlow|PHI": 1,
+  "Dejounte Murray|PHX": 1,
+  "Collin Gillespie|PHX": 0,
   "Immanuel Quickley|TOR": 0,
   "Jamison Battle|TOR": 0,
   "Collin Murray-Boyles|TOR": 1,
