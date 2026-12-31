@@ -1,6 +1,15 @@
 {
  "note": "Newest first. One entry per change to a skill or scheduled task. Written by whoever ships the change (Analyst for strategy, Architect for plumbing). Keep each field to one sentence.",
  "changes": [
+    {
+      "date": "2026-12-31",
+      "version": "v3.56",
+      "component": "dashboard",
+      "title": "Smoother scrolling, nothing overhanging",
+      "change": "Game sheets no longer slide sideways and nothing covers the pinned game name and Done button. Badges, bookie names, last-5 boxes and long player names stay inside their tiles and tables. The floating button hides while scrolling down and returns on the way up.",
+      "why": "Mitch 31 Dec: some buttons and writing overhang when scrolling.",
+      "aim": "Every tab and sheet scrolls cleanly at phone sizes. Display only: no pick, lean, tier or stake changes."
+    },
   {
    "date": "2026-12-31",
    "version": "v3.56",

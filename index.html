@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>bigboomy's NBA piggy bank</title>
 <meta name="description" content="Alt-over picks, results by odds band, calibration and today's slate.">
-<meta name="build" content="156d77806ced">
+<meta name="build" content="d89e3b532e35">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" type="image/svg+xml" href="icon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png"><link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png"><link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -873,6 +873,27 @@ h1,h2,h3,h4,.stat b{font-family:var(--disp);letter-spacing:-.01em}
 .shh{z-index:2}.srow.bkr{justify-content:flex-start}.srow.bkr>span:nth-child(2){flex:1}.srow.bkr .hs{width:36px;height:36px}
 .tgl{width:calc((100% - 4px)/4)}@media(max-width:374px){.best .tseg.gl .tsh{font-size:.6875rem;letter-spacing:-.02em}.best .tseg.gl .tnm{font-size:.8125rem}}
 @media(max-width:350px){.best .tseg.gl .tab{padding:4px 0}.best .tseg.gl .tnm,.best .tseg.gl .tnm b{font-size:.75rem;letter-spacing:-.01em}.best .tseg.gl .tsh{font-size:.625rem;letter-spacing:-.03em}}
+/* Scroll and overhang pass (Mitch 31 Dec: "some of the buttons and some of the writing seems to overhang"). Nothing may paint over a
+   pinned bar, stick out of its tile, or make a page or sheet slide sideways. Checked by scrolling every tab and sheet at 320-430 px. */
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:48;pointer-events:none}
+.wrap{padding-top:calc(16px + env(safe-area-inset-top,0px))}
+.shh{margin:0 -16px;padding:12px 16px 6px;z-index:5}.colh{position:static}
+.sheet{overflow-x:hidden}.shbg,.asbg{touch-action:none}
+.fab{transition:opacity .18s,transform .18s,visibility .18s}.fab.fdn{opacity:0;visibility:hidden;transform:translateY(10px)}@media (prefers-reduced-motion:reduce){.fab{transition:none}}
+.c3 small.tg{flex-wrap:wrap;min-width:0;gap:0 6px}.c3w,.c3{min-width:0}.bkl2,.bkl2>span{min-width:0;max-width:100%}
+.ij .n1{display:inline-block;max-width:100%;white-space:normal}.seg{flex-wrap:wrap}.cst .cw{flex:0 1 auto;min-width:0}
+.pl .nm:has(>.dt){position:relative;padding-right:80px}.pl .nm>.dt{position:absolute;right:0;top:-2px}
+table.abt{table-layout:auto}table.abt th[scope=row]{width:auto}table.abt td{white-space:nowrap}
+@media (max-width:480px){
+.colh:not([style*="--nc:1"]){grid-template-columns:repeat(var(--nc,2),minmax(0,1fr))}.colh:not([style*="--nc:1"])>span:first-child{display:none}
+.r3:has(>.t3:not([style*="--nc:1"])){grid-template-columns:minmax(0,1fr)}.r3:has(>.t3:not([style*="--nc:1"])) .lh3{flex-direction:row;flex-wrap:wrap;align-items:center;gap:4px 10px}
+.b5g{grid-template-columns:repeat(3,minmax(0,1fr))}
+table.abt th,table.abt td{padding:5px 3px}table.abt th:first-child{padding-left:6px}table.abt td{font-size:.875rem}}
+@media (max-width:389px){.blr .bg,.blr .bg .mup{font-size:12.5px;gap:2px;letter-spacing:-.02em}.tnt .mup{gap:3px;font-size:.875rem}.tnt .mup .mt{gap:3px}.tnt .mup .tlg{width:18px;height:18px}.best .tseg.gl .tnm{font-size:.8125rem}.best .tseg.gl .tnm b{font-size:.8125rem}.best .tseg.gl .tsh{font-size:.6875rem;letter-spacing:-.02em}}
+@media (max-width:380px){.srow:has(.sseg){flex-wrap:wrap}}
+@media (max-width:350px){.tnt .mup{font-size:.8125rem;gap:2px}.cl2{font-size:11px;gap:3px}.rxg{gap:2px}.rxg>span{letter-spacing:-.04em}.rxg .sm{font-size:9px}
+table.mxt .rk{display:block;margin:0}table.mxt th,table.mxt td{padding:5px 3px}table.abt th,table.abt td{font-size:.75rem;padding:5px 2px}.lgw{overflow-x:auto}table.lg td,table.lg th{overflow-wrap:anywhere}table.lg .lge,table.lg .lgc{min-width:4rem}
+.blr .bln>*{min-width:0;max-width:100%}.blr .bln strong{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.c3{padding-left:7px;padding-right:7px}}
 </style>
 <script>
 /* Light/dark toggle (Mitch 21 Nov: "I want the dashboard to be light for me"). Saved per device in localStorage;
@@ -3674,7 +3695,10 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   function fabSync(){var f=$('fab'),b=$('best');if(!f)return;var sg=b&&!b.hidden&&b.querySelector(VIEW.foc?'.lhd':'.tseg'),jb=$('jb');
     var on=curTab()==='tonight'&&!!sg&&(sg.getBoundingClientRect().bottom<0||(jb&&!jb.hidden));
     if(!on&&!f.hidden)fabClose(false);f.hidden=!on}
-  window.addEventListener('scroll',function(){if(FABRAF)return;FABRAF=requestAnimationFrame(function(){FABRAF=0;fabSync()})},{passive:true});
+  /* Mitch 31 Dec: it sat on top of the + buttons while reading down the list, so it leaves on the way down and returns on the way up. */
+  var FABY=0;
+  window.addEventListener('scroll',function(){if(FABRAF)return;FABRAF=requestAnimationFrame(function(){FABRAF=0;var y=Math.max(0,window.scrollY),f=$('fab'),m=$('fabM');
+    if(f&&Math.abs(y-FABY)>6){if(!m||m.hidden)f.classList.toggle('fdn',y>FABY);FABY=y}fabSync()})},{passive:true});
   function fabOpen(){var m=$('fabM'),f=$('fab');if(!m||!f)return;var jb=$('jb'),back=jb&&!jb.hidden,nf=fCount();
     m.innerHTML=(VIEW.foc?'':'<div class="fmt" role="group" aria-label="Lean price">'+LEANBANDS.map(function(B){var t=B[0];
         return '<button type="button" data-ft="'+t+'" aria-pressed="'+(LBAND===t)+'" aria-label="'+B[1]+', '+B[2]+', '+TCOUNT[t]+' leans"><b>'+B[1]+'</b><small>'+TCOUNT[t]+'</small></button>'}).join('')+'</div>')+
