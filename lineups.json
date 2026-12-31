@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T19:35:03Z",
+ "generated": "2026-12-31T19:40:03Z",
  "date": "2026-12-31",
  "teams": {
   "CHA": {
@@ -47,7 +47,7 @@
    "at": "2026-12-31T18:30:03Z"
   },
   "ATL": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Nickeil Alexander-Walker",
     "Dyson Daniels",
@@ -55,18 +55,18 @@
     "Luguentz Dort",
     "Onyeka Okongwu"
    ],
-   "at": "2026-12-31T18:30:03Z"
+   "at": "2026-12-31T19:40:03Z"
   },
   "MIL": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Tyler Herro",
-    "AJ Green",
     "Brayden Burries",
-    "Nate Ament",
+    "AJ Green",
+    "Tyler Herro",
+    "Pete Nance",
     "Kel'el Ware"
    ],
-   "at": "2026-12-31T18:30:03Z"
+   "at": "2026-12-31T19:40:03Z"
   },
   "IND": {
    "confirmed": true,
@@ -114,6 +114,12 @@
   }
  },
  "items": {
+  "CJ McCollum|ATL": 0,
+  "Onyeka Okongwu|ATL": 1,
+  "Zuby Ejiofor|ATL": 0,
+  "Kingston Flemings|ATL": 1,
+  "Ousmane Dieng|MIL": 0,
+  "Brayden Burries|MIL": 1,
   "Pascal Siakam|IND": 1,
   "Obi Toppin|IND": 0,
   "Andrew Nembhard|IND": 1,
