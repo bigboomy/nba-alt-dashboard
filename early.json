@@ -1,7 +1,36 @@
 {
  "date": "Fri 1 Jan 2027",
- "generated": "2026-12-31T22:20:03Z",
+ "generated": "2026-12-31T22:25:03Z",
  "games": {
+  "LAC@CLE": {
+   "at": "2026-12-31T22:25:03Z",
+   "items": {
+    "James Harden|PTS|19.5": [
+     "L",
+     19
+    ],
+    "James Harden|PTS|15.5": [
+     "W",
+     19
+    ],
+    "Peyton Watson|PTS|7.5": [
+     "L",
+     7
+    ],
+    "James Harden|AST|5.5": [
+     "W",
+     6
+    ],
+    "Donovan Mitchell|AST|3.5": [
+     "W",
+     9
+    ],
+    "Peyton Watson|REB|2.5": [
+     "W",
+     4
+    ]
+   }
+  },
   "MIL@ATL": {
    "at": "2026-12-31T22:20:03Z",
    "items": {
@@ -60,6 +89,39 @@
     "Brayden Burries|PTS|13.5": [
      "W",
      26
+    ]
+   }
+  },
+  "ORL@IND": {
+   "at": "2026-12-31T22:25:03Z",
+   "items": {
+    "Obi Toppin|PTS|8.5": [
+     "L",
+     4
+    ],
+    "Wendell Carter Jr.|REB|6.5": [
+     "L",
+     5
+    ],
+    "Andrew Nembhard|AST|7.5": [
+     "L",
+     5
+    ],
+    "Aaron Nesmith|PTS|9.5": [
+     "W",
+     20
+    ],
+    "Pascal Siakam|PTS|15.5": [
+     "L",
+     9
+    ],
+    "Tristan da Silva|PTS|9.5": [
+     "W",
+     11
+    ],
+    "Andrew Nembhard|AST|5.5": [
+     "L",
+     5
     ]
    }
   },
