@@ -2,7 +2,44 @@
  "note": "Best 3 combos: 0u, tracked only. Product-of-odds price. Frozen at first tip.",
  "date": "2027-01-01",
  "sgm": {},
- "xgame": null,
+ "xgame": {
+  "id": "2027-01-01|xgame",
+  "date": "2027-01-01",
+  "kind": "xgame",
+  "game": "",
+  "legs": [
+   {
+    "p": "Jaden McDaniels",
+    "t": "MIN",
+    "s": "REB",
+    "alt": 3.5,
+    "o": 1.2,
+    "game": "DEN@MIN",
+    "tip": "08:00"
+   },
+   {
+    "p": "AJ Green",
+    "t": "MIL",
+    "s": "PTS",
+    "alt": 5.5,
+    "o": 1.22,
+    "game": "MIL@ATL",
+    "tip": "07:00"
+   },
+   {
+    "p": "Aaron Nesmith",
+    "t": "IND",
+    "s": "PTS",
+    "alt": 9.5,
+    "o": 1.22,
+    "game": "ORL@IND",
+    "tip": "07:00"
+   }
+  ],
+  "price": 1.79,
+  "frozen": false,
+  "result": ""
+ },
  "record": {
   "sgm": {
    "w": 76,
