@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T19:45:03Z",
+ "generated": "2026-12-31T20:35:03Z",
  "date": "2026-12-31",
  "teams": {
   "CHA": {
@@ -91,7 +91,7 @@
    "at": "2026-12-31T19:35:03Z"
   },
   "DEN": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Kris Dunn",
     "Christian Braun",
@@ -99,21 +99,29 @@
     "Cameron Johnson",
     "Nikola Jokić"
    ],
-   "at": "2026-12-31T19:30:03Z"
+   "at": "2026-12-31T20:35:03Z"
   },
   "MIN": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Ayo Dosunmu",
-    "Cody Williams",
-    "LaMelo Ball",
     "Jaden McDaniels",
+    "LaMelo Ball",
+    "Cody Williams",
     "Rudy Gobert"
    ],
-   "at": "2026-12-31T19:30:03Z"
+   "at": "2026-12-31T20:35:03Z"
   }
  },
  "items": {
+  "Jamal Murray|DEN": 1,
+  "Christian Braun|DEN": 1,
+  "Julian Strawther|DEN": 0,
+  "Rudy Gobert|MIN": 1,
+  "Donte DiVincenzo|MIN": 0,
+  "Ayo Dosunmu|MIN": 1,
+  "Jaden McDaniels|MIN": 1,
+  "LaMelo Ball|MIN": 1,
   "Donovan Mitchell|CLE": 1,
   "James Harden|CLE": 1,
   "Peyton Watson|CLE": 0,
