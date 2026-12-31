@@ -1,179 +1,29 @@
 {
- "generated": "2026-12-31T02:40:02Z",
- "date": "2026-12-30",
+ "generated": "2026-12-31T16:30:03Z",
+ "date": "2026-12-31",
  "teams": {
-  "DET": {
-   "confirmed": true,
+  "CHA": {
+   "confirmed": false,
    "starters": [
-    "Isaiah Joe",
-    "Duncan Robinson",
-    "Daniss Jenkins",
-    "Ausar Thompson",
-    "Jalen Duren"
+    "Grayson Allen",
+    "Brandon Miller",
+    "Dennis Schröder",
+    "Naz Reid",
+    "Moussa Diabaté"
    ],
-   "at": "2026-12-30T23:35:02Z"
+   "at": "2026-12-31T16:30:03Z"
   },
-  "NOP": {
-   "confirmed": true,
+  "SAS": {
+   "confirmed": false,
    "starters": [
-    "Jalen Green",
-    "Bryce McGowens",
-    "Jeremiah Fears",
-    "Zion Williamson",
-    "DeAndre Jordan"
+    "Stephon Castle",
+    "Julian Champagnie",
+    "Dylan Harper",
+    "Devin Vassell",
+    "Victor Wembanyama"
    ],
-   "at": "2026-12-30T23:35:02Z"
-  },
-  "TOR": {
-   "confirmed": true,
-   "starters": [
-    "Ja'Kobe Walter",
-    "RJ Barrett",
-    "Jamal Shead",
-    "Collin Murray-Boyles",
-    "Jakob Poeltl"
-   ],
-   "at": "2026-12-31T00:10:02Z"
-  },
-  "WAS": {
-   "confirmed": true,
-   "starters": [
-    "Tre Johnson",
-    "Bilal Coulibaly",
-    "Trae Young",
-    "AJ Dybantsa",
-    "Alex Sarr"
-   ],
-   "at": "2026-12-31T00:10:02Z"
-  },
-  "BOS": {
-   "confirmed": true,
-   "starters": [
-    "Jordan Walsh",
-    "Paul George",
-    "Derrick White",
-    "Jayson Tatum",
-    "Neemias Queta"
-   ],
-   "at": "2026-12-31T00:35:02Z"
-  },
-  "CHI": {
-   "confirmed": true,
-   "starters": [
-    "Norman Powell",
-    "Matas Buzelis",
-    "Josh Giddey",
-    "Isaac Okoro",
-    "Nic Claxton"
-   ],
-   "at": "2026-12-31T00:35:02Z"
-  },
-  "NYK": {
-   "confirmed": true,
-   "starters": [
-    "Mikal Bridges",
-    "OG Anunoby",
-    "Jalen Brunson",
-    "Josh Hart",
-    "Karl-Anthony Towns"
-   ],
-   "at": "2026-12-31T01:40:02Z"
-  },
-  "UTA": {
-   "confirmed": true,
-   "starters": [
-    "Svi Mykhailiuk",
-    "Ace Bailey",
-    "Keyonte George",
-    "Lauri Markkanen",
-    "Jaren Jackson Jr."
-   ],
-   "at": "2026-12-31T01:40:02Z"
-  },
-  "PHI": {
-   "confirmed": true,
-   "starters": [
-    "VJ Edgecombe",
-    "Jaylen Brown",
-    "Tyrese Maxey",
-    "Dominick Barlow",
-    "Adem Bona"
-   ],
-   "at": "2026-12-31T01:40:02Z"
-  },
-  "PHX": {
-   "confirmed": true,
-   "starters": [
-    "Devin Booker",
-    "Ryan Dunn",
-    "Dejounte Murray",
-    "Miles Bridges",
-    "Khaman Maluach"
-   ],
-   "at": "2026-12-31T01:40:02Z"
-  },
-  "GSW": {
-   "confirmed": true,
-   "starters": [
-    "Yaxel Lendeborg",
-    "Gui Santos",
-    "Brandin Podziemski",
-    "Malevy Leons",
-    "Charles Bassey"
-   ],
-   "at": "2026-12-31T02:40:02Z"
-  },
-  "HOU": {
-   "confirmed": true,
-   "starters": [
-    "Marcus Smart",
-    "Amen Thompson",
-    "Reed Sheppard",
-    "Jabari Smith Jr.",
-    "Alperen Sengun"
-   ],
-   "at": "2026-12-31T02:40:02Z"
+   "at": "2026-12-31T16:30:03Z"
   }
  },
- "items": {
-  "Derrick White|BOS": 1,
-  "Jayson Tatum|BOS": 1,
-  "Mitchell Robinson|BOS": 0,
-  "Neemias Queta|BOS": 1,
-  "Buddy Hield|CHI": 0,
-  "Nic Claxton|CHI": 1,
-  "Tre Jones|CHI": 0,
-  "Matas Buzelis|CHI": 1,
-  "Josh Giddey|CHI": 1,
-  "Caleb Wilson|CHI": 0,
-  "Brandin Podziemski|GSW": 1,
-  "Yaxel Lendeborg|GSW": 1,
-  "Tari Eason|HOU": 0,
-  "Alperen Sengun|HOU": 1,
-  "Duncan Robinson|DET": 1,
-  "Kevin Huerter|DET": 0,
-  "Paul Reed|DET": 0,
-  "Ausar Thompson|DET": 1,
-  "Daniss Jenkins|DET": 1,
-  "Zion Williamson|NOP": 1,
-  "Jalen Green|NOP": 1,
-  "Derik Queen|NOP": 0,
-  "Karl-Anthony Towns|NYK": 1,
-  "Landry Shamet|NYK": 0,
-  "Jalen Brunson|NYK": 1,
-  "Lauri Markkanen|UTA": 1,
-  "Jaren Jackson Jr.|UTA": 1,
-  "Jaxson Hayes|UTA": 0,
-  "Cam Thomas|UTA": 0,
-  "Keyonte George|UTA": 1,
-  "Ace Bailey|UTA": 1,
-  "Dean Wade|PHI": 0,
-  "Dominick Barlow|PHI": 1,
-  "Dejounte Murray|PHX": 1,
-  "Collin Gillespie|PHX": 0,
-  "Immanuel Quickley|TOR": 0,
-  "Jamison Battle|TOR": 0,
-  "Collin Murray-Boyles|TOR": 1,
-  "Trae Young|WAS": 1
- }
+ "items": {}
 }
