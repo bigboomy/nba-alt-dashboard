@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>bigboomy's NBA piggy bank</title>
 <meta name="description" content="Alt-over picks, results by odds band, calibration and today's slate.">
-<meta name="build" content="d89e3b532e35">
+<meta name="build" content="cb83b78a5aea">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" type="image/svg+xml" href="icon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png"><link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png"><link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -873,6 +873,7 @@ h1,h2,h3,h4,.stat b{font-family:var(--disp);letter-spacing:-.01em}
 .shh{z-index:2}.srow.bkr{justify-content:flex-start}.srow.bkr>span:nth-child(2){flex:1}.srow.bkr .hs{width:36px;height:36px}
 .tgl{width:calc((100% - 4px)/4)}@media(max-width:374px){.best .tseg.gl .tsh{font-size:.6875rem;letter-spacing:-.02em}.best .tseg.gl .tnm{font-size:.8125rem}}
 @media(max-width:350px){.best .tseg.gl .tab{padding:4px 0}.best .tseg.gl .tnm,.best .tseg.gl .tnm b{font-size:.75rem;letter-spacing:-.01em}.best .tseg.gl .tsh{font-size:.625rem;letter-spacing:-.03em}}
+#tnNext{margin-top:28px}.tng h2.nxh{font:700 22px/1.2 var(--disp);letter-spacing:.005em;margin-bottom:12px}
 /* Scroll and overhang pass (Mitch 31 Dec: "some of the buttons and some of the writing seems to overhang"). Nothing may paint over a
    pinned bar, stick out of its tile, or make a page or sheet slide sideways. Checked by scrolling every tab and sheet at 320-430 px. */
 body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:48;pointer-events:none}
@@ -933,6 +934,7 @@ table.mxt .rk{display:block;margin:0}table.mxt th,table.mxt td{padding:5px 3px}t
     <div class="lerr" data-lerr hidden></div>
     <section class="tng" id="tnGames" aria-label="Today's games" hidden></section>
     <p class="none" id="tnNone" hidden>No NBA games today.</p>
+    <section class="tng" id="tnNext" aria-label="Next day's games" hidden></section>
   </section>
 
   <section id="slate" class="pane" data-pane="tonight" aria-label="Leans">
@@ -2415,8 +2417,25 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
   /* Spread and total (Mitch 27 Dec): the favourite's handicap and the market total, as they were when the leans were posted */
   function lineTxt(g){var o=[],t=String(g.id).split('@'),h=g.mx?g.mx.home_spread:null;
     if(typeof h==='number'&&isFinite(h))o.push(h===0?'Pick\u2019em':(h<0?t[1]:t[0])+' \u2212'+Math.abs(h));if(g.mkt!==null)o.push('Total '+g.mkt);return o}
+  /* Next day's games (Mitch 31 Dec: "on the games page I want to see in its own section, the next days games"). The first later
+     day in schedule.json: "games" is tomorrow once the evening resolve runs, "next" is the day after, so there is always a next
+     day to show. No leans yet, so a tap opens the matchup. Display only. */
+  function nxtList(){if(!SCHED||!Array.isArray(SCHED.games))return [];var n=melNow(),L=[];
+    SCHED.games.concat(Array.isArray(SCHED.next)?SCHED.next:[]).forEach(function(x){var d=new Date(x.tip_utc);if(isNaN(d))return;var m=melOf(d);if(m.iso<=n.iso)return;
+      L.push({id:(TEAMC[x.away]||x.away)+'@'+(TEAMC[x.home]||x.home),min:m.min,iso:m.iso,mx:x.mx||null,g:null,raw:x})});
+    var day=L.reduce(function(a,x){return !a||x.iso<a?x.iso:a},'');
+    return L.filter(function(x){return x.iso===day}).sort(function(a,b){return a.min-b.min||(a.id<b.id?-1:1)})}
+  function nxtDay(iso){return iso===addDays(melNow().iso,1)?'Tomorrow':new Date(iso+'T12:00:00Z').toLocaleDateString('en-AU',{weekday:'long',timeZone:'UTC'})}
+  function favTxt(id,w){if(!w||w.home==null||w.away==null)return '';var t=String(id).split('@'),hf=+w.home>=+w.away;return (hf?t[1]:t[0])+' '+(hf?+w.home:+w.away).toFixed(0)+'% to win'}
+  function nxtRender(){var el=$('tnNext');if(!el)return;var L=nxtList();if(!L.length){el.hidden=true;el.innerHTML='';return}
+    var dt=new Date(L[0].iso+'T12:00:00Z').toLocaleDateString('en-AU',{weekday:'short',day:'numeric',month:'short',timeZone:'UTC'}).replace(',','');
+    el.innerHTML='<h2 class="nxh">'+nxtDay(L[0].iso)+'\u2019s games <small>'+dt+' \u00b7 '+L.length+' game'+(L.length===1?'':'s')+'</small></h2><div class="tngl">'+L.map(function(x){
+      var t=x.id.split('@'),fav=favTxt(x.id,x.mx&&x.mx.win),fr=firstRun(x.min);
+      return '<div class="tnt" style="--ta:'+(TCOL[t[0]]||'#12233F')+';--th:'+(TCOL[t[1]]||'#12233F')+'"><button type="button" class="tnm" data-tnx="'+esc(x.id)+'" aria-label="'+esc(x.id+', '+nxtDay(x.iso)+', tip '+hm(x.min))+', open matchup stats">'+mupHtml(x.id,'mM')+
+        '<span class="tns"><b>'+hm(x.min)+'</b>'+(fav?'<span>'+esc(fav)+'</span>':'')+'</span>'+(fr===null?'':'<span class="tns">'+pWord()+' ~'+hm(fr)+'</span>')+'</button></div>'}).join('')+'</div>';
+    el.hidden=false;Array.prototype.forEach.call(el.querySelectorAll('[data-tnx]'),function(b){b.onclick=function(){openMx(b.getAttribute('data-tnx'),b,'mx',true)}})}
   function tngRender(){
-    var el=$('tnGames');if(!el) return;var L=tngList(),nn=$('tnNone');if(nn){var sf=DST.sched==='fail';nn.hidden=!!L.length||!(SCHED||sf)||(DST.slate==='load'&&!D);nn.textContent=sf?'Could not load today\u2019s games. Use Retry at the top of the page.':'No NBA games today.'}if(!L.length){el.hidden=true;el.innerHTML='';return}
+    nxtRender();var el=$('tnGames');if(!el) return;var L=tngList(),nn=$('tnNone');if(nn){var sf=DST.sched==='fail';nn.hidden=!!L.length||!(SCHED||sf)||(DST.slate==='load'&&!D);nn.textContent=sf?'Could not load today\u2019s games. Use Retry at the top of the page.':'No NBA games today.'}if(!L.length){el.hidden=true;el.innerHTML='';return}
     var n=melNow();
     el.innerHTML='<h2 class="sec">Today\u2019s games <small>'+L.length+' game'+(L.length===1?'':'s')+' \u00b7 tap a game for its matchup</small></h2>'+(L.some(function(x){return x.g&&x.g.picks.concat(x.g.leans).some(function(b){var r=resFor(b);return r&&r.early})})?'<p class="cap tne">Early results from ESPN. They\u2019re confirmed around '+hm(RUNS.resolve+3)+'.</p>':'')+'<div class="tngl">'+L.map(function(x){
       var t=String(x.id).split('@'),sty=' style="--ta:'+(TCOL[t[0]]||'#12233F')+';--th:'+(TCOL[t[1]]||'#12233F')+'"',ok=x.min<1e9,tip=ok&&n.min>=x.min,st='',w=x.mx&&x.mx.win;
@@ -2434,22 +2453,22 @@ var CORE={shadow:shadow,parseCSV:parseCSV,normRows:normRows,summarize:summarize,
     Array.prototype.forEach.call(el.querySelectorAll('[data-tngl]'),function(b){b.onclick=function(){openMx(b.getAttribute('data-tngl'),b,'bets')}});
   }
   var MXSH='mx';
-  function openMx(id,from,view){var sh=$('sheet');if(!sh)return;var x=tngList().filter(function(y){return y.id===id})[0];if(!x)return;if(view)MXSH=view;
-    var g=x.g;if(!g){g=(SCHED&&SCHED.games||[]).map(schedGame).filter(function(y){return y.id===id})[0]||{id:id,mx:x.mx,sched:true,hasInfo:false,out:{},q:{}}}
+  function openMx(id,from,view,nx){var sh=$('sheet');if(!sh)return;var x=(nx?nxtList():tngList()).filter(function(y){return y.id===id})[0];if(!x)return;if(view)MXSH=view;
+    var g=x.raw?schedGame(x.raw):x.g;if(!g){g=(SCHED&&SCHED.games||[]).map(schedGame).filter(function(y){return y.id===id})[0]||{id:id,mx:x.mx,sched:true,hasInfo:false,out:{},q:{}}}
     var t=String(id).split('@'),sty=' style="--ta:'+(TCOL[t[0]]||'#12233F')+';--th:'+(TCOL[t[1]]||'#12233F')+'"',body='',lc='';
     if(MXSH==='bets'){
       if(x.g){var gi=G.indexOf(x.g),sv=MXV[id],lo=LOPEN[id];MXV[id]='bets';try{var tmp=document.createElement('div');tmp.innerHTML=gameHtml(x.g,gi);var gw=tmp.querySelector('.gw');body=gw?gw.innerHTML:''}catch(e){}MXV[id]=sv;LOPEN[id]=lo}
       if(!body&&(DST.slate==='fail'||DST.slate==='load'))body='<div class="none">'+(DST.slate==='fail'?'Leans could not load. Close this and use Retry at the top of the page.':'Loading leans\u2026')+'</div>';
-      if(!body){var fr=x.min<1e9?firstRun(x.min):null;body='<div class="none">No leans for this game yet'+(fr!==null&&!x.g?'. '+cap1(pWord())+' post around '+hm(fr)+'.':'.')+'</div>'}
+      if(!body){var fr=x.min<1e9?firstRun(x.min):null;body='<div class="none">No leans for this game yet'+(fr!==null&&!x.g?'. '+cap1(pWord())+' post around '+hm(fr)+(nx?' '+(nxtDay(x.iso)==='Tomorrow'?'tomorrow':'on '+nxtDay(x.iso)):'')+'.':'.')+'</div>'}
     } else {try{body=mxHtml(g)}catch(e){body='<div class="none">No team stats for this game yet.</div>'}}
     if(x.g){var np=x.g.picks.length,nl=x.g.leans.filter(function(b){return b.f.indexOf('OUTLIFT')<0}).length;lc=(np?np+' pick'+(np===1?'':'s')+' \u00b7 ':'')+nl}
     var seg='<div class="gseg mxseg" role="group" aria-label="Game view">'+[['bets','Leans'+(lc?' <small>'+lc+'</small>':'')],['mx','Matchup']].map(function(v){
       return '<button type="button" class="tab" data-mxs="'+v[0]+'" aria-pressed="'+(MXSH===v[0])+'">'+v[1]+'</button>'}).join('')+'</div>';
     sh.innerHTML='<div class="shh"><h2 id="shT">'+mupHtml(id,'mL')+'</h2><button type="button" class="shx" id="shX">Done</button></div>'+
-      '<p class="mxs">'+(x.min<1e9?'Tip <b>'+hm(x.min)+'</b>':'')+seedLine(id,x.mx||g.mx)+'</p>'+seg+
+      '<p class="mxs">'+(x.min<1e9?(nx?nxtDay(x.iso)+' \u00b7 tip':'Tip')+' <b>'+hm(x.min)+'</b>':'')+seedLine(id,x.mx||g.mx)+'</p>'+seg+
       '<div class="mxsh game"'+sty+' data-gid="'+esc(id)+'"><div class="gw'+(MXSH==='bets'?' gp':'')+'">'+body+'</div></div>';
     $('shX').onclick=closeSheet;SHRET=from||SHRET;
-    Array.prototype.forEach.call(sh.querySelectorAll('[data-mxs]'),function(b){b.onclick=function(){openMx(id,null,b.getAttribute('data-mxs'));var f=sh.querySelector('[data-mxs][aria-pressed="true"]');if(f)f.focus()}});
+    Array.prototype.forEach.call(sh.querySelectorAll('[data-mxs]'),function(b){b.onclick=function(){openMx(id,null,b.getAttribute('data-mxs'),nx);var f=sh.querySelector('[data-mxs][aria-pressed="true"]');if(f)f.focus()}});
     var wasOpen=!sh.hidden;$('shbg').hidden=false;sh.hidden=false;if(!wasOpen){sh.scrollTop=0;$('shX').focus()}document.body.style.overflow='hidden'}
   /* Games list (Mitch 5 Dec): each game is one row (logos, tip, picks and leans); a tap opens its full card in place. */
   var GXO={};

@@ -3,6 +3,24 @@
  "changes": [
     {
       "date": "2026-12-31",
+      "version": "v3.57",
+      "component": "dashboard",
+      "title": "Next day's games on the Games page",
+      "change": "The Games page now has its own section for the next day's games, under today's: tip time, who is favoured and when leans are due. Tap a game for its matchup and injuries.",
+      "why": "Mitch 31 Dec: \"on the games page I want to see in its own section, the next days games\".",
+      "aim": "See what is coming without leaving the Games page. Display only: no pick, lean, tier or stake changes."
+    },
+    {
+      "date": "2026-12-31",
+      "version": "v3.57",
+      "component": "engine",
+      "title": "HR80 locked at tier A",
+      "change": "HR80 leans are now tier A and stay there whatever the weekly refresh says; MM90 still has to earn it.",
+      "why": "Mitch 31 Dec nba review: \"Put HR80 in A now\". It overrides his 25 Dec break-even rule: HR80 hit 79.9% v 81.2% needed over 30 days (184 results) and 88.6% over the last 7 (44).",
+      "aim": "HR80 counts as a core lean. No change to which leans are found, their estimates or stakes."
+    },
+    {
+      "date": "2026-12-31",
       "version": "v3.56",
       "component": "dashboard",
       "title": "Smoother scrolling, nothing overhanging",

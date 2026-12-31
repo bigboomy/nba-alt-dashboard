@@ -6,7 +6,8 @@
   "STAT0U": "C",
   "THIN": "A",
   "CAP": "C",
-  "CUSH": "C"
+  "CUSH": "C",
+  "HR80": "A"
  },
  "stats": {
   "CAP": {
@@ -35,7 +36,7 @@
    "hit": 78.4,
    "be": 81.4,
    "gap": -2.9,
-   "tier": "B"
+   "tier": "A"
   },
   "L5P": {
    "n": 120,
@@ -181,6 +182,7 @@
  ],
  "pins": {
   "CAP": "C",
-  "CUSH": "C"
+  "CUSH": "C",
+  "HR80": "A"
  }
 }
