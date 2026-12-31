@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T21:30:03Z",
+ "generated": "2026-12-31T22:40:03Z",
  "date": "2026-12-31",
  "teams": {
   "CHA": {
@@ -113,18 +113,18 @@
    "at": "2026-12-31T20:35:03Z"
   },
   "BKN": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Trey Murphy III",
-    "Danny Wolf",
-    "Mikel Brown Jr.",
     "Julius Randle",
+    "Mikel Brown Jr.",
+    "Danny Wolf",
     "Day'Ron Sharpe"
    ],
-   "at": "2026-12-31T21:30:03Z"
+   "at": "2026-12-31T22:40:03Z"
   },
   "SAC": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Zach LaVine",
     "Keegan Murray",
@@ -132,10 +132,17 @@
     "Precious Achiuwa",
     "Domantas Sabonis"
    ],
-   "at": "2026-12-31T21:30:03Z"
+   "at": "2026-12-31T22:40:03Z"
   }
  },
  "items": {
+  "Julius Randle|BKN": 1,
+  "Day'Ron Sharpe|BKN": 1,
+  "Mikel Brown Jr.|BKN": 1,
+  "Egor Demin|BKN": 0,
+  "Zach LaVine|SAC": 1,
+  "Keegan Murray|SAC": 1,
+  "Darius Acuff Jr.|SAC": 1,
   "Jamal Murray|DEN": 1,
   "Christian Braun|DEN": 1,
   "Julian Strawther|DEN": 0,
