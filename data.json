@@ -5318,9 +5318,781 @@
         "ORL": []
       },
       "tip": "11:30"
+    },
+    {
+      "abs": {
+        "MIL": [],
+        "PHI": []
+      },
+      "b2b": [
+        "MIL"
+      ],
+      "box5": {
+        "Anfernee Simons": {
+          "gp": 34,
+          "l5": {
+            "ast": 2.0,
+            "blk": 0.2,
+            "fg3": 2.8,
+            "fg3a": 6.2,
+            "fg_pct": 46.5,
+            "fga": 8.6,
+            "fgm": 4.0,
+            "fta": 0.8,
+            "ftm": 0.8,
+            "min": 22.8,
+            "pts": 11.6,
+            "reb": 2.4,
+            "stl": 0.6,
+            "to": 0.4
+          },
+          "n": 5,
+          "season": {
+            "ast": 1.2,
+            "blk": 0.1,
+            "fg3": 2.2,
+            "fg3a": 5.7,
+            "fg_pct": 41.2,
+            "fga": 8.2,
+            "fgm": 3.4,
+            "fta": 0.8,
+            "ftm": 0.7,
+            "min": 21.7,
+            "pts": 9.6,
+            "reb": 1.6,
+            "stl": 0.5,
+            "to": 0.5
+          },
+          "tg": 5
+        },
+        "Joel Embiid": {
+          "gp": 23,
+          "l5": {
+            "ast": 2.5,
+            "blk": 0.5,
+            "fg3": 0.5,
+            "fg3a": 2.5,
+            "fg_pct": 38.5,
+            "fga": 13.0,
+            "fgm": 5.0,
+            "fta": 7.0,
+            "ftm": 6.5,
+            "min": 29.5,
+            "pts": 17.0,
+            "reb": 10.5,
+            "stl": 0.0,
+            "to": 2.5
+          },
+          "n": 2,
+          "season": {
+            "ast": 4.2,
+            "blk": 1.0,
+            "fg3": 0.5,
+            "fg3a": 2.8,
+            "fg_pct": 40.9,
+            "fga": 14.9,
+            "fgm": 6.1,
+            "fta": 8.1,
+            "ftm": 7.2,
+            "min": 31.6,
+            "pts": 19.8,
+            "reb": 9.0,
+            "stl": 1.0,
+            "to": 2.7
+          },
+          "tg": 5
+        },
+        "LeBron James": {
+          "gp": 25,
+          "l5": {
+            "ast": 8.5,
+            "blk": 0.0,
+            "fg3": 2.5,
+            "fg3a": 4.5,
+            "fg_pct": 58.3,
+            "fga": 12.0,
+            "fgm": 7.0,
+            "fta": 6.0,
+            "ftm": 3.5,
+            "min": 27.5,
+            "pts": 20.0,
+            "reb": 11.0,
+            "stl": 2.0,
+            "to": 3.0
+          },
+          "n": 2,
+          "season": {
+            "ast": 6.7,
+            "blk": 0.5,
+            "fg3": 1.9,
+            "fg3a": 4.4,
+            "fg_pct": 51.7,
+            "fga": 13.1,
+            "fgm": 6.8,
+            "fta": 3.6,
+            "ftm": 2.6,
+            "min": 32.4,
+            "pts": 18.0,
+            "reb": 6.8,
+            "stl": 1.1,
+            "to": 2.4
+          },
+          "tg": 5
+        },
+        "VJ Edgecombe": {
+          "gp": 33,
+          "l5": {
+            "ast": 3.4,
+            "blk": 1.0,
+            "fg3": 1.6,
+            "fg3a": 4.4,
+            "fg_pct": 47.2,
+            "fga": 10.6,
+            "fgm": 5.0,
+            "fta": 2.2,
+            "ftm": 2.0,
+            "min": 31.0,
+            "pts": 13.6,
+            "reb": 4.0,
+            "stl": 1.8,
+            "to": 1.8
+          },
+          "n": 5,
+          "season": {
+            "ast": 4.4,
+            "blk": 0.5,
+            "fg3": 1.6,
+            "fg3a": 4.6,
+            "fg_pct": 44.9,
+            "fga": 11.4,
+            "fgm": 5.1,
+            "fta": 1.8,
+            "ftm": 1.5,
+            "min": 33.9,
+            "pts": 13.3,
+            "reb": 5.5,
+            "stl": 1.7,
+            "to": 1.5
+          },
+          "tg": 5
+        }
+      },
+      "cov": {
+        "players": [
+          6,
+          6
+        ],
+        "skipped": [],
+        "stats": [
+          16,
+          16
+        ]
+      },
+      "ctx": "Out TOP3: Jaime Jaquez Jr. (MIL); Returning: Jaylen Brown; Depleted: MIL (4 rotation out); missed last game: Joel Embiid, LeBron James. Coverage: evaluated 6 of 6 players (16 of 16 player-stats); skipped: none",
+      "cx": {
+        "Anfernee Simons|PTS|5.5|WIN": {
+          "best_book": "tabtouch",
+          "best_price": 1.38,
+          "mm_min": 22.16,
+          "mm_mu": 7.922,
+          "n_books": 5,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.7021,
+          "p_pin": "",
+          "p_wowy": 0.7021,
+          "pin_edge_pp": "",
+          "pin_line": "",
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 7.922
+        },
+        "Joel Embiid|REB|7.5|lean": {
+          "best_book": "pointsbet",
+          "best_price": 1.59,
+          "mm_min": 29.29,
+          "mm_mu": 9.817,
+          "n_books": 12,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.7229,
+          "p_pin": 0.6072,
+          "p_wowy": 0.7229,
+          "pin_edge_pp": -2.2,
+          "pin_line": 8.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 9.817
+        },
+        "LeBron James|AST|4.5|WIN": {
+          "best_book": "ladbrokes",
+          "best_price": 1.26,
+          "mm_min": 29.86,
+          "mm_mu": 6.283,
+          "n_books": 8,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.6884,
+          "p_pin": 0.7299,
+          "p_wowy": 0.6884,
+          "pin_edge_pp": -6.4,
+          "pin_line": 6.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 6.283
+        },
+        "LeBron James|PTS|11.5|WIN": {
+          "best_book": "",
+          "best_price": "",
+          "mm_min": 29.86,
+          "mm_mu": 17.542,
+          "n_books": 0,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.8671,
+          "p_pin": 0.7821,
+          "p_wowy": 0.8671,
+          "pin_edge_pp": -1.8,
+          "pin_line": 16.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 17.542
+        },
+        "VJ Edgecombe|AST|3.5|lean": {
+          "best_book": "ladbrokes",
+          "best_price": 1.87,
+          "mm_min": 30.2,
+          "mm_mu": 3.76,
+          "n_books": 14,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.5183,
+          "p_pin": 0.5253,
+          "p_wowy": 0.5183,
+          "pin_edge_pp": -0.9,
+          "pin_line": 3.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 3.76
+        }
+      },
+      "engine": "nba-session v3.57-p4",
+      "id": "PHI@MIL",
+      "leans": [
+        {
+          "alt": 3.5,
+          "e": 5.9,
+          "f": [
+            "LEAN",
+            "U0",
+            "CUSH",
+            "CAP",
+            "OPP-B2B",
+            "MU+5%",
+            "RET-ADJ",
+            "MT-",
+            "C0.84",
+            "Z0.61",
+            "PIN-0.9",
+            "RET2:Brown",
+            "BK-ladbrokes",
+            "TIER-C"
+          ],
+          "gs": 5,
+          "h": "80% (8/10)",
+          "l5": [
+            2,
+            4,
+            4,
+            4,
+            3
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-30",
+              "out": [
+                "LeBron James"
+              ]
+            },
+            null,
+            {
+              "d": "2026-12-27",
+              "out": [
+                "LeBron James"
+              ]
+            },
+            null,
+            {
+              "d": "2026-12-23",
+              "out": [
+                "LeBron James"
+              ]
+            }
+          ],
+          "o": 1.87,
+          "opp": "MIL 3rd most AST allowed · pace -0.4",
+          "p": "VJ Edgecombe",
+          "pmx": 0.5271,
+          "s": "AST",
+          "st": "3",
+          "std": 3.5,
+          "t": "PHI",
+          "tier": "C"
+        },
+        {
+          "alt": 7.5,
+          "e": 4.3,
+          "f": [
+            "LEAN",
+            "U0",
+            "OPP-B2B",
+            "MU+4%",
+            "DNP-LAST",
+            "RET-ADJ",
+            "C0.72",
+            "Z0.81",
+            "RET",
+            "PIN-2.2",
+            "RET2:Brown",
+            "TIER-B"
+          ],
+          "gs": 2,
+          "h": "80% (8/10)",
+          "l5": [
+            null,
+            11,
+            10,
+            null,
+            null
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-30",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-29",
+              "out": [
+                "Jaylen Brown"
+              ]
+            },
+            {
+              "d": "2026-12-27",
+              "out": [
+                "LeBron James"
+              ]
+            },
+            {
+              "d": "2026-12-25",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-23",
+              "dnp": 1
+            }
+          ],
+          "o": 1.59,
+          "opp": "MIL 3rd most REB allowed · pace -0.4",
+          "p": "Joel Embiid",
+          "pmx": 0.7172,
+          "s": "REB",
+          "st": "4",
+          "std": 8.5,
+          "t": "PHI",
+          "tier": "B"
+        },
+        {
+          "alt": 11.5,
+          "e": 1.2,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:PTS|L10 rate >= 90%|+",
+            "OPP-B2B",
+            "MU+4%",
+            "DNP-LAST",
+            "RET-ADJ",
+            "C0.61",
+            "Z1.42",
+            "RET",
+            "PIN-1.8",
+            "RET1:Embiid",
+            "BK-ladbrokes",
+            "TIER-B"
+          ],
+          "gs": 2,
+          "h": "90% (9/10)",
+          "l5": [
+            null,
+            16,
+            null,
+            24,
+            null
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-30",
+              "dnp": 1
+            },
+            {
+              "d": "2026-12-29",
+              "out": [
+                "Jaylen Brown"
+              ]
+            },
+            {
+              "d": "2026-12-27",
+              "dnp": 1
+            },
+            null,
+            {
+              "d": "2026-12-23",
+              "dnp": 1
+            }
+          ],
+          "o": 1.25,
+          "opp": "MIL 1st most PTS allowed · pace -0.4",
+          "p": "LeBron James",
+          "pmx": 0.8454,
+          "s": "PTS",
+          "st": "5",
+          "std": 16.5,
+          "t": "PHI",
+          "tier": "B"
+        },
+        {
+          "alt": 5.5,
+          "e": -1.6,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:PTS|bench, team favoured by 9.5+|+",
+            "OPP-B2B",
+            "MU+4%",
+            "RET-ADJ",
+            "MT+",
+            "C0.73",
+            "Z0.61",
+            "RET1:James/Embiid",
+            "TIER-B"
+          ],
+          "gs": 0,
+          "h": "70% (7/10)",
+          "l5": [
+            15,
+            5,
+            17,
+            9,
+            12
+          ],
+          "l5x": [
+            null,
+            {
+              "d": "2026-12-29",
+              "out": [
+                "Jaylen Brown"
+              ]
+            },
+            null,
+            null,
+            null
+          ],
+          "o": 1.31,
+          "opp": "MIL 1st most PTS allowed · pace -0.4",
+          "p": "Anfernee Simons",
+          "pmx": 0.6638,
+          "s": "PTS",
+          "st": "4",
+          "std": 8.5,
+          "t": "PHI",
+          "tier": "B"
+        },
+        {
+          "alt": 4.5,
+          "e": -4.6,
+          "f": [
+            "LEAN",
+            "U0",
+            "WIN",
+            "WIN:AST|rotation teammate back (missed 3+ of last 5)|+",
+            "OPP-B2B",
+            "MU+5%",
+            "DNP-LAST",
+            "RET-ADJ",
+            "C0.66",
+            "Z0.98",
+            "RET",
+            "PIN-6.4",
+            "RET1:Embiid",
+            "BK-ladbrokes",
+            "TIER-B"
+          ],
+          "gs": 2,
+          "h": "80% (8/10)",
+          "l5": [
+            null,
+            11,
+            null,
+            6,
+            null
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-30",
+              "dnp": 1
+            },
+            null,
+            {
+              "d": "2026-12-27",
+              "dnp": 1
+            },
+            null,
+            {
+              "d": "2026-12-23",
+              "dnp": 1
+            }
+          ],
+          "o": 1.26,
+          "opp": "MIL 3rd most AST allowed · pace -0.4",
+          "p": "LeBron James",
+          "pmx": 0.6885,
+          "s": "AST",
+          "st": "4",
+          "std": 6.5,
+          "t": "PHI",
+          "tier": "B"
+        }
+      ],
+      "mkt": 229.5,
+      "mkt_o": 1.8,
+      "mkt_u": 1.87,
+      "mx": {
+        "exp_pace": 100.6,
+        "home_spread": 11.5,
+        "lg": {
+          "3PM": 13.2,
+          "AST": 26.0,
+          "PTS": 111.3,
+          "REB": 42.9,
+          "pace": 101.0
+        },
+        "seed": {
+          "MIL": {
+            "conf": "E",
+            "rec": "5-30",
+            "seed": 15
+          },
+          "PHI": {
+            "conf": "E",
+            "rec": "22-12",
+            "seed": 2
+          }
+        },
+        "teams": {
+          "MIL": {
+            "allow100": {
+              "3PM": 14.2,
+              "AST": 27.4,
+              "PTS": 115.8,
+              "REB": 44.8
+            },
+            "allow_rk": {
+              "3PM": 3,
+              "AST": 3,
+              "PTS": 1,
+              "REB": 3
+            },
+            "out": [],
+            "pace": 101.4,
+            "rk": {
+              "ast": 19,
+              "blk": 27,
+              "dreb": 20,
+              "fg3_pct": 19,
+              "fg3a": 5,
+              "fg3m": 4,
+              "fg_pct": 29,
+              "ft_pct": 24,
+              "fta": 28,
+              "net": 29,
+              "opp_fg3_pct": 24,
+              "opp_fg_pct": 27,
+              "oppg": 30,
+              "oreb": 11,
+              "pace": 13,
+              "pf": 22,
+              "ppg": 28,
+              "reb": 13,
+              "stl": 28,
+              "tov": 19,
+              "ts_pct": 26
+            },
+            "v": {
+              "ast": 25.5,
+              "ats": "16-19-0",
+              "ats_away": "8-10-0",
+              "ats_home": "8-9-0",
+              "ats_l10": "4-6-0",
+              "away": "1-17",
+              "blk": 4.2,
+              "dreb": 31.1,
+              "fg3_pct": 35.3,
+              "fg3a": 41.9,
+              "fg3m": 14.8,
+              "fg_pct": 44.0,
+              "ft_pct": 76.3,
+              "fta": 20.7,
+              "gp": 35,
+              "home": "4-13",
+              "l10": "0-10",
+              "net": -11.2,
+              "opp_fg3_pct": 36.6,
+              "opp_fg_pct": 47.5,
+              "oppg": 119.8,
+              "oreb": 12.3,
+              "ou": "18-17-0",
+              "ou_l10": "4-6-0",
+              "pace": 101.5,
+              "pf": 22.0,
+              "ppg": 108.6,
+              "reb": 43.5,
+              "rec": "5-30",
+              "stl": 7.2,
+              "tov": 15.8,
+              "ts_pct": 55.6
+            }
+          },
+          "PHI": {
+            "allow100": {
+              "3PM": 13.2,
+              "AST": 26.1,
+              "PTS": 111.4,
+              "REB": 45.0
+            },
+            "allow_rk": {
+              "3PM": 14,
+              "AST": 17,
+              "PTS": 15,
+              "REB": 1
+            },
+            "out": [],
+            "pace": 100.2,
+            "rk": {
+              "ast": 21,
+              "blk": 16,
+              "dreb": 17,
+              "fg3_pct": 23,
+              "fg3a": 24,
+              "fg3m": 26,
+              "fg_pct": 12,
+              "ft_pct": 4,
+              "fta": 10,
+              "net": 15,
+              "opp_fg3_pct": 21,
+              "opp_fg_pct": 16,
+              "oppg": 14,
+              "oreb": 30,
+              "pace": 21,
+              "pf": 3,
+              "ppg": 18,
+              "reb": 28,
+              "stl": 8,
+              "tov": 1,
+              "ts_pct": 17
+            },
+            "v": {
+              "ast": 25.4,
+              "ats": "15-19-0",
+              "ats_away": "8-9-0",
+              "ats_home": "7-10-0",
+              "ats_l10": "2-8-0",
+              "away": "11-6",
+              "blk": 4.8,
+              "dreb": 31.3,
+              "fg3_pct": 34.6,
+              "fg3a": 33.8,
+              "fg3m": 11.7,
+              "fg_pct": 46.3,
+              "ft_pct": 80.6,
+              "fta": 24.7,
+              "gp": 34,
+              "home": "11-6",
+              "l10": "4-6",
+              "net": -0.1,
+              "opp_fg3_pct": 36.1,
+              "opp_fg_pct": 46.6,
+              "oppg": 111.8,
+              "oreb": 9.6,
+              "ou": "16-18-0",
+              "ou_l10": "5-5-0",
+              "pace": 100.0,
+              "pf": 19.2,
+              "ppg": 111.7,
+              "reb": 40.9,
+              "rec": "22-12",
+              "stl": 8.6,
+              "tov": 12.0,
+              "ts_pct": 57.4
+            }
+          }
+        },
+        "win": {
+          "away": 82.1,
+          "home": 17.9,
+          "src": "market"
+        }
+      },
+      "out": {
+        "MIL": [
+          "Jaime Jaquez Jr. (Jaquez (ankle) has been ruled out for Tuesday's game against the Thunder.)",
+          "Kyle Kuzma (Kuzma (right external oblique muscle strain) is out for Friday's game against the 76ers.)",
+          "Myles Turner (The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.)",
+          "Ryan Rollins (Rollins (lumbar spine spasm) is out for Friday's game against Philadelphia.)"
+        ],
+        "PHI": [
+          "Ariel Hukporti (Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.)"
+        ]
+      },
+      "picks": [],
+      "proj": null,
+      "q": {
+        "MIL": [],
+        "PHI": [
+          "Kentavious Caldwell-Pope (Caldwell-Pope (toe) is listed as questionable for Friday's game against the Bucks.)",
+          "VJ Edgecombe (Edgecombe (lumbar spine contusion) is questionable for Friday's game in Milwaukee, Austin Krell of Vertical 76 reports.)"
+        ]
+      },
+      "ret": {
+        "PHI": [
+          "Jaylen Brown"
+        ]
+      },
+      "tip": "12:00"
     }
   ],
-  "generated": "2027-01-01T23:00:02Z",
+  "generated": "2027-01-01T23:30:02Z",
   "totals": [
     [
       "SAS@WAS",
@@ -5336,6 +6108,11 @@
       "ORL@DET",
       null,
       212.5
+    ],
+    [
+      "PHI@MIL",
+      null,
+      229.5
     ]
   ],
   "tz": "Melbourne time (AEDT)"
