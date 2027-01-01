@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T01:40:03Z",
+ "generated": "2027-01-01T01:45:03Z",
  "date": "2026-12-31",
  "teams": {
   "CHA": {
@@ -179,15 +179,15 @@
    "at": "2027-01-01T00:40:03Z"
   },
   "NYK": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Jordan Clarkson",
     "Mikal Bridges",
-    "Jalen Brunson",
     "Josh Hart",
+    "Jalen Brunson",
+    "Pacôme Dadiet",
     "Karl-Anthony Towns"
    ],
-   "at": "2027-01-01T00:30:03Z"
+   "at": "2027-01-01T01:45:03Z"
   },
   "PHX": {
    "confirmed": true,
@@ -235,6 +235,8 @@
   "Kingston Flemings|ATL": 1,
   "Ousmane Dieng|MIL": 0,
   "Brayden Burries|MIL": 1,
+  "Karl-Anthony Towns|NYK": 1,
+  "Jalen Brunson|NYK": 1,
   "Devin Booker|PHX": 1,
   "Dejounte Murray|PHX": 0,
   "Miles Bridges|PHX": 1,
