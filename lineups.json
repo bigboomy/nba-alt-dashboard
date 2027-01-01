@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T21:20:02Z",
+ "generated": "2027-01-01T21:40:02Z",
  "date": "2027-01-01",
  "teams": {
   "SAS": {
@@ -14,20 +14,25 @@
    "at": "2027-01-01T21:20:02Z"
   },
   "WAS": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
-    "Tre Johnson",
+    "Bub Carrington",
     "AJ Dybantsa",
     "Trae Young",
     "Bilal Coulibaly",
     "Alex Sarr"
    ],
-   "at": "2027-01-01T21:10:02Z"
+   "at": "2027-01-01T21:40:02Z"
   }
  },
  "items": {
   "Dylan Harper|SAS": 1,
   "Victor Wembanyama|SAS": 1,
-  "Tobias Harris|SAS": 0
+  "Tobias Harris|SAS": 0,
+  "Trae Young|WAS": 1,
+  "Bilal Coulibaly|WAS": 1,
+  "AJ Dybantsa|WAS": 1,
+  "Alexandre Sarr|WAS": 1,
+  "Tre Johnson|WAS": 0
  }
 }
