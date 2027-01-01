@@ -11307,6 +11307,27 @@
           "wowy_keys": "",
           "wowy_mu": 31.002
         },
+        "Devin Booker|PTS|28.5|LSR": {
+          "best_book": "pointsbet",
+          "best_price": 2.0,
+          "mm_min": 39.15,
+          "mm_mu": 36.435,
+          "n_books": 8,
+          "opp_lift": 0.074,
+          "opp_out": "SC3:OG Anunoby",
+          "p_mm": 0.8438,
+          "p_pin": 0.4809,
+          "p_wowy": 0.6158,
+          "pin_edge_pp": -1.9,
+          "pin_line": 28.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 31.002
+        },
         "Jalen Brunson|PTS|19.5|MM90": {
           "best_book": "tabtouch",
           "best_price": 1.25,
@@ -11370,6 +11391,27 @@
           "wowy_keys": "OG Anunoby",
           "wowy_mu": 21.588
         },
+        "Mikal Bridges|PTS|11.5|LSR": {
+          "best_book": "tabtouch",
+          "best_price": 1.44,
+          "mm_min": 41.17,
+          "mm_mu": 21.057,
+          "n_books": 8,
+          "opp_lift": 0.0,
+          "opp_out": "",
+          "p_mm": 0.8613,
+          "p_pin": 0.7011,
+          "p_wowy": 0.8013,
+          "pin_edge_pp": -5.7,
+          "pin_line": 14.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.158,
+          "wowy_keys": "OG Anunoby",
+          "wowy_mu": 19.033
+        },
         "Miles Bridges|PTS|13.5|WIN": {
           "best_book": "tabtouch",
           "best_price": 1.35,
@@ -11382,6 +11424,27 @@
           "p_pin": 0.7051,
           "p_wowy": 0.8283,
           "pin_edge_pp": -4.7,
+          "pin_line": 16.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 19.741
+        },
+        "Miles Bridges|PTS|16.5|LSR": {
+          "best_book": "pointsbet",
+          "best_price": 1.87,
+          "mm_min": 37.88,
+          "mm_mu": 23.201,
+          "n_books": 6,
+          "opp_lift": 0.074,
+          "opp_out": "SC3:OG Anunoby",
+          "p_mm": 0.8181,
+          "p_pin": 0.5191,
+          "p_wowy": 0.659,
+          "pin_edge_pp": -1.6,
           "pin_line": 16.5,
           "v_score": "",
           "v_text": "",
@@ -12053,6 +12116,213 @@
           "std": 11.5,
           "t": "PHX",
           "tier": "B"
+        },
+        {
+          "alt": 28.5,
+          "e": 6.1,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-LEAN",
+            "CUSH",
+            "CAP",
+            "[ROLE?]",
+            "B2B",
+            "OPP-B2B",
+            "MU-4%",
+            "C0.89",
+            "Z0.61",
+            "TMO",
+            "PIN-1.9",
+            "OPP-OUT:SC3",
+            "FO:Murray",
+            "TIER-C"
+          ],
+          "gs": 5,
+          "h": "80% (8/10)",
+          "l5": [
+            36,
+            32,
+            31,
+            26,
+            40
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-30",
+              "out": [
+                "Dillon Brooks"
+              ]
+            },
+            {
+              "d": "2026-12-28",
+              "out": [
+                "Dillon Brooks"
+              ]
+            },
+            {
+              "d": "2026-12-26",
+              "out": [
+                "Dillon Brooks"
+              ]
+            },
+            {
+              "d": "2026-12-23",
+              "out": [
+                "Dillon Brooks"
+              ]
+            },
+            {
+              "d": "2026-12-21",
+              "out": [
+                "Dillon Brooks"
+              ]
+            }
+          ],
+          "o": 2.0,
+          "opp": "NYK 6th fewest PTS allowed · pace -2.7",
+          "p": "Devin Booker",
+          "pmx": 0.7552,
+          "s": "PTS",
+          "st": "2.5",
+          "std": 28.5,
+          "t": "PHX",
+          "tier": "C"
+        },
+        {
+          "alt": 16.5,
+          "e": 4.5,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-LEAN",
+            "[ROLE?]",
+            "B2B",
+            "OPP-B2B",
+            "MU-4%",
+            "MT+",
+            "C0.84",
+            "Z0.46",
+            "TMO",
+            "PIN-1.6",
+            "OPP-OUT:SC3",
+            "FO:Murray",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "70% (7/10)",
+          "l5": [
+            33,
+            21,
+            16,
+            8,
+            23
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-30",
+              "out": [
+                "Dillon Brooks"
+              ]
+            },
+            {
+              "d": "2026-12-28",
+              "out": [
+                "Dillon Brooks"
+              ]
+            },
+            {
+              "d": "2026-12-26",
+              "out": [
+                "Dillon Brooks"
+              ]
+            },
+            {
+              "d": "2026-12-23",
+              "out": [
+                "Dillon Brooks"
+              ]
+            },
+            {
+              "d": "2026-12-21",
+              "out": [
+                "Dillon Brooks"
+              ]
+            }
+          ],
+          "o": 1.87,
+          "opp": "NYK 6th fewest PTS allowed · pace -2.7",
+          "p": "Miles Bridges",
+          "pmx": 0.7607,
+          "s": "PTS",
+          "st": "2.5",
+          "std": 16.5,
+          "t": "PHX",
+          "tier": "B"
+        },
+        {
+          "alt": 11.5,
+          "e": -3.2,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-WIN",
+            "WIN:PTS|minutes model 10pp+ over price|+",
+            "[ROLE?]",
+            "B2B",
+            "OPP-B2B",
+            "C0.68",
+            "Z0.55",
+            "TMO",
+            "PIN-5.7",
+            "MAIN-U+2.4",
+            "FO:Anunoby",
+            "BK-ladbrokes",
+            "TIER-B"
+          ],
+          "gs": 5,
+          "h": "80% (8/10)",
+          "l5": [
+            14,
+            27,
+            0,
+            27,
+            14
+          ],
+          "l5x": [
+            null,
+            null,
+            null,
+            null,
+            {
+              "d": "2026-12-21",
+              "out": [
+                "Jalen Brunson"
+              ]
+            }
+          ],
+          "o": 1.32,
+          "opp": "PHX 9th most PTS allowed · pace -2.7",
+          "p": "Mikal Bridges",
+          "pmx": 0.8235,
+          "s": "PTS",
+          "st": "2.5",
+          "std": 15.5,
+          "t": "NYK",
+          "tier": "B"
+        }
+      ],
+      "lsr": [
+        {
+          "n": 3,
+          "out": [
+            "Dejounte Murray"
+          ],
+          "run": "20270101T011503Z_lsr_NYK-PHX",
+          "utc": "2027-01-01T01:15:03Z"
         }
       ],
       "mkt": 214.5,
