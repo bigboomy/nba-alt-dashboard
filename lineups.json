@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T01:15:03Z",
+ "generated": "2027-01-01T01:40:03Z",
  "date": "2026-12-31",
  "teams": {
   "CHA": {
@@ -190,7 +190,7 @@
    "at": "2027-01-01T00:30:03Z"
   },
   "PHX": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Devin Booker",
     "Ryan Dunn",
@@ -198,7 +198,7 @@
     "Miles Bridges",
     "Khaman Maluach"
    ],
-   "at": "2027-01-01T01:15:03Z"
+   "at": "2027-01-01T01:40:03Z"
   }
  },
  "items": {
@@ -235,6 +235,10 @@
   "Kingston Flemings|ATL": 1,
   "Ousmane Dieng|MIL": 0,
   "Brayden Burries|MIL": 1,
+  "Devin Booker|PHX": 1,
+  "Dejounte Murray|PHX": 0,
+  "Miles Bridges|PHX": 1,
+  "Collin Gillespie|PHX": 1,
   "Pascal Siakam|IND": 1,
   "Obi Toppin|IND": 0,
   "Andrew Nembhard|IND": 1,
