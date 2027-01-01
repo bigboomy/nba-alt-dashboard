@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T23:00:02Z",
+ "generated": "2027-01-01T23:25:02Z",
  "date": "2027-01-01",
  "teams": {
   "SAS": {
@@ -25,15 +25,15 @@
    "at": "2027-01-01T21:40:02Z"
   },
   "LAC": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Brandon Ingram",
-    "Kobe Sanders",
-    "Keaton Wagler",
     "Aaron Gordon",
+    "Keaton Wagler",
+    "Isaiah Jackson",
     "Brook Lopez"
    ],
-   "at": "2027-01-01T23:00:02Z"
+   "at": "2027-01-01T23:25:02Z"
   },
   "TOR": {
    "confirmed": false,
@@ -70,6 +70,9 @@
   }
  },
  "items": {
+  "Aaron Gordon|LAC": 1,
+  "Brook Lopez|LAC": 1,
+  "Max Strus|LAC": 0,
   "Dylan Harper|SAS": 1,
   "Victor Wembanyama|SAS": 1,
   "Tobias Harris|SAS": 0,
