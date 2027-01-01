@@ -1,17 +1,17 @@
 {
- "generated": "2027-01-01T21:10:02Z",
+ "generated": "2027-01-01T21:20:02Z",
  "date": "2027-01-01",
  "teams": {
   "SAS": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
+    "Ja'Kobi Gillespie",
     "Carter Bryant",
-    "Harrison Barnes",
     "Dylan Harper",
     "Devin Vassell",
     "Victor Wembanyama"
    ],
-   "at": "2027-01-01T20:30:03Z"
+   "at": "2027-01-01T21:20:02Z"
   },
   "WAS": {
    "confirmed": false,
@@ -25,5 +25,9 @@
    "at": "2027-01-01T21:10:02Z"
   }
  },
- "items": {}
+ "items": {
+  "Dylan Harper|SAS": 1,
+  "Victor Wembanyama|SAS": 1,
+  "Tobias Harris|SAS": 0
+ }
 }
