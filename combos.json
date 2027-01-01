@@ -38,7 +38,13 @@
   ],
   "price": 1.79,
   "frozen": true,
-  "result": ""
+  "result": "W",
+  "settled_price": 1.79,
+  "legs_result": [
+   "W",
+   "W",
+   "W"
+  ]
  },
  "record": {
   "sgm": {
@@ -46,11 +52,55 @@
    "n": 160
   },
   "xgame": {
-   "w": 10,
-   "n": 15
+   "w": 11,
+   "n": 16
   }
  },
  "recent": [
+  {
+   "id": "2027-01-01|xgame",
+   "date": "2027-01-01",
+   "kind": "xgame",
+   "game": "",
+   "legs": [
+    {
+     "p": "Jaden McDaniels",
+     "t": "MIN",
+     "s": "REB",
+     "alt": 3.5,
+     "o": 1.2,
+     "game": "DEN@MIN",
+     "tip": "08:00"
+    },
+    {
+     "p": "AJ Green",
+     "t": "MIL",
+     "s": "PTS",
+     "alt": 5.5,
+     "o": 1.22,
+     "game": "MIL@ATL",
+     "tip": "07:00"
+    },
+    {
+     "p": "Aaron Nesmith",
+     "t": "IND",
+     "s": "PTS",
+     "alt": 9.5,
+     "o": 1.22,
+     "game": "ORL@IND",
+     "tip": "07:00"
+    }
+   ],
+   "price": 1.79,
+   "frozen": true,
+   "result": "W",
+   "settled_price": 1.79,
+   "legs_result": [
+    "W",
+    "W",
+    "W"
+   ]
+  },
   {
    "id": "2026-12-24|xgame",
    "date": "2026-12-24",
@@ -881,50 +931,6 @@
    "frozen": true,
    "result": "W",
    "settled_price": 1.73,
-   "legs_result": [
-    "W",
-    "W",
-    "W"
-   ]
-  },
-  {
-   "id": "2026-12-22|sgm|SAC@ORL",
-   "date": "2026-12-22",
-   "kind": "sgm",
-   "game": "SAC@ORL",
-   "legs": [
-    {
-     "p": "Domantas Sabonis",
-     "t": "SAC",
-     "s": "PTS",
-     "alt": 7.5,
-     "o": 1.2,
-     "game": "SAC@ORL",
-     "tip": "11:00"
-    },
-    {
-     "p": "Precious Achiuwa",
-     "t": "SAC",
-     "s": "PTS",
-     "alt": 6.5,
-     "o": 1.24,
-     "game": "SAC@ORL",
-     "tip": "11:00"
-    },
-    {
-     "p": "Darius Acuff Jr.",
-     "t": "SAC",
-     "s": "AST",
-     "alt": 4.5,
-     "o": 1.25,
-     "game": "SAC@ORL",
-     "tip": "11:00"
-    }
-   ],
-   "price": 1.86,
-   "frozen": true,
-   "result": "W",
-   "settled_price": 1.86,
    "legs_result": [
     "W",
     "W",
