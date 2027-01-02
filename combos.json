@@ -37,7 +37,7 @@
     }
    ],
    "price": 1.82,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "ORL@DET": {
@@ -75,7 +75,7 @@
     }
    ],
    "price": 1.82,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "PHI@MIL": {
@@ -113,7 +113,7 @@
     }
    ],
    "price": 1.92,
-   "frozen": false,
+   "frozen": true,
    "result": ""
   },
   "DAL@HOU": {
@@ -141,16 +141,54 @@
      "tip": "12:30"
     },
     {
-     "p": "Marcus Smart",
+     "p": "Alperen Sengun",
      "t": "HOU",
-     "s": "AST",
-     "alt": 1.5,
-     "o": 1.29,
+     "s": "PTS",
+     "alt": 17.5,
+     "o": 1.27,
      "game": "DAL@HOU",
      "tip": "12:30"
     }
    ],
-   "price": 1.9,
+   "price": 1.87,
+   "frozen": false,
+   "result": ""
+  },
+  "BOS@UTA": {
+   "id": "2027-01-02|sgm|BOS@UTA",
+   "date": "2027-01-02",
+   "kind": "sgm",
+   "game": "BOS@UTA",
+   "legs": [
+    {
+     "p": "Neemias Queta",
+     "t": "BOS",
+     "s": "PTS",
+     "alt": 7.5,
+     "o": 1.2,
+     "game": "BOS@UTA",
+     "tip": "13:30"
+    },
+    {
+     "p": "Cam Thomas",
+     "t": "UTA",
+     "s": "PTS",
+     "alt": 7.5,
+     "o": 1.24,
+     "game": "BOS@UTA",
+     "tip": "13:30"
+    },
+    {
+     "p": "Jaren Jackson Jr.",
+     "t": "UTA",
+     "s": "PTS",
+     "alt": 7.5,
+     "o": 1.24,
+     "game": "BOS@UTA",
+     "tip": "13:30"
+    }
+   ],
+   "price": 1.85,
    "frozen": false,
    "result": ""
   }
@@ -190,7 +228,7 @@
    }
   ],
   "price": 1.77,
-  "frozen": false,
+  "frozen": true,
   "result": ""
  },
  "record": {
