@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T01:05:02Z",
+ "generated": "2027-01-02T02:10:02Z",
  "date": "2027-01-01",
  "teams": {
   "SAS": {
@@ -113,29 +113,37 @@
    "at": "2027-01-02T01:05:02Z"
   },
   "BOS": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Jordan Walsh",
-    "Sam Hauser",
-    "Derrick White",
     "Paul George",
+    "Derrick White",
+    "Baylor Scheierman",
     "Neemias Queta"
    ],
-   "at": "2027-01-02T01:05:02Z"
+   "at": "2027-01-02T02:10:02Z"
   },
   "UTA": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
+    "Josh Okogie",
     "Svi Mykhailiuk",
-    "Lauri Markkanen",
     "Keyonte George",
-    "Jaren Jackson Jr.",
-    "Mo Bamba"
+    "Lauri Markkanen",
+    "Jaren Jackson Jr."
    ],
-   "at": "2027-01-02T01:05:02Z"
+   "at": "2027-01-02T02:10:02Z"
   }
  },
  "items": {
+  "Sam Hauser|BOS": 0,
+  "Payton Pritchard|BOS": 0,
+  "Neemias Queta|BOS": 1,
+  "Svi Mykhailiuk|UTA": 1,
+  "Lauri Markkanen|UTA": 1,
+  "Jaren Jackson Jr.|UTA": 1,
+  "Cam Thomas|UTA": 0,
+  "Keyonte George|UTA": 1,
   "Santi Aldama|DAL": 0,
   "Marcus Smart|HOU": 0,
   "Kevin Durant|HOU": 1,
