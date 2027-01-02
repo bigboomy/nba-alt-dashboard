@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T00:15:03Z",
+ "generated": "2027-01-02T00:40:02Z",
  "date": "2027-01-01",
  "teams": {
   "SAS": {
@@ -69,26 +69,26 @@
    "at": "2027-01-02T00:15:03Z"
   },
   "MIL": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Tyler Herro",
     "AJ Green",
     "Brayden Burries",
-    "Pete Nance",
+    "Nate Ament",
     "Kel'el Ware"
    ],
-   "at": "2027-01-01T23:30:02Z"
+   "at": "2027-01-02T00:40:02Z"
   },
   "PHI": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Jaylen Brown",
     "LeBron James",
     "Tyrese Maxey",
-    "Dominick Barlow",
+    "Dean Wade",
     "Joel Embiid"
    ],
-   "at": "2027-01-01T23:45:02Z"
+   "at": "2027-01-02T00:40:02Z"
   },
   "DAL": {
    "confirmed": false,
@@ -131,6 +131,10 @@
   "Kevin Porter Jr.|ORL": 0,
   "Jalen Suggs|ORL": 1,
   "Anthony Black|ORL": 0,
+  "LeBron James|PHI": 1,
+  "Joel Embiid|PHI": 1,
+  "Anfernee Simons|PHI": 0,
+  "VJ Edgecombe|PHI": 0,
   "Dylan Harper|SAS": 1,
   "Victor Wembanyama|SAS": 1,
   "Tobias Harris|SAS": 0,
