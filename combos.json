@@ -77,9 +77,122 @@
    "price": 1.82,
    "frozen": false,
    "result": ""
+  },
+  "PHI@MIL": {
+   "id": "2027-01-02|sgm|PHI@MIL",
+   "date": "2027-01-02",
+   "kind": "sgm",
+   "game": "PHI@MIL",
+   "legs": [
+    {
+     "p": "Anfernee Simons",
+     "t": "PHI",
+     "s": "PTS",
+     "alt": 4.5,
+     "o": 1.22,
+     "game": "PHI@MIL",
+     "tip": "12:00"
+    },
+    {
+     "p": "Tyrese Maxey",
+     "t": "PHI",
+     "s": "PTS",
+     "alt": 17.5,
+     "o": 1.24,
+     "game": "PHI@MIL",
+     "tip": "12:00"
+    },
+    {
+     "p": "Jaylen Brown",
+     "t": "PHI",
+     "s": "PTS",
+     "alt": 15.5,
+     "o": 1.27,
+     "game": "PHI@MIL",
+     "tip": "12:00"
+    }
+   ],
+   "price": 1.92,
+   "frozen": false,
+   "result": ""
+  },
+  "DAL@HOU": {
+   "id": "2027-01-02|sgm|DAL@HOU",
+   "date": "2027-01-02",
+   "kind": "sgm",
+   "game": "DAL@HOU",
+   "legs": [
+    {
+     "p": "Kevin Durant",
+     "t": "HOU",
+     "s": "PTS",
+     "alt": 14.5,
+     "o": 1.21,
+     "game": "DAL@HOU",
+     "tip": "12:30"
+    },
+    {
+     "p": "Tari Eason",
+     "t": "HOU",
+     "s": "PTS",
+     "alt": 5.5,
+     "o": 1.22,
+     "game": "DAL@HOU",
+     "tip": "12:30"
+    },
+    {
+     "p": "Marcus Smart",
+     "t": "HOU",
+     "s": "AST",
+     "alt": 1.5,
+     "o": 1.29,
+     "game": "DAL@HOU",
+     "tip": "12:30"
+    }
+   ],
+   "price": 1.9,
+   "frozen": false,
+   "result": ""
   }
  },
- "xgame": null,
+ "xgame": {
+  "id": "2027-01-02|xgame",
+  "date": "2027-01-02",
+  "kind": "xgame",
+  "game": "",
+  "legs": [
+   {
+    "p": "Max Strus",
+    "t": "LAC",
+    "s": "PTS",
+    "alt": 4.5,
+    "o": 1.2,
+    "game": "LAC@TOR",
+    "tip": "11:30"
+   },
+   {
+    "p": "Kevin Durant",
+    "t": "HOU",
+    "s": "PTS",
+    "alt": 14.5,
+    "o": 1.21,
+    "game": "DAL@HOU",
+    "tip": "12:30"
+   },
+   {
+    "p": "Anfernee Simons",
+    "t": "PHI",
+    "s": "PTS",
+    "alt": 4.5,
+    "o": 1.22,
+    "game": "PHI@MIL",
+    "tip": "12:00"
+   }
+  ],
+  "price": 1.77,
+  "frozen": false,
+  "result": ""
+ },
  "record": {
   "sgm": {
    "w": 76,
