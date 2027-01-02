@@ -6849,6 +6849,27 @@
           "wowy_keys": "",
           "wowy_mu": 7.115
         },
+        "Alperen Sengun|PTS|17.5|LSR": {
+          "best_book": "tabtouch",
+          "best_price": 1.3,
+          "mm_min": 36.43,
+          "mm_mu": 27.181,
+          "n_books": 6,
+          "opp_lift": 0.074,
+          "opp_out": "SC1/REB1/AST1:Cooper Flagg",
+          "p_mm": 0.9209,
+          "p_pin": 0.7368,
+          "p_wowy": 0.8034,
+          "pin_edge_pp": -5.1,
+          "pin_line": 22.5,
+          "v_score": "",
+          "v_text": "",
+          "verdict": "",
+          "verdict_ver": "",
+          "wowy_L": 1.0,
+          "wowy_keys": "",
+          "wowy_mu": 23.306
+        },
         "Jabari Smith Jr.|PTS|11.5|lean": {
           "best_book": "tabtouch",
           "best_price": 1.54,
@@ -7680,6 +7701,64 @@
           "std": 2.5,
           "t": "DAL",
           "tier": "B"
+        },
+        {
+          "alt": 17.5,
+          "e": -6.0,
+          "f": [
+            "LEAN",
+            "U0",
+            "LSR",
+            "LSR-MM90",
+            "PMM0.92",
+            "MT+",
+            "C0.72",
+            "Z0.93",
+            "PIN-5.1",
+            "OPP-OUT:SC1/AST1/REB1",
+            "FO:Smart",
+            "TIER-A"
+          ],
+          "gs": 5,
+          "h": "70% (7/10)",
+          "l5": [
+            17,
+            28,
+            36,
+            27,
+            26
+          ],
+          "l5x": [
+            {
+              "d": "2026-12-30",
+              "out": [
+                "Kevin Durant"
+              ]
+            },
+            null,
+            null,
+            null,
+            null
+          ],
+          "o": 1.27,
+          "opp": "DAL 13th fewest PTS allowed · pace -1.2",
+          "p": "Alperen Sengun",
+          "pmx": 0.8888,
+          "s": "PTS",
+          "st": "4",
+          "std": 22.5,
+          "t": "HOU",
+          "tier": "A"
+        }
+      ],
+      "lsr": [
+        {
+          "n": 1,
+          "out": [
+            "Marcus Smart"
+          ],
+          "run": "20270102T002002Z_lsr_DAL-HOU",
+          "utc": "2027-01-02T00:20:02Z"
         }
       ],
       "mkt": 219.5,
