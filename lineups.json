@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T00:00:03Z",
+ "generated": "2027-01-02T00:10:02Z",
  "date": "2027-01-01",
  "teams": {
   "SAS": {
@@ -36,7 +36,7 @@
    "at": "2027-01-01T23:25:02Z"
   },
   "TOR": {
-   "confirmed": false,
+   "confirmed": true,
    "starters": [
     "Ja'Kobe Walter",
     "RJ Barrett",
@@ -44,7 +44,7 @@
     "Allen Graves",
     "Collin Murray-Boyles"
    ],
-   "at": "2027-01-01T23:00:02Z"
+   "at": "2027-01-02T00:10:02Z"
   },
   "DET": {
    "confirmed": false,
@@ -117,6 +117,8 @@
   "Aaron Gordon|LAC": 1,
   "Brook Lopez|LAC": 1,
   "Max Strus|LAC": 0,
+  "Immanuel Quickley|TOR": 1,
+  "Collin Murray-Boyles|TOR": 1,
   "Dylan Harper|SAS": 1,
   "Victor Wembanyama|SAS": 1,
   "Tobias Harris|SAS": 0,
